@@ -157,3 +157,66 @@ questions*.
 
 Checked and standing: §3.5's folder rules, set by ADR-0084; question
 1's trigger, set by ADR-0038.
+
+## 3. How an agent works
+
+Read whole: `knowledge/backbone-ideas/how-an-agent-works.md`, beside
+`knowledge/problem-domain-ideas/keeping-knowledge/how-an-agent-works-in-keeping-knowledge.md`
+and
+`knowledge/problem-domain-ideas/cbc-backend-design/how-an-agent-works-in-cbc-backend-design.md`.
+
+**H0.** Both ideas' §3, *What the work showed*, weighed again, as the
+gate asks.
+- Question 1: dated evidence, counts and incidents, at first sight
+  an account.
+- Weighed: the Backbone Idea's §10, *Claims*, makes a claim
+  `evidenced` only when seen in a Problem Domain's work, and has each
+  Problem Domain Idea list that evidence under the claim's label.
+  The evidence is the support for each status, not a story told in
+  place of understanding; without it, the claims marked `evidenced`
+  stand on nothing.
+- Recommendation: it stands, as placed.
+- Ending:
+
+**H1.** Keeping knowledge, §2, *The same channels*.
+- Quote: "The rules are written for the Backend Repos, where nobody
+  watches the agent work. An agent in the Maintainer Repo, the repo
+  that writes them, meets the same channels all the same."
+- Question 2: it says nothing that differs here, and its first
+  sentence is half true: this repo also writes its own Adapted Cases
+  and works by them, as the header says.
+- What differs here: who sees a miss. The reviewer reads each commit
+  at its boundary, so a rule that did not reach the agent shows in
+  the session; in a Backend Repo it shows only at read-back.
+- Recommendation: §2 says both: this repo writes two sets of rules,
+  and its misses are seen in the session.
+- Ending:
+
+**H2.** Keeping knowledge, §3, A1's third bullet.
+- Quote: "The question it raised, whether the limit was only
+  unenforced or set wrong, is answered by two numbers … Here the
+  commit-plan Agent Skill's own revision form, `docs(agent): revise
+  commit plan — `, takes 34 before saying what changed."
+- Question 1: how a question was answered, an account.
+- Question 3: the answer, 50 and 70, is commit messages'
+  (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- Question 4: false now: both commit-plan Agent Skills give the form
+  as `docs: revise commit plan — `, since the commit-plan manual's
+  Plan Step, decision A.
+- Recommendation: the bullet goes; A1's first two bullets are its
+  evidence, and stay.
+- Ending:
+
+**H3.** CBC backend design, §3, P2.
+- Quote: "The test that can run: the Maintainer Repo reads a Backend
+  Repo that holds one rule both ways, pointed at from an Agent Skill
+  at its moment, and from the Entry File alone."
+- Question 3: under *What the work showed*, it shows nothing; it is a
+  test that could be run.
+- Recommendation: it moves to §4, *Open questions*, as a test a
+  Backend Repo can give for P2.
+- Ending:
+
+Checked and standing: the CBC backend design idea's "matters most
+here" carries its reason, nobody watches; its §2's warning told by
+hand has its source, the Tiers Model's §3.2.
