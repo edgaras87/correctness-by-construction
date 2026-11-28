@@ -7,7 +7,7 @@ What stands on it: the Backend Kit's two Adapted Cases for looking back, whose I
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
 Its first sources, input and not rules: the retrospective manual, docs/conventions/retrospective/README.md, deleted on 2026-11-28, its last state in git at d53123af: its opening; What it is for; §1 to §4, with their stories, devlog 2026-10-15 and devlog 2026-10-29.
 The decision behind them: ADR-0054.
-The evidence, seen in its Problem Domain's work: CBC Run 3, a Backend Repo when Backend Repos were called CBC Runs. Its plan ended on a section of five questions, to fill at the project's end. It stopped before Release, so the section's moment never came. The look back happened only because the human asked, and did more than the section asked: it walked the parts in the order they were built, backed each finding with a quote or a count, decided one thing at a time, and changed nothing; a Plan Step after it applied the lessons (CBC Run 3's RETRO D23 and D24). CBC Runs 4, 5 and 6 each ran both Plan Steps, deciding 12, 19 and 10 lessons (temp/reading-run-4-2026-11-26.md, temp/reading-run-5-2026-11-26.md, temp/reading-run-6-2026-11-26.md).
+The evidence, seen in its Problem Domain's work: CBC Run 3, a Backend Repo when Backend Repos were called CBC Runs. Its plan ended on a section of five questions, to fill at the project's end. It stopped before Release, so the section's moment never came. The look back happened only because the human asked, and did more than the section asked: it walked the parts in the order they were built, backed each finding with a quote or a count, decided one thing at a time, and changed nothing; a Plan Step after it applied the lessons (CBC Run 3's RETRO D23 and D24). CBC Runs 4, 5 and 6 each ran both Plan Steps, deciding 12, 19 and 10 lessons, and applying them in 17, 17 and 12 commits (temp/reading-run-4-2026-11-26.md, temp/reading-run-5-2026-11-26.md, temp/reading-run-6-2026-11-26.md).
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
 
@@ -65,7 +65,7 @@ Some questions are asked as each part is read. They are prompts, not the method:
 - what was tried and dropped;
 - what had no home;
 - which Plan Step Gate items caught nothing;
-- and the Entry File read top to bottom, its only re-reading (`knowledge/backbone-ideas/agent-files.md` §6, *The Entry File's size*).
+- and the Entry File read top to bottom, its only re-reading (`knowledge/problem-domain-ideas/cbc-backend-design/agent-files-in-cbc-backend-design.md` §3, *The Entry File*).
 
 **Rules:**
 
@@ -84,12 +84,12 @@ Applying improves what the Backend Repo hands over, without changing what it pro
 
 - Apply what improves what the Backend Repo hands over: a plainer sentence, a fact kept once and linked.
 - What changes how a Plan Step runs waits for the next Backend Repo. This one's Plan Steps are closed.
-- History is never touched. A record that later Plan Steps were built on changes only by a dated revision entry.
+- History is never touched (`knowledge/backbone-ideas/one-home.md` §3, *A fact and its home*). A record that later Plan Steps were built on changes only by a dated revision entry.
 - New proof is not this Plan Step's. A test written now was never seen to fail, so it proves nothing yet. A gap found here is listed, and the human decides whether it earns a Plan Step of its own.
 - The order of the commits follows influence. Removing repeats goes before rewriting, so no text is polished and then deleted. Owners go before the records that summarize them, the README last of these. The plain-words rewrite comes after all of them.
 - A fresh reader checks each rewrite against the old text. The writer reads what they meant, not what is on the page.
 - Tests are counted from this Backend Repo's reports only. A report folder can keep files from earlier Backend Repos.
-- A tool that edits text is checked on what it must not touch, not only on what it changed.
+- A tool that edits text is checked on what it must not touch, not only on what it changed (`docs/conventions/writing/` §2, *Why each rule*, rule 11).
 
 ## 6. The look back's record
 
