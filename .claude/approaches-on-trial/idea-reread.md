@@ -30,12 +30,12 @@ The reviewer says which ideas are read: all of them, or those one Plan Step wrot
 
 ### 2. Read
 
-Idea by idea. The Backbone Idea is read whole, then each of its Problem Domain Ideas whole, side by side. A pair read together shows what truly differs.
+Idea by idea. The Backbone Idea is read whole, then each of its Problem Domain Ideas whole, side by side. A pair read together shows what truly differs. A Problem Domain Idea adapted from no Backbone Idea is read alone.
 
 Each section is asked four questions:
 
 1. Is it understanding of what holds, or an account of what happened?
-2. Does it hold what differs in this Problem Domain, not what holds in both?
+2. Does it hold what differs in this Problem Domain, not what holds in both? For an idea adapted from no Backbone Idea: does only this Problem Domain work by it?
 3. Is its subject this idea's, or does it hold a fact of another idea, a rule included?
 4. Does a source set each limit it states?
 
