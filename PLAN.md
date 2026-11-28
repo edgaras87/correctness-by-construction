@@ -346,6 +346,9 @@ Notes:
      name;
   7. the close, the idea-reread Approach on Trial first.
 - Noticed for other ideas:
-  - TODO's "Rename the manuals, Agent Skills and Agent Rules that share
+  - ~~TODO's "Rename the manuals, Agent Skills and Agent Rules that share
     a name" lists writing, a manual and an Agent Rule; once the manual
-    goes, that pair no longer shares a name.
+    goes, that pair no longer shares a name.~~ Struck at the close: the
+    item was dropped on 2026-11-26 (`491e673e`), since the rewrite makes
+    a manual and its Agent Skill one Adapted Case; it was read from
+    TODO's old text at `f83d146b`.

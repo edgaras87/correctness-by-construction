@@ -88,6 +88,11 @@
         Entry File's re-reading, and records names it for the
         playbook's update (2026-11-28, the retrospective manual's
         Plan Step, P3 and its noticed fact).
+      - when the last file of a kind loses its Foundation Line, the
+        conventions manual's list of the kinds that carry one, §1.3,
+        and the Foundation Check's step 1 change in the same work:
+        records' Plan Step left both listing records from `3bb95746`
+        until the writing manual's Plan Step (2026-11-28, `5ce2a33e`).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
