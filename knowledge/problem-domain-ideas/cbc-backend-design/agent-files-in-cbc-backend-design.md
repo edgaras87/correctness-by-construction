@@ -5,7 +5,7 @@ What it is: a Problem Domain Idea of CBC backend design, the Backend Repos' Prob
 What it stands on: knowledge/backbone-ideas/agent-files.md, the Backbone Idea it is adapted from. It adapts that document, and never retells it.
 What stands on it: the Backend Kit's Adapted Cases for agent files: the Entry File, the Decisions Log's Record Stub and Claude Code's Tool Binding for the Backend Repos.
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
-Its first sources, input and not rules: the agent-arrangement manual, docs/conventions/agent-arrangement/README.md, deleted on 2026-11-27, its last state in git at bd6941d6: What it is for, CBC Run 3's evidence; What this is made usable as; The seats, The CBC Run's seat; §2.3 to §2.6, the Backend Repo's Entry File; §3.3, its Output Shapes; §3.4, its Decisions Log; the records' exception, docs/conventions/exchange/README.md §2.4. What a Kit Update records is Change's, in keeping knowledge, not today's exchange manual's.
+Its first sources, input and not rules: the agent-arrangement manual, docs/conventions/agent-arrangement/README.md, deleted on 2026-11-27, its last state in git at bd6941d6: What it is for, CBC Run 3's evidence; What this is made usable as; The seats, The CBC Run's seat; §2.3 to §2.6, the Backend Repo's Entry File; §3.3, its Output Shapes; §3.4, its Decisions Log; the records' exception, docs/conventions/exchange/README.md §2.4. What a Kit Update records is Change's, in keeping knowledge, not today's exchange manual's. For §3's Entry File in the agent's folder: CBC Run 3 moved its Entry File there, a rename alone, and the tool read it at the new address from the next session.
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
 
@@ -42,8 +42,6 @@ Borrowed:
 
 A Backend Repo is born with its agent files from the Backend Kit. Two kinds come as its own from birth, never as Kit Copies: the Entry File, and the Decisions Log's Record Stub. Each holds what one Backend Repo is and did, so a newer Backend Kit has nothing to say to one already filled, as with the records (`knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §2, *At birth*). Its Agent Skills, Agent Rules and ways of working not yet proven come as Kit Copies.
 
-Every Backend Repo has been born with its agent files so far, and works by them from its first session.
-
 **Rules:**
 
 - A Backend Repo's first commit holds its Entry File and its Decisions Log's Record Stub, its own from then on.
@@ -52,7 +50,7 @@ Every Backend Repo has been born with its agent files so far, and works by them 
 
 ## 3. The Entry File
 
-A Backend Repo's Entry File sits in the agent's folder, with its other agent files, so every agent file sits in one place. CBC Run 3, a Backend Repo when Backend Repos were called CBC Runs, moved its Entry File there. It was a rename alone, with no line changed, and the tool read it at the new address from the next session.
+A Backend Repo's Entry File sits in the agent's folder, with its other agent files, so every agent file sits in one place.
 
 It is born with what the repo is, the Records Table and one Local Rule, under *Local rules*. Its *How to work here* heading arrives with its first line. Both headings are spelled so in every Backend Repo, so that two Backend Repos read alike. The born Entry File holds the three tests in a comment (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
 

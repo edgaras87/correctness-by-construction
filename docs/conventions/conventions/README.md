@@ -329,7 +329,7 @@ placing takes these steps:
    `.claude/decisions.md` when it changes how this repo's agent works.
    A CBC Run's Decisions Log lists, in its birth entry, the
    Work Approaches it received. The Concept Deliverer's lists none,
-   since it receives none (`knowledge/problem-domain-ideas/keeping-knowledge/agent-files-in-keeping-knowledge.md` §4, *The Decisions Log*; ADR-0042).
+   since it receives none (`knowledge/problem-domain-ideas/keeping-knowledge/agent-files-in-keeping-knowledge.md` §3, *The Decisions Log*; ADR-0042).
 
 *Its story: devlog 2026-10-18; devlog 2026-10-29, the lessons' own stories: conventions and facts-in-sync.*
 

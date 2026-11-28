@@ -5,6 +5,7 @@ What it is: a Backbone Idea, bound to no Problem Domain, and its one home (knowl
 Its place in the repo: knowledge/backbone-ideas/ (ADR-0084).
 Why it is an idea of its own: both Problem Domains work by it (temp/rewrite-map.md §10, Shared questions, QUESTION-7; PLAN.md, the agent-arrangement manual's Plan Step, decision A).
 Its first sources, input and not rules: the agent-arrangement manual, docs/conventions/agent-arrangement/README.md, deleted on 2026-11-27, its last state in git at bd6941d6: its opening; What it is for; §1 to §4; from §5, what holds for any tool: a Paths Rule's condition is a place, and a comment the tool drops costs nothing; from Why it arrives this way, the Entry File's rules in its comments.
+The evidence of the failure §2 names, seen in a Problem Domain's work: the handbook, the repo that held the working arrangement before the Maintainer Repo, restated its ideas' rules in its Entry File, which grew to 98 lines, split across two files, with three copies of one rule that disagreed (the agent-arrangement manual, What it is for, at bd6941d6; ADR-0038, 1c).
 What stands on it: its Problem Domain Ideas, one for each Problem Domain. Each points here, and never retells it.
 How it is edited:
 - It gives no example from one Problem Domain's work.
@@ -45,7 +46,7 @@ Borrowed:
 
 Agent files make an agent work in a repo the way the repo needs, from its first session. A repo can drop them and keep its work: a copy without them still holds the whole project.
 
-The failure they answer is a rule restated in the Entry File "so it is always in context". Each restated rule grows the Entry File, and each copy drifts from its source while both look current. Each Problem Domain Idea gives the evidence its own work showed.
+The failure they answer is a rule restated in the Entry File "so it is always in context". Each restated rule grows the Entry File, and each copy drifts from its source while both look current. This document's header names the evidence, with its record.
 
 ## 3. The agent files
 

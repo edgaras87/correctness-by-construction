@@ -439,7 +439,7 @@ Backbone Idea's §2, *What agent files are for*.
   Backbone Idea's header sources, with its record, the
   agent-arrangement manual in git at bd6941d6, What it is for; the
   Backbone Idea's §2 says its header names the evidence.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word.
 
 **L2.** CBC backend design, §2, *At birth*.
 - Quote: "Every Backend Repo has been born with its agent files so far,
@@ -447,7 +447,7 @@ Backbone Idea's §2, *What agent files are for*.
 - Question 1: a report of what has happened, a record; the rules
   above it say what holds.
 - Recommendation: the sentence goes.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word.
 
 **L3.** CBC backend design, §3, *The Entry File*.
 - Quote: "CBC Run 3, a Backend Repo when Backend Repos were called CBC
@@ -460,7 +460,7 @@ Backbone Idea's §2, *What agent files are for*.
 - Recommendation: the story moves to the header's first sources, as
   the reason for the rule; the rule and its reason, every agent file
   in one place, stay.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word.
 
 Checked and standing: keeping knowledge's §3 to §5 and CBC backend
 design's §4 and §5 each hold what differs: where the Entry File sits,
