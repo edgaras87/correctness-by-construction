@@ -166,66 +166,106 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] Each of the 11 Backbone Ideas with a Problem Domain Idea was
+- [x] Each of the 11 Backbone Ideas with a Problem Domain Idea was
       read with its Problem Domain Ideas, side by side, each whole.
       Each section was asked the four questions in the Notes, and
       every finding is listed under its Backbone Idea in
       `temp/problem-domain-reread.md`, with its file, section and
-      quote, before that Backbone Idea's fixes.
-- [ ] Each finding has an ending, on the reviewer's word: fixed, moved
+      quote, before that Backbone Idea's fixes (2026-11-28: each
+      stage's findings committed before its fixes, `703af7c7`,
+      `cb50899e`, `09949215`, `bd011e75`, `09135ff3`, `11d9d51d`,
+      `c2d27c74`, `1e697244`, `f352c627`, `e4987ec9`, `00982f89`;
+      the file's last state in git at `3a300a65`).
+- [x] Each finding has an ending, on the reviewer's word: fixed, moved
       to another idea, raised to the Backbone Idea, stands, or a TODO
       item. A fix, a move or a raise names its commit; a finding that
-      stands names why.
-- [ ] By script, no body line of the 21 holds a date, a CBC Run
+      stands names why (2026-11-28: 29 findings, by script, J1 being
+      G6's move, each ended in the findings file: fixed in `ca468116`, `b997531b`, `c658a068`,
+      `d10a6b6b`, `252a53aa`, `87749544`, `c263b570`, `8111feb8`,
+      `458a0b9b`, `661a3e3e` and `84982dfb`; G2 stands, left to the
+      map; G1 a TODO item, in `b997531b`; records found nothing).
+- [x] By script, no body line of the 21 holds a date, a CBC Run
       number, a Round or a count of commits, outside a finding whose
       ending says it stands. The pattern is stated in the commit that
-      ticks this; at the opening it finds 14 lines in 8 files.
-- [ ] Visual comparison's case of 2026-09-18 and how an agent works'
+      ticks this; at the opening it finds 14 lines in 8 files
+      (2026-11-28, by script: 0 lines in 0 files).
+- [x] Visual comparison's case of 2026-09-18 and how an agent works'
       *What the work showed* were weighed again beside the decisions
-      that placed them, and the reviewer's verdict on each is named.
-- [ ] Each part moved to another idea, or raised to a Backbone Idea,
+      that placed them, and the reviewer's verdict on each is named
+      (2026-11-28: H0, reopened twice at the reviewer's questions,
+      moved to the Backbone Idea's header, `c658a068`; O1, decision A
+      of the visual-comparison manual's Plan Step weighed again,
+      moved the same way, `84982dfb`).
+- [x] Each part moved to another idea, or raised to a Backbone Idea,
       stands under that idea's subject, and every Fact Reference to its
       old section names its new home
-      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*).
-- [ ] Each changed idea's Change Walk ran: each Adapted Case its
+      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*)
+      (2026-11-28: by grep in each fix commit; two pointers missed in
+      `c658a068`, fixed in `d10a6b6b`; the agent followers
+      `94d2b4b9`, `9c6f0341` and `5294d4b1`).
+- [x] Each changed idea's Change Walk ran: each Adapted Case its
       header lists under *What stands on it* was re-read, and each
       Adapted Understanding Text that changed with it names its commit
-      (`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §4, *The Change Walk*).
-- [ ] At the close, the walk for joining facts ran, its second try:
+      (`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §4, *The Change Walk*)
+      (2026-11-28: each fix commit's body names its walk; changed with
+      it, `.claude/understanding/commit-messages.md` in `94d2b4b9` and
+      `5294d4b1`, `.claude/understanding/claude-code-tool-binding.md`
+      in `9c6f0341`, and the Backend Kit's one-home understanding text
+      in `661a3e3e`).
+- [x] At the close, the walk for joining facts ran, its second try:
       each idea this Plan Step changed was asked, against every row
       of the layers document's §3.1 and §3.2 in keeping knowledge,
       whether it touches that idea, brings it a rule, or needs an
       opening for it. Each touch is placed or left as a TODO item,
       and the counts are named (TODO's "Decide where a fact that joins
       two ideas lives, and how a Plan Step finds the other ideas its
-      work touches", its Ideas).
+      work touches", its Ideas) (2026-11-28: 34 rows read against the
+      10 ideas changed, records the one unchanged; 6 touches, 5
+      placed in the fix commits, and 1, where a lived case goes, held
+      as a lesson in TODO, `3a300a65`).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section; the own items stand alone.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves (2026-11-28, by
+      script over the lines added: each resolves, or names a deleted
+      text with its last state in git).
+- [x] Every ADR a record cites exists (2026-11-28, by script over the
+      lines added).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill
+      (2026-11-28: the worked example untouched; the Change twins and
+      the repo hygiene twin name their owners, `87749544`, `c263b570`).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `problem-domain-ideas-2026-11-28` follows the commit-messages Agent Skill.
+      about something the Plan Step changed (2026-11-28, by script:
+      only standing phrases, titles and the findings file, gone).
+- [x] New and changed text meets `.claude/rules/writing.md`
+      (2026-11-28: each changed sentence re-read; the 2 new titles, 22
+      and 17 characters, by script).
+- [x] Every commit on `problem-domain-ideas-2026-11-28` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-11-28, by script: 31 subjects with this one, longest 55,
+      none past 70).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-11-28, by script: none).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept (2026-11-28: held in
+      TODO, since no convention changes before the rewrite (ADR-0089):
+      two Ideas of the rewrite item, `3a300a65`; the way of checking
+      as an Approach on Trial to draft, `4914c816`).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-11-28: read; no line changed, each passes).
+- [x] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*)
+      (2026-11-28: none drafted or used).
 
 Notes:
 - Opened 2026-11-28, from TODO's "Read each Problem Domain Idea the
