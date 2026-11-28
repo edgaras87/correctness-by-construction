@@ -510,3 +510,35 @@ Each idea's §3 was rewritten to its rule alone at stage 3.
 
 Checked and standing: both ideas' §2, the signal in the scope here
 and in the type in a Backend Repo.
+
+## 10. One home
+
+Read whole: `knowledge/backbone-ideas/one-home.md`, beside
+`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md`
+and
+`knowledge/problem-domain-ideas/cbc-backend-design/one-home-in-cbc-backend-design.md`.
+
+**N1.** CBC backend design, §2, *What the work showed*.
+- Quote: "CBC Run 3 … told one Plan Step's story in four records … The
+  rule against it had been written from the start, in the Maintainer
+  Repo's manual on records, and the story was still told four times."
+- Question 1: evidence in the body, H0's and L1's case.
+- Recommendation, as L1: §2 goes, and the sections after it move up
+  one; the case is named in the Backbone Idea's header sources, with
+  its records, the facts-in-sync manual in git at 0f525a7d, What it
+  is for, and CBC Run 3's RETRO D1; CBC backend design's header drops
+  it from its own sources. No Living Text names CBC backend design's
+  §3 to §5 by number.
+- The follower: the Backend Kit's one-home understanding text,
+  `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/one-home/understanding.md`,
+  gives the case as the reason the rule loads in every session, and
+  points at §2. Its sentence stays, pointing at the one home Backbone
+  Idea whole, "(one home, kept in the Maintainer Repo)", whose header
+  now names the case. A Backend Kit file, so the next delivery
+  carries it.
+- Ending:
+
+Checked and standing: keeping knowledge's form of a Fact Reference,
+its numbering of parts, its Change Walk and where it raises a
+disagreement; CBC backend design's ids as Fact References, what a
+Backend Repo may cite, and its disagreement settled by a Copy Change.
