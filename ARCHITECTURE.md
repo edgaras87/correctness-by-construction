@@ -104,7 +104,6 @@ they hand work to each other is the conventions' Local Map,
 - `docs/conventions/exchange/` — what passes between a Concept
   Deliverer and a CBC Run.
 - `docs/conventions/shapes/` — what a kind of output looks like.
-- `docs/conventions/writing/` — how a text reads.
 
 ### 1.3 The Idea Models
 

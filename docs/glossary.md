@@ -2,8 +2,7 @@
 
 <!-- The list of Glossary Names: every thing this repo defines where rule 9 applies, named
      in two or more words, owner or kind first, each word capitalized,
-     written exactly (docs/conventions/writing/ §2, Why each rule,
-     rule 9). A lowercase word is English. One entry per Name: the
+     written exactly (.claude/rules/writing.md, rule 9). A lowercase word is English. One entry per Name: the
      Name in bold, then what it means in plain words, and, where a
      manual or a model owns the thing, a Fact Reference to it; the
      home defines, the entry points. A Name is added in the commit
@@ -210,7 +209,7 @@ delivered files below.
 - **Glossary Name** — the name of a thing this repo defines: two or
   more words, owner or kind first, each capitalized, written
   exactly; what this file lists
-  (`docs/conventions/writing/` §2, *Why each rule*, rule 9).
+  (`.claude/understanding/writing.md` §1, *Its Defined Terms*).
 - **Living Text** — text kept true as things change: every text
   here but history, which records what was true then
   and is never updated (`knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms*).

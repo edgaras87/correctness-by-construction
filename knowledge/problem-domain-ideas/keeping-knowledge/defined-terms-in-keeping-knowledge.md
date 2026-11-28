@@ -8,7 +8,7 @@ Why it is an idea of its own: ADR-0085.
 What stands on it: .claude/understanding/defined-terms.md, this repo's own Adapted Case for Defined Terms, its Adapted Understanding Text.
 Its first sources, input and not rules:
 - temp/common-ground/common-ground-problem.md, Defined Terms, the rules its own Defined Terms follow;
-- writing rule 9 (docs/conventions/writing/ §2, Why each rule, rule 9);
+- writing rule 9 (docs/conventions/writing/ §2, Why each rule, rule 9, deleted on 2026-11-28, its last state in git at d8b465fe);
 - the TODO item "Decide which names go in the glossary", closed on 2026-11-23 by the Defined Terms texts, its last state in git.
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->

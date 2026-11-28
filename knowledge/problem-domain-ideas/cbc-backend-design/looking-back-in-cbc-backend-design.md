@@ -89,7 +89,7 @@ Applying improves what the Backend Repo hands over, without changing what it pro
 - The order of the commits follows influence. Removing repeats goes before rewriting, so no text is polished and then deleted. Owners go before the records that summarize them, the README last of these. The plain-words rewrite comes after all of them.
 - A fresh reader checks each rewrite against the old text. The writer reads what they meant, not what is on the page.
 - Tests are counted from this Backend Repo's reports only. A report folder can keep files from earlier Backend Repos.
-- A tool that edits text is checked on what it must not touch, not only on what it changed (`docs/conventions/writing/` §2, *Why each rule*, rule 11).
+- A tool that edits text is checked on what it must not touch, not only on what it changed (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each rule*, item 10).
 
 ## 6. The look back's record
 

@@ -6,7 +6,7 @@ Its place in the repo: knowledge/backbone-ideas/ (ADR-0084).
 Why it is an idea of its own: ADR-0085.
 Its first sources, input and not rules:
 - temp/common-ground/common-ground-problem.md, Defined Terms, the rules its own Defined Terms follow;
-- writing rule 9 (docs/conventions/writing/ §2, Why each rule, rule 9);
+- writing rule 9 (docs/conventions/writing/ §2, Why each rule, rule 9, deleted on 2026-11-28, its last state in git at d8b465fe);
 - the TODO item "Decide which names go in the glossary", closed on 2026-11-23 by the Defined Terms texts, its last state in git.
 What stands on it: knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md, its Problem Domain Idea of keeping knowledge, and knowledge/problem-domain-ideas/cbc-backend-design/defined-terms-in-cbc-backend-design.md, its Problem Domain Idea of CBC backend design. Each Problem Domain Idea points here, and never retells it.
 How it is edited:

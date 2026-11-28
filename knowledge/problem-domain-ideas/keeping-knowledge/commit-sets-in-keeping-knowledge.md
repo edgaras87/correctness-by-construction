@@ -8,7 +8,7 @@ Its place in the repo: knowledge/problem-domain-ideas/keeping-knowledge/ (ADR-00
 Its first sources, input and not rules (PLAN.md, the commit-plan manual's Plan Step, decision C):
 - for §2, the commit-plan manual, docs/conventions/commit-plan/README.md, deleted on 2026-11-28, its last state in git at ee749870, What it is for and §2.4's story: one Commit Set revised four times at its boundaries on 2026-09-27 and 28, on the reviewer's readings;
 - for §3, devlog 2026-11-01, round 3 worked and closed: the close read planned 19 commits and landed 31, 5 of them followers for the agent files;
-- for §4, the same entry: a commit's search missed a quote of a label broken across two lines, and the next commit's search, its lines joined, found it; and the writing convention, docs/conventions/writing/ §2, Why each rule, rule 11: Markdown has no line width, so text written since is not wrapped.
+- for §4, the same entry: a commit's search missed a quote of a label broken across two lines, and the next commit's search, its lines joined, found it; and the writing convention, docs/conventions/writing/ §2, Why each rule, rule 11, deleted on 2026-11-28, its last state in git at d8b465fe: Markdown has no line width, so text written since is not wrapped.
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
 

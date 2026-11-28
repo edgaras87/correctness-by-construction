@@ -162,7 +162,7 @@ its act, a verb: exchange-read, infra-establish.
 
 In text, a Work Approach is always written with its kind: the
 commit-plan Agent Skill, the one-home Agent Rule. A manual is written
-the same way, the writing manual. A sentence that points at where a fact is written gives the path, as a
+the same way, the exchange manual. A sentence that points at where a fact is written gives the path, as a
 Fact Reference (`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §2, *Writing a Fact Reference*).
 
 Three names older than this part are shared: commit-plan and

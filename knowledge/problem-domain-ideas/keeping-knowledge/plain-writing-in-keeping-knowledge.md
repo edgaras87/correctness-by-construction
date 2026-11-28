@@ -5,7 +5,7 @@ What it is: a Problem Domain Idea of keeping knowledge, the Maintainer Repo's Pr
 What it stands on: knowledge/backbone-ideas/plain-writing.md, the Backbone Idea it is adapted from. It adapts that document, and never retells it.
 What stands on it: this repo's own Adapted Case for plain writing.
 Its place in the repo: knowledge/problem-domain-ideas/keeping-knowledge/ (ADR-0084).
-Its first sources, input and not rules: the writing manual, docs/conventions/writing/README.md: The seats, the Concept Deliverer's half; this repo's writing Agent Rule, .claude/rules/writing.md: Where it applies, What CBC Runs read. The reason §2 holds, seen in the work: this repo's reviewer asks "explain simpler" after most answers with parts, and the Backend Repos' records came out in the voice of the texts they read (the writing manual, What it is for).
+Its first sources, input and not rules: the writing manual, docs/conventions/writing/README.md, deleted on 2026-11-28, its last state in git at d8b465fe: The seats, the Concept Deliverer's half; this repo's writing Agent Rule, .claude/rules/writing.md: Where it applies, What CBC Runs read. The reason §2 holds, seen in the work: this repo's reviewer asks "explain simpler" after most answers with parts, and the Backend Repos' records came out in the voice of the texts they read (the writing manual, What it is for).
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
 
