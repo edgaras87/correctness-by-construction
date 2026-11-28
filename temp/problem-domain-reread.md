@@ -305,3 +305,53 @@ bold once, sits in each, since it rests on writing in Markdown, which
 not every Problem Domain must; each open question has its trigger;
 "an agent opens a whole file unless told otherwise" is the reason for
 searching by the bold mark, and holds for the tool.
+
+## 5. Change
+
+Read whole: `knowledge/backbone-ideas/change.md`, beside
+`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+and
+`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md`.
+
+Question 1 finds nothing in the bodies: each "other ways were
+weighed" is a reason, not an account.
+
+**J1.** Keeping knowledge, §3.7, *The cases*, and §5, question 5:
+G6's move, decided at stage 2.
+- Quote: "It is Knowledge on Trial, handed over at the Backend Repo's
+  close (the layers document's §3.3)."
+- Recommendation: §3.7 states the hand-over as its home, with no
+  pointer; question 5 points at §3.7; the layers document's §3.3
+  keeps where such a text is kept, and points here for the
+  hand-over.
+- Ending:
+
+**J2.** Three twins between the two Change ideas, no owner marked.
+- Where:
+  - where the Change Record sits, and what it holds: keeping
+    knowledge §3.1, and CBC backend design §2;
+  - when a Kit Update is taken: keeping knowledge §3.6, *Before the
+    Update Take*, and CBC backend design §3, *When it is taken*;
+  - what a Change Record stands against: keeping knowledge §3.6, and
+    CBC backend design §3.
+- Question 3: twins are allowed, since a fact two Problem Domains
+  share is written into each one's own adaptation
+  (`knowledge/backbone-ideas/layers-of-knowledge.md` §3.2, *The
+  Problem Domain layer*). But no copy says it follows the other, so
+  an edit to one shows nothing about the other
+  (`.claude/rules/one-home.md`, rule 5).
+- Recommendation: each follower gains a Fact Reference to its owner,
+  and no word changes:
+  - the Change Record's place and contents: owned by keeping
+    knowledge §3.1, where the Change Record's definition points; CBC
+    backend design §2 cites it;
+  - when a Kit Update is taken, and what a Change Record stands
+    against: owned by CBC backend design §3, the Backend Repo's side,
+    as keeping knowledge §3.6 already says; keeping knowledge §3.6
+    cites it.
+- Ending:
+
+Checked and standing: the lines in §3.2 and §3.7 that say what holds
+today state a known gap with the exchange manual, each with its
+trigger; "the human works on one project at a time" is set by the
+simulation, the texts' named source.
