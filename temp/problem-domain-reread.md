@@ -85,7 +85,9 @@ questions*.
 - Recommendation: the false sentence goes, and the question says it
   is due; its answer is a TODO item, due at the rewrite's close,
   since the rewrite adds more of this repo's own Adapted Cases.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word; its TODO
+  item, "Decide whether the layers document lists this repo's own
+  Adapted Cases in a table", due at the rewrite's close.
 
 **G2.** §5, question 4, *Which other ideas are Backbone Ideas*, and
 §3.1's line on it.
@@ -96,7 +98,8 @@ questions*.
   QUESTION-7), and says this document's §5 takes the answer when the
   rewrite reaches it.
 - Recommendation: it stands, left to the map.
-- Ending:
+- Ending: stands, on the reviewer's word: the map plans the change,
+  and making it now would do the map's work twice.
 
 **G3.** §5, question 2, *What then points at it*.
 - Quote: "the simulation's opening and the problem file's §2.1. Then
@@ -108,7 +111,11 @@ questions*.
 - Recommendation: it goes; questions 3 to 7 become 2 to 6, and each
   pointer to them follows: this document's §3, `docs/models/tiers.md`
   and `temp/rewrite-map.md`.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word. Four
+  pointers follow: this document's §3, the problem file's table,
+  `temp/common-ground/common-ground-problem.md`, and two in
+  `temp/rewrite-map.md`, one with no path; `docs/models/tiers.md`
+  names question 1, which keeps its number.
 
 **G4.** §5, question 5, *What one Adapted Case holds*.
 - Quote: "as the facts-in-sync manual stood under two Agent Rules,
@@ -117,7 +124,8 @@ questions*.
 - Recommendation: today's cases instead: most Adapted Understanding
   Texts hold one Instruction Text; a few hold several, such as repo
   hygiene's three files at the root and the Entry File's set.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word; the question
+  stays open.
 
 **G5.** §5, question 1, *A kit for new Maintainer Repos*.
 - Quote: "`cbc-concept`, once close to a second Maintainer Repo,
@@ -125,7 +133,8 @@ questions*.
 - Question 1: an account; it is only the reason "There is one
   Maintainer Repo so far" holds.
 - Recommendation: it moves to the header's first sources.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word; the question
+  stays open.
 
 **G6.** §3.3, *The Adapted Case layer*.
 - Quote: "A Backend Repo's Knowledge on Trial is kept in the Backend
@@ -135,14 +144,16 @@ questions*.
   for it.
 - Recommendation: the hand-over moves to Change, in keeping
   knowledge, at stage 5; this line keeps where such a text is kept.
-- Ending:
+- Ending: moved, on the reviewer's word, at stage 5, in one commit
+  with Change, in keeping knowledge, so neither text points at
+  nothing; until then the line stands.
 
 **G7.** §3.3.1, *Keeping knowledge*.
 - Quote: "and are part of the Backend Kit (§3.3.2)."
 - Question 3: §3.3.2 points back at §3 for the same fact; the home
   is §3.
 - Recommendation: it points at §3.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word.
 
 Checked and standing: §3.5's folder rules, set by ADR-0084; question
 1's trigger, set by ADR-0038.

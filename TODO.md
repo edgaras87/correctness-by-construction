@@ -1120,6 +1120,19 @@
       See: devlog 2026-11-28, the commit-plan manual's Plan Step;
       `TODO-CONVERSATION-MEMORY.md` §36, *Where a joining fact lives*.
 
+- [ ] Decide whether the layers document lists this repo's own
+      Adapted Cases in a table, as it lists the Backbone Ideas and the
+      Problem Domain Ideas (2026-11-28, the reviewer).
+      Context: the question is the layers document's in keeping
+      knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
+      §5, *Open questions*). Its trigger, the second of this repo's
+      own Adapted Cases, has passed: `.claude/understanding/` holds
+      14 texts. The rewrite adds more, so the answer is weighed once
+      it is done.
+      Trigger: the rewrite's close, TODO's "Rewrite today's
+      Maintainer Repo into the layers model, by the map".
+      See: devlog 2026-11-28, the Problem Domain Ideas' reread, G1.
+
 ## Later / someday
 
 - [ ] Release concept v2 (2026-10-17, from PLAN's Step N).

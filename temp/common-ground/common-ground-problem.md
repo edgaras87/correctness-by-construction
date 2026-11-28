@@ -214,7 +214,7 @@ Where text is kept today, in the Maintainer Repo, on each of the five Knowledge 
 | The human's private working rules | instruction | now | the agent acts on it; the human wrote it | the Maintainer Repo | not yet sorted |
 | The agent's memory | both | now | the agent; the human rarely | the Maintainer Repo's work, outside its files | not yet sorted |
 | Knowledge on Trial; today, in the Maintainer Repo, the Approach on Trial, for ways of working only | both | now, unchecked | the agent works by it; the human judges it | the Maintainer Repo, or a Backend Repo | 4, the repo's own (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3.3, *The Adapted Case layer*) |
-| Backend Kit Copy | both: each an Adapted Case; the description of CBC system design is understanding alone (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §5, *Open questions*, question 3) | now | the agent in the Backend Repo | each Backend Repo | 3, used in 4 |
+| Backend Kit Copy | both: each an Adapted Case; the description of CBC system design is understanding alone (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §5, *Open questions*, question 2) | now | the agent in the Backend Repo | each Backend Repo | 3, used in 4 |
 | The Repo Responsibility, §2's lists | understanding | later | both | the Maintainer Repo | not yet sorted |
 
 ### 3.1 Who uses the text

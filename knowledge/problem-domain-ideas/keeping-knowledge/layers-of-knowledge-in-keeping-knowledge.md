@@ -10,7 +10,8 @@ Its first sources, input and not rules:
 - temp/common-ground/common-ground-problem.md §2.1 and §3;
 - the simulation's six parts and depths, temp/common-ground/backend-repo-change-simulation.md;
 - temp/model-example/idea-model-problem.md §1 and temp/model-example/layers.md;
-- docs/models/tiers.md.
+- docs/models/tiers.md;
+- for §5, question 1: `cbc-concept`, once close to a second Maintainer Repo, ended as a rebuild and is kept only as a source (ADR-0082), so one Maintainer Repo stands so far.
 How it is edited: the picture and the text are checked against each other at every change, as the general document's header says. It draws what is where; how knowledge travels between the repos is Change, in keeping knowledge's (ADR-0088, decision 8).
 -->
 
@@ -94,7 +95,7 @@ Knowledge sits in four layers (`knowledge/backbone-ideas/layers-of-knowledge.md`
 
 Each repo is a project of a Problem Domain (`knowledge/backbone-ideas/layers-of-knowledge.md` §3, *The layers*): a Backend Repo's is CBC backend design, and the Maintainer Repo's is keeping knowledge.
 
-The Backend Kit is layer 3's set for the Backend Repos' Problem Domain, the picture's dashed frame, and what is copied to each Backend Repo. Each of its parts is an Adapted Case: an Adapted Understanding Text with its Instruction Text (§3.3). A part with an Instruction Text and no Adapted Understanding Text, such as the Backend Kit's Defined Terms, carries its Change Record in its own footer (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.1, *Change a Kit Copy*). A part with only an Understanding Text is open (§5, question 3). So far it holds:
+The Backend Kit is layer 3's set for the Backend Repos' Problem Domain, the picture's dashed frame, and what is copied to each Backend Repo. Each of its parts is an Adapted Case: an Adapted Understanding Text with its Instruction Text (§3.3). A part with an Instruction Text and no Adapted Understanding Text, such as the Backend Kit's Defined Terms, carries its Change Record in its own footer (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.1, *Change a Kit Copy*). A part with only an Understanding Text is open (§5, question 2). So far it holds:
 
 1. the Backend Repos' Adapted Cases for keeping knowledge, such as taking a Kit Update (§3.3.1);
 2. their Adapted Cases for designing a backend: agent work, and CBC system design (§3.3.2);
@@ -181,7 +182,7 @@ Work no Adapted Case covers may write one of the repo's own, on trial: one kind 
 
 #### 3.3.1 Keeping knowledge
 
-The Backend Repos' Adapted Cases for keeping a Backend Repo's own knowledge, such as taking a Kit Update. They are written from §3.2.2's Problem Domain Ideas, and are part of the Backend Kit (§3.3.2).
+The Backend Repos' Adapted Cases for keeping a Backend Repo's own knowledge, such as taking a Kit Update. They are written from §3.2.2's Problem Domain Ideas, and are part of the Backend Kit (§3).
 
 #### 3.3.2 Designing a backend by CBC
 
@@ -225,12 +226,11 @@ How knowledge enters the layers and moves between them is Change's (`knowledge/b
 
 None is answered by the text above. Each is answered when work reaches it: its answer goes into the text above, and the question leaves this list.
 
-1. **A kit for new Maintainer Repos:** should there be a kit a new Maintainer Repo is born from, as a Backend Repo is born from the Backend Kit? There is one Maintainer Repo so far. Until a kit is weighed, a second Maintainer Repo copies the parts it needs from this one, and so does a third (ADR-0038). `cbc-concept`, once close to a second Maintainer Repo, ended as a rebuild and is kept only as a source (ADR-0082). §3.4 says what such a kit would be made from. Its trigger: three Maintainer Repos have lived, and the kit is weighed from what they lived.
-2. **What then points at it:** the simulation's opening and the problem file's §2.1. Then `temp/`'s old files, one by one, and how today's ways are written across the drafts.
-3. **What the Backend Kit holds:** only its Problem Domain's Adapted Cases, or the Backend Repos' Problem Domain Ideas too. CBC system design adapted for backends (§3, the Backend Kit's item 2) may already be layer 2. Two cases the rule that each part is an Adapted Case (§3) does not yet cover:
+1. **A kit for new Maintainer Repos:** should there be a kit a new Maintainer Repo is born from, as a Backend Repo is born from the Backend Kit? There is one Maintainer Repo so far. Until a kit is weighed, a second Maintainer Repo copies the parts it needs from this one, and so does a third (ADR-0038). §3.4 says what such a kit would be made from. Its trigger: three Maintainer Repos have lived, and the kit is weighed from what they lived.
+2. **What the Backend Kit holds:** only its Problem Domain's Adapted Cases, or the Backend Repos' Problem Domain Ideas too. CBC system design adapted for backends (§3, the Backend Kit's item 2) may already be layer 2. Two cases the rule that each part is an Adapted Case (§3) does not yet cover:
    - an Understanding Text with no Instruction Text, such as the description of CBC system design for a Backend Repo's readers (§3, the Backend Kit's item 5);
    - Knowledge on Trial in the Backend Kit: today's, for ways of working, is one text of both kinds, not yet split, and today's Kit Updates carry it.
-4. **Which other ideas are Backbone Ideas:** of today's project-agnostic ideas, beyond how an agent works and CBC design (§3.1).
-5. **What one Adapted Case holds:** one Agent Skill or Agent Rule under its understanding text, or several. One understanding text may stand under more than one, as the facts-in-sync manual stood under two Agent Rules, until its rewrite gave each an understanding text of its own.
-6. **An Adapted Case from two ideas:** the cbc-framing Agent Skill holds CBC design's content, written as a piece of agent work. Is it adapted from two Problem Domain Ideas, or from one, with the other giving only its form?
-7. **A table of this repo's own Adapted Cases:** §3.1 and §3.2 list their layers' texts in tables, and §3.4 lists none. Should it, beside them? With one, Defined Terms, a table adds little. Its trigger: the second of this repo's own Adapted Cases.
+3. **Which other ideas are Backbone Ideas:** of today's project-agnostic ideas, beyond how an agent works and CBC design (§3.1).
+4. **What one Adapted Case holds:** one Agent Skill or Agent Rule under its understanding text, or several. Most of this repo's own understanding texts stand under one Instruction Text, such as the commit-plan Agent Skill's; a few stand under several, such as repo hygiene's three files at the root, and the Entry File's `CLAUDE.md`, `CLAUDE.local.md` and a section of `.gitignore`.
+5. **An Adapted Case from two ideas:** the cbc-framing Agent Skill holds CBC design's content, written as a piece of agent work. Is it adapted from two Problem Domain Ideas, or from one, with the other giving only its form?
+6. **A table of this repo's own Adapted Cases:** §3.1 and §3.2 list their layers' texts in tables, and §3.4 lists none. Should it, beside them? Its trigger, the second of this repo's own Adapted Cases, has passed; it is due at the rewrite's close (`TODO.md`, the item on this table).
