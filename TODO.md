@@ -93,6 +93,10 @@
         and the Foundation Check's step 1 change in the same work:
         records' Plan Step left both listing records from `3bb95746`
         until the writing manual's Plan Step (2026-11-28, `5ce2a33e`).
+      - at a Plan Step's opening, a new idea's name says its subject,
+        and a search for it finds the idea, not noise: "Writing" stood
+        on 149 lines of Living Text, "plain writing" on 1 (2026-11-28,
+        the writing manual's Plan Step, decision E).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
