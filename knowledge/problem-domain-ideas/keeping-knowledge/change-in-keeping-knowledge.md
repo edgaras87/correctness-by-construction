@@ -238,7 +238,7 @@ The Update Note is no summary of the Maintainer Repo's work, which the Backend R
 
 The Backend Repo takes a waiting Kit Update, at the opening of its next Plan Step. How it takes one, from its own side, is Change, in CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §3, *Taking a Kit Update*). This section keeps what the Maintainer Repo relies on.
 
-**Before the Update Take.** A Kit Update is taken between two of the Backend Repo's Plan Steps, when the next is about to open, never in the middle of one, the agent proposing and the human deciding. Before that step opens, in a fixed order: a Look for Lessons runs to main, and the Backend Repo's Kit Update, when one is due, is made, delivered and taken. Then the step opens on the new Kit Copies, or on the same ones when no Kit Update was due. An open Repo Reading is extended. The human works on one project at a time, so the Backend Repo waits at little cost. A Backend Repo's Plan Step open when the human returns finishes on the old Kit Copies first, and the human names the Backend Repo to update at the next opening (§3.5). The Update Take checks first, from the Update Note, what the Backend Repo itself can see:
+**Before the Update Take.** A Kit Update is taken between two of the Backend Repo's Plan Steps, when the next is about to open, never in the middle of one, the agent proposing and the human deciding (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §3, *Taking a Kit Update*). Before that step opens, in a fixed order: a Look for Lessons runs to main, and the Backend Repo's Kit Update, when one is due, is made, delivered and taken. Then the step opens on the new Kit Copies, or on the same ones when no Kit Update was due. An open Repo Reading is extended. The human works on one project at a time, so the Backend Repo waits at little cost. A Backend Repo's Plan Step open when the human returns finishes on the old Kit Copies first, and the human names the Backend Repo to update at the next opening (§3.5). The Update Take checks first, from the Update Note, what the Backend Repo itself can see:
 - case 1, its main is still the *settled snapshot* the Update Note names: the Kit Update is taken. Its Kit Version needs no check of its own: it is recorded in main, so it cannot change while main stands still;
 - case 2, anything else: there is no Update Take, and the Backend Repo says so. The human names it to update again, and the Look for Lessons finds that main has moved (§3.2). The check in Deliver the Kit Update then finds a new Kit Update due, made against the Backend Kit as it is now, and it replaces the waiting one (§3.5).
 
@@ -250,7 +250,7 @@ The Backend Repo takes a waiting Kit Update, at the opening of its next Plan Ste
 5. the Kit Update and its Update Note are removed from `temp/`;
 6. the Update Take's gate, last. It checks that the Update Take finished: the files matched the Update Note, every Kit Copy is at the new Kit Version, the Kit Version is recorded, and `temp/` holds no Kit Update.
 
-**What a Change Record stands against.** Every Change Record stands against the last Kit Version taken, or birth's, and every Change Record goes at an Update Take. This is confirmed at the first Kit Update to reach a Backend Repo whose Kit Copies have Change Records.
+**What a Change Record stands against.** Every Change Record stands against the last Kit Version taken, or birth's, and every Change Record goes at an Update Take (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §3, *Taking a Kit Update*). This is confirmed at the first Kit Update to reach a Backend Repo whose Kit Copies have Change Records.
 
 **Its Adapted Case.** The Backend Repo's, in Change, in CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *Its Adapted Cases*).
 
@@ -278,7 +278,7 @@ How deep a Copy Change goes is how high it goes: each depth names the highest la
 
 A stretch of work may hold several Copy Changes, alike or mixed. Each is recorded and read on its own, so they add no row but one: one reason behind Copy Changes to several Adapted Cases.
 
-New text of the Backend Repo's own, on trial, is not a case here. It comes from no Kit Copy, so it is not a Copy Change. It is Knowledge on Trial, handed over at the Backend Repo's close (the layers document's §3.3). It is one of the other sources, below.
+New text of the Backend Repo's own, on trial, is not a case here. It comes from no Kit Copy, so it is not a Copy Change. It is Knowledge on Trial, handed over at the Backend Repo's close. It is one of the other sources, below.
 
 **Known, not ruled.** These can happen, and have no rules until practice meets them. Rules once written for them are in git. Each says what can happen, and its trigger:
 
@@ -308,4 +308,4 @@ None is answered by the text above. Each is answered when work reaches it: its a
 2. **Where Judge Copy Changes sits:** §3 puts it at layer 3, since a Copy Change is judged against the Adapted Case its Kit Copy came from. The sources say only that it runs in the Maintainer Repo.
 3. **Depth d and the layer above:** which other texts are checked for a loss in narrowing that Judge Copy Changes finds, and whether the idea above is reworded clearer when several lost the same part. Its first guess and its trigger are §3.3's, under *Open*.
 4. **When a change is judged:** a Backend Repo's Copy Change is judged before it reaches layer 3 (§3). The Maintainer Repo's own change reaches its own Adapted Case at once, and is judged after (§4). Does the difference matter? The change work answers it.
-5. **Knowledge on Trial offered back:** a Backend Repo's Knowledge on Trial is handed over at its close (the layers document's §3.3). It is not a Copy Change, so the arrow *Copy Change, read back* does not carry it, and the picture has no arrow that does. The change work answers it, when the simulation takes its other sources.
+5. **Knowledge on Trial offered back:** a Backend Repo's Knowledge on Trial is handed over at its close (§3.7). It is not a Copy Change, so the arrow *Copy Change, read back* does not carry it, and the picture has no arrow that does. The change work answers it, when the simulation takes its other sources.

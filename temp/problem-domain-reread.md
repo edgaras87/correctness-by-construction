@@ -146,7 +146,7 @@ questions*.
   knowledge, at stage 5; this line keeps where such a text is kept.
 - Ending: moved, on the reviewer's word, at stage 5, in one commit
   with Change, in keeping knowledge, so neither text points at
-  nothing; until then the line stands.
+  nothing; until then the line stands. Done at stage 5, J1.
 
 **G7.** §3.3.1, *Keeping knowledge*.
 - Quote: "and are part of the Backend Kit (§3.3.2)."
@@ -324,7 +324,7 @@ G6's move, decided at stage 2.
   pointer; question 5 points at §3.7; the layers document's §3.3
   keeps where such a text is kept, and points here for the
   hand-over.
-- Ending:
+- Ending: fixed as decided at stage 2, G6's ending.
 
 **J2.** Three twins between the two Change ideas, no owner marked.
 - Where:
@@ -349,7 +349,7 @@ G6's move, decided at stage 2.
     against: owned by CBC backend design §3, the Backend Repo's side,
     as keeping knowledge §3.6 already says; keeping knowledge §3.6
     cites it.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word.
 
 Checked and standing: the lines in §3.2 and §3.7 that say what holds
 today state a known gap with the exchange manual, each with its
