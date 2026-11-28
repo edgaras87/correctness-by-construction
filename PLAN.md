@@ -148,8 +148,8 @@ work.
 ## Step: Rewrite the writing manual into the layers  (the commit-messages Agent Skill; the idea-reread Approach on Trial)    [~]
 
 Goal: every part of the writing manual, `docs/conventions/writing/`,
-stands at its layer, and the manual is gone; writing is a Backbone
-Idea, with a Problem Domain Idea in each Problem Domain and an Adapted
+stands at its layer, and the manual is gone; plain writing is a
+Backbone Idea, with a Problem Domain Idea in each Problem Domain and an Adapted
 Case on each side.
 Now: stage 1, the Backbone Idea.
 Gate:
@@ -170,17 +170,17 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] Writing is a Backbone Idea, `knowledge/backbone-ideas/writing.md`,
+- [ ] Plain writing is a Backbone Idea, `knowledge/backbone-ideas/plain-writing.md`,
       with its row in §3.1's table of the layers document in keeping
       knowledge. It holds the need and why each rule is so, but rule
       9 (decision A); rule 10 reaches every heading, but a form's
       fixed headings, a Stage heading and a numbered rule's bold lead
       (decision B). CBC Run 3's case is named in its header's first
       sources.
-- [ ] Writing has a Problem Domain Idea in each Problem Domain,
-      `knowledge/problem-domain-ideas/keeping-knowledge/writing-in-keeping-knowledge.md`
+- [ ] Plain writing has a Problem Domain Idea in each Problem Domain,
+      `knowledge/problem-domain-ideas/keeping-knowledge/plain-writing-in-keeping-knowledge.md`
       and
-      `knowledge/problem-domain-ideas/cbc-backend-design/writing-in-cbc-backend-design.md`,
+      `knowledge/problem-domain-ideas/cbc-backend-design/plain-writing-in-cbc-backend-design.md`,
       each with its row in §3.2's tables. Each holds what holds for
       writing in its Problem Domain, a lived case only as the reason
       for a line, in its header's first sources.
@@ -221,7 +221,7 @@ Gate:
       sections or name names where each part now stands
       (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*).
 - [ ] The idea-reread Approach on Trial ran on the two Problem Domain
-      Ideas of writing, and each finding has its ending; the findings
+      Ideas of plain writing, and each finding has its ending; the findings
       are counted by script.
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
@@ -291,6 +291,15 @@ Notes:
   the Adapted Understanding Text for writing on its side as what it
   stands on. Rejected: keeping the lines until the glossary goes,
   which would name a convention with no manual.
+- Decision E, at stage 1, on the reviewer's word: the idea is named
+  Plain writing. "Writing" names an activity, not the subject, and
+  stands on 149 lines of Living Text, so a search for the idea finds
+  noise; "plain writing" stood on 1. The two Agent Rules and their
+  Adapted Understanding Texts keep the name writing, as the
+  commit-plan Agent Skill does under Commit sets. Rejected: "Text
+  writing", not English; "Plain text", taken by the file format and
+  visual comparison; "Readability", a measure; "How a text reads", a
+  clause.
 - Where each part goes, from the part check at the opening:
   - the opening statement: the Backbone Idea's first line;
   - *What it is for*: its need in the Backbone Idea's body; CBC Run
