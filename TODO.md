@@ -923,12 +923,17 @@
 
 - [ ] Run this repo's retrospective, on trial (2026-10-17, from the
       Plan Step Gate of PLAN's Step 10).
-      Context: `docs/conventions/retrospective/`, the Concept Deliverer's
-      seat, says what it is: both retrospective Agent Skills run on this repo, from
-      `delivery/container/`, and a verdict on whether we hold them.
-      The Plan Step Gate of PLAN's Step 10 held it until ADR-0057.
+      Context: this repo has no project end. Its Plan Steps close on
+      "lessons written back where they came from", which names the
+      places but no method. On trial, it runs both of the Backend
+      Kit's Agent Skills for looking back on itself, from
+      `delivery/container/`, in place of that close item: its parts
+      are the concept, its ideas, the delivery and its records, and
+      its next Plan Step plays a next Backend Repo's part. The verdict
+      says whether it holds its own copies of them.
       Trigger: the rewrite done.
-      See: ADR-0057, decision 4.
+      See: ADR-0057, decision 4; the retrospective manual, The seats,
+      in git at d53123af.
 
 - [ ] Judge the Conversation Memory trial (2026-11-01, the
       refinement's last read).
