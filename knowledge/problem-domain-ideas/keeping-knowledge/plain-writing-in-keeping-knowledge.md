@@ -31,7 +31,6 @@ The Maintainer Repo writes its own chat, records, commits and comments. It also 
 **Rules:**
 
 - Every new or changed line of a Backend Kit file, and of a text one is written from, follows the rules.
-- Older text in them is rewritten in work of its own.
 
 ## 3. Open questions
 
