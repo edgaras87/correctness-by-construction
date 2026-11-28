@@ -170,21 +170,23 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] Plain writing is a Backbone Idea, `knowledge/backbone-ideas/plain-writing.md`,
+- [x] Plain writing is a Backbone Idea, `knowledge/backbone-ideas/plain-writing.md`,
       with its row in §3.1's table of the layers document in keeping
       knowledge. It holds the need and why each rule is so, but rule
       9 (decision A); rule 10 reaches every heading, but a form's
       fixed headings, a Stage heading and a numbered rule's bold lead
       (decision B). CBC Run 3's case is named in its header's first
-      sources.
-- [ ] Plain writing has a Problem Domain Idea in each Problem Domain,
+      sources
+      (2026-11-28, `f6d34daa`; its name, decision E, `f7dc7cf9`).
+- [x] Plain writing has a Problem Domain Idea in each Problem Domain,
       `knowledge/problem-domain-ideas/keeping-knowledge/plain-writing-in-keeping-knowledge.md`
       and
       `knowledge/problem-domain-ideas/cbc-backend-design/plain-writing-in-cbc-backend-design.md`,
       each with its row in §3.2's tables. Each holds what holds for
       writing in its Problem Domain, a lived case only as the reason
-      for a line, in its header's first sources.
-- [ ] The Backend Kit's writing Agent Rule,
+      for a line, in its header's first sources
+      (2026-11-28, `a1b5fc29`; trimmed by the reread, `1bd711cb`).
+- [x] The Backend Kit's writing Agent Rule,
       `delivery/container/.claude/rules/writing.md`, is the Instruction
       Text of an Adapted Case at layer 3, with its Adapted
       Understanding Text at
@@ -193,39 +195,47 @@ Gate:
       no Foundation Line. Its understanding says why it loads in every
       session, and holds rule 9's three parts: the hyphen count, the
       four things written otherwise, the glossary (decision A). Its
-      rule 10 titles every heading (decision B).
-- [ ] Our writing Agent Rule, `.claude/rules/writing.md`, is the
+      rule 10 titles every heading (decision B)
+      (2026-11-28, `4c6938f8`).
+- [x] Our writing Agent Rule, `.claude/rules/writing.md`, is the
       Instruction Text of our Adapted Case at layer 4, with its
       Adapted Understanding Text at `.claude/understanding/writing.md`.
       It carries no Foundation Line and comes under the defined-terms
       Agent Rule: a Borrow Table, its twins replaced. Its understanding
       holds rule 9's three parts (decision A); its rule 10 titles
-      every heading (decision B).
-- [ ] The Defined Terms Problem Domain Idea holds none of this repo's
+      every heading (decision B)
+      (2026-11-28, `1d08632e`; Glossary Name defined in its understanding's §1, `144ed0a0`).
+- [x] The Defined Terms Problem Domain Idea holds none of this repo's
       own lines: its §4's Glossary Name sentence and its §6's open
       question 1, the hyphen count, stand in
       `.claude/understanding/defined-terms.md`, the question pointing at
       our writing understanding's §3; TODO's "Move this repo's own
       lines out of the Defined Terms Problem Domain Idea" has left
-      (decision F).
-- [ ] The five glossary files carry no Foundation Line: `docs/glossary.md`
+      (decision F)
+      (2026-11-28, `aab01373` and `d8b465fe`).
+- [x] The five glossary files carry no Foundation Line: `docs/glossary.md`
       names our understanding for writing as what it stands on; the
       Backend Kit's Record Stub `delivery/container/docs/glossary.md`
       and its three delivered glossaries name its Adapted Understanding
       Text for writing. The foundation-check Agent Rule's step 1 no
       longer lists the delivered glossaries among the files with a
-      Foundation Line (decision D).
-- [ ] TODO's "Land the writing rules found in the problem draft" names
+      Foundation Line (decision D)
+      (2026-11-28, `4c6938f8`, `1d08632e` and `9e7cca98`; with them, the conventions manual's §1.3 and the Foundation Check's records bullet, `5ce2a33e` and `8f424479`).
+- [x] TODO's "Land the writing rules found in the problem draft" names
       the three rules held in Defined Terms, holds the two left, and
-      its trigger is the rewrite's end (decision C).
-- [ ] Each part the map's §9 lists for the manual has landed, or was
-      judged not needed, and the commit that ends it names where.
-- [ ] The manual is gone, and every Living Text that named its path,
+      its trigger is the rewrite's end (decision C)
+      (2026-11-28, `a5d70382`).
+- [x] Each part the map's §9 lists for the manual has landed, or was
+      judged not needed, and the commit that ends it names where
+      (2026-11-28, each named in `24dddc5d`'s body).
+- [x] The manual is gone, and every Living Text that named its path,
       sections or name names where each part now stands
-      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*).
-- [ ] The idea-reread Approach on Trial ran on the two Problem Domain
+      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*)
+      (2026-11-28, `24dddc5d` and `144ed0a0`; by script, only PLAN's goal names its path, and the headers that mark it deleted).
+- [x] The idea-reread Approach on Trial ran on the two Problem Domain
       Ideas of plain writing, and each finding has its ending; the findings
-      are counted by script.
+      are counted by script
+      (2026-11-28: 3 by script, R1 to R3, listed in `874197d3`, ended in `1bd711cb`).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section, nor the idea-reread Approach on Trial; the own items stand
@@ -233,30 +243,41 @@ alone.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves
+      (2026-11-28, by script over the records: each resolves, but the deleted manual in PLAN's goal and seven paths inside a CBC Run, on lines this Plan Step did not touch).
+- [x] Every ADR a record cites exists
+      (2026-11-28, by script over the records: each exists).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill
+      (2026-11-28: the two worked examples identical by `diff`, untouched; no other pair changed).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `writing-2026-11-28` follows the commit-messages Agent Skill.
+      about something the Plan Step changed
+      (2026-11-28, by script: only standing phrases and quotes).
+- [x] New and changed text meets `.claude/rules/writing.md`
+      (2026-11-28: each changed sentence re-read; each new title 30 characters or fewer, by script, but the four whose form fixes them).
+- [x] Every commit on `writing-2026-11-28` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-11-28, by script: 20 subjects with this one, longest 60, none past 70).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-11-28, by script: none).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-11-28: the one noticed is struck, its item dropped on 2026-11-26).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept
+      (2026-11-28: held in TODO as an Idea of the rewrite item, the last file of a kind to lose its Foundation Line, `2182218c`; the idea reread's in its Uses).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-11-28: read; each line passes; this Plan Step changed no line of it).
+- [x] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*)
+      (2026-11-28: the idea reread's note in `c2b223dc`; handed over by TODO's "Evaluate the idea-reread Approach on Trial", due now at its third use).
 
 Notes:
 - Opened 2026-11-28, the twelfth Plan Step of TODO's "Rewrite today's
