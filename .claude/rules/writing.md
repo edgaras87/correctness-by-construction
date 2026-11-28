@@ -19,7 +19,7 @@ Borrowed:
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Delivery Staging | `docs/conventions/exchange/` §3.1, *Delivery Staging* |
 | Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line* |
-| Glossary Name | `docs/conventions/writing/` §2, *Why each rule*, rule 9 |
+| Glossary Name | `.claude/understanding/writing.md` §1, *Its Defined Terms* |
 | Master Copy | `docs/conventions/exchange/` §1, *What cannot change*, fact 3 |
 | Output Shape | `docs/conventions/shapes/` §1, *What an Output Shape is* |
 | Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |

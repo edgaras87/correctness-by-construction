@@ -23,14 +23,14 @@ Borrowed:
 | Backbone Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Borrow Table | `knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Defined Term | `knowledge/backbone-ideas/defined-terms.md` §1, *Its Defined Terms* |
-| Glossary Name | `docs/conventions/writing/` §2, *Why each rule*, rule 9 |
+| Glossary Name | `.claude/understanding/writing.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Paths Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 
 ## 2. Two sets of texts
 
-While the rewrite runs (ADR-0082), this repo's texts stand in two sets. The layers model's set is every text under `knowledge/` or `.claude/understanding/`, and every Agent Skill or Agent Rule built on one there. Defined Terms govern it. Writing rule 9 and the glossary govern the rest (`docs/conventions/writing/` §2, *Why each rule*, rule 9). The agent reads both sets in one session, so a Defined Term and a Glossary Name meet.
+While the rewrite runs (ADR-0082), this repo's texts stand in two sets. The layers model's set is every text under `knowledge/` or `.claude/understanding/`, and every Agent Skill or Agent Rule built on one there. Defined Terms govern it. Writing rule 9 and the glossary govern the rest (`.claude/understanding/writing.md` §3, *Rule 9 and the glossary*). The agent reads both sets in one session, so a Defined Term and a Glossary Name meet.
 
 **Rules:**
 

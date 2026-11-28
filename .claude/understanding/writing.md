@@ -5,12 +5,14 @@ What it is: the Adapted Understanding Text of this repo's own Adapted Case for p
 What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/plain-writing-in-keeping-knowledge.md, the Problem Domain Idea it is written from. It adapts that text, and never retells it.
 What stands on it: its Instruction Text, the writing Agent Rule, .claude/rules/writing.md; and the glossary its rule 9 points at, docs/glossary.md. Rule 9 and the glossary go when the last text outside the layers model is rewritten (temp/rewrite-map.md §10, Shared questions, QUESTION-2).
 Its place in the repo: .claude/understanding/ (ADR-0084). It never loads; it is read when its Instruction Text changes.
-Its first sources, input and not rules: the writing manual, docs/conventions/writing/README.md: What this is made usable as, this repo's Agent Rule and glossary; The seats, the Concept Deliverer's half; Why it arrives this way; §2, rule 9, its hyphen count, the four things written otherwise and the glossary (PLAN.md, the writing manual's Plan Step, decision A); and the writing Agent Rule's header comment, at 4c6938f8.
+Its first sources, input and not rules: the writing manual, docs/conventions/writing/README.md, deleted on 2026-11-28, its last state in git at d8b465fe: What this is made usable as, this repo's Agent Rule and glossary; The seats, the Concept Deliverer's half; Why it arrives this way; §2, rule 9, its hyphen count, the four things written otherwise and the glossary (PLAN.md, the writing manual's Plan Step, decision A); and the writing Agent Rule's header comment, at 4c6938f8.
 -->
 
 This text says why this repo's writing Agent Rule loads in every session, why its rule 9 is as it is, and why it differs from the Backend Kit's. Why plain writing is needed at all is plain writing's (`knowledge/backbone-ideas/plain-writing.md` §2, *Why plain writing*).
 
 ## 1. Its Defined Terms
+
+- **Glossary Name:** the name of a thing a text outside the layers model's set defines: two or more words, owner or kind first, each capitalized, listed once in `docs/glossary.md`.
 
 Borrowed:
 
@@ -23,7 +25,6 @@ Borrowed:
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Change Walk | `knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line* |
-| Glossary Name | `docs/conventions/writing/` §2, *Why each rule*, rule 9 |
 | Paths Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 
 ## 2. Why every session

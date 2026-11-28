@@ -22,7 +22,7 @@ Borrowed:
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Borrow Table | `knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Defined Term | `knowledge/backbone-ideas/defined-terms.md` §1, *Its Defined Terms* |
-| Glossary Name | `docs/conventions/writing/` §2, *Why each rule*, rule 9 |
+| Glossary Name | `.claude/understanding/writing.md` §1, *Its Defined Terms* |
 
 ## The rules
 
