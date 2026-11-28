@@ -42,7 +42,7 @@ A scope names the module or area the commit touches. A repo with one area has no
 
 ## 3. When subjects are counted
 
-A Backend Repo counts its subjects at each Plan Step's close, against the check's line of 70 (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*). CBC Run 3's subjects crossed 50 at every Plan Step the Maintainer Repo read, at 52 to 56 (`knowledge/problem-domain-ideas/cbc-backend-design/how-an-agent-works-in-cbc-backend-design.md` §3, *What the work showed*, A1). Each miss was a few characters, which the line of 70 passes.
+A Backend Repo counts its subjects by script at each Plan Step's close. One past 70 characters is the human's to keep or rewrite (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
 
 **Rules:**
 

@@ -196,8 +196,12 @@ gate asks.
   the Agent Model in git for the rest. Each idea's open questions
   become its §3; each Borrow Table drops the terms §3 alone used.
   Our commit-messages understanding text pointed at keeping
-  knowledge's §3 for A1's count; it points at the devlog instead, in
-  an agent follower.
+  knowledge's §3 for A1's count; it points at claim A1 instead, with
+  no count retold, in an agent follower (`94d2b4b9`). The two commit
+  messages ideas' §3 also pointed at the removed sections, missed by
+  the first grep; at the reviewer's word each was rewritten to its
+  rule alone, its retold case gone. The two now say the same, a
+  question for stage 9.
 
 **H1.** Keeping knowledge, §2, *The same channels*.
 - Quote: "The rules are written for the Backend Repos, where nobody

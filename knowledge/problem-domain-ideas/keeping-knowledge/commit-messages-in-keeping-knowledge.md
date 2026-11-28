@@ -42,7 +42,7 @@ The Maintainer Repo takes the scope. Either way works. What does not work is fol
 
 ## 3. When subjects are counted
 
-The Maintainer Repo counts its subjects at each Plan Step's close, against the check's line of 70 (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*). It has lived under commit messages since its start: 480 commits by 2026-09-19. Its subjects miss the aim of 50 often (`knowledge/problem-domain-ideas/keeping-knowledge/how-an-agent-works-in-keeping-knowledge.md` §3, *What the work showed*, A1). The line of 70 lets a small miss pass, and finds a large one.
+The Maintainer Repo counts its subjects by script at each Plan Step's close. One past 70 characters is the reviewer's to keep or rewrite (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
 
 **Rules:**
 
