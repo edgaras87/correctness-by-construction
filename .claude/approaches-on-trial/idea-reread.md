@@ -71,6 +71,8 @@ The findings file is deleted, since git keeps it. The findings are counted by sc
 
 *This repo, the retrospective manual's Plan Step, 2026-11-28.* Read one Problem Domain Idea, looking back, in CBC backend design, alone: 4 findings, 3 fixed and 1 stood. Taught: an idea with no Backbone Idea is read alone, with question 2 changed (`ffd99576`); and question 3 can mistake a borrowed moment for a slip, as with P3. Still not known: whether a list file is worth it for one text.
 
+*This repo, the writing manual's Plan Step, 2026-11-28.* Read one Backbone Idea, plain writing, whole, with its two Problem Domain Ideas side by side: 3 findings, all fixed. Taught: question 2 found two lines that retold the Backbone Idea, though stage 2 had planned each idea as what differs; the questions were asked of the Problem Domain Ideas only. Still not known: whether the questions fit a Backbone Idea.
+
 ---
 
 ## Decisions
