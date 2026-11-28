@@ -25,11 +25,11 @@ Borrowed:
 
 ## 2. Coherent as software
 
-A Backend Repo builds software. So a commit reverted alone leaves the software coherent, and the text that describes it (`knowledge/backbone-ideas/commit-sets.md` §4, *How the commits are split*). A module and the architecture paragraph that maps it are one commit.
+A Backend Repo builds software. So a commit reverted alone leaves the software coherent, and the text that describes it (`knowledge/backbone-ideas/commit-sets.md` §4, *How the commits are split*). A module and the architecture paragraph that maps it, for example, are one commit.
 
 **Rules:**
 
-- A module and the architecture paragraph that maps it land in one commit.
+- A commit reverted alone leaves the software, and the text that describes it, coherent.
 
 ## 3. Open questions
 

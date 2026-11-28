@@ -149,7 +149,7 @@ The Maintainer Repo's own Problem Domain. It works by its own Adapted Cases, wri
 | Commit messages, in keeping knowledge | Commit messages | the scope carries the signal in a repo of text; subjects counted at each Plan Step's close | `knowledge/problem-domain-ideas/keeping-knowledge/commit-messages-in-keeping-knowledge.md` |
 | One home, in keeping knowledge | One home | how a Fact Reference is written; numbered parts; the Change Walk; where a disagreement is raised | `knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` |
 | Visual comparison, in keeping knowledge | Visual comparison | plain text with no build step; the Mermaid trial; the case it came from | `knowledge/problem-domain-ideas/keeping-knowledge/visual-comparison-in-keeping-knowledge.md` |
-| Commit sets, in keeping knowledge | Commit sets | decisions found in the material; a follower for the agent files; the sweep weighs most | `knowledge/problem-domain-ideas/keeping-knowledge/commit-sets-in-keeping-knowledge.md` |
+| Commit sets, in keeping knowledge | Commit sets | decisions found in the material; a follower for the agent files; the sweep's reach | `knowledge/problem-domain-ideas/keeping-knowledge/commit-sets-in-keeping-knowledge.md` |
 
 #### 3.2.2 CBC backend design
 

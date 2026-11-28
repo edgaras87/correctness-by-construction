@@ -30,7 +30,9 @@ account, and each lived case sits only in its header's first sources.
   The text does not say so, and reads as a rule for every repo.
 - Recommendation: it stands, with one sentence: elsewhere a follower
   is rare and split when met; here it is common, so it is planned.
-- Ending:
+- Ending: stands, with that sentence before its rule, on the
+  reviewer's word. Raising the rule to the Backbone Idea was
+  rejected: in a Backend Repo a follower is rare.
 
 **F2.** Keeping knowledge, §4, *The sweep weighs most*.
 - Quote: "Older text is often wrapped, so a search line by line
@@ -47,7 +49,10 @@ account, and each lived case sits only in its header's first sources.
   section, such as *The sweep's reach*. No text quotes the title;
   the layers document's row for the idea, §3.2.1, sums it up and
   changes with it.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word: retitled
+  *The sweep's reach*; the two that differ kept, the fact of wrapped
+  text stated with no pointer to the writing rules, its source in the
+  header.
 
 **F3.** CBC backend design, §2, *Coherent as software*.
 - Quote: "A module and the architecture paragraph that maps it land
@@ -58,7 +63,7 @@ account, and each lived case sits only in its header's first sources.
 - Recommendation: the module and its paragraph stay as the example
   in the prose; the rule says the point: a commit reverted alone
   leaves the software, and the text that describes it, coherent.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word.
 
 Checked and standing: "Nothing else differs", the CBC backend design
 idea's opening, is set by the commit-plan manual's Plan Step's

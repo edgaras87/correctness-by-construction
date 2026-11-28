@@ -150,17 +150,19 @@ from the other Problem Domain, under its own subject, each limit set
 by a source, a lived case only as the reason for a line, in its
 header's first sources
 (`knowledge/backbone-ideas/layers-of-knowledge.md` §3.2, *The Problem Domain layer*).
-Now: stage 1, commit sets.
+Now: stage 2, the layers of knowledge.
 Gate:
 
 **At the opening.**
 
-- [ ] The Plan Step's branch `problem-domain-ideas-2026-11-28`, if it has one, is cut
+- [x] The Plan Step's branch `problem-domain-ideas-2026-11-28`, if it has one, is cut
       from main, and nothing of the Plan Step was done on main
-      (`.claude/rules/working-a-reading.md`, step 1).
-- [ ] This Plan Step Gate was written before the work started.
-- [ ] The Plan Step's Work Approach is known: the stages its Notes
-      list; no Approach on Trial drafted or used.
+      (`.claude/rules/working-a-reading.md`, step 1)
+      (2026-11-28, cut at `a488a0f5`, before the opening commit).
+- [x] This Plan Step Gate was written before the work started
+      (2026-11-28, in the Plan Step's opening commit, `389a337f`).
+- [x] The Plan Step's Work Approach is known: the stages its Notes
+      list; no Approach on Trial drafted or used (2026-11-28).
 
 **The Plan Step's own items.**
 
