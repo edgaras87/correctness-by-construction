@@ -144,3 +144,141 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: Rewrite the retrospective manual into the layers  (the commit-messages Agent Skill; the idea-reread Approach on Trial)    [~]
+
+Goal: every part of the retrospective manual,
+`docs/conventions/retrospective/`, stands at its layer, with the two
+Agent Skills that wait on it, and the manual is gone; looking back is
+a Problem Domain Idea of CBC backend design, adapted from no Backbone
+Idea.
+Now: stage 1, the layers rules.
+Gate:
+
+**At the opening.**
+
+- [x] The Plan Step's branch `retrospective-2026-11-28`, if it has one, is cut
+      from main, and nothing of the Plan Step was done on main
+      (`.claude/rules/working-a-reading.md`, step 1)
+      (2026-11-28, cut at `8bd5c81e`, before the opening commit).
+- [x] This Plan Step Gate was written before the work started
+      (2026-11-28, in the Plan Step's opening commit; the Approach on
+      Trial before it was due at this opening, by its TODO item).
+- [x] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the map, `temp/rewrite-map.md` §9, *Every text*, and
+      §10, *Shared questions*, and from the commit-plan manual's Plan
+      Step; at the close, the idea-reread Approach on Trial,
+      `.claude/approaches-on-trial/idea-reread.md`, drafted at this
+      opening (2026-11-28, `981aea75`).
+
+**The Plan Step's own items.**
+
+- [ ] A Problem Domain Idea one Problem Domain alone works by is
+      adapted from no Backbone Idea, names none, and takes its own
+      title: in the layers Backbone Idea's §3.2,
+      `knowledge/backbone-ideas/layers-of-knowledge.md`, and in its
+      Problem Domain Idea's §3.5, the title rule
+      (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`)
+      (decision A).
+- [ ] Looking back is a Problem Domain Idea of CBC backend design,
+      `knowledge/problem-domain-ideas/cbc-backend-design/looking-back-in-cbc-backend-design.md`,
+      adapted from no Backbone Idea, with its row in §3.2.2's table of
+      the layers document in keeping knowledge. It holds what holds
+      for looking back in CBC backend design, a lived case only as
+      the reason for a line, in its header's first sources.
+- [ ] The Backend Kit's retrospective and apply-retrospective Agent
+      Skills, under `delivery/container/.claude/skills/`, are each the
+      Instruction Text of an Adapted Case at layer 3, with its Adapted
+      Understanding Text at
+      `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/<the Agent Skill's name>/understanding.md`.
+      Each stays where it is until the exchange is rewritten, points
+      at the Maintainer Repo's texts by name, and carries no
+      Foundation Line.
+- [ ] TODO's "Run this repo's retrospective, on trial" holds this
+      repo's seat in its own Context, and names no manual (decision B).
+- [ ] Each part the map's §9 lists for the manual has landed, or was
+      judged not needed, and the commit that ends it names where.
+- [ ] The manual is gone, and every Living Text that named its path,
+      sections or name names where each part now stands
+      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*).
+- [ ] The idea-reread Approach on Trial ran on Looking back, in CBC
+      backend design, and each finding has its ending; the findings
+      are counted by script.
+
+**Known already.** The commit-messages Agent Skill has no *Gates*
+section, nor the idea-reread Approach on Trial; the own items stand
+alone.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `retrospective-2026-11-28` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      use's dated note, and was handed over for evaluation
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+
+Notes:
+- Opened 2026-11-28, the eleventh Plan Step of TODO's "Rewrite today's
+  Maintainer Repo into the layers model, by the map", chosen by the
+  reviewer: the manual is the smallest left, 195 lines, and the text
+  it needs first, the project-recording manual, is gone (the map's
+  §9). The TODO item stays: it is the whole rewrite.
+- The texts it rewrites, by the map's §9: the manual, and the Backend
+  Kit's two Agent Skills that wait on it. Neither is held by this
+  repo.
+- Decision A, at the opening, on the reviewer's word: looking back is
+  CBC backend design's alone, since this repo has never looked back
+  (the map's QUESTION-7). Its Problem Domain Idea stands with no
+  Backbone Idea, and the layers rules change to allow it. Rejected:
+  a Backbone Idea, which breaks QUESTION-7; the idea only in the two
+  Adapted Understanding Texts, which say why an Instruction Text is
+  as it is and hold no idea.
+- Decision B, at the opening, on the reviewer's word: this repo's
+  trial of looking back stays, its seat in TODO's item, which becomes
+  its only home. Rejected: dropping the trial; its trigger, the
+  rewrite done, has not come.
+- Where each part goes, from the part check at the opening:
+  - the opening statement: the Problem Domain Idea's first line;
+  - *What it is for*: its need in the body; CBC Run 3's case in the
+    header's first sources;
+  - *What this is made usable as*: the header's "What stands on it";
+  - the CBC Run's seat: who decides what goes, since it sums up the
+    Agent Skills; "no guide ships", and when it is reopened, to the
+    Adapted Understanding Texts;
+  - this repo's seat: TODO's item (decision B);
+  - §1 to §4: the body; `RETRO.md` stays here, and records in CBC
+    backend design points at it;
+  - *Why it arrives this way*: the Adapted Understanding Texts;
+  - *What this does not cover*: the opening, naming its neighbours;
+  - *Where to look*: goes;
+  - from commit sets' walk, applying a retrospective opens a Commit
+    Plan: the body (the map's §9, the apply-retrospective row).
+- Its stages:
+  1. the layers rules (decision A);
+  2. the Problem Domain Idea, with its row in the layers table;
+  3. the Backend Kit's two Adapted Cases: the Adapted Understanding
+     Texts, and each Agent Skill's header and pointers;
+  4. TODO's trial item (decision B);
+  5. the manual goes: the rename grep over its path, sections and
+     name;
+  6. the close, the idea-reread Approach on Trial first.
+- Noticed for other ideas: none yet.
