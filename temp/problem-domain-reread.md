@@ -419,3 +419,50 @@ parts point at their homes. CBC backend design's limits on the
 playbook and the ADR were checked against the project-recording
 manual, its last state in git at 3bb95746: §9.6, *A playbook's
 anti-patterns*, the line before it, and its ADR rule.
+
+## 8. Agent files
+
+Read whole: `knowledge/backbone-ideas/agent-files.md`, beside
+`knowledge/problem-domain-ideas/keeping-knowledge/agent-files-in-keeping-knowledge.md`
+and
+`knowledge/problem-domain-ideas/cbc-backend-design/agent-files-in-cbc-backend-design.md`.
+
+**L1.** Keeping knowledge, §2, *What the work showed*, and the
+Backbone Idea's §2, *What agent files are for*.
+- Quote: "The Entry File grew to 98 lines, split across two files, with
+  three copies of one rule that disagreed." And the Backbone Idea's:
+  "Each Problem Domain Idea gives the evidence its own work showed."
+- Question 1: the evidence of a failure, an account, kept in the body
+  by the Backbone Idea's rule; H0's case.
+- Recommendation, as H0's ending: keeping knowledge's §2 goes, and
+  the sections after it move up one; the case is named in the
+  Backbone Idea's header sources, with its record, the
+  agent-arrangement manual in git at bd6941d6, What it is for; the
+  Backbone Idea's §2 says its header names the evidence.
+- Ending:
+
+**L2.** CBC backend design, §2, *At birth*.
+- Quote: "Every Backend Repo has been born with its agent files so far,
+  and works by them from its first session."
+- Question 1: a report of what has happened, a record; the rules
+  above it say what holds.
+- Recommendation: the sentence goes.
+- Ending:
+
+**L3.** CBC backend design, §3, *The Entry File*.
+- Quote: "CBC Run 3, a Backend Repo when Backend Repos were called CBC
+  Runs, moved its Entry File there. It was a rename alone, with no
+  line changed, and the tool read it at the new address from the next
+  session."
+- Question 1: an account. The fact it shows, that the tool reads an
+  Entry File in the agent's folder, is the Tool Binding's: it lists
+  `CLAUDE.md` "at the root or under `.claude/`".
+- Recommendation: the story moves to the header's first sources, as
+  the reason for the rule; the rule and its reason, every agent file
+  in one place, stay.
+- Ending:
+
+Checked and standing: keeping knowledge's §3 to §5 and CBC backend
+design's §4 and §5 each hold what differs: where the Entry File sits,
+when it is read again, what the Decisions Log holds, the operator's
+file tracked, and Output Shapes.
