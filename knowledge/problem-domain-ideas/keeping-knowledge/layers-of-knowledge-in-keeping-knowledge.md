@@ -128,7 +128,7 @@ It is kept in the Maintainer Repo, and stays there. A Backend Repo receives it o
 
 ### 3.2 The Problem Domain layer
 
-Layer 2 holds Problem Domain Ideas (`knowledge/backbone-ideas/layers-of-knowledge.md` §3.2, *The Problem Domain layer*), each a Backbone Idea of §3.1 adapted to one Problem Domain.
+Layer 2 holds Problem Domain Ideas (`knowledge/backbone-ideas/layers-of-knowledge.md` §3.2, *The Problem Domain layer*), each a Backbone Idea of §3.1 adapted to one Problem Domain, or an idea one Problem Domain alone works by.
 
 The Maintainer Repo keeps the Problem Domain Ideas of both Problem Domains so far, the picture's two boxes: its own, keeping knowledge, and the Backend Repos', CBC backend design. Keeping the Backend Repos' texts is part of its own work (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*). Each Problem Domain writes its own adaptation of a Backbone Idea, so both hold one of how an agent works.
 
@@ -215,7 +215,7 @@ A Backend Repo's layer 4 is kept in the Backend Repo.
 
 - One folder per layer, and no number in a folder's name.
 - A folder is made when its first file lands.
-- A file is named after its idea, and its title matches. A layer-2 title is its layer-1 title, ", in" and its Problem Domain.
+- A file is named after its idea, and its title matches. A layer-2 title is its layer-1 title, ", in" and its Problem Domain; one adapted from no Backbone Idea takes its own title, ", in" and its Problem Domain.
 - A new idea gets its row in §3.1's or §3.2's table, with its Home.
 
 ## 4. How knowledge moves
