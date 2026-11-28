@@ -140,3 +140,122 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: Reread the Problem Domain Ideas  (the commit-messages Agent Skill)    [~]
+
+Goal: each of the 21 Problem Domain Ideas under
+`knowledge/problem-domain-ideas/` holds its Problem Domain's
+understanding of its Backbone Idea: what holds there and differs
+from the other Problem Domain, under its own subject, each limit set
+by a source, a lived case only as the reason for a line, in its
+header's first sources
+(`knowledge/backbone-ideas/layers-of-knowledge.md` §3.2, *The Problem Domain layer*).
+Now: stage 1, commit sets.
+Gate:
+
+**At the opening.**
+
+- [ ] The Plan Step's branch `problem-domain-ideas-2026-11-28`, if it has one, is cut
+      from main, and nothing of the Plan Step was done on main
+      (`.claude/rules/working-a-reading.md`, step 1).
+- [ ] This Plan Step Gate was written before the work started.
+- [ ] The Plan Step's Work Approach is known: the stages its Notes
+      list; no Approach on Trial drafted or used.
+
+**The Plan Step's own items.**
+
+- [ ] Each of the 11 Backbone Ideas with a Problem Domain Idea was
+      read with its Problem Domain Ideas, side by side, each whole.
+      Each section was asked the four questions in the Notes, and
+      every finding is listed under its Backbone Idea in
+      `temp/problem-domain-reread.md`, with its file, section and
+      quote, before that Backbone Idea's fixes.
+- [ ] Each finding has an ending, on the reviewer's word: fixed, moved
+      to another idea, raised to the Backbone Idea, stands, or a TODO
+      item. A fix, a move or a raise names its commit; a finding that
+      stands names why.
+- [ ] By script, no body line of the 21 holds a date, a CBC Run
+      number, a Round or a count of commits, outside a finding whose
+      ending says it stands. The pattern is stated in the commit that
+      ticks this; at the opening it finds 14 lines in 8 files.
+- [ ] Visual comparison's case of 2026-09-18 and how an agent works'
+      *What the work showed* were weighed again beside the decisions
+      that placed them, and the reviewer's verdict on each is named.
+- [ ] Each part moved to another idea, or raised to a Backbone Idea,
+      stands under that idea's subject, and every Fact Reference to its
+      old section names its new home
+      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*).
+- [ ] Each changed idea's Change Walk ran: each Adapted Case its
+      header lists under *What stands on it* was re-read, and each
+      Adapted Understanding Text that changed with it names its commit
+      (`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §4, *The Change Walk*).
+
+**Known already.** The commit-messages Agent Skill has no *Gates*
+section; the own items stand alone.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `problem-domain-ideas-2026-11-28` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      use's dated note, and was handed over for evaluation
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+
+Notes:
+- Opened 2026-11-28, from TODO's "Read each Problem Domain Idea the
+  rewrite wrote for what holds in its Problem Domain", its trigger
+  the commit-plan manual's Plan Step closed. The item leaves TODO in
+  this Plan Step's opening commit, since it became this Plan Step.
+  Its story: devlog 2026-11-28, the commit-plan manual's Plan Step,
+  decision C.
+- Scope, on the reviewer's word: all 21, Change and the layers of
+  knowledge too, though both were written before the rewrite.
+- Read light, on the reviewer's word: the agent reads all 1,788 lines
+  itself, with no delegations and no Refinement Round.
+- Read idea by idea, on the reviewer's word: a pair read side by side
+  shows what truly differs, and one Backbone Idea's findings are
+  decided before the next is read.
+- The four questions, asked of each section:
+  1. is it understanding of what holds, or an account of what
+     happened;
+  2. does it hold what differs in this Problem Domain, not what holds
+     in both;
+  3. is its subject this idea's;
+  4. does a source set each limit it states.
+- The measure is the layers Backbone Idea's §3.2 and decision C of
+  the commit-plan manual's Plan Step; commit sets' pair is the
+  worked example, checked first, not the rule.
+- Writing rules apply to text rewritten, by the closing item; no
+  writing pass over unchanged text.
+- Its stages, one per Backbone Idea, each read, decided, then fixed
+  with its Change Walk, in one commit or an agent follower for
+  `.claude/understanding/`:
+  1. commit sets;
+  2. the layers of knowledge;
+  3. how an agent works;
+  4. Defined Terms;
+  5. Change;
+  6. repo hygiene;
+  7. records;
+  8. agent files;
+  9. commit messages;
+  10. one home;
+  11. visual comparison;
+  12. the close: `temp/problem-domain-reread.md` goes, its last state
+      in git, and the closing items by script.
