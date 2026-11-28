@@ -76,6 +76,13 @@
         lived; a lived case stays only as the reason for a line, in
         its header's first sources (2026-11-28, the commit-plan
         manual's Plan Step, decision C).
+      - a Backbone Idea's evidence, a case seen in a Problem Domain's
+        work, is named in that Backbone Idea's header sources, with
+        its record, never in a Problem Domain Idea's body (2026-11-28,
+        the Problem Domain Ideas' reread, H0, L1, N1 and O1).
+      - a twin two Problem Domain Ideas share names its owner, by a
+        Fact Reference in the follower (2026-11-28, the same Plan
+        Step, J2 and K3).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
