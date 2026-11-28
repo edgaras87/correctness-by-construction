@@ -21,6 +21,7 @@ Borrowed:
 | Agent Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Backbone Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
+| Borrow Table | `knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Defined Term | `knowledge/backbone-ideas/defined-terms.md` §1, *Its Defined Terms* |
 | Glossary Name | `docs/conventions/writing/` §2, *Why each rule*, rule 9 |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
@@ -41,7 +42,7 @@ About 20 Defined Terms of the layers model name what a Glossary Name already nam
 
 **Rules:**
 
-- A text in the layers model's set uses the Defined Term, never its twin. It borrows a Glossary Name only for a thing with no Defined Term.
+- A text in the layers model's set uses the Defined Term, never its twin. It borrows a Glossary Name only for a thing with no Defined Term, by a row of its Borrow Table, as a Defined Term is borrowed.
 - A twin listed in the problem file is no collision.
 
 ## 4. The collision search
@@ -63,3 +64,9 @@ The Instruction Text is a Paths Rule on the layers model's folders. Its moment i
 **Rules:**
 
 - A text written in the set before the agent reads any file there is written without the Paths Rule. It is checked against it once the Paths Rule has loaded.
+
+## 6. Open questions
+
+A question joins this list when work meets one, and leaves it once its answer is in the text above.
+
+1. **A hyphenated word:** does it count as one word, toward a Defined Term's two words and its 4? Outside the layers model's set it does (`.claude/understanding/writing.md` §3, *Rule 9 and the glossary*). Answered when the first hyphenated Defined Term is defined.
