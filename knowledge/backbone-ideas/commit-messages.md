@@ -26,6 +26,7 @@ Borrowed:
 |---|---|
 | Backbone Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Enforcement Gate | `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms* |
+| Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 | Problem Domain | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 
@@ -58,7 +59,7 @@ The subject is short, and two numbers serve two readers:
 - **50 characters, the writer's aim.** The writer is shown only this number. A larger number, once seen, becomes room to spare.
 - **70 characters, a check's line.** A check that counts subjects passes one up to 70. Past 70, the human decides whether it is rewritten. Nothing breaks below 72: GitHub cuts a subject past 72, and 70 characters with the hash fit an 80-column terminal. So a miss of a few characters is not worth a reword.
 
-Where a repo runs that check is its own, and each Problem Domain Idea says.
+A repo runs that check by script at each Plan Step's close, over every subject on the Plan Step's branch.
 
 **Rules:**
 
@@ -66,6 +67,7 @@ Where a repo runs that check is its own, and each Problem Domain Idea says.
 - A breaking change is marked `!` after the type, and explained in a footer.
 - The writer aims at 50 characters, and is shown no other number.
 - A check that counts subjects passes one up to 70. One past 70 is the human's to keep or rewrite.
+- Every subject on a Plan Step's branch is counted by script at the Plan Step's close.
 
 ## 4. What shares a commit
 

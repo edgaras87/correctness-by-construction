@@ -488,7 +488,7 @@ Each idea's §3 was rewritten to its rule alone at stage 3.
   Plan Step's close". Our commit-messages understanding text points
   at keeping knowledge's §3 for it, and points at the Backbone Idea's
   §3 instead, in an agent follower.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word.
 
 **M2.** CBC backend design, §4, *The stop, with nobody watching*.
 - Quote: "The stop at each commit reaches it as text, and no
@@ -505,7 +505,8 @@ Each idea's §3 was rewritten to its rule alone at stage 3.
   how an agent works, in CBC backend design, §2's.
 - Recommendation: §4 goes whole; the layers document's row drops
   "the stop with nobody watching". No text points at §4.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word; the case
+  stays among the header's sources, as what the stop held.
 
 Checked and standing: both ideas' §2, the signal in the scope here
 and in the type in a Backend Repo.

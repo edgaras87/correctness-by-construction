@@ -9,7 +9,7 @@ Its first source, input and not rules: the commit-messages manual, docs/conventi
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
 
-This document is commit messages in the Maintainer Repo's Problem Domain, keeping knowledge: which part of a subject carries the signal in a repo that keeps only text, and when its subjects are counted. How a commit is written is commit messages' (`knowledge/backbone-ideas/commit-messages.md`).
+This document is commit messages in the Maintainer Repo's Problem Domain, keeping knowledge: which part of a subject carries the signal in a repo that keeps only text. How a commit is written is commit messages' (`knowledge/backbone-ideas/commit-messages.md`).
 
 ## 1. Its Defined Terms
 
@@ -40,14 +40,6 @@ The Maintainer Repo takes the scope. Either way works. What does not work is fol
 - Each scope names an area of the repo. This repo's own Adapted Case lists them.
 - `feat` or `fix` marks a change a Backend Repo would notice: something a Backend Kit file gained or lost.
 
-## 3. When subjects are counted
-
-The Maintainer Repo counts its subjects by script at each Plan Step's close. One past 70 characters is the reviewer's to keep or rewrite (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-
-**Rules:**
-
-- Every subject on a Plan Step's branch is counted by script at the Plan Step's close.
-
-## 4. Open questions
+## 3. Open questions
 
 None is open now. A question joins this list when work meets one, and leaves it once its answer is in the text above.

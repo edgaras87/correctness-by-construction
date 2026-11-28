@@ -6,13 +6,13 @@ What it stands on: knowledge/backbone-ideas/commit-messages.md, the Backbone Ide
 What stands on it: the Backend Kit's Adapted Case for commit messages.
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
 Its first sources, input and not rules:
-- the commit-messages manual, docs/conventions/commit-messages/README.md, deleted on 2026-11-27, its last state in git at 47007e1b: from What it is for, CBC Run 3's commits held by the stop; The seats;
+- the commit-messages manual, docs/conventions/commit-messages/README.md, deleted on 2026-11-27, its last state in git at 47007e1b: The seats;
 - the Backend Kit's commit-messages Agent Skill, delivery/container/.claude/skills/commit-messages/SKILL.md: its Types, and the scope once a repo has more than one area;
-- ADR-0038, 1f: the permission gate CBC Run 3 declined.
+- the stop at each commit, held in a Backend Repo on its text alone: the same manual's What it is for, CBC Run 3's commits held by the stop; ADR-0038, 1f, the permission gate CBC Run 3 declined.
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
 
-This document is commit messages in the Backend Repos' Problem Domain: which part of a subject carries the signal in a repo that builds software, when its subjects are counted, and what the stop at each commit held. How a commit is written is commit messages' (`knowledge/backbone-ideas/commit-messages.md`). The Backend Kit's Adapted Case for commit messages is written from this document.
+This document is commit messages in the Backend Repos' Problem Domain: which part of a subject carries the signal in a repo that builds software. How a commit is written is commit messages' (`knowledge/backbone-ideas/commit-messages.md`). The Backend Kit's Adapted Case for commit messages is written from this document.
 
 ## 1. Its Defined Terms
 
@@ -23,9 +23,7 @@ Borrowed:
 | Adapted Case | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Enforcement Gate | `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 | Problem Domain | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 
@@ -40,18 +38,6 @@ A scope names the module or area the commit touches. A repo with one area has no
 - The type names the kind of change. A change to text only, the records included, is `docs`.
 - A scope names the module or area touched, once the repo has more than one.
 
-## 3. When subjects are counted
-
-A Backend Repo counts its subjects by script at each Plan Step's close. One past 70 characters is the human's to keep or rewrite (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-
-**Rules:**
-
-- Every subject on a Plan Step's branch is counted by script at the Plan Step's close.
-
-## 4. The stop, with nobody watching
-
-The Maintainer Repo cannot see a Backend Repo's agent work (`knowledge/problem-domain-ideas/cbc-backend-design/how-an-agent-works-in-cbc-backend-design.md` §2, *Seen only at read-back*). The stop at each commit reaches it as text, and no Enforcement Gate holds it. It held: CBC Run 3 declined a permission gate, and held forty-four commits on the stop's sentence alone (ADR-0038, 1f).
-
-## 5. Open questions
+## 3. Open questions
 
 None is open now. A question joins this list when work meets one, and leaves it once its answer is in the text above.
