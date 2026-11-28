@@ -5,11 +5,11 @@ What it is: a Problem Domain Idea of keeping knowledge, the Maintainer Repo's Pr
 What it stands on: knowledge/backbone-ideas/visual-comparison.md, the Backbone Idea it is adapted from. It adapts that document, and never retells it.
 What stands on it: this repo's own Adapted Case for visual comparison.
 Its place in the repo: knowledge/problem-domain-ideas/keeping-knowledge/ (ADR-0084).
-Its first sources, input and not rules: the visual-comparison manual, docs/conventions/visual-comparison/README.md, deleted on 2026-11-27, its last state in git at e8edf8f3: What it is for, its case; The seats; What this does not cover, its first item, the Mermaid trial (PLAN.md, the visual-comparison manual's Plan Step, decisions A to C). The decisions behind them: ADR-0027; ADR-0028.
+Its first sources, input and not rules: the visual-comparison manual, docs/conventions/visual-comparison/README.md, deleted on 2026-11-27, its last state in git at e8edf8f3: The seats; What this does not cover, its first item, the Mermaid trial (PLAN.md, the visual-comparison manual's Plan Step, decisions A to C). The decisions behind them: ADR-0027; ADR-0028.
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
 
-This document is visual comparison in the Maintainer Repo's Problem Domain, keeping knowledge: the constraint its pictures hold to, its Mermaid trial, and the case the comparison came from. How the way a structure is shown is chosen is visual comparison's (`knowledge/backbone-ideas/visual-comparison.md`).
+This document is visual comparison in the Maintainer Repo's Problem Domain, keeping knowledge: the constraint its pictures hold to, and its Mermaid trial. How the way a structure is shown is chosen is visual comparison's (`knowledge/backbone-ideas/visual-comparison.md`).
 
 ## 1. Its Defined Terms
 
@@ -42,15 +42,6 @@ The trial is this repo's, and is not delivered (ADR-0027, decision 3).
 - Mermaid here is a trial, and ADR-0027 says what ends it.
 - The trial is not delivered to a Backend Repo.
 
-## 4. The case of 2026-09-18
-
-On 2026-09-18, two Mermaid dialects failed only when rendered. Each had been chosen as built for the job in hand (ADR-0027, ADR-0028):
-
-- **`block-beta`** lost its arrow labels;
-- **`sequenceDiagram`** had to draw the Maintainer Repo's reading of a Backend Repo as an arrow into it. The arrow said the opposite of the rule it was drawn to show: the reading sends the Backend Repo nothing.
-
-The answer that won one requirement that day was a table. A method named for diagrams would have left the table out of the candidates. So the comparison's subject is a question (`knowledge/backbone-ideas/visual-comparison.md` §2, *What a comparison is*). It was written the same day.
-
-## 5. Open questions
+## 4. Open questions
 
 None is open now. A question joins this list when work meets one, and leaves it once its answer is in the text above.

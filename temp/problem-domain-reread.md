@@ -566,7 +566,8 @@ again, as the gate asks.
   at e8edf8f3, and ADR-0027 and ADR-0028; keeping knowledge's opening
   and header drop "the case"; the layers document's row drops "the
   case it came from". No text points at §4.
-- Ending:
+- Ending: moved, on the reviewer's word: decision A weighed again
+  beside H0, and the case is the Backbone Idea's reason.
 
 Checked and standing: keeping knowledge's §2 and §3, plain text with
 no build step and the Mermaid trial; CBC backend design's §2, a
