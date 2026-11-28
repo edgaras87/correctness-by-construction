@@ -542,3 +542,32 @@ Checked and standing: keeping knowledge's form of a Fact Reference,
 its numbering of parts, its Change Walk and where it raises a
 disagreement; CBC backend design's ids as Fact References, what a
 Backend Repo may cite, and its disagreement settled by a Copy Change.
+
+## 11. Visual comparison
+
+Read whole: `knowledge/backbone-ideas/visual-comparison.md`, beside
+`knowledge/problem-domain-ideas/keeping-knowledge/visual-comparison-in-keeping-knowledge.md`
+and
+`knowledge/problem-domain-ideas/cbc-backend-design/visual-comparison-in-cbc-backend-design.md`.
+
+**O1.** Keeping knowledge, §4, *The case of 2026-09-18*, weighed
+again, as the gate asks.
+- Quote: "On 2026-09-18, two Mermaid dialects failed only when
+  rendered. … The answer that won one requirement that day was a
+  table. … So the comparison's subject is a question".
+- Placed by the visual-comparison manual's Plan Step's decision A
+  (devlog 2026-11-27, late night), before H0 was decided here.
+- Question 1: a lived case, the reason for the Backbone Idea's rule
+  that a comparison's subject is a question (§2, *What a comparison
+  is*); H0's, L1's and N1's case.
+- Recommendation, as L1 and N1: §4 goes, and its open questions
+  become §4; the case is named in the Backbone Idea's header, with
+  its records, the visual-comparison manual's What it is for, in git
+  at e8edf8f3, and ADR-0027 and ADR-0028; keeping knowledge's opening
+  and header drop "the case"; the layers document's row drops "the
+  case it came from". No text points at §4.
+- Ending:
+
+Checked and standing: keeping knowledge's §2 and §3, plain text with
+no build step and the Mermaid trial; CBC backend design's §2, a
+Backend Repo's own notations.
