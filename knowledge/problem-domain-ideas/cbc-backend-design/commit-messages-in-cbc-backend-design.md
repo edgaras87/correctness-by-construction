@@ -50,7 +50,7 @@ A Backend Repo counts its subjects at each Plan Step's close, against the check'
 
 ## 4. The stop, with nobody watching
 
-A Backend Repo is the case nobody watches (`knowledge/problem-domain-ideas/cbc-backend-design/how-an-agent-works-in-cbc-backend-design.md` §2, *The case nobody watches*). The stop at each commit reaches it as text, and no Enforcement Gate holds it. It held: CBC Run 3 declined a permission gate, and held forty-four commits on the stop's sentence alone (ADR-0038, 1f).
+The Maintainer Repo cannot see a Backend Repo's agent work (`knowledge/problem-domain-ideas/cbc-backend-design/how-an-agent-works-in-cbc-backend-design.md` §2, *Seen only at read-back*). The stop at each commit reaches it as text, and no Enforcement Gate holds it. It held: CBC Run 3 declined a permission gate, and held forty-four commits on the stop's sentence alone (ADR-0038, 1f).
 
 ## 5. Open questions
 

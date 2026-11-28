@@ -176,7 +176,28 @@ gate asks.
   place of understanding; without it, the claims marked `evidenced`
   stand on nothing.
 - Recommendation: it stands, as placed.
-- Ending:
+- Ending: reopened at the reviewer's question, whether the proof
+  should live in records: it moves, on the reviewer's word. A case is
+  the reason for a claim's status line, so it is named in the
+  header's first sources, pointing at its record, as decision C of
+  the commit-plan manual's Plan Step says. Each body's §3 names only
+  the claims its work showed. The Backbone Idea's §10 changes to
+  match: it said each Problem Domain Idea lists the evidence, a rule
+  from the Agent Model older than decision C. Its outside studies
+  stay: citations, not a Problem Domain's work. H2's bullet goes with
+  the move.
+  Then, at the reviewer's second question, what this layer should
+  hold for the idea: how rules reach the agent in its kind of repo,
+  and what differs there. A list of the claims each work showed is a
+  ledger, a record, and does not say that. So §3 goes from both
+  bodies whole, and the cases leave their headers too. Whether a
+  claim is `evidenced` is the Backbone Idea's §10, so its header
+  names each case, with its record: the devlog where it holds one,
+  the Agent Model in git for the rest. Each idea's open questions
+  become its §3; each Borrow Table drops the terms §3 alone used.
+  Our commit-messages understanding text pointed at keeping
+  knowledge's §3 for A1's count; it points at the devlog instead, in
+  an agent follower.
 
 **H1.** Keeping knowledge, §2, *The same channels*.
 - Quote: "The rules are written for the Backend Repos, where nobody
@@ -190,7 +211,8 @@ gate asks.
   the session; in a Backend Repo it shows only at read-back.
 - Recommendation: §2 says both: this repo writes two sets of rules,
   and its misses are seen in the session.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word; the title
+  stays.
 
 **H2.** Keeping knowledge, §3, A1's third bullet.
 - Quote: "The question it raised, whether the limit was only
@@ -205,7 +227,7 @@ gate asks.
   Plan Step, decision A.
 - Recommendation: the bullet goes; A1's first two bullets are its
   evidence, and stay.
-- Ending:
+- Ending: goes, with H0's move.
 
 **H3.** CBC backend design, §3, P2.
 - Quote: "The test that can run: the Maintainer Repo reads a Backend
@@ -215,8 +237,27 @@ gate asks.
   test that could be run.
 - Recommendation: it moves to §4, *Open questions*, as a test a
   Backend Repo can give for P2.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word.
+
+**H4.** CBC backend design, §2, *The case nobody watches*, found at
+the reviewer's question.
+- Quote: "The rules are written for it, and it is the case nobody
+  watches".
+- Question 4: a human works with a Backend Repo's agent; CBC Run 3
+  stopped at each of 44 commits for a human's word (commit messages,
+  in CBC backend design, §4). What is true is narrower: the
+  Maintainer Repo, which writes the rules, cannot see the agent work,
+  and sees what it left only at read-back. The Agent Model's words
+  were "the case nobody can watch", said by the writer of the rules.
+- Recommendation: §2 says the narrower fact, retitled; every pointer
+  to the old title follows.
+- Ending: fixed, on the reviewer's word: retitled *Seen only at
+  read-back*. Four texts follow: the glossary's Told Channel entry,
+  the Tiers Model's §3.2, the layers document's row, and commit
+  messages, in CBC backend design, §4's first sentence, rewritten
+  once here. That section's own title, *The stop, with nobody
+  watching*, is stage 9's.
 
 Checked and standing: the CBC backend design idea's "matters most
-here" carries its reason, nobody watches; its §2's warning told by
+here" carries its reason, the read-back; its §2's warning told by
 hand has its source, the Tiers Model's §3.2.

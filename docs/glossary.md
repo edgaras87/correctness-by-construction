@@ -294,7 +294,7 @@ delivered files below.
 - **Told Channel** — what a human says in the session
   (`knowledge/backbone-ideas/how-an-agent-works.md` §3.4, *The Told Channel*); told to a CBC Run, a warning a
   human hands its agent after its own work missed it
-  (`knowledge/problem-domain-ideas/cbc-backend-design/how-an-agent-works-in-cbc-backend-design.md` §2, *The case nobody watches*).
+  (`knowledge/problem-domain-ideas/cbc-backend-design/how-an-agent-works-in-cbc-backend-design.md` §2, *Seen only at read-back*).
 - **Observed Channel** — the results of commands the agent runs: file
   contents, search hits, test output
   (`knowledge/backbone-ideas/how-an-agent-works.md` §3.5, *The Observed Channel*).

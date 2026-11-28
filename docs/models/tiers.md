@@ -103,7 +103,7 @@ it.
 A warning told to a CBC Run by hand is how an agent works, in
 CBC backend design's
 (`knowledge/problem-domain-ideas/cbc-backend-design/how-an-agent-works-in-cbc-backend-design.md`
-§2, *The case nobody watches*). That an edited copy is read from
+§2, *Seen only at read-back*). That an edited copy is read from
 above, not delivered, is Change, in keeping knowledge's
 (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
 §2, *The arrows*, the arrow *Copy Change, read back*).

@@ -5,6 +5,12 @@ What it is: a Backbone Idea, bound to no Problem Domain, and its one home (knowl
 Its place in the repo: knowledge/backbone-ideas/ (ADR-0084).
 Why it is an idea of its own: both Problem Domains work by it (temp/rewrite-map.md §10, Shared questions, QUESTION-7).
 Its first sources, input and not rules: the Agent Model, docs/models/agent.md, deleted on 2026-11-27, its last state in git at 703ff7ca: its opening; §2 to §8; §10's two things every Tool Binding must say; §11; §12's claims, their status and the evidence from outside.
+The cases each `evidenced` claim of §10 rests on, seen in a Problem Domain's work, each named with its record:
+- A1 and G1: the commit-subject limit broken while present, with no Enforcement Gate: by 15 of the handbook's first 20 commits (the Agent Model's §12, at 703ff7ca); by 125 of the Maintainer Repo's 233 subjects from 2026-09-20 to 09-29 (devlog 2026-09-29, after the last); by CBC Run 3's subjects at every Plan Step read, at 52 to 56 (devlog 2026-09-12 and 2026-09-14);
+- O1: three divergences in the Maintainer Repo found only by a comparison run for another reason, and a hygiene change the handbook needed in three places caught by hand (the Agent Model's §12);
+- M1: "no period" lost from the handbook's commit-messages manual in its Entry File's summary (the Agent Model's §12);
+- W2: two incidents in three CBC Runs of the Pure Seed, reported 2026-09-10: a stop skipped on an instruction the prompt never gave, and a checkout opened before the prompt's "stay inside this repository" had fired (the Agent Model's §12);
+- M2 is `evidenced` by definition.
 What stands on it: its Problem Domain Ideas, one for each Problem Domain. Each points here, and never retells it.
 How it is edited:
 - It gives no example from one Problem Domain's work.
@@ -215,7 +221,7 @@ A claim's status is one of two:
 - `evidenced`: observed in a Problem Domain's work, or true by definition, marked `(definitional)`;
 - `assumed`: asserted but never observed, assertions already acted on included.
 
-Each Problem Domain Idea lists what its own work showed, under the claim's label. Evidence from outside the work is listed here, under its claim, marked `measured` for a controlled study with numbers, `reported` for a first-hand or bug report. It leaves the status alone: a claim is evidenced only when it was seen in the work.
+This document's header names the case each `evidenced` claim rests on, with its record. Evidence from outside the work is listed here, under its claim, marked `measured` for a controlled study with numbers, `reported` for a first-hand or bug report. It leaves the status alone: a claim is evidenced only when it was seen in the work.
 
 ### 10.1 On the Ambient Channel
 
