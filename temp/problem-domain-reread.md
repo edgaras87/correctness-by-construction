@@ -68,3 +68,81 @@ account, and each lived case sits only in its header's first sources.
 Checked and standing: "Nothing else differs", the CBC backend design
 idea's opening, is set by the commit-plan manual's Plan Step's
 decision C, on the reviewer's word.
+
+## 2. The layers of knowledge
+
+Read whole: `knowledge/backbone-ideas/layers-of-knowledge.md`, beside
+`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`,
+its one Problem Domain Idea. What it adds, where each layer is kept,
+is this Problem Domain's own; most findings sit in its §5, *Open
+questions*.
+
+**G1.** §5, question 7, *A table of this repo's own Adapted Cases*.
+- Quote: "With one, Defined Terms, a table adds little. Its trigger:
+  the second of this repo's own Adapted Cases."
+- Question 4: `.claude/understanding/` holds 14 texts, by `ls`; the
+  sentence is false and the trigger has passed.
+- Recommendation: the false sentence goes, and the question says it
+  is due; its answer is a TODO item, due at the rewrite's close,
+  since the rewrite adds more of this repo's own Adapted Cases.
+- Ending:
+
+**G2.** §5, question 4, *Which other ideas are Backbone Ideas*, and
+§3.1's line on it.
+- Quote: "of today's project-agnostic ideas, beyond how an agent
+  works and CBC design (§3.1)."
+- Question 4: 11 Backbone Ideas stand now. The map answers the
+  question (`temp/rewrite-map.md` §10, *Shared questions*,
+  QUESTION-7), and says this document's §5 takes the answer when the
+  rewrite reaches it.
+- Recommendation: it stands, left to the map.
+- Ending:
+
+**G3.** §5, question 2, *What then points at it*.
+- Quote: "the simulation's opening and the problem file's §2.1. Then
+  `temp/`'s old files, one by one, and how today's ways are written
+  across the drafts."
+- Question 3: a list of work, not a question of this idea. Both
+  files named point here now, 2 and 17 lines by `grep`; the rest is
+  TODO's rewrite item.
+- Recommendation: it goes; questions 3 to 7 become 2 to 6, and each
+  pointer to them follows: this document's §3, `docs/models/tiers.md`
+  and `temp/rewrite-map.md`.
+- Ending:
+
+**G4.** §5, question 5, *What one Adapted Case holds*.
+- Quote: "as the facts-in-sync manual stood under two Agent Rules,
+  until its rewrite gave each an understanding text of its own."
+- Question 1: history as the example.
+- Recommendation: today's cases instead: most Adapted Understanding
+  Texts hold one Instruction Text; a few hold several, such as repo
+  hygiene's three files at the root and the Entry File's set.
+- Ending:
+
+**G5.** §5, question 1, *A kit for new Maintainer Repos*.
+- Quote: "`cbc-concept`, once close to a second Maintainer Repo,
+  ended as a rebuild and is kept only as a source (ADR-0082)."
+- Question 1: an account; it is only the reason "There is one
+  Maintainer Repo so far" holds.
+- Recommendation: it moves to the header's first sources.
+- Ending:
+
+**G6.** §3.3, *The Adapted Case layer*.
+- Quote: "A Backend Repo's Knowledge on Trial is kept in the Backend
+  Repo, comes from no Kit Copy, and is handed over at its close."
+- Question 3: the hand-over is how knowledge travels, Change's
+  subject; Change, in keeping knowledge, §5, question 5, points here
+  for it.
+- Recommendation: the hand-over moves to Change, in keeping
+  knowledge, at stage 5; this line keeps where such a text is kept.
+- Ending:
+
+**G7.** §3.3.1, *Keeping knowledge*.
+- Quote: "and are part of the Backend Kit (§3.3.2)."
+- Question 3: §3.3.2 points back at §3 for the same fact; the home
+  is §3.
+- Recommendation: it points at §3.
+- Ending:
+
+Checked and standing: §3.5's folder rules, set by ADR-0084; question
+1's trigger, set by ADR-0038.
