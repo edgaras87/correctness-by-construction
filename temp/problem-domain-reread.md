@@ -466,3 +466,46 @@ Checked and standing: keeping knowledge's §3 to §5 and CBC backend
 design's §4 and §5 each hold what differs: where the Entry File sits,
 when it is read again, what the Decisions Log holds, the operator's
 file tracked, and Output Shapes.
+
+## 9. Commit messages
+
+Read whole: `knowledge/backbone-ideas/commit-messages.md`, beside
+`knowledge/problem-domain-ideas/keeping-knowledge/commit-messages-in-keeping-knowledge.md`
+and
+`knowledge/problem-domain-ideas/cbc-backend-design/commit-messages-in-cbc-backend-design.md`.
+Each idea's §3 was rewritten to its rule alone at stage 3.
+
+**M1.** Both ideas' §3, *When subjects are counted*.
+- Quote: "counts its subjects by script at each Plan Step's close. One
+  past 70 characters is the reviewer's [the human's] to keep or
+  rewrite".
+- Question 2: the same in both Problem Domains. The Backbone Idea's
+  §3, *The subject*, leaves where the check runs to each Problem
+  Domain Idea, and both give one answer.
+- Recommendation: the Backbone Idea's §3 says the check runs at each
+  Plan Step's close; both §3 go, the sections after them moving up
+  one; the layers document's two rows drop "subjects counted at each
+  Plan Step's close". Our commit-messages understanding text points
+  at keeping knowledge's §3 for it, and points at the Backbone Idea's
+  §3 instead, in an agent follower.
+- Ending:
+
+**M2.** CBC backend design, §4, *The stop, with nobody watching*.
+- Quote: "The stop at each commit reaches it as text, and no
+  Enforcement Gate holds it. It held: CBC Run 3 declined a permission
+  gate, and held forty-four commits on the stop's sentence alone
+  (ADR-0038, 1f)."
+- Question 4: the title overstates, as H4 found.
+- Question 2: "reaches it as text, and no Enforcement Gate holds it"
+  is the Backbone Idea's (`knowledge/backbone-ideas/commit-messages.md`
+  §5, *Commit on the word*).
+- Question 1: CBC Run 3's forty-four commits are an account, its
+  source already in the header, ADR-0038, 1f.
+- What is left, that the Maintainer Repo cannot see the agent work, is
+  how an agent works, in CBC backend design, §2's.
+- Recommendation: §4 goes whole; the layers document's row drops
+  "the stop with nobody watching". No text points at §4.
+- Ending:
+
+Checked and standing: both ideas' §2, the signal in the scope here
+and in the type in a Backend Repo.
