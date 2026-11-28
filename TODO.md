@@ -1122,8 +1122,11 @@
         the 31 other rows read, 2 texts opened, 4 touches found, 1
         placed and 3 left to the map's rows (PLAN.md, that Plan Step's
         Notes).
-      Trigger: the next Plan Step's close, its second try; the rule is
-      decided after it.
+      - its second try, at the reread of the Problem Domain Ideas'
+        close: 34 rows read against the 10 ideas changed, 6 touches, 5
+        placed and 1 held as a lesson (PLAN.md, that Plan Step's gate,
+        in git at 1b52c455).
+      Trigger: due now: both tries are done, so the rule is decided next.
       See: devlog 2026-11-28, the commit-plan manual's Plan Step;
       `TODO-CONVERSATION-MEMORY.md` §36, *Where a joining fact lives*.
 
