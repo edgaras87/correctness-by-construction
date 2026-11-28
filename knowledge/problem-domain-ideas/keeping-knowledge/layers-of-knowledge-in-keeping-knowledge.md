@@ -152,6 +152,7 @@ The Maintainer Repo's own Problem Domain. It works by its own Adapted Cases, wri
 | One home, in keeping knowledge | One home | how a Fact Reference is written; numbered parts; the Change Walk; where a disagreement is raised | `knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` |
 | Visual comparison, in keeping knowledge | Visual comparison | plain text with no build step; the Mermaid trial | `knowledge/problem-domain-ideas/keeping-knowledge/visual-comparison-in-keeping-knowledge.md` |
 | Commit sets, in keeping knowledge | Commit sets | decisions found in the material; a follower for the agent files; the sweep's reach | `knowledge/problem-domain-ideas/keeping-knowledge/commit-sets-in-keeping-knowledge.md` |
+| Plain writing, in keeping knowledge | Plain writing | the Backend Kit's files, and the texts they are written from | `knowledge/problem-domain-ideas/keeping-knowledge/plain-writing-in-keeping-knowledge.md` |
 
 #### 3.2.2 CBC backend design
 
@@ -170,6 +171,7 @@ The Backend Repos' Problem Domain. The Maintainer Repo keeps its Problem Domain 
 | One home, in CBC backend design | One home | ids as Fact References; what a Backend Repo cannot open | `knowledge/problem-domain-ideas/cbc-backend-design/one-home-in-cbc-backend-design.md` |
 | Visual comparison, in CBC backend design | Visual comparison | the Backend Repo picks its own notations; the Maintainer Repo's trial not delivered | `knowledge/problem-domain-ideas/cbc-backend-design/visual-comparison-in-cbc-backend-design.md` |
 | Commit sets, in CBC backend design | Commit sets | coherent as software; nothing else differs | `knowledge/problem-domain-ideas/cbc-backend-design/commit-sets-in-cbc-backend-design.md` |
+| Plain writing, in CBC backend design | Plain writing | every text from birth; a GUARANTEE number carries its slice | `knowledge/problem-domain-ideas/cbc-backend-design/plain-writing-in-cbc-backend-design.md` |
 | Looking back, in CBC backend design | none: only CBC backend design works by it | a finished Backend Repo looks back, then applies its lessons before release, in two Plan Steps | `knowledge/problem-domain-ideas/cbc-backend-design/looking-back-in-cbc-backend-design.md` |
 
 ### 3.3 The Adapted Case layer
