@@ -1147,9 +1147,9 @@
       idea. Its procedure: each Backbone Idea read with its Problem
       Domain Ideas side by side; four questions asked of each section;
       the findings listed before any fix, decided one at a time, then
-      fixed with the Change Walk. Its findings file,
-      `temp/problem-domain-reread.md`, stays in git after the close.
-      What a layer-2 text should hold is a lesson, held apart.
+      fixed with the Change Walk. Its findings,
+      `temp/problem-domain-reread.md`, are in git at 3a300a65. What a
+      layer-2 text holds is held apart.
       Ideas:
       - drafted by `.claude/approaches-on-trial/approach-drafting.md`;
       - one run so far, so its details stay open to change.
