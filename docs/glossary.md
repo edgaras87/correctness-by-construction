@@ -20,7 +20,8 @@
      delivery/container/docs/glossary/container.md also lists is
      shared: its entry there follows this one, from the CBC Run's
      side.
-     foundation: the writing convention -->
+     Why it is as it is: (.claude/understanding/writing.md §3, Rule 9
+     and the glossary). -->
 
 The Names used in this repo, each pointing at the home that defines
 its thing. A CBC Run keeps a glossary of its own, and receives the

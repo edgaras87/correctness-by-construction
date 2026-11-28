@@ -151,7 +151,7 @@ Goal: every part of the writing manual, `docs/conventions/writing/`,
 stands at its layer, and the manual is gone; plain writing is a
 Backbone Idea, with a Problem Domain Idea in each Problem Domain and an Adapted
 Case on each side.
-Now: stage 3, the Backend Kit's Adapted Case.
+Now: stage 4, our own Adapted Case.
 Gate:
 
 **At the opening.**
