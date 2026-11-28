@@ -1,8 +1,9 @@
 ---
 name: retrospective
 description: Walk a finished CBC Run part by part and decide what the next CBC Run does differently. Use when the CBC Run has finished building, before Release, or when the reviewer asks for a retrospective, a look back, or "what would we do differently". Do NOT use to fix this CBC Run's records; that is the apply-retrospective Agent Skill, after this.
-foundation: the retrospective convention
 ---
+
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for looking back, an Agent Skill. Why it is as it is: its Adapted Understanding Text, kept in the Maintainer Repo. -->
 
 # Retrospective
 

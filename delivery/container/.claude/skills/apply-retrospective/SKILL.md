@@ -1,8 +1,9 @@
 ---
 name: apply-retrospective
 description: Apply a finished retrospective to the CBC Run it looked back on, before Release. Use when RETRO.md is closed and the reviewer asks to apply it to this CBC Run, or to "fix the records before Release". Do NOT use to decide what the next CBC Run does differently (that is the retrospective Agent Skill), or to add new proof.
-foundation: the retrospective convention
 ---
+
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for applying the lessons of a look back, an Agent Skill. Why it is as it is: its Adapted Understanding Text, kept in the Maintainer Repo. -->
 
 # Apply the retrospective
 
