@@ -49,7 +49,7 @@ A Backend Repo's Plan Steps arrive whole at birth, from the playbook (§4). Its 
 - A finished Plan Step stays in the plan, closed to one line that says what diverged from the plan.
 - The plan holds "Discovered along the way": what a Plan Step finds and does not do.
 - The plan holds an index of the decisions, one line each.
-- The look back at the end is not the plan's: it is the retrospective's (`docs/conventions/retrospective/`).
+- The look back at the end is not the plan's: it is looking back's (`knowledge/problem-domain-ideas/cbc-backend-design/looking-back-in-cbc-backend-design.md`).
 
 ## 4. The playbook
 
@@ -61,7 +61,7 @@ The playbook holds every Plan Step, from the first to the last. The plan's Recor
 
 1. **At birth:** its Plan Steps fill the plan, and the plan records which playbook, at which version. A Backend Repo born without one fills the placeholders of its plan's Record Stub in place, as that Record Stub says.
 2. **Once the problem is framed:** the Backend Repo confirms its Plan Steps against the framing. It fills in specifics, deletes what it has no use for, adds what it needs, and renumbers. Each later Plan Step is read against what the framing gives out, and reworded where it no longer fits. Born without a playbook, the Backend Repo writes its Plan Steps now.
-3. **Before the release Plan Step:** the retrospective writes its record, each decision naming where its lesson lands (`docs/conventions/retrospective/`).
+3. **Before the release Plan Step:** the retrospective writes its record, each decision naming where its lesson lands (`knowledge/problem-domain-ideas/cbc-backend-design/looking-back-in-cbc-backend-design.md` §6, *The look back's record*).
 4. **Written back:** each lesson that survives lands in the playbook, as every lesson travels (`knowledge/backbone-ideas/change.md` §4, *The arrows*, the arrow *lesson*). How it lands is the playbook's own header.
 
 **Rules:**

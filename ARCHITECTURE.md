@@ -103,8 +103,6 @@ they hand work to each other is the conventions' Local Map,
   down and made usable.
 - `docs/conventions/exchange/` — what passes between a Concept
   Deliverer and a CBC Run.
-- `docs/conventions/retrospective/` — how a finished CBC Run looks
-  back.
 - `docs/conventions/shapes/` — what a kind of output looks like.
 - `docs/conventions/writing/` — how a text reads.
 
