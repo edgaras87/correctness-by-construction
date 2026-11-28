@@ -6,7 +6,9 @@
      delivered file: changed only as .claude/rules/delivered-copies.md
      says; a project on another stack holds that stack's file instead.
      This project's own Names are docs/glossary.md's.
-     foundation: the writing convention -->
+     Why it is as it is: (the Concept Deliverer's
+     knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/writing/understanding.md
+     §2, Rule 9 and the glossary). -->
 
 - **CBC Bootstrap** — the work between CBC Framing and the first
   Invariant Slice: the stack chosen, an empty running application on

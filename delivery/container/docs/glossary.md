@@ -14,7 +14,9 @@
      The Names the delivered files are written in are not here: they
      arrive with the delivery, in docs/glossary/, one file per group.
      Alphabetical in each group.
-     foundation: the writing convention -->
+     Why it is as it is: (the Concept Deliverer's
+     knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/writing/understanding.md
+     §2, Rule 9 and the glossary). -->
 
 ## This project's own
 

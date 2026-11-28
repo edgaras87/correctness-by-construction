@@ -6,7 +6,9 @@
      one. A pinned copy, like every delivered file: changed only as
      .claude/rules/delivered-copies.md says. This project's own Names
      are docs/glossary.md's.
-     foundation: the writing convention -->
+     Why it is as it is: (the Concept Deliverer's
+     knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/writing/understanding.md
+     §2, Rule 9 and the glossary). -->
 
 ## The concept's
 

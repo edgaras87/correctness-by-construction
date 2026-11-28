@@ -1,15 +1,9 @@
----
-foundation: the writing convention
----
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for plain writing, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: its Adapted Understanding Text, kept in the Maintainer Repo. -->
 
 # Writing
 
 **Governs:** everything written here: chat answers, records,
 commit messages, comments. How it reads, never what it says.
-
-<!-- No paths: line, so this loads at the start of every session:
-     its moment is every answer and every record. The why of each
-     rule is the Concept Deliverer's writing manual. -->
 
 ## The rules
 
@@ -60,7 +54,7 @@ commit messages, comments. How it reads, never what it says.
    A thing is defined when a text gives a word a meaning English does
    not: its Name goes into the glossary in the commit that first uses
    it, pointing at the text that defines it.
-10. **Title a numbered section with its subject.** A title is:
+10. **Title a section with its subject,** numbered or not. A title is:
     - a label, a noun phrase of 30 characters or fewer;
     - in sentence case, a Glossary Name inside it keeping its
       capitals;
