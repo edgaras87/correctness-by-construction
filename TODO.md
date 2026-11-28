@@ -502,19 +502,24 @@
       Context: writing `temp/common-ground/common-ground-problem.md` found rules the
       writing rule lacks, each in force there on trial: a plain word
       keeps one meaning in a text ("time", "place", "seat", "case",
-      "kind", "level" each carried two); an exact meaning gets a Name,
-      capitalized, defined at the start of a text that alone uses it;
-      a definition names what it builds on by its Name, not its place;
-      a Name is never shortened by sharing words with another, as in
-      "Task and Session". Writing rule 9 covers defined Names only.
+      "kind", "level" each carried two). Writing rule 9 covers defined
+      Names only. Three more it found are held in Defined Terms: an
+      exact meaning gets a Name, defined at the start of a text that
+      alone uses it; a definition names what it builds on by its Name,
+      not its place (`knowledge/backbone-ideas/defined-terms.md` §4,
+      *Where it is defined*); a Name is never shortened by sharing
+      words with another, as in "Task and Session"
+      (`knowledge/backbone-ideas/defined-terms.md` §3, *One meaning
+      per Defined Term*). Found held at the writing manual's Plan
+      Step, 2026-11-28, decision C.
       Ideas:
       - a check at the commit: does any word in this text mean two
         things?
       - a fifth rule found: a numbered thing is in parentheses when it
         is a pointer, "(Failure Case 15)", bare when it is the subject
         of its sentence, "In Failure Case 11 the text matches".
-      Trigger: this repo's writing rule is reworked, once the repo is
-      fixed.
+      Trigger: the rewrite's end, TODO's "Rewrite today's Maintainer
+      Repo into the layers model, by the map".
 
 - [ ] Move this repo's own lines out of the Defined Terms Problem
       Domain Idea, into this repo's Adapted Case for Defined Terms
