@@ -191,6 +191,14 @@ Gate:
       header lists under *What stands on it* was re-read, and each
       Adapted Understanding Text that changed with it names its commit
       (`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §4, *The Change Walk*).
+- [ ] At the close, the walk for joining facts ran, its second try:
+      each idea this Plan Step changed was asked, against every row
+      of the layers document's §3.1 and §3.2 in keeping knowledge,
+      whether it touches that idea, brings it a rule, or needs an
+      opening for it. Each touch is placed or left as a TODO item,
+      and the counts are named (TODO's "Decide where a fact that joins
+      two ideas lives, and how a Plan Step finds the other ideas its
+      work touches", its Ideas).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section; the own items stand alone.
@@ -245,6 +253,11 @@ Notes:
   worked example, checked first, not the rule.
 - Writing rules apply to text rewritten, by the closing item; no
   writing pass over unchanged text.
+- Added at stage 2, on the reviewer's word: the own item on the walk
+  for joining facts. TODO's item on joining facts sets its second try
+  at "the next Plan Step's close", which is this one; the gate written
+  at the opening missed it. Last session's devlog entry had put the
+  try at the rewrite's next Plan Step instead.
 - Its stages, one per Backbone Idea, each read, decided, then fixed
   with its Change Walk, in one commit or an agent follower for
   `.claude/understanding/`:
