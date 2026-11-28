@@ -112,16 +112,15 @@ Which files carry it, and where:
 - every Agent Skill and Agent Rule, shipped or this repo's own, in its
   frontmatter;
 - every shipped Output Shape, in frontmatter of its own;
-- a manual whose idea an Idea Model states, in frontmatter of its own;
-- a record whose header holds its form, such as the Plan Step
-  Form or `TODO.md`'s item form: a `foundation:` line in that
-  header's comment, in both Convention Seats, the CBC Run's Record Stubs included.
+- a manual whose idea an Idea Model states, in frontmatter of its own.
 
 An Approach on Trial carries none: it is first-time work, and stands
 on no Canonical Description until an evaluation places it
 (`docs/models/idea-to-output.md` §3.1, *The four Chain Links*).
 
 An Agent Skill or Agent Rule whose understanding is written beside it, in `.claude/understanding/` or in the Backend Kit's Adapted Case under `knowledge/adapted-cases/`, carries none either. It stands on that text, and that text on one under `knowledge/`, which no value above names. That text's header says what it stands on, and what stands on it. It carries one when the rewrite of today's texts into `knowledge/` brings the Foundation Line there.
+
+A record's form carries none, in either Convention Seat. It sits in the record's header, and that header names the text it stands on (`knowledge/backbone-ideas/records.md` §13, *Where a record's rules sit*).
 
 What it holds:
 
@@ -132,8 +131,6 @@ What it holds:
   exchange convention`;
 - for an Output Shape, the convention it lives under, `practice, under the
   shapes convention`;
-- for a record's form, the convention it comes from, `the
-  writing convention`;
 - for a manual, the Idea Model that states its idea, by name, `the tiers
   model`.
 

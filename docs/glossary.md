@@ -227,7 +227,7 @@ delivered files below.
 - **Foundation Line** — the line by which a file names the one thing
   the whole of it stands on: its Canonical Description, or the
   practice it was written under. An Agent Skill, an Agent Rule, an Output
-  Shape, a record's form and a Convention Manual standing on an Idea
+  Shape and a Convention Manual standing on an Idea
   Model carry one, but for one whose understanding sits in
   `.claude/understanding/`; a line that uses a part of a document carries a
   Fact Reference to that part instead
