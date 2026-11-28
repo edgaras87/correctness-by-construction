@@ -355,3 +355,49 @@ Checked and standing: the lines in §3.2 and §3.7 that say what holds
 today state a known gap with the exchange manual, each with its
 trigger; "the human works on one project at a time" is set by the
 simulation, the texts' named source.
+
+## 6. Repo hygiene
+
+Read whole: `knowledge/backbone-ideas/repo-hygiene.md`, beside
+`knowledge/problem-domain-ideas/keeping-knowledge/repo-hygiene-in-keeping-knowledge.md`
+and
+`knowledge/problem-domain-ideas/cbc-backend-design/repo-hygiene-in-cbc-backend-design.md`.
+
+The Backbone Idea and keeping knowledge's idea find nothing.
+
+**K1.** CBC backend design, §2, *At birth*.
+- Quote: "One Backend Repo ignored that file itself, before the Hygiene
+  Base did. The Hygiene Base has carried it since."
+- Question 1: how the rule came about, an account. The understanding
+  is the line before it: the person's own instructions to the agent
+  are theirs, in their checkout, which differs from the Maintainer
+  Repo, which tracks that file.
+- Recommendation: the two sentences move to the header's first
+  sources, as the reason for the rule; the line before them and the
+  rule stay.
+- Ending:
+
+**K2.** CBC backend design, §3, *The stack's lines*.
+- Quote: "One Backend Repo appended its stack's lines at that Plan
+  Step. The next three wrote them by hand: nothing gave them a Stack
+  Overlay."
+- Question 1: an account, the reason for the rule that the Backend
+  Kit holds a Stack Overlay for each stack, and for the open
+  question. The header already names the three readings that found
+  it.
+- Recommendation: the two sentences go; the header's line on the
+  three readings becomes the reason, with a phrase for the one
+  Backend Repo that appended them at that Plan Step.
+- Ending:
+
+**K3.** A twin with no owner marked.
+- Where: "a Stack Overlay is written for each stack a Backend Repo
+  builds on", keeping knowledge §3, *The Backend Kit's files*; and
+  "The Backend Kit holds a Stack Overlay for each stack a Backend Repo
+  builds on", CBC backend design §3's rule.
+- Question 3: the Maintainer Repo writes and keeps the Backend Kit's
+  files, so keeping knowledge owns it (`.claude/rules/one-home.md`,
+  rule 5).
+- Recommendation: CBC backend design's rule cites keeping knowledge's
+  §3, as stage 5's J2 did.
+- Ending:
