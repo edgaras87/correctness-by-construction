@@ -150,7 +150,7 @@ from the other Problem Domain, under its own subject, each limit set
 by a source, a lived case only as the reason for a line, in its
 header's first sources
 (`knowledge/backbone-ideas/layers-of-knowledge.md` §3.2, *The Problem Domain layer*).
-Now: stage 4, Defined Terms.
+Now: stage 5, Change.
 Gate:
 
 **At the opening.**

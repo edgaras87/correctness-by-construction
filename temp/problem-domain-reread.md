@@ -286,7 +286,7 @@ Question 1 finds nothing, and each limit has its source.
   terms text, the one file a Backend Repo has for definitions.
 - Recommendation: §3 keeps what differs, and points at the Backbone
   Idea's §2 for the rest.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word.
 
 **I2.** Keeping knowledge, §3, *Where it is defined*.
 - Quote: "A Defined Term is defined at the highest layer it holds".
@@ -297,7 +297,8 @@ Question 1 finds nothing, and each limit has its source.
   keeping knowledge's §3 keeps it as one line pointing up, so the
   defined-terms Agent Rule's rule 5, which names keeping knowledge's
   §3 as its source, still points at a line that says it.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word; §3's
+  paragraph before its rules, the same fact in prose, goes up too.
 
 Checked and standing: the mark, two or more capitalized words and
 bold once, sits in each, since it rests on writing in Markdown, which

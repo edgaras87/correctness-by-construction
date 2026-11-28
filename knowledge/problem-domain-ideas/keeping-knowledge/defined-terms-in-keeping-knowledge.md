@@ -48,11 +48,9 @@ A Defined Term is read by people and by an agent, in Markdown. Each Markdown mar
 
 ## 3. Where it is defined
 
-A Defined Term is defined in the text whose idea it belongs to. A text sits at one layer, so a Defined Term true for a whole Backbone Idea is defined there, not in each Problem Domain Idea under it.
-
 **Rules:**
 
-- A Defined Term is defined at the highest layer it holds, as a lesson goes as high as it is true (`knowledge/backbone-ideas/change.md` §3, *How the layers fill*).
+- A Defined Term is defined at the highest layer it holds (`knowledge/backbone-ideas/defined-terms.md` §4, *Where it is defined*).
 - A text keeps its definitions together in one section, its first, titled *Its Defined Terms*, in alphabetical order, its Borrow Table after them. The plain words it keeps in a narrow sense are written there too. A text that defines and borrows nothing has no such section.
 - Each definition is a list item: the Defined Term in bold, a colon, then its definition.
 - The Borrow Table follows under the line "Borrowed:", in two columns, *Defined Term* and *Defined in*.

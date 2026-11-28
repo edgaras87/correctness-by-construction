@@ -41,12 +41,12 @@ Defined Terms says a Defined Term is defined in one text, and every other text p
 
 ## 3. The mark
 
-A Backend Repo's agent and its human read a Kit Copy in Markdown, as plain English, unless something shows a word is not.
+A Defined Term is marked so a reader tells it apart from plain words (`knowledge/backbone-ideas/defined-terms.md` §2, *Why it is marked*). In a Backend Repo it is read in Markdown, by the agent and its human.
 
 **Rules:**
 
-- A Defined Term is two or more words, each capitalized, and written the same at every use.
-- It is bold once, where the terms text defines it, and nowhere else.
+- A Defined Term is two or more words, each capitalized.
+- It is bold once, where the Backend Kit's terms text defines it, and nowhere else.
 
 ## 4. Finding one
 
