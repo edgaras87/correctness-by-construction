@@ -401,3 +401,21 @@ The Backbone Idea and keeping knowledge's idea find nothing.
 - Recommendation: CBC backend design's rule cites keeping knowledge's
   §3, as stage 5's J2 did.
 - Ending: fixed as recommended, on the reviewer's word.
+
+## 7. Records
+
+Read whole: `knowledge/backbone-ideas/records.md`, beside
+`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md`
+and
+`knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md`.
+
+Nothing found. Each section of both ideas is understanding, and holds
+what differs in its Problem Domain: the Maintainer Repo's plan holds
+one Plan Step, its ADRs have no page limit, and it keeps no
+changelog; a Backend Repo is born with Record Stubs, keeps its
+finished Plan Steps as the playbook's evidence, writes an ADR in
+under a page, and logs releases. The retrospective's and CBC design's
+parts point at their homes. CBC backend design's limits on the
+playbook and the ADR were checked against the project-recording
+manual, its last state in git at 3bb95746: §9.6, *A playbook's
+anti-patterns*, the line before it, and its ADR rule.
