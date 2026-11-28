@@ -166,7 +166,7 @@ The Backend Repos' Problem Domain. The Maintainer Repo keeps its Problem Domain 
 | Records, in CBC backend design | Records | the Record Stubs at birth; the plan from the playbook; the playbook | `knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` |
 | Agent files, in CBC backend design | Agent files | the agent files at birth; the Entry File in the agent's folder, read again at the retrospective; what the Decisions Log holds; Output Shapes | `knowledge/problem-domain-ideas/cbc-backend-design/agent-files-in-cbc-backend-design.md` |
 | Commit messages, in CBC backend design | Commit messages | the type carries the signal | `knowledge/problem-domain-ideas/cbc-backend-design/commit-messages-in-cbc-backend-design.md` |
-| One home, in CBC backend design | One home | CBC Run 3's four records; ids as Fact References; what a Backend Repo cannot open | `knowledge/problem-domain-ideas/cbc-backend-design/one-home-in-cbc-backend-design.md` |
+| One home, in CBC backend design | One home | ids as Fact References; what a Backend Repo cannot open | `knowledge/problem-domain-ideas/cbc-backend-design/one-home-in-cbc-backend-design.md` |
 | Visual comparison, in CBC backend design | Visual comparison | the Backend Repo picks its own notations; the Maintainer Repo's trial not delivered | `knowledge/problem-domain-ideas/cbc-backend-design/visual-comparison-in-cbc-backend-design.md` |
 | Commit sets, in CBC backend design | Commit sets | coherent as software; nothing else differs | `knowledge/problem-domain-ideas/cbc-backend-design/commit-sets-in-cbc-backend-design.md` |
 

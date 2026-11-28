@@ -536,7 +536,7 @@ and
   Idea whole, "(one home, kept in the Maintainer Repo)", whose header
   now names the case. A Backend Kit file, so the next delivery
   carries it.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word.
 
 Checked and standing: keeping knowledge's form of a Fact Reference,
 its numbering of parts, its Change Walk and where it raises a

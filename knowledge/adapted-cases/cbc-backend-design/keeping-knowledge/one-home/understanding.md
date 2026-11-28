@@ -14,7 +14,7 @@ This text says why one home reaches this repo's agent as an Agent Rule loaded in
 
 A fact is retold in whatever text is being written: a record, a comment, a line of configuration. So the rule binds whenever any text is written, which is every task. The record being written has its Record Stub, but that Record Stub says nothing of the record the fact was taken from. So at the moment the rule is needed, no Record Stub that holds it is open.
 
-The rule was written from the start, in the Maintainer Repo's manual on records, and one repo of this kind still told one Plan Step's story in four records (one home, in CBC backend design, kept in the Maintainer Repo, §2, *What the work showed*). A rule kept where it is not read at the moment does not bind. So it reaches the agent through the Ambient Channel: an Agent Rule loaded in every session.
+The rule was written from the start, in the Maintainer Repo's manual on records, and one repo of this kind still told one Plan Step's story in four records (one home, kept in the Maintainer Repo). A rule kept where it is not read at the moment does not bind. So it reaches the agent through the Ambient Channel: an Agent Rule loaded in every session.
 
 ## 2. Why no paths
 
