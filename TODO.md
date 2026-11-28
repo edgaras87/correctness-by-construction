@@ -83,6 +83,11 @@
       - a twin two Problem Domain Ideas share names its owner, by a
         Fact Reference in the follower (2026-11-28, the same Plan
         Step, J2 and K3).
+      - an idea that borrows another's moment is its user, and may
+        name it: agent files names the look back's close for the
+        Entry File's re-reading, and records names it for the
+        playbook's update (2026-11-28, the retrospective manual's
+        Plan Step, P3 and its noticed fact).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
@@ -655,6 +660,15 @@
       Trigger: the next full-auto CBC Run's hand-off is prepared.
       See: devlog 2026-10-22; `temp/reading-run-6-2026-11-26.md` §6,
       *The work*.
+
+- [ ] Evaluate the idea-reread Approach on Trial (2026-11-28, the
+      retrospective manual's Plan Step).
+      Context: drafted from the reread of the Problem Domain Ideas,
+      it was used once since, at the retrospective manual's Plan
+      Step's close (`.claude/approaches-on-trial/idea-reread.md`, its
+      Uses). Its open points are its *Not known yet*.
+      Trigger: its third use, counting the run it was drafted from.
+      See: devlog 2026-11-28, the retrospective manual's Plan Step.
 
 - [ ] Choose whether a manual is called a concept (2026-10-19, the
       reviewer).

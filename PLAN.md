@@ -207,9 +207,11 @@ Gate:
       (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*)
       (2026-11-28, `1077e84d`: `ARCHITECTURE.md` and records, in CBC
       backend design; no agent file named it).
-- [ ] The idea-reread Approach on Trial ran on Looking back, in CBC
+- [x] The idea-reread Approach on Trial ran on Looking back, in CBC
       backend design, and each finding has its ending; the findings
-      are counted by script.
+      are counted by script (2026-11-28: 4 by script, P1 to P4,
+      listed in `0ca8bea8`, ended in `29d64aff`; question 2 changed
+      first, `ffd99576`).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section, nor the idea-reread Approach on Trial; the own items stand
@@ -217,30 +219,49 @@ alone.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves (2026-11-28, by
+      script over the lines this Plan Step added: each resolves, but
+      the deleted manual in PLAN's goal and a Backend Repo's
+      `RETRO.md`).
+- [x] Every ADR a record cites exists (2026-11-28, by script over
+      the lines this Plan Step added: ADR-0054, 0057, 0084, 0090).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill
+      (2026-11-28: both untouched; no other pair changed).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `retrospective-2026-11-28` follows the commit-messages Agent Skill.
+      about something the Plan Step changed (2026-11-28, by script:
+      only standing phrases and quotes).
+- [x] New and changed text meets `.claude/rules/writing.md` (2026-11-28: each changed
+      sentence re-read; each new numbered title 30 characters or
+      fewer, by script, but the findings list's, deleted here).
+- [x] Every commit on `retrospective-2026-11-28` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-11-28, by script: 14 subjects with this one, longest 53,
+      none past 70).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-11-28, by script: none).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-11-28: the one noticed, records naming looking back,
+      stands, on the reviewer's word: records borrows looking back's
+      moment, so it is the user).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept (2026-11-28: held in
+      TODO as an Idea of the rewrite item, a borrowed moment's
+      user; the idea reread's lessons in its Uses).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-11-28: read; this Plan Step changed no line of it).
+- [x] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*)
+      (2026-11-28: the idea reread's note in `aabe8b90`; handed over
+      by TODO's "Evaluate the idea-reread Approach on Trial").
 
 Notes:
 - Opened 2026-11-28, the eleventh Plan Step of TODO's "Rewrite today's
@@ -292,5 +313,7 @@ Notes:
     which uses it: "the look back at the end is not the plan's", and
     the playbook's third moment. The idea used names none of its
     users (`knowledge/backbone-ideas/one-home.md` §3, *A fact and its
-    home*). Re-pointed in `1077e84d`; what they say is placed at the
-    close.
+    home*). Re-pointed in `1077e84d`. Ending, on the reviewer's
+    word: all three lines stand. The plan's line is a boundary
+    pointer; the playbook's two borrow looking back's moment, so
+    records is the user.
