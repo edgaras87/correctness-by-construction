@@ -45,7 +45,7 @@ In a repo of text, a change to text is `docs`, and the scope carries the signal.
 
 ## 4. Why an Agent Skill
 
-A rule for writing a commit message binds at one moment: the commit. The Agent Skill is opened there, through the Pulled Channel (`knowledge/backbone-ideas/how-an-agent-works.md` §3.2, *The Pulled Channel*). Opened at every commit here, it still does not keep each subject to its aim: a rule in the agent's context is not a rule followed (`knowledge/backbone-ideas/how-an-agent-works.md` §10.1, *On the Ambient Channel*, A1). So a check counts the subjects too, at each Plan Step's close (`knowledge/problem-domain-ideas/keeping-knowledge/commit-messages-in-keeping-knowledge.md` §3, *When subjects are counted*).
+A rule for writing a commit message binds at one moment: the commit. The Agent Skill is opened there, through the Pulled Channel (`knowledge/backbone-ideas/how-an-agent-works.md` §3.2, *The Pulled Channel*). Opened at every commit here, it still does not keep each subject to its aim: a rule in the agent's context is not a rule followed (`knowledge/backbone-ideas/how-an-agent-works.md` §10.1, *On the Ambient Channel*, A1). So a check counts the subjects too, at each Plan Step's close (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
 
 **Rules:**
 
