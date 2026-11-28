@@ -26,7 +26,7 @@ Borrowed:
 
 ## 2. What differs here
 
-- **The Entry File sits at the root,** `CLAUDE.md`, not under `.claude/` (`knowledge/problem-domain-ideas/keeping-knowledge/agent-files-in-keeping-knowledge.md` §3, *The Entry File*). The tool reads it at either address.
+- **The Entry File sits at the root,** `CLAUDE.md`, not under `.claude/` (`knowledge/problem-domain-ideas/keeping-knowledge/agent-files-in-keeping-knowledge.md` §2, *The Entry File*). The tool reads it at either address.
 - **The operator's file is tracked.** `.gitignore` ignores `CLAUDE.local.md` in its Hygiene Base, and its "this repo" section takes it back with `!CLAUDE.local.md` (ADR-0062).
 - **No `.claude/settings.json`.** No rule here needs an Enforcement Gate as repo state, and nothing needs an exclude.
 - **`.claude/understanding/` never loads.** The tool loads nothing from a folder of that name.
