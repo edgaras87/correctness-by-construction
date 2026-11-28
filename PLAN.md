@@ -201,10 +201,13 @@ Gate:
       Agent Rule: a Borrow Table, its twins replaced. Its understanding
       holds rule 9's three parts (decision A); its rule 10 titles
       every heading (decision B).
-- [ ] Defined Terms' open question 1, the hyphen count, points at our
-      Agent Rule's rule 9
-      (`knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md`
-      §6, *Open questions*) (decision A).
+- [ ] The Defined Terms Problem Domain Idea holds none of this repo's
+      own lines: its §4's Glossary Name sentence and its §6's open
+      question 1, the hyphen count, stand in
+      `.claude/understanding/defined-terms.md`, the question pointing at
+      our writing understanding's §3; TODO's "Move this repo's own
+      lines out of the Defined Terms Problem Domain Idea" has left
+      (decision F).
 - [ ] The five glossary files carry no Foundation Line: `docs/glossary.md`
       names our understanding for writing as what it stands on; the
       Backend Kit's Record Stub `delivery/container/docs/glossary.md`
@@ -300,6 +303,15 @@ Notes:
   writing", not English; "Plain text", taken by the file format and
   visual comparison; "Readability", a measure; "How a text reads", a
   clause.
+- Decision F, at stage 5, on the reviewer's word: decision A's pointer
+  from Defined Terms' open question 1 to our Agent Rule's rule 9
+  would run down from layer 2 to layer 4. Stage 5 is the next change
+  to that Problem Domain Idea, the trigger of TODO's "Move this repo's
+  own lines out of the Defined Terms Problem Domain Idea", so the item
+  is done here: its two lines move to our Defined Terms understanding,
+  and the question points at our writing understanding's §3, both at
+  layer 4. Rejected: decision A's pointer, and a second change to the
+  same text when the item came due.
 - Where each part goes, from the part check at the opening:
   - the opening statement: the Backbone Idea's first line;
   - *What it is for*: its need in the Backbone Idea's body; CBC Run
@@ -328,7 +340,8 @@ Notes:
   4. our own Adapted Case: our Adapted Understanding Text, the Agent
      Rule under the defined-terms Agent Rule, rule 10, `docs/glossary.md`,
      the foundation-check Agent Rule's step 1 (decisions A, B, D);
-  5. Defined Terms' open question 1 (decision A);
+  5. this repo's own lines leave the Defined Terms Problem Domain
+     Idea (decision F);
   6. the manual goes: the rename grep over its path, sections and
      name;
   7. the close, the idea-reread Approach on Trial first.
