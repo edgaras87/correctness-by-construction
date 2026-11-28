@@ -41,7 +41,8 @@ Gate:
  its Known already>
 <the closing items below, filled in>
 Notes: <opened <date>; its stages, and what each uses; what the
- reviewer signs and when; the ADRs and devlog entries behind it>
+ reviewer signs and when; the ADRs and devlog entries behind it;
+ Noticed for other ideas: each fact found for another idea, with that idea>
 ```
 
 **The Now line names the stage the Plan Step is in, and changes when the
@@ -100,6 +101,9 @@ Plan Step that uses none has only its own items.
       (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
 - [ ] No commit straddles agent and project paths
       (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
 - [ ] The Plan Step's lessons are written back where they came from:
       conventions, the playbook, the concept.
 - [ ] `CLAUDE.md` read top to bottom; each line still passes its

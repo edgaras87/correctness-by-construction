@@ -45,6 +45,7 @@ No playbook is written from the Maintainer Repo's plan, so its finished Plan Ste
 - The plan holds the one Plan Step being worked, and beside it any Plan Step stopped for it.
 - A finished Plan Step leaves the plan when it closes; the devlog tells it.
 - A finding goes to the backlog when it is found, so the plan keeps no list of what was found along the way.
+- A fact noticed for another idea is not a finding. The open Plan Step keeps it in its Notes, under "Noticed for other ideas", with the idea it seems to belong to. At the close, each is placed, or goes to the backlog.
 - The decisions list themselves, so the plan keeps no index of them.
 
 ## 4. The decisions

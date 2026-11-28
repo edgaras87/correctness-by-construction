@@ -8,7 +8,7 @@ Its first sources, input and not rules:
 - the facts-in-sync manual, docs/conventions/facts-in-sync/README.md, deleted on 2026-11-27, its last state in git at 0f525a7d: its opening; What it is for; §1; §2; §3.1, but how a Fact Reference is written; §3.3; §3.4; §4, but its greps and the Foundation Line; §5, but where a disagreement is raised;
 - the Idea-to-Output Model, docs/models/idea-to-output.md: §3.3, Settling a disagreement;
 - three earlier drafts, read for ideas: temp/model-example/idea/one-home.md, its limits, the ways rejected and the three ways out; temp/model-example/this-repo/one-home.md; temp/model-example/approaches/change-a-home.md (PLAN.md, the facts-in-sync manual's Plan Step).
-The decisions behind them: ADR-0039; ADR-0059; ADR-0065; ADR-0070; ADR-0072; ADR-0078.
+The decisions behind them: ADR-0039; ADR-0059; ADR-0065; ADR-0070; ADR-0072; ADR-0078; ADR-0090.
 The evidence of the drift §2 names, seen in a Problem Domain's work: CBC Run 3, a Backend Repo when Backend Repos were called CBC Runs, told one Plan Step's story in four records, its plan, its devlog, its record of the slice and its commits, though the rule against it had been written from the start (the facts-in-sync manual, What it is for, at 0f525a7d; CBC Run 3's RETRO D1).
 What stands on it: its Problem Domain Ideas, one for each Problem Domain. Each points here, and never retells it.
 How it is edited:
@@ -60,6 +60,10 @@ History is the records that say what was true then. They are never updated, so t
 **Rules:**
 
 - Each fact has one home. Elsewhere, a text points at it.
+- A rule is a fact too.
+- A fact belongs to the idea it is about.
+- A fact that joins two ideas lives in the idea that uses the other.
+- The idea used names none of its users, unlike what stands on it (§7). Where it leaves room for one, it says so in general words.
 - A summary says it is one. It names its owner, and nobody reads it in the owner's place.
 - A fact changes at its home. What points at it does not change, unless the home moves (§5). Each retelling whose Fact Reference names it is found and re-read, with the paragraph around it.
 - A copy is a follower, and carries a Fact Reference to its owner.
