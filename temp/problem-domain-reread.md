@@ -265,3 +265,42 @@ the reviewer's question.
 Checked and standing: the CBC backend design idea's "matters most
 here" carries its reason, the read-back; its §2's warning told by
 hand has its source, the Tiers Model's §3.2.
+
+## 4. Defined Terms
+
+Read whole: `knowledge/backbone-ideas/defined-terms.md`, beside
+`knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md`
+and
+`knowledge/problem-domain-ideas/cbc-backend-design/defined-terms-in-cbc-backend-design.md`.
+
+Question 1 finds nothing, and each limit has its source.
+
+**I1.** CBC backend design, §3, *The mark*.
+- Quote: "A Backend Repo's agent and its human read a Kit Copy in Markdown,
+  as plain English, unless something shows a word is not." And the
+  rule: "written the same at every use."
+- Question 2: both are the Backbone Idea's
+  (`knowledge/backbone-ideas/defined-terms.md` §2, *Why it is marked*),
+  retold with no pointer.
+- What differs here: a Defined Term is bold only in the Backend Kit's
+  terms text, the one file a Backend Repo has for definitions.
+- Recommendation: §3 keeps what differs, and points at the Backbone
+  Idea's §2 for the rest.
+- Ending:
+
+**I2.** Keeping knowledge, §3, *Where it is defined*.
+- Quote: "A Defined Term is defined at the highest layer it holds".
+- Question 2: every Problem Domain has the four layers, so the rule
+  holds in each. The Backbone Idea's §4, *Where it is defined*, says
+  only half of it: one every Problem Domain shares is defined there.
+- Recommendation: the rule goes up to the Backbone Idea's §4;
+  keeping knowledge's §3 keeps it as one line pointing up, so the
+  defined-terms Agent Rule's rule 5, which names keeping knowledge's
+  §3 as its source, still points at a line that says it.
+- Ending:
+
+Checked and standing: the mark, two or more capitalized words and
+bold once, sits in each, since it rests on writing in Markdown, which
+not every Problem Domain must; each open question has its trigger;
+"an agent opens a whole file unless told otherwise" is the reason for
+searching by the bold mark, and holds for the tool.
