@@ -121,6 +121,7 @@ Layer 1 holds Backbone Ideas (`knowledge/backbone-ideas/layers-of-knowledge.md` 
 | One home | where a fact is written, and how every text that relies on it stays in agreement with it | `knowledge/backbone-ideas/one-home.md` |
 | Visual comparison | how the way a structure is shown is chosen: a picture, a table or a plain list | `knowledge/backbone-ideas/visual-comparison.md` |
 | Commit sets | how work larger than one commit is planned as commits, reviewed as they land, and closed | `knowledge/backbone-ideas/commit-sets.md` |
+| Plain writing | how a text is written so that it can be read once | `knowledge/backbone-ideas/plain-writing.md` |
 
 Which other of today's project-agnostic ideas are Backbone Ideas is open (§5).
 
