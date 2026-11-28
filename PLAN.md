@@ -152,7 +152,7 @@ Goal: every part of the retrospective manual,
 Agent Skills that wait on it, and the manual is gone; looking back is
 a Problem Domain Idea of CBC backend design, adapted from no Backbone
 Idea.
-Now: stage 1, the layers rules.
+Now: stage 6, the close.
 Gate:
 
 **At the opening.**
@@ -173,34 +173,40 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] A Problem Domain Idea one Problem Domain alone works by is
+- [x] A Problem Domain Idea one Problem Domain alone works by is
       adapted from no Backbone Idea, names none, and takes its own
       title: in the layers Backbone Idea's §3.2,
       `knowledge/backbone-ideas/layers-of-knowledge.md`, and in its
       Problem Domain Idea's §3.5, the title rule
       (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`)
-      (decision A).
-- [ ] Looking back is a Problem Domain Idea of CBC backend design,
+      (decision A) (2026-11-28, `e091ab06`; the definition and the
+      picture's key too).
+- [x] Looking back is a Problem Domain Idea of CBC backend design,
       `knowledge/problem-domain-ideas/cbc-backend-design/looking-back-in-cbc-backend-design.md`,
       adapted from no Backbone Idea, with its row in §3.2.2's table of
       the layers document in keeping knowledge. It holds what holds
       for looking back in CBC backend design, a lived case only as
-      the reason for a line, in its header's first sources.
-- [ ] The Backend Kit's retrospective and apply-retrospective Agent
+      the reason for a line, in its header's first sources
+      (2026-11-28, `773451ed`).
+- [x] The Backend Kit's retrospective and apply-retrospective Agent
       Skills, under `delivery/container/.claude/skills/`, are each the
       Instruction Text of an Adapted Case at layer 3, with its Adapted
       Understanding Text at
       `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/<the Agent Skill's name>/understanding.md`.
       Each stays where it is until the exchange is rewritten, points
       at the Maintainer Repo's texts by name, and carries no
-      Foundation Line.
-- [ ] TODO's "Run this repo's retrospective, on trial" holds this
-      repo's seat in its own Context, and names no manual (decision B).
-- [ ] Each part the map's §9 lists for the manual has landed, or was
-      judged not needed, and the commit that ends it names where.
-- [ ] The manual is gone, and every Living Text that named its path,
+      Foundation Line (2026-11-28, `4fd869ab`).
+- [x] TODO's "Run this repo's retrospective, on trial" holds this
+      repo's seat in its own Context, and names no manual (decision B)
+      (2026-11-28, `452c4310`).
+- [x] Each part the map's §9 lists for the manual has landed, or was
+      judged not needed, and the commit that ends it names where
+      (2026-11-28, `1077e84d`, its body).
+- [x] The manual is gone, and every Living Text that named its path,
       sections or name names where each part now stands
-      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*).
+      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*)
+      (2026-11-28, `1077e84d`: `ARCHITECTURE.md` and records, in CBC
+      backend design; no agent file named it).
 - [ ] The idea-reread Approach on Trial ran on Looking back, in CBC
       backend design, and each finding has its ending; the findings
       are counted by script.
@@ -281,4 +287,10 @@ Notes:
   5. the manual goes: the rename grep over its path, sections and
      name;
   6. the close, the idea-reread Approach on Trial first.
-- Noticed for other ideas: none yet.
+- Noticed for other ideas:
+  - records, in CBC backend design, §3 and §4, names looking back,
+    which uses it: "the look back at the end is not the plan's", and
+    the playbook's third moment. The idea used names none of its
+    users (`knowledge/backbone-ideas/one-home.md` §3, *A fact and its
+    home*). Re-pointed in `1077e84d`; what they say is placed at the
+    close.
