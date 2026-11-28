@@ -1,0 +1,78 @@
+# Idea reread
+
+**On trial.** How ideas under `knowledge/` are read again, to check that each sits rightly in its layer. Drafted on 2026-11-28 from one run, the Plan Step "Reread the Problem Domain Ideas", before its first use.
+
+Borrowed:
+
+| Defined Term | Defined in |
+|---|---|
+| Backbone Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
+| Change Walk | `knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
+| Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
+
+## What it is for
+
+So that a Problem Domain Idea holds only what belongs in it: what holds in its Problem Domain and differs from the other, under its own subject, each limit set by a source (`knowledge/backbone-ideas/layers-of-knowledge.md` §3.2, *The Problem Domain layer*). Texts drift from this as they are written. The one run read 21 Problem Domain Ideas and found 29 findings.
+
+It also finds a fact written into the wrong idea that no Plan Step noticed (`knowledge/backbone-ideas/one-home.md` §3, *A fact and its home*).
+
+## When it opens
+
+- **At a Plan Step's close,** when the Plan Step wrote or rewrote a Problem Domain Idea. Its Plan Step Gate names this Approach on Trial at the opening, and the ideas it reads.
+- **When the reviewer asks** for a reread of all the ideas, or some.
+
+## Stages
+
+### 1. Scope
+
+The reviewer says which ideas are read: all of them, or those one Plan Step wrote. Each Backbone Idea in scope is read with all its Problem Domain Ideas. The agent reads, with no delegations.
+
+### 2. Read
+
+Idea by idea. The Backbone Idea is read whole, then each of its Problem Domain Ideas whole, side by side. A pair read together shows what truly differs.
+
+Each section is asked four questions:
+
+1. Is it understanding of what holds, or an account of what happened?
+2. Does it hold what differs in this Problem Domain, not what holds in both?
+3. Is its subject this idea's, or does it hold a fact of another idea, a rule included?
+4. Does a source set each limit it states?
+
+### 3. List
+
+Every finding goes into `temp/<the ideas read>-reread.md`, under its Backbone Idea, before any fix. Each names its file, section and quote, the question it answers, and the agent's recommendation. A Backbone Idea with nothing found says so. The list for one Backbone Idea is a commit before its findings are decided.
+
+### 4. Decide
+
+The reviewer decides each finding, one at a time. Its ending is written under it.
+
+### 5. Fix
+
+One Backbone Idea's fixes are one commit, or a few. Each changed text runs the Change Walk (`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §4, *The Change Walk*). A fix that reaches an agent file gets a follower commit of its own. Then the next Backbone Idea is read.
+
+### 6. Close
+
+The findings file is deleted, since git keeps it. The findings are counted by script, and the count goes to the Plan Step Gate item and the devlog. A lesson about how ideas are written goes to TODO, or to the text it teaches.
+
+## Not known yet
+
+- **Whether the questions fit a Backbone Idea.** The one run asked them of Problem Domain Ideas only.
+- **Whether an Adapted Case is checked the same way.**
+- **Whether a few texts need a file,** or the chat would do.
+- **When all the ideas are read again.** No trigger is set.
+
+## Ways rejected
+
+- **The findings in the chat, with no file.** Nothing is kept if the session ends midway.
+- **A subagent reads.** The one run chose no delegations. A reader handed the questions tends to confirm them.
+
+## Uses
+
+None yet.
+
+---
+
+## Decisions
+
+- ADR-0090 — question 3 asks for a fact of another idea, in place of a walk of every idea at each Plan Step's close
