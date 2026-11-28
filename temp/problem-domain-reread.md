@@ -375,7 +375,7 @@ The Backbone Idea and keeping knowledge's idea find nothing.
 - Recommendation: the two sentences move to the header's first
   sources, as the reason for the rule; the line before them and the
   rule stay.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word.
 
 **K2.** CBC backend design, §3, *The stack's lines*.
 - Quote: "One Backend Repo appended its stack's lines at that Plan
@@ -388,7 +388,7 @@ The Backbone Idea and keeping knowledge's idea find nothing.
 - Recommendation: the two sentences go; the header's line on the
   three readings becomes the reason, with a phrase for the one
   Backend Repo that appended them at that Plan Step.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word.
 
 **K3.** A twin with no owner marked.
 - Where: "a Stack Overlay is written for each stack a Backend Repo
@@ -400,4 +400,4 @@ The Backbone Idea and keeping knowledge's idea find nothing.
   rule 5).
 - Recommendation: CBC backend design's rule cites keeping knowledge's
   §3, as stage 5's J2 did.
-- Ending:
+- Ending: fixed as recommended, on the reviewer's word.
