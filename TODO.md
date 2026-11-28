@@ -521,22 +521,6 @@
       Trigger: the rewrite's end, TODO's "Rewrite today's Maintainer
       Repo into the layers model, by the map".
 
-- [ ] Move this repo's own lines out of the Defined Terms Problem
-      Domain Idea, into this repo's Adapted Case for Defined Terms
-      (2026-11-23, the agent, on the reviewer's question).
-      Context: two lines of
-      `knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md`,
-      at layer 2, hold for this repo alone: §4's rule that a name
-      from a text not yet in the layers model, such as a Glossary
-      Name, is borrowed the same way, needed only while the rewrite
-      runs; and §6's question 1, which names writing rule 9 and
-      `knowledge/`. A text is written in the layer it belongs to:
-      theirs is layer 4, `.claude/understanding/defined-terms.md`.
-      Trigger: the next change to the Defined Terms Problem Domain
-      Idea, or the rewrite's end, whichever comes first.
-      See: devlog 2026-11-23, the `knowledge/` plan's Defined Terms
-      commits.
-
 - [ ] Write the exchange-birth Agent Skill while a CBC Run Birth runs (2026-09-26, the
       reviewer).
       Context: written from the exchange manual, as the exchange-read Agent Skill

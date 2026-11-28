@@ -28,7 +28,6 @@ Borrowed:
 | Backbone Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Defined Term | `knowledge/backbone-ideas/defined-terms.md` §1, *Its Defined Terms* |
 | Fact Reference | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
-| Glossary Name | `docs/conventions/writing/` §2, *Why each rule*, rule 9 |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
@@ -62,7 +61,7 @@ A text often uses Defined Terms another text defines. Its Borrow Table points at
 
 **Rules:**
 
-- Every Defined Term a text uses is defined in it, or listed in its Borrow Table. A name defined in a text not yet brought into the layers of knowledge, such as a Glossary Name, is borrowed the same way.
+- Every Defined Term a text uses is defined in it, or listed in its Borrow Table.
 - A short form is borrowed as any Defined Term is, by its own row. A text never defines a short form another text defines.
 - A Borrow Table names the section where each Defined Term is defined, by its number and title, never by its line.
 - When a definition changes, the Borrow Tables that list its Defined Term name every text to read again.
@@ -78,6 +77,4 @@ An agent reads whatever it opens, and opens a file whole unless told otherwise. 
 
 ## 6. Open questions
 
-A question joins this list when work meets one, and leaves it once its answer is in the text above.
-
-1. **A hyphenated word:** does it count as one word, toward a Defined Term's two words and its 4? Writing rule 9 says so outside `knowledge/` (`docs/conventions/writing/` §2, *Why each rule*, rule 9). Answered when the first hyphenated Defined Term is defined.
+None is open now. A question joins this list when work meets one, and leaves it once its answer is in the text above.
