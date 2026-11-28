@@ -69,7 +69,7 @@ The findings file is deleted, since git keeps it. The findings are counted by sc
 
 ## Uses
 
-None yet.
+*This repo, the retrospective manual's Plan Step, 2026-11-28.* Read one Problem Domain Idea, looking back, in CBC backend design, alone: 4 findings, 3 fixed and 1 stood. Taught: an idea with no Backbone Idea is read alone, with question 2 changed (`ffd99576`); and question 3 can mistake a borrowed moment for a slip, as with P3. Still not known: whether a list file is worth it for one text.
 
 ---
 
