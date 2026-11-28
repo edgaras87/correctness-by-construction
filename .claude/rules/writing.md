@@ -1,21 +1,32 @@
----
-foundation: the writing convention
----
+<!-- This repo's own Adapted Case for plain writing: its Instruction Text, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: .claude/understanding/writing.md. -->
 
 # Writing
 
 **Governs:** everything written here: chat answers, records, what
-we write for CBC Runs, commit messages, comments. How it reads, never
+we write for Backend Repos, commit messages, comments. How it reads, never
 what it says.
 
-<!-- No paths: line, so this loads at the start of every session.
-     Ours is derived from docs/conventions/writing/, as the
-     container's is. That manual's *What this is made usable as*
-     lists how the two differ. -->
+Borrowed:
+
+| Defined Term | Defined in |
+|---|---|
+| Agent Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
+| Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
+| Agent Skill Stage | `docs/conventions/conventions/` §1.4, *Agent Skill Stages* |
+| Agent Skill Template | `docs/conventions/exchange/` §5.8, *Agent Skill Templates* |
+| Approach on Trial | `docs/models/idea-to-output.md` §2, *The kinds* |
+| Approach on Trial Stage | `.claude/approaches-on-trial/approach-drafting.md`, *Stages* |
+| Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Delivery Staging | `docs/conventions/exchange/` §3.1, *Delivery Staging* |
+| Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line* |
+| Glossary Name | `docs/conventions/writing/` §2, *Why each rule*, rule 9 |
+| Master Copy | `docs/conventions/exchange/` §1, *What cannot change*, fact 3 |
+| Output Shape | `docs/conventions/shapes/` §1, *What an Output Shape is* |
+| Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 
 ## The rules
 
-Why each rule is so: (`docs/conventions/writing/` §2, *Why each rule*).
+Why each rule is so: (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each rule*); rule 9's own parts: (`.claude/understanding/writing.md` §3, *Rule 9 and the glossary*).
 
 1. **Lead with the answer.** The first line says the point. The
    reasons follow.
@@ -32,7 +43,7 @@ Why each rule is so: (`docs/conventions/writing/` §2, *Why each rule*).
    pointing at the home that defines it. Coin a
    word only when plain English cannot say it. A number
    local to one document carries its owner outside it: "CBC Run 3's RETRO
-   D22", never a bare "D22": every CBC Run's RETRO has one.
+   D22", never a bare "D22": every Backend Repo's RETRO has one.
 7. **Cut what adds nothing.** If a sentence can go without losing
    meaning, it goes.
 8. **Start from what the reader holds.** Before a label, a section
@@ -43,7 +54,7 @@ Why each rule is so: (`docs/conventions/writing/` §2, *Why each rule*).
 9. **Write a defined thing by its Glossary Name,** two or more
    words, owner or kind first, each word capitalized, exactly as
    `docs/glossary.md` lists it, or the file it points at for the
-   concept's, the method's and the stack's: CBC Run, Plan Step, Agent Rule,
+   concept's, the method's and the stack's: Plan Step, Agent Rule,
    Output Shape, Delivery Staging. A Name built on another Name
    carries it whole, however long it gets: Agent Skill Template, never
    Skill Template. Past 4 words, every word counted, look for a
@@ -66,7 +77,7 @@ Why each rule is so: (`docs/conventions/writing/` §2, *Why each rule*).
    defines it.
 
    Under `knowledge/` and `.claude/understanding/`, and in an Agent Skill or Agent Rule whose understanding sits there, this rule does not apply. A defined thing there follows `knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md`, and the glossary does not list it.
-10. **Title a numbered section with its subject.** A title is:
+10. **Title a section with its subject,** numbered or not. A title is:
     - a label, a noun phrase of 30 characters or fewer;
     - in sentence case, a Glossary Name inside it keeping its
       capitals;
@@ -102,11 +113,11 @@ Same meaning. It can be read once.
 
 ## Where it applies
 
-What the rules govern: (`docs/conventions/writing/` §1, *What it governs*).
+What the rules govern: (`knowledge/backbone-ideas/plain-writing.md` §3, *What it governs*; `knowledge/problem-domain-ideas/keeping-knowledge/plain-writing-in-keeping-knowledge.md` §2, *What the rules reach*).
 
 - **Chat:** every answer.
 - **Records:** every new or changed line. History keeps its words.
-- **What CBC Runs read:** the Agent Skills, Agent Rules, Output Shapes, Approaches on Trial,
+- **What Backend Repos read:** the Agent Skills, Agent Rules, Output Shapes, Approaches on Trial,
   concept chapters, delivered Glossary Names and notes we write, and the manuals they come
   from, every new or changed line. Older text is rewritten in work
   of its own.
@@ -118,7 +129,7 @@ What the rules govern: (`docs/conventions/writing/` §1, *What it governs*).
 Plain is the default for every kind of text. A kind of text gets
 another style only when plain has shown it falls short there, and
 this rule then names that kind and its style
-(`docs/conventions/writing/` §1, *What it governs*).
+(`knowledge/backbone-ideas/plain-writing.md` §3, *What it governs*).
 
 ---
 

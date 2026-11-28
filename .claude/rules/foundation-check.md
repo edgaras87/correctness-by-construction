@@ -21,7 +21,6 @@ Borrowed:
 | Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line* |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Living Text | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
-| Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 | Record Stub | `knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §1, *Its Defined Terms* |
 
 ## The check
@@ -33,10 +32,7 @@ Borrowed:
      `.claude/rules/`, `.claude/` under `delivery/`, and a manual
      that names the model under `docs/models/` it stands on;
    - records whose header comment carries a Foundation Line, ours
-     and the Backend Kit's Record Stubs alike,
-     and the shipped files whose header comment carries one: the
-     delivered glossaries under `delivery/*/docs/glossary/` and
-     the playbook's form for a Plan Step;
+     and the Backend Kit's Record Stubs alike;
    - Canonical Descriptions: `docs/models/`, `docs/conventions/*/README.md`,
      `concept/` (`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*).
 
