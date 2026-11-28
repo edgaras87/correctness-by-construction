@@ -1133,6 +1133,23 @@
       Maintainer Repo into the layers model, by the map".
       See: devlog 2026-11-28, the Problem Domain Ideas' reread, G1.
 
+- [ ] Draft an Approach on Trial for checking that an idea sits
+      rightly in its layer (2026-11-28, the reviewer).
+      Context: the Plan Step "Reread the Problem Domain Ideas" checked
+      all 21 by one way of working, and it may be run again on any
+      idea. Its procedure: each Backbone Idea read with its Problem
+      Domain Ideas side by side; four questions asked of each section;
+      the findings listed before any fix, decided one at a time, then
+      fixed with the Change Walk. Its findings file,
+      `temp/problem-domain-reread.md`, stays in git after the close.
+      What a layer-2 text should hold is a lesson, held apart.
+      Ideas:
+      - drafted by `.claude/approaches-on-trial/approach-drafting.md`;
+      - one run so far, so its details stay open to change.
+      Trigger: the next rewrite Plan Step's opening, which writes new
+      Problem Domain Ideas and checks them at its close.
+      See: devlog 2026-11-28, the Problem Domain Ideas' reread.
+
 ## Later / someday
 
 - [ ] Release concept v2 (2026-10-17, from PLAN's Step N).
