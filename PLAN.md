@@ -182,7 +182,7 @@ Gate:
       it, and the commit that writes it names where. A part found in
       neither text is named, with the reviewer's word that it is not
       needed. A last read, chapter by chapter, finds nothing lost.
-- [ ] The concept's 25 Names are Defined Terms, each defined once, at
+- [ ] The concept's 24 Names are Defined Terms, each defined once, at
       the highest layer it holds, by the defined-terms Agent Rule; each
       bold mark is searched for a collision before it is defined. The
       shipped method glossary, `delivery/method/docs/glossary/method.md`,
