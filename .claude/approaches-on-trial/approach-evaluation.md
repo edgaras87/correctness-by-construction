@@ -55,10 +55,10 @@ either.
      it, and goes no further;
    - **dropped:** nothing in it is worth keeping.
 
-   For a CBC Run's Approach on Trial, each ending is also one of the Exchange Convention's
-   three verdicts (`docs/conventions/exchange/` §6.5, *Verdicts*): placed is
-   taken, on trial is held, the project's own and dropped are
-   declined.
+   For a Backend Repo's Approach on Trial, how its ending reaches the
+   Backend Repo is open
+   (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+   §5, *Open questions*, question 5).
 5. **Place what is placed,** as a Commit Plan. A new convention is added as the conventions manual says
    (`docs/conventions/conventions/` §3, *Adding a convention*). A section of an
    existing one goes into its manual first, and the Foundation
@@ -86,8 +86,9 @@ either.
 - **Our part points at the shared one by its path.** The shared one
   says the Concept Deliverer holds a part that does not ship, and gives no
   path: a CBC Run cannot open it.
-- What ships to a CBC Run is the Exchange Convention's
-  (`docs/conventions/exchange/` §3.2, *What goes*).
+- What a Backend Repo receives is the Backend Kit's
+  (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
+  §3, *The layers*).
 
 ## The reviewer's reading is the check
 

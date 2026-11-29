@@ -19,7 +19,7 @@ Borrowed:
 | Adapted Case | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Adapted Understanding Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | CBC Run | `docs/models/tiers.md` §2.3, *Run Repos* |
-| Delivery Note | `docs/conventions/exchange/` §3.7, *The Delivery Note* |
+| Delivery Note | `docs/conventions/exchange/` §3.7, *The Delivery Note*, in git at `cd521300` |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 
