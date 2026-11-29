@@ -7,6 +7,8 @@ the plan widened once at step 5, to the birth entry, and the text
 here already said one pin)
 Changed in part by ADR-0039 (2026-09-28): decision 7's ownership of
 `foundation` moves to the conventions convention.
+Superseded in whole by ADR-0091 (2026-11-29): today's exchange goes,
+and Change is the one way.
 
 ## Context
 

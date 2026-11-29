@@ -1,7 +1,7 @@
 # 0089. CBC Runs 4, 5 and 6 judged by today's exchange
 
 Date: 2026-11-26
-Status: Accepted (2026-11-26, the reviewer, in the session that postponed the model work; unchanged since). Supersedes 0082 in part: decision 4's "by the simulation's Judge".
+Status: Accepted (2026-11-26, the reviewer, in the session that postponed the model work; unchanged since). Supersedes 0082 in part: decision 4's "by the simulation's Judge". Superseded in part by ADR-0091 (2026-11-29): decision 1.
 
 ## Context
 
