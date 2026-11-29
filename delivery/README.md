@@ -5,7 +5,7 @@ where each lands in a CBC Run. What each part is, is
 `ARCHITECTURE.md`'s (`ARCHITECTURE.md` §2, *The delivery and the CBC Runs*). How a CBC
 Run is born is `delivery/installs/pure-seed.md`. How it is updated
 afterwards, and how what it learns comes back, is the Exchange
-Convention, `docs/conventions/exchange/`.
+Convention, `docs/conventions/exchange/`, in git at `cd521300`.
 
 ## 1. The groups and the tree
 
@@ -35,7 +35,7 @@ Backend Kit's other Record Stubs, its Entry File, its Decisions Log's
 Record Stub, its scratch space's README and the Hygiene Base, are
 copied once and are the CBC Run's from then on.
 They are never delivered again
-(`docs/conventions/exchange/` §2.4, *The records' exception*).
+(`docs/conventions/exchange/` §2.4, *The records' exception*, in git at `cd521300`).
 
 ### 2.2 Pinned copies
 
@@ -46,14 +46,14 @@ They are never delivered again
 - each group's delivered Glossary Names, in `docs/glossary/`;
 - the concept (§3, *The one exception*).
 
-(`docs/conventions/exchange/` §3.2, *What goes* and §3.3, *A group's place in the tree*). They land where the container
+(`docs/conventions/exchange/` §3.2, *What goes* and §3.3, *A group's place in the tree*, in git at `cd521300`). They land where the container
 claims nothing. The CBC Run may edit one in place, under the
-Exchange Convention's rule (`docs/conventions/exchange/` §5, *Editing a copy*). A newer one
+Exchange Convention's rule (`docs/conventions/exchange/` §5, *Editing a copy*, in git at `cd521300`). A newer one
 arrives by copying anew at a new Delivery Pin.
 
 An Agent Skill's Agent Skill Templates are delivered with the Agent Skill as pinned copies. How
 a CBC Run fills an Agent Skill Template, and what it does when it deviates
-from one, is the Exchange Convention's (`docs/conventions/exchange/` §5.8, *Agent Skill Templates*).
+from one, is the Exchange Convention's (`docs/conventions/exchange/` §5.8, *Agent Skill Templates*, in git at `cd521300`).
 
 ### 2.3 Delivery Fills
 
@@ -72,7 +72,7 @@ there, which is the CBC Run's own from that moment. One exists:
 
 Here the concept is the repo's subject, so it sits at the root. In a
 CBC Run it is a pinned reference beside the CBC Run's own work
-(`docs/conventions/exchange/` §3.3, *A group's place in the tree*).
+(`docs/conventions/exchange/` §3.3, *A group's place in the tree*, in git at `cd521300`).
 
 ## 4. What the tree does not show
 
@@ -91,7 +91,7 @@ Its own decisions, its own `temp/RUN-n.md` files that brief the next CBC Run, an
 are the CBC Run's to make. Nor the agent definitions of the archive
 repo the concept came from, since the Agent Skills carry the method
 whole (ADR-0006). A CBC Run on another stack
-also takes no `spring-postgres/` (`docs/conventions/exchange/` §3.4, *One group per file*).
+also takes no `spring-postgres/` (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).
 
 ## 6. When it lands
 

@@ -121,7 +121,7 @@ so running the block again is harmless.
 The last command strips every copy's *Decisions* footer, which cites
 decisions the CBC Run cannot open. It cuts the `---` line and the
 section below it, and nothing else
-(`docs/conventions/exchange/` §3.8, *The footer at delivery*). Installing by hand, fill the five placeholders
+(`docs/conventions/exchange/` §3.8, *The footer at delivery*, in git at `cd521300`). Installing by hand, fill the five placeholders
 yourself before the agent's first session.
 
 **3. Create the repo and make the hygiene commit.** Run it as it
@@ -148,7 +148,7 @@ git add -A
 git commit -m "chore: seed — records and Work Approaches, pin @ $deliverer_pin"
 
 # concept/ lands at docs/concept/, the mapping's one exception
-# (docs/conventions/exchange/ §3.3, A group's place in the tree).
+# (docs/conventions/exchange/ §3.3, A group's place in the tree, in git at cd521300).
 mkdir -p docs/concept
 cp "$deliverer_dir"/concept/*.md docs/concept/
 git add docs/concept
@@ -157,10 +157,10 @@ git commit -m "chore: seed — the concept, pin @ $deliverer_pin"
 # The groups this CBC Run takes, on top of the container that step 2
 # copied. Each group is a piece of the CBC Run's tree, so copying it in
 # place is the whole of the mapping (docs/conventions/exchange/
-# §3.3, A group's place in the tree). This CBC Run is
+# §3.3, A group's place in the tree, in git at cd521300). This CBC Run is
 # Spring and PostgreSQL; a CBC Run on another stack names `method` alone,
 # and is born with the Method Group's two Agent Skills, not the five of both groups
-# (docs/conventions/exchange/ §3.4, One group per file; ADR-0029).
+# (docs/conventions/exchange/ §3.4, One group per file, in git at cd521300; ADR-0029).
 for g in method spring-postgres; do
   cp -r "$deliverer_dir"/delivery/$g/. .
 done
@@ -231,7 +231,7 @@ way. Then:
   worktree byte-identical to the branch tip, every delivered file
   listed untracked by `git status` (the check above lists
   nothing).
-- Every pinned copy (`docs/conventions/exchange/` §3.2, *What goes*)
+- Every pinned copy (`docs/conventions/exchange/` §3.2, *What goes*, in git at `cd521300`)
   byte-identical to its Master Copy at the subject's Delivery Pin, and as many
   method and stack Agent Skills and Output Shapes as step 7's prompt counts.
 - PLAN's STEPS region holds the pure playbook's sequence,
@@ -330,7 +330,7 @@ reviewer's last check behind that line.
 Anything said to the Newborn CBC Run after this prompt, at a review
 stop or in an answer, is Told Channel text. It is held to the
 Delivery Note's rules
-(`docs/conventions/exchange/` §3.7, *The Delivery Note*). One case is the CBC Run Birth's own. A
+(`docs/conventions/exchange/` §3.7, *The Delivery Note*, in git at `cd521300`). One case is the CBC Run Birth's own. A
 Newborn CBC Run holds no earlier state, so it cannot check "this
 changed since": the claim has nothing to compare against. Such a
 claim says so, in a clause.

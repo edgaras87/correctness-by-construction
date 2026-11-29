@@ -166,7 +166,7 @@ foundation: the exchange convention
    Agent Skill Template's header. The Agent Skill Template stays a pinned copy: a change to
    it, such as a line every project needs, is an edit to the
    copy under rule 2. Filled values never go back to the Concept Deliverer
-   (the Concept Deliverer's `docs/conventions/exchange/` §5.8, *Agent Skill Templates*).
+   (the Concept Deliverer's `docs/conventions/exchange/` §5.8, *Agent Skill Templates*, in git at `cd521300`).
 
    When this project's decided constraints differ from what a
    Agent Skill Template assumes, it is off-template:

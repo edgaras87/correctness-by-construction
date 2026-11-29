@@ -44,7 +44,7 @@ A Backend Repo keeps its Output Shapes in one folder, which nothing loads (`know
 
 ## 3. Output Shapes from the Backend Kit
 
-An Output Shape the Backend Kit holds reaches a Backend Repo as a Backend Kit Copy, at birth and with every Backend Kit Update. It travels with what it shapes: a Backend Repo that receives no part of the Backend Kit for a kind of work never receives its Output Shape. A Backend Repo on another stack receives the Output Shapes of CBC design's records, and never one for a stack it does not use. How the Backend Kit is split into what a Backend Repo receives is today's exchange manual's (`docs/conventions/exchange/` §3.4, *One group per file*).
+An Output Shape the Backend Kit holds reaches a Backend Repo as a Backend Kit Copy, at birth and with every Backend Kit Update. It travels with what it shapes: a Backend Repo that receives no part of the Backend Kit for a kind of work never receives its Output Shape. A Backend Repo on another stack receives the Output Shapes of CBC design's records, and never one for a stack it does not use. How the Backend Kit is split into what a Backend Repo receives waits with its files (`TODO.md`, the item "Bring the Backend Kit's waiting files to Change's way"); today's split was the exchange manual's (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).
 
 When a difference at the Plan Step Gate ends with the Output Shape wrong, or with both moving, a Backend Kit Copy changes. It is a Backend Kit Copy Change like any other (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*).
 

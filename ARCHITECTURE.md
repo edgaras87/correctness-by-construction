@@ -54,8 +54,9 @@ how to use it, is `README.md`.
 Where each group lands, and which files are copies, is the delivery's
 Local Map's
 (`delivery/README.md` §1, *The groups and the tree*, and §2, *Three ways a file lands*).
-The cycle of Delivery Pins and CBC Run Readings is the Exchange Convention's
-(`docs/conventions/exchange/` §2.5, *One cycle*).
+How a change travels between this repo and a Backend Repo is Change,
+in keeping knowledge's
+(`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*).
 
 ---
 
@@ -76,8 +77,8 @@ built around. The Idea Models ship nothing either:
 `concept/`: five chapters, `concept/00-cbc.md` first.
 
 - **Canonical here.** The concept's one canonical text is here. A CBC
-  Run's `docs/concept/` holds a copy. What a CBC Run may do to it is the Exchange Convention's
-  (`docs/conventions/exchange/` §5.6, *Editing a chapter*). The concept changes only here.
+  Run's `docs/concept/` holds a copy. What a project repo may do to its copy is Change's
+  (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*). The concept changes only here.
 - **Imported once.** The chapters came from the archive repo,
   `system-design-method`, at its commit `fe0075d`. The copy there is
   a frozen snapshot, never a source.
@@ -101,8 +102,6 @@ they hand work to each other is the conventions' Local Map,
 
 - `docs/conventions/conventions/` — how a way of working is written
   down and made usable.
-- `docs/conventions/exchange/` — what passes between a Concept
-  Deliverer and a CBC Run.
 
 ### 1.3 The Idea Models
 
@@ -138,7 +137,7 @@ Agent Skills. Not derived from the concept but
 checked against it, as their Foundation Lines say
 (`docs/conventions/conventions/` §1.3, *The Foundation Line*). Beside
 them, the stack's Glossary Names, `docs/glossary/stack.md`. A CBC Run on
-another stack takes no `spring-postgres/` (`docs/conventions/exchange/` §3.4, *One group per file*); another stack's Agent
+another stack takes no `spring-postgres/` (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`); another stack's Agent
 Skills would be a group beside this one.
 
 ### 2.3 The Container Group
@@ -173,22 +172,16 @@ then has only ours:
 |---|---|---|---|
 | CBC Run 1 | — | `~/IdeaProjects/cbc-pure-run` | frozen |
 | CBC Run 2 | — | `~/IdeaProjects/cbc-pure-run-2` | idle since its Step 0 |
-| CBC Run 3 | `never-oversold` | `~/IdeaProjects/cbc-pure-run-3` | live |
+| CBC Run 3 | `never-oversold` | `~/IdeaProjects/cbc-pure-run-3` | idle since 2026-10-18 |
 | CBC Run 4 | `safe-reservation-2` | `~/IdeaProjects/cbc-pure-run-4` | through Release, judged (ADR-0089) |
 | CBC Run 5 | `event-tickets` | `~/IdeaProjects/cbc-pure-run-5` | through Release, judged (ADR-0089) |
 | CBC Run 6 | `checkout` | `~/IdeaProjects/cbc-pure-run-6` | through Release, judged (ADR-0089) |
 
-How a delivery goes down and what a CBC Run learned comes back is the
-Exchange Convention's, `docs/conventions/exchange/`. A CBC Run:
-
-- is blind to us (`docs/conventions/exchange/` §1, *What cannot change*);
-- records a Delivery Pin and a Read-Through Commit
-  (`docs/conventions/exchange/` §2.2, *The CBC Run*);
-- takes each delivery (`docs/conventions/exchange/` §4, *The Delivery Take*);
-- is read back here (`docs/conventions/exchange/` §6, *Up from the CBC Run*).
-
-What each side holds for the exchange is the Exchange Convention's
-(`docs/conventions/exchange/`, *What this is made usable as*).
+No CBC Run is read or delivered by today's way again (ADR-0091). A
+CBC Run whose work resumes becomes a Backend Repo first; how is open,
+its trigger the first CBC Run whose work resumes. How a change travels
+between this repo and a Backend Repo is Change, in keeping knowledge's
+(`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*).
 
 ## 3. What must stay true
 
@@ -202,14 +195,14 @@ layout of the tree, or a check at commit review.
 | The concept is canonical here; the archive repo it came from, `system-design-method`, is a frozen snapshot, never a source | §1.1, *The concept* | commit review |
 | A concept change that could invalidate what derives from it lands with a version entry | `CHANGELOG.md`'s header comment (ADR-0003) | commit review |
 | Every Agent Skill of the method states the concept version it derives from | `docs/conventions/conventions/` §1.3, *The Foundation Line* (ADR-0004, ADR-0036) | its Foundation Line, which every copy carries |
-| Every file a CBC Run receives has its Master Copy here, in the group that ships it | `docs/conventions/exchange/` §1, *What cannot change* and §3.2, *What goes* | the exchange-deliver Agent Skill, which stages a delivery only from the Master Copies |
-| A manual never ships | `docs/conventions/exchange/` §3.2, *What goes* | the tree: manuals sit under `docs/`, and a delivery is staged only from `delivery/` and `concept/` |
+| Every file a Backend Repo receives has its original here, in the Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*, the Backend Kit | the deliver-the-kit-update Agent Skill, which makes a Kit Update only from the Backend Kit's files |
+| An idea never ships: a Backend Repo receives only what is adapted from it | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3, *The layers* | the tree: ideas sit under `knowledge/backbone-ideas/` and `knowledge/problem-domain-ideas/`, and a Kit Update takes only the Backend Kit's files |
 | No manual explains a rule that no longer holds | `knowledge/backbone-ideas/one-home.md` §7, *What stands on a text* and §8, *A disagreement* (ADR-0025) | the Foundation Check, `.claude/rules/foundation-check.md`, at each commit |
 | Agent side and project side never share a commit | (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*) | the commit-messages Agent Skill, and commit review |
-| A Delivery Pin never claims more than was checked | `docs/conventions/exchange/` §6.1, *Reading a CBC Run* and §6.6, *The Delivery Note after a read* (ADR-0023) | the exchange-read and exchange-deliver Agent Skills |
-| An Agent Skill never spans two groups, and nothing that needs Spring, PostgreSQL, Maven or podman sits under `method/` | `docs/conventions/exchange/` §3.4, *One group per file* | the tree: a group is a directory, so a misfiled file shows as a path |
-| A Record Stub is never re-delivered to a live CBC Run | `docs/conventions/exchange/` §2.4, *The records' exception* (ADR-0036) | the CBC Run's delivered-copies rule 1 |
-| The five facts of every flow hold between this repo and its CBC Runs | (`docs/models/tiers.md` §3.5, *What holds on every flow*); here, `docs/conventions/exchange/` §1, *What cannot change* | the exchange-read and exchange-deliver Agent Skills; the CBC Run's delivered-copies Agent Rule |
+| The *settled snapshot* never moves past what was read, judged and acted on | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes* | the judge-copy-changes Agent Skill, whose Stage 6 moves it last |
+| An Agent Skill never spans two groups, and nothing that needs Spring, PostgreSQL, Maven or podman sits under `method/` | `docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`; it waits with the Backend Kit's files (`TODO.md`, the item "Bring the Backend Kit's waiting files to Change's way") | the tree: a group is a directory, so a misfiled file shows as a path |
+| A Record Stub goes once, at birth, and is the Backend Repo's own after it | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3, *The layers*, the Backend Kit's item 4 | commit review |
+| The five facts of every flow hold between this repo and its Backend Repos | (`docs/models/tiers.md` §3.5, *What holds on every flow*) | the read-copy-changes, judge-copy-changes and deliver-the-kit-update Agent Skills; the Backend Kit's change-a-kit-copy and take-the-kit-update |
 
 ## 4. Codemap
 

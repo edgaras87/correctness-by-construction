@@ -21,8 +21,8 @@ records' list names (`knowledge/backbone-ideas/records.md` §3, *The records*):
 - decisions go to the ADRs;
 - the backlog goes to TODO.
 
-What a Delivery Note to a CBC Run may say is the Exchange Convention's
-(`docs/conventions/exchange/` §3.7, *The Delivery Note*).
+What an Update Note to a Backend Repo may say is Change's
+(`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.5, *Deliver the Kit Update*).
 
 <!-- Why it is as it is: (records, knowledge/backbone-ideas/records.md
      §15, The scratch space). -->

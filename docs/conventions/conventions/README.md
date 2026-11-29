@@ -66,7 +66,7 @@ Approach of its own.
 The Master Copies are real files in the Container Group,
 `delivery/container/`. Which copy of a Work Approach is the Master Copy, and
 how every other copy changes, is the Exchange Convention's
-(`docs/conventions/exchange/` §1, *What cannot change*, and §4, *The Delivery Take*). The Concept Deliverer's own Agent Skills
+(`docs/conventions/exchange/` §1, *What cannot change*, and §4, *The Delivery Take*, in git at `cd521300`). The Concept Deliverer's own Agent Skills
 and Agent Rules are not copies: it writes its own
 (`knowledge/backbone-ideas/agent-files.md` §7, *Agent Skills and Agent Rules*).
 
@@ -137,7 +137,7 @@ Where a file is not derived from what it names, the value says how
 the two relate: `checked against`, `under`. Concept
 chapters and Idea Models carry none; they are the top. That the line
 travels with a copy is the Exchange Convention's
-(`docs/conventions/exchange/` §3.5, *The Foundation Line in a copy*).
+(`docs/conventions/exchange/` §3.5, *The Foundation Line in a copy*, in git at `cd521300`).
 
 ### 1.4 Agent Skill Stages
 
@@ -161,7 +161,7 @@ its act, a verb: read-copy-changes, infra-establish.
 
 In text, a Work Approach is always written with its kind: the
 commit-plan Agent Skill, the one-home Agent Rule. A manual is written
-the same way, the exchange manual. A sentence that points at where a fact is written gives the path, as a
+the same way, the conventions manual. A sentence that points at where a fact is written gives the path, as a
 Fact Reference (`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §2, *Writing a Fact Reference*).
 
 Three names older than this part are shared: commit-plan and
@@ -172,7 +172,7 @@ them apart in text (ADR-0078).
 
 A Convention Manual is `docs/conventions/<name>/README.md`,
 written for a person and for the maintainer. It never ships
-(`docs/conventions/exchange/` §3.2, *What goes*) and is never loaded into an
+(`docs/conventions/exchange/` §3.2, *What goes*, in git at `cd521300`) and is never loaded into an
 agent by default. When a CBC Run ignores a convention with no reason
 and comes to no harm (`docs/models/idea-to-output.md` §6.2, *What a convention asserts*), its
 manual records it. None has yet.
@@ -250,7 +250,7 @@ as*. It takes one of four forms:
   reader does not hunt for it;
 - a paragraph naming which body sections are whose, when the body is
   already written per Convention Seat, as `docs/conventions/exchange/`
-  does.
+  did, in git at `cd521300`.
 
 It is placed after *What this is made usable as*.
 
@@ -348,7 +348,8 @@ what a file stands on has to travel with the file.
 ## What this does not cover
 
 - **Which copy is the Master Copy, how a copy changes, and what
-  ships** — `docs/conventions/exchange/`.
+  ships** — Change, in keeping knowledge,
+  `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`.
 - **How a fact keeps one home, and how what points at it or derives
   from it stays in agreement** — `knowledge/backbone-ideas/one-home.md`.
 - **The Repo Tag a citation carries, and the records a project keeps** —
@@ -367,4 +368,4 @@ what a file stands on has to travel with the file.
 - The order the conventions act in: `docs/conventions/README.md`.
 - The rule for every description: `knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*.
 - What `foundation` holds for each kind of file: `docs/conventions/conventions/` §1.3, *The Foundation Line*.
-- That it travels with a copy: `docs/conventions/exchange/` §3.5, *The Foundation Line in a copy*.
+- That it travels with a copy: `docs/conventions/exchange/` §3.5, *The Foundation Line in a copy*, in git at `cd521300`.

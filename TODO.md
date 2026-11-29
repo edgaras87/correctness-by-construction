@@ -1135,7 +1135,8 @@
       by a diff, or made one (2026-09-17, and 2026-10-15 for the
       check).
       Context: one document, byte-identical in the cbc-framing Agent Skill's and
-      the cbc-slice Agent Skill's `references/`. `.claude/rules/one-home.md` rule 5
+      the cbc-slice Agent Skill's `references/`; the cbc-framing Agent
+      Skill's is the owner. `.claude/rules/one-home.md` rule 5
       asks a check where two copies cannot be avoided (ADR-0053);
       today they are compared by hand at each edit, and were
       identical on 2026-10-15. Made one, the cbc-slice Agent Skill could not be

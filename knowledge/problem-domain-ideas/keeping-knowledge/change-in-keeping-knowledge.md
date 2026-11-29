@@ -166,6 +166,9 @@ When the human named the Backend Repo to update, the check in Deliver the Kit Up
 - the Backend Repo's gate list: main moves only at a gate's close. It is there today;
 - the Maintainer Repo's own, for reading a Backend Repo's Copy Changes. It holds this part's own steps, and why each is so.
 
+**Open:**
+- whether the Repo Reading's form becomes an Output Shape, read at the gate rather than in view while the Repo Reading is written (`knowledge/backbone-ideas/output-shapes.md` §5, *Read only after the work*). Its trigger: the first Repo Reading written.
+
 ### 3.3 Judge Copy Changes
 
 The Maintainer Repo judges each line of the Repo Reading, and writes its verdict.
@@ -290,7 +293,7 @@ New text of the Backend Repo's own, on trial, is not a case here. It comes from 
 
 - **an Attention Note:** a Backend Repo has something for the Maintainer Repo that no Copy Change carries: a misfit worked around with no Copy Change made, a doubt about a line left as it is, something the Backend Kit lacked, a Kit Copy no longer used. Its trigger: the first such thing a Backend Repo needs to tell.
 - **a Copy Change the Backend Kit does not take:** judged its own, depth a, the Copy Change staying in the Backend Repo at layer 4; or unsound, misread or held. It stays only in the Backend Repo's Kit Copy, and the Update Take takes every Kit Copy whole. Whether the Kit Copy keeps it past the Update Take is not ruled. Only such a verdict lets a Look for Lessons end in *Copy Change read* with no Kit Update due after (§3.5). Its trigger: the first such verdict.
-- **a verdict sent down:** a verdict the Backend Repo would act on: unsound, misread, or a proposal that did not hold. In the case worked, every Copy Change is taken, and the Kit Update brings it back with the lesson as its why. A proposal that did not hold is cleared with its Change Record at the Update Take, and the human already decided it when it judged Copy Changes (§3.3). Today's Update Note sends every verdict (`docs/conventions/exchange/` §6.5, *Verdicts*). Its trigger: the first Copy Change the Backend Kit does not take, or a Backend Repo that needs a verdict it was not sent.
+- **a verdict sent down:** a verdict the Backend Repo would act on: unsound, misread, or a proposal that did not hold. In the case worked, every Copy Change is taken, and the Kit Update brings it back with the lesson as its why. A proposal that did not hold is cleared with its Change Record at the Update Take, and the human already decided it when it judged Copy Changes (§3.3). Today's exchange sent every verdict, in its Delivery Note (`docs/conventions/exchange/` §6.5, *Verdicts*, in git at `cd521300`). Its trigger: the first Copy Change the Backend Kit does not take, or a Backend Repo that needs a verdict it was not sent.
 
 **Other sources.** A Copy Change is one source of new knowledge. Others exist, and are not yet taken into account here, each left on purpose until Change is finished:
 - a lesson found in the Maintainer Repo's own work (§4). Its start may differ (`TODO.md`, the item "Simulate depth c, then bring the Change idea to it");

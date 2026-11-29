@@ -75,8 +75,9 @@ concept* does not stay in the Run Repo: it is harvested.
 
 What moves between tiers, and in which direction. Five facts hold
 on every flow (§3.5, *What holds on every flow*). How it moves is
-each repo's own convention:
-here, for example, the Exchange Convention (`docs/conventions/exchange/`).
+each repo's own:
+here, Change, in keeping knowledge
+(`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`).
 
 ### 3.1 Downward delivery
 
