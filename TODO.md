@@ -565,6 +565,20 @@
       made a Backend Repo.
       See: devlog 2026-11-29, the exchange manual's Plan Step.
 
+- [ ] Consider renaming our three noun-named Agent Skills
+      (2026-11-29, the reviewer).
+      Context: a new Agent Skill is named by its act, a verb
+      (`knowledge/backbone-ideas/agent-files.md` §7, *Agent Skills and
+      Agent Rules*). Ours from before that rule are nouns:
+      commit-messages, commit-plan and visual-comparison. Nothing has
+      gone wrong with them. Each is also shipped, in
+      `delivery/container/.claude/skills/`, so a rename reaches the
+      Backend Kit, and every pointer to it moves.
+      Trigger: the first time the Backend Kit's files leave the
+      Maintainer Repo, before they go: after that, a rename reaches
+      every Backend Repo's copy too.
+      See: devlog 2026-11-29, the conventions manual's Plan Step.
+
 - [ ] Decide whether the concept, the conventions and the
       Approaches on Trial keep examples (2026-10-21, the reviewer).
       Context: CBC Run 4 read CBC Run 3's real Enemy Collision Kills in the Output Shapes' examples
