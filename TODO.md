@@ -381,41 +381,32 @@
       See: devlog 2026-11-10, the simulation frozen;
       `TODO-CONVERSATION-MEMORY.md` §31, in git at `60f692d`.
 
-- [ ] Split the concept into general understanding, the Backend
-      Kit's backend case and their instructions, losing nothing
-      (2026-11-08, the reviewer).
-      Context: CBC design fits any system, not only software. The
-      Backend Kit holds one Adapted Case of it so far, for backends.
-      Today `concept/` holds both in one text, its examples and words
-      leaning toward software, and the Method Group's Agent Skills
-      stand on it. `concept/` and the Method Group are first labelled
-      general or backend, labels only, nothing rewritten. The split
-      waits for the way chosen, so that way shapes it. No fact or
-      step of the concept or the
-      methods may be lost.
+- [ ] Split the concept's Agent Skills into the Backend Kit's CBC
+      system design, losing nothing, and decide what a Backend Repo's
+      reader gets in place of `concept/` (2026-11-08, the reviewer).
+      Context: the concept itself is split, into CBC design and its
+      backend case. Left: the five Agent Skills of the method and the
+      stack that stand on `concept/`, 4,876 lines, labelled general or
+      backend first. `concept/` stays shipped, unchanged, following the
+      two texts. Whether it is retired is decided here
+      (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
+      §3, *The layers*, the Backend Kit's item 5). No fact or step of
+      the methods may be lost.
       Ideas:
-      - the three parts as layers (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`):
-        CBC design as a Backbone Idea in layer 1; its Problem Domain Idea
-        for backends in layer 2; framing, slicing and the like as
-        Adapted Cases in layer 3, worked by in layer 4 (2026-11-16,
-        the reviewer);
+      - framing, slicing and the like as Adapted Cases in layer 3,
+        worked by in layer 4 (2026-11-16, the reviewer);
       - the labels as the split's input;
-      - the concept's software examples may go with the backend case,
-        which meets the item on whether the concept keeps examples;
       - concept v2's release may carry it, since every CBC Run pins a
         concept version;
-      - the Backend Kit's description of CBC system design, for a
-        Backend Repo's readers, is decided with it: its form, such as
-        a README paragraph, a longer text or a playbook part, and
-        whether a Backend Repo may change it (the layers document,
-        §3, the Backend Kit's item 5);
       - whether infra, the stack, is only a bigger set of input to
         the backend case, not a complexity of its own (2026-11-07,
         the reviewer's question, not yet answered).
-      Trigger: the way to keep what we know true chosen (the item
-      that chooses it).
-      See: devlog 2026-11-08, CBC design beyond backends;
-      `TODO-CONVERSATION-MEMORY.md` §33, *CBC design beyond backends*.
+      Trigger: the rewrite's next Plan Step that reaches the method or
+      the stack (TODO's "Rewrite today's Maintainer Repo into the
+      layers model, by the map").
+      See: devlog 2026-11-08, CBC design beyond backends; devlog
+      2026-11-29, the concept split; `TODO-CONVERSATION-MEMORY.md`
+      §33, *CBC design beyond backends*.
 
 - [ ] Check `cbc-concept` for ideas not yet taken in here, then drop
       it (2026-11-19, the reviewer).
@@ -439,8 +430,8 @@
       Failure Cases as sources of adversity, its checks of being
       solved as how it could be falsified. It lacks System Guarantees
       and Structural Walls. Today's answer to stale text is detection:
-      sweeps, and checks at each commit. The trial waits for the
-      concept's split, and for a way chosen without CBC to compare.
+      sweeps, and checks at each commit. The concept's split is done;
+      the trial waits for a way chosen without CBC to compare.
       Ideas:
       - each change sorted first: a feature, or a change that touches
         a System Guarantee; only the second gets the full analysis;
@@ -449,7 +440,8 @@
       - the risks seen: a Structural Wall is hard to build in text;
         part of the system is a person; the repo is judged by the
         concept it keeps.
-      Trigger: the concept's split is done.
+      Trigger: the way to keep what we know true chosen (the item that
+      chooses it).
       See: devlog 2026-11-08, CBC design beyond backends;
       `TODO-CONVERSATION-MEMORY.md` §33, *CBC design beyond backends*.
 
