@@ -173,6 +173,7 @@ The Backend Repos' Problem Domain. The Maintainer Repo keeps its Problem Domain 
 | Visual comparison, in CBC backend design | Visual comparison | the Backend Repo picks its own notations; the Maintainer Repo's trial not delivered | `knowledge/problem-domain-ideas/cbc-backend-design/visual-comparison-in-cbc-backend-design.md` |
 | Commit sets, in CBC backend design | Commit sets | coherent as software; nothing else differs | `knowledge/problem-domain-ideas/cbc-backend-design/commit-sets-in-cbc-backend-design.md` |
 | Plain writing, in CBC backend design | Plain writing | a GUARANTEE number carries its slice | `knowledge/problem-domain-ideas/cbc-backend-design/plain-writing-in-cbc-backend-design.md` |
+| Output Shapes, in CBC backend design | Output Shapes | one folder; the Backend Kit's as Kit Copies, with its own illustrations; a Backend Repo's own handed back; trial evidence never shown | `knowledge/problem-domain-ideas/cbc-backend-design/output-shapes-in-cbc-backend-design.md` |
 | Looking back, in CBC backend design | none: only CBC backend design works by it | a finished Backend Repo looks back, then applies its lessons before release, in two Plan Steps | `knowledge/problem-domain-ideas/cbc-backend-design/looking-back-in-cbc-backend-design.md` |
 
 ### 3.3 The Adapted Case layer

@@ -151,7 +151,7 @@ Goal: every part of the shapes manual, `docs/conventions/shapes/`,
 stands at its layer, and the manual is gone; Output Shapes is a
 Backbone Idea, with a Problem Domain Idea in CBC backend design and
 the Backend Kit's Adapted Case for the shapes-lifecycle Agent Rule.
-Now: stage 2, the Backbone Idea.
+Now: stage 3, the Problem Domain Idea.
 Gate:
 
 **At the opening.**
@@ -177,7 +177,7 @@ Gate:
       (`knowledge/backbone-ideas/layers-of-knowledge.md` §3.2, *The
       Problem Domain layer*) (decision E). The map's QUESTION-7 names
       the new test (2026-11-29, `e811fdd9`; its follower `7a2abc48`).
-- [ ] Output Shapes is a Backbone Idea, `knowledge/backbone-ideas/output-shapes.md`,
+- [x] Output Shapes is a Backbone Idea, `knowledge/backbone-ideas/output-shapes.md`,
       with its row in §3.1's table of the layers document in keeping
       knowledge. It defines Output Shape. It holds what an Output
       Shape says, how one is born, its examples, what it is not, why
@@ -186,7 +186,7 @@ Gate:
       Approach: it asks for what goes in, and carries no form of the
       output (decision B). The three untried cases are its open
       questions, each with its trigger (decision B). CBC Run 3's case
-      is named in its header's first sources.
+      is named in its header's first sources (2026-11-29, `cff4e269`).
 - [ ] Output Shapes has a Problem Domain Idea in CBC backend design,
       `knowledge/problem-domain-ideas/cbc-backend-design/output-shapes-in-cbc-backend-design.md`,
       with its row in §3.2.2's table. It holds what CBC backend design
@@ -207,11 +207,12 @@ Gate:
       Shapes as what it stands on. The conventions manual's §1.3, *The
       Foundation Line*, no longer lists a shipped Output Shape or the
       value `practice, under the shapes convention` (decision C).
-- [ ] Output Shape is defined in the Backbone Idea. Every Borrow Table
+- [x] Output Shape is defined in the Backbone Idea. Every Borrow Table
       row, glossary entry and Defined Terms line that named the manual
       or the Idea-to-Output Model for it names the Backbone Idea. The
       Idea-to-Output Model's Output Shape and *governs* have landed,
-      and its list of what waits no longer names them.
+      and its list of what waits no longer names them (2026-11-29,
+      `2f5604e3`; its follower `2b28b920`).
 - [ ] The map's §8 row on how a Work Approach and an Output Shape
       divide an output ends here (decision B); its row on our own
       forms lands with the exchange manual (decision A).
