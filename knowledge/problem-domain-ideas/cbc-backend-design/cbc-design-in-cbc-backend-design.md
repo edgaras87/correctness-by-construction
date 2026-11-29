@@ -43,7 +43,7 @@ What a backend adds to the CBC Inversion (`knowledge/backbone-ideas/cbc-design.m
 
 Its System Never-Events are such as these: money counted twice; an order created twice; a stale answer shown as fresh.
 
-Most software is designed the other way, by asking what it should do and listing features. Its correctness, if it appears at all, comes afterwards: tests, monitoring, bug fixes.
+In software, the correctness added afterwards is tests, monitoring and bug fixes.
 
 The derivation ends in code:
 
@@ -91,11 +91,11 @@ Who each binds:
 - a runtime check binds only the paths that reach it;
 - code review and hope bind no one.
 
-Whoever can remove a Structural Wall is left unbound by it. The store's owner can drop a constraint or grant a right back; a single checked entry path binds only while nothing writes around the door. So the described adversary says who besides the system may write what it stores, trusted or defended against. A single checked entry path is a Structural Wall only where the assumptions accepted as trust name it the only writer.
+The store's owner can drop a constraint or grant a right back; a single checked entry path binds only while nothing writes around the door. So the described adversary says who besides the system may write what it stores, trusted or defended against. A single checked entry path is a Structural Wall only where the assumptions accepted as trust name it the only writer.
 
 The store refuses by withholding as well as by checking. An identity that holds no right to an operation is refused it on every path that uses that identity. That is the strongest Structural Wall for an operation that must never happen.
 
-"All the code being careful" is not a Structural Wall. It is the absence of one.
+"All the code being careful" is not a Structural Wall (CBC design §5.4, *The ownership map*).
 
 A System Guarantee moving out of the store's refusal and into a test suite is a loss even when the test is green (CBC design §5.6, *Prevention over detection*).
 
@@ -119,9 +119,7 @@ An Invariant Slice is not a feature, not a screen, not a sprint's worth of ticke
 
 A specification that says "use a unique constraint" has answered the next phase's question in this one (CBC design §7.2, *The four phases*, Specify).
 
-The proof is a test in code that creates the attack. It hammers the endpoint concurrently, injects the duplicate, or kills the process mid-write. It doesn't check that the code does the right thing: it creates the hostile world and checks that the wrong thing has become impossible (CBC design §7.2, Build).
-
-If the Structural Wall is weakened and only the test remains, the Invariant Slice is no longer closed, whatever the test suite says (CBC design §7.3, *The proof standard*).
+The proof is a test in code that creates the attack. It hammers the endpoint concurrently, injects the duplicate, or kills the process mid-write. It doesn't check that the code does the right thing (CBC design §7.2, Build).
 
 ## 8. What it is not
 

@@ -168,7 +168,7 @@ Small is the aim. The System Guarantee Inventory is the few invariants whose vio
 
 ### 5.4 The ownership map
 
-For every fact, one owner; for every System Guarantee, one **Structural Wall**. Each System Guarantee is assigned exactly one Structural Wall, the strongest available. The Structural Walls are ranked by *who can violate them*: the strongest binds every path, future ones included; a weaker one binds only what goes through it, or reaches it; the weakest, care and hope, bind no one.
+For every fact, one owner; for every System Guarantee, one **Structural Wall**. Each System Guarantee is assigned exactly one Structural Wall, the strongest available. The Structural Walls are ranked by *who can violate them*: the strongest binds every path, future ones included; a weaker one binds only what goes through it, or reaches it; the weakest, review and hope, bind no one.
 
 Every Structural Wall leaves someone unbound: whoever can remove it. So the described adversary says who besides the system may change what it holds, trusted or defended against. Each Structural Wall is assigned against that answer. A single checked entry path is a Structural Wall only where the assumptions accepted as trust name it the only way in; elsewhere "single" is a hope.
 

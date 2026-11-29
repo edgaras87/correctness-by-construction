@@ -21,6 +21,7 @@ holds?".
   hope. Care is not one of them: carefulness is the next paragraph's
   claim, that it is no Structural Wall at all.
 - **Recommendation:** fix: "the weakest, review and hope, bind no one."
+- **Ending:** fixed as recommended, on the reviewer's word.
 
 Asked and not found: question 2 on §3's test-first development and
 §8's named practices, which stay by decision D; question 1 on §8,
@@ -38,6 +39,7 @@ which says where the idea comes from, not what happened in a project.
 - **Recommendation:** fix: cut it. The paragraph opens on "The store's
   owner can drop a constraint", its Fact Reference to CBC design §5.4
   kept.
+- **Ending:** fixed as recommended, on the reviewer's word.
 
 ### R3. A retold claim on carefulness
 
@@ -47,6 +49,7 @@ which says where the idea comes from, not what happened in a project.
   backend part is the quote before it, "All the code being careful".
 - **Recommendation:** fix: cut it, and give the line its Fact Reference
   to CBC design §5.4.
+- **Ending:** fixed as recommended, on the reviewer's word.
 
 ### R4. A retold half on the attack test
 
@@ -57,6 +60,7 @@ which says where the idea comes from, not what happened in a project.
   is the half before it, "It doesn't check that the code does the
   right thing".
 - **Recommendation:** fix: cut the retold half.
+- **Ending:** fixed as recommended, on the reviewer's word.
 
 ### R5. A retold sentence on how most systems are designed
 
@@ -68,6 +72,7 @@ which says where the idea comes from, not what happened in a project.
   two words: "software" and "bug fixes".
 - **Recommendation:** fix: "In software, the correctness added
   afterwards is tests, monitoring and bug fixes."
+- **Ending:** fixed as recommended, on the reviewer's word.
 
 ### R6. A retold sentence on the proof standard
 
@@ -78,6 +83,7 @@ which says where the idea comes from, not what happened in a project.
 - **Question:** 2. It retells CBC design §7.3. What it adds is "the
   test suite" for "the tests", which a backend reader takes as meant.
 - **Recommendation:** fix: cut it.
+- **Ending:** fixed as recommended, on the reviewer's word.
 
 Asked and not found: question 1, nothing tells what happened;
 question 3, the header's Backend Kit and Maintainer Repo are only
