@@ -152,7 +152,7 @@ A brief states the problem: the situation, and what is hostile in it, with no pr
   - the briefing branch, local;
   - in the register, the state *brief done*.
 - **Borrowed:** a Plan Step's branch reaches main by fast-forward, on the reviewer's word (`delivery/fills/cbc-run-pure-playbook.md`, *At the close*).
-- **Changed from today:** today a branch reaches main as it is, with no cleanup. Main's history is still never rewritten (`TODO.md`, the item on landing two facts in the exchange convention): only the briefing branch is cleaned, and main is made from the result.
+- **Changed from today:** today a branch reaches main as it is, with no cleanup. Main's history is still never rewritten (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*): only the briefing branch is cleaned, and main is made from the result.
 - **Can go wrong:**
   - the cleanup drops a why, so the clean history holds the what without the why (Failure Case 9);
   - the briefing branch is pushed, and what was meant to stay local is out.

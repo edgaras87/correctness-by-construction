@@ -100,6 +100,8 @@ So the six parts are one movement: up from layer 4, as high as the Copy Change h
 
 **Bringing a Backend Repo up to date.** It is a second job, which needs the first. It runs only when the human names the Backend Repo to update, and starts with a Look for Lessons. Its check, whether a Kit Update is due, belongs to Deliver the Kit Update. It comes after Act on the verdicts, since the Backend Kit moves for a Copy Change only once it is judged and acted on (§3.5).
 
+**Neither main is rewritten.** A Kit Version names a Maintainer Repo commit, and a *settled snapshot* and a *version snapshot* each name a Backend Repo commit. Each part finds its commit by that name, so neither repo rewrites the history of its main. Work not yet on main may still be cleaned (§3.2).
+
 Each depth names the highest layer a Copy Change reaches (§3.7). The arrows each travels:
 
 | Depth | Arrows it travels |

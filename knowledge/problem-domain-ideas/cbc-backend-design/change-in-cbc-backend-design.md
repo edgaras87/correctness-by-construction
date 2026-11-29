@@ -54,7 +54,7 @@ Borrowed:
 
 **When it is rewritten.** The Change Record says the Copy Change as it stands. A later edit rewrites it, and git keeps the old one.
 
-**The commit.** A Copy Change and its Change Record go in the same commit. A commit that changes a Kit Copy and not its Change Record is stopped there. An Update Take is not a Copy Change, so its commits pass. Work never committed is lost, the Copy Change and its Change Record together.
+**The commit.** A Copy Change and its Change Record go in the same commit. A commit that changes a Kit Copy and not its Change Record is stopped there. An Update Take is not a Copy Change, so its commits pass. Work never committed is lost, the Copy Change and its Change Record together. The Backend Repo's main is never rewritten: the Maintainer Repo finds its work by commits on it (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*).
 
 **At the gate.** The gate of the Backend Repo's Plan Step decides each Copy Change made in the step, now that the whole step is seen: kept, edited or reversed, its Change Record with it. So what reaches main has passed a gate.
 
