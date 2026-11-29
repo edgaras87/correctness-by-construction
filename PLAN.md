@@ -192,8 +192,9 @@ Gate:
       with its row in §3.2.2's table. It holds what CBC backend design
       adds, a lived case only as the reason for a line, in its
       header's first sources (2026-11-29, `d7c2a503`).
-- [ ] Keeping knowledge has no Problem Domain Idea of Output Shapes,
-      and this repo no Adapted Case of it (decision A).
+- [x] Keeping knowledge has no Problem Domain Idea of Output Shapes,
+      and this repo no Adapted Case of it (decision A) (2026-11-29,
+      none written).
 - [x] The Backend Kit's shapes-lifecycle Agent Rule,
       `delivery/container/.claude/rules/shapes-lifecycle.md`, is the
       Instruction Text of an Adapted Case at layer 3, with its Adapted
@@ -217,16 +218,20 @@ Gate:
 - [x] The map's §8 row on how a Work Approach and an Output Shape
       divide an output ends here (decision B); its row on our own
       forms lands with the exchange manual (decision A) (2026-11-29,
-      in the commit that ticks this).
-- [ ] Each part the map's §9 lists for the manual has landed, or was
-      judged not needed, and the commit that ends it names where.
-- [ ] The manual is gone, and every Living Text that named its path,
+      `4decb4f5`).
+- [x] Each part the map's §9 lists for the manual has landed, or was
+      judged not needed, and the commit that ends it names where
+      (2026-11-29, `cd521300`).
+- [x] The manual is gone, and every Living Text that named its path,
       sections or name names where each part now stands
-      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*).
-- [ ] The idea-reread Approach on Trial ran on Output Shapes, the
+      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*)
+      (2026-11-29, `cd521300`; a grep finds the path only in history,
+      the map's snapshot rows and this Plan Step).
+- [x] The idea-reread Approach on Trial ran on Output Shapes, the
       Backbone Idea and its Problem Domain Idea, its questions asked of
       the Backbone Idea too; each finding has its ending; the findings
-      are counted by script.
+      are counted by script (2026-11-29, 7 findings and 7 endings, S1
+      to S7, listed in `da240685`, fixed in `21e86955`).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section, nor the idea-reread Approach on Trial; the own items stand
@@ -234,30 +239,46 @@ alone.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves (2026-11-29, by
+      script over the branch's added lines: all resolve but a Backend
+      Repo's own paths, the map's snapshot rows and this Plan Step's
+      goal).
+- [x] Every ADR a record cites exists (2026-11-29, by script over the
+      branch's added lines).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill
+      (2026-11-29, the branch touches neither).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `shapes-2026-11-29` follows the commit-messages Agent Skill.
+      about something the Plan Step changed (2026-11-29, by grep over
+      the added lines; each hit still true).
+- [x] New and changed text meets `.claude/rules/writing.md`
+      (2026-11-29, read as each commit was staged).
+- [x] Every commit on `shapes-2026-11-29` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-11-29, 14 subjects before this commit, the longest 60).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-11-29, by script over the branch).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-11-29, both on their map rows, `57613469`).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept (2026-11-29: decision E's
+      test, in the layers Backbone Idea, `e811fdd9`; the reread's, in
+      its Uses, `92dbc660`).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-11-29, no line names Output Shapes or the manual; none
+      changes).
+- [x] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*)
+      (2026-11-29, the idea reread's note, `92dbc660`; its evaluation
+      waits for its tenth use, TODO's item, `4cd02c74`).
 
 Notes:
 - Opened 2026-11-29, the thirteenth Plan Step of TODO's "Rewrite
