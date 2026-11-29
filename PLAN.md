@@ -150,7 +150,7 @@ is held by a text of the layers, or was judged not needed, and the
 manual and our four exchange files are gone, the Backend Kit's waiting
 until its files first leave this repo; Change is the one way a change
 travels between this repo and a project repo.
-Now: stage 4, the Backend Kit.
+Now: stage 5, the glossary and the Tiers Model's §3.3.
 Gate:
 
 **At the opening.**
@@ -195,24 +195,27 @@ Gate:
       and writing Agent Rules among them (2026-11-29, `6288ed3c`, and
       this commit for PLAN's form and the conventions manual's
       examples; the one-home Agent Rule named none of the four).
-- [ ] The Backend Kit's files that hold today's way, the
+- [x] The Backend Kit's files that hold today's way, the
       delivered-copies Agent Rule, the Record Stubs, the Entry File and
       the scratch space README, stay as they are. TODO's "Bring the
       Backend Kit's waiting files to Change's way" holds them with the
       8, its trigger the first time the Backend Kit's files leave the
       Maintainer Repo (decision I). The shapes-lifecycle Adapted
-      Understanding Text's open point names that moment.
-- [ ] The 8 Adapted Understanding Texts whose Instruction Text waits
+      Understanding Text's open point names that moment (2026-11-29,
+      `9c703e26`; the method's files at a birth, `e533afd6`).
+- [x] The 8 Adapted Understanding Texts whose Instruction Text waits
       in `delivery/container/` name the first time the Backend Kit's
       files leave the Maintainer Repo as the moment it moves, not this
       rewrite (decisions B and I). The deliver-the-kit-update
       Agent Skill's open point on where each file lands names, as its
       input, today's `delivery/<group>/` paths and the footer each
-      shipped file there still carries.
-- [ ] The Pure Seed, `delivery/installs/pure-seed.md`, is unchanged
+      shipped file there still carries (2026-11-29, the headers in
+      `9c703e26`; the open point's input in `6288ed3c`, its moment in
+      `d8ead496`).
+- [x] The Pure Seed, `delivery/installs/pure-seed.md`, is unchanged
       but for one line at its top: it is rewritten at the next birth, by
       TODO's "Write the birth Agent Skill while the first Backend Repo
-      is born" (decision B).
+      is born" (decision B) (2026-11-29, `9c703e26`).
 - [ ] The glossary's Names of today's exchange each keep their plain
       meaning, point at the manual's last state in git, and are marked
       kept until the texts that use them are rewritten, Agent Skill
