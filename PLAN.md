@@ -208,8 +208,8 @@ Gate:
       shipped file there still carries.
 - [ ] The Pure Seed, `delivery/installs/pure-seed.md`, is unchanged
       but for one line at its top: it is rewritten at the next birth, by
-      TODO's "Write the exchange-birth Agent Skill while a CBC Run
-      Birth runs" (decision B).
+      TODO's "Write the birth Agent Skill while the first Backend Repo
+      is born" (decision B).
 - [ ] The glossary's Names of today's exchange each keep their plain
       meaning, point at the manual's last state in git, and are marked
       kept until the texts that use them are rewritten, Agent Skill

@@ -515,18 +515,19 @@
       Trigger: the rewrite's end, TODO's "Rewrite today's Maintainer
       Repo into the layers model, by the map".
 
-- [ ] Write the exchange-birth Agent Skill while a CBC Run Birth runs (2026-09-26, the
-      reviewer).
-      Context: written from the exchange manual, as the exchange-read Agent Skill
-      and the exchange-deliver Agent Skill were, keeping the Pure Seed's intent — it
-      delivers everything and decides nothing. Then *What this does
-      not do* in `.claude/skills/exchange-deliver/SKILL.md` points at
-      it, `pure-seed.md` goes, and ADR-0016's procedure of record
-      moves. CBC Runs 5 and 6 are born by the Pure Seed, to keep their CBC
-      Run Births small.
-      Ideas: first-time work on our Convention Seat, so an Approach on Trial
+- [ ] Write the birth Agent Skill while the first Backend Repo is born
+      (2026-09-26, the reviewer).
+      Context: Change, in keeping knowledge names the arrow *birth*
+      (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+      §2, *The arrows*), and no Adapted Case runs it. The Pure Seed,
+      `delivery/installs/pure-seed.md`, births a CBC Run, and stays
+      until this item (the exchange manual's Plan Step, 2026-11-29,
+      decision B). The Agent Skill keeps the Pure Seed's intent: it
+      delivers everything and decides nothing. Then `pure-seed.md`
+      goes, and ADR-0016's procedure of record moves.
+      Ideas: first-time work on our side, so an Approach on Trial
              drafted by the approach-drafting Approach on Trial (ADR-0058).
-      Trigger: the CBC Run Birth after CBC Run 6's.
+      Trigger: the first Backend Repo's birth.
       See: devlog 2026-09-26, evening; and 2026-09-30, night,
       later, where `pure-seed.md` was brought up to date for it.
 
@@ -946,22 +947,6 @@
       (ADR-0082) reaches the records.
       See: devlog 2026-11-01, the last read's work.
 
-- [ ] Decide whether a delivery checks its paths against the CBC Run's
-      own files (2026-09-30, the CBC Run Reading of CBC Run 3).
-      Context: our shipped `.claude/rules/shapes-lifecycle.md` sat
-      at CBC Run 3's own rule's path, so the Delivery Take landed ours over the
-      CBC Run's. Two checks in the Exchange Convention miss it: one checks only that no path
-      is claimed by two of our groups (`docs/conventions/exchange/` §3.4, *One group per file*);
-      the Delivery Take's diff sees that a file differs, not whose it is
-      (`docs/conventions/exchange/` §4, *The Delivery Take*).
-      Once so far; checked by hand at `e6538f6`: no staged path was new.
-      The Method Group's four Output Shapes sit at CBC Run 3's own `.claude/shapes/`
-      paths (ADR-0052); they first landed at CBC Run 5's CBC Run Birth.
-      Ideas: in the exchange-deliver Agent Skill, the staged paths against the
-             CBC Run's files that are not at its Delivery Pin.
-      Trigger: the next delivery that ships a path new to the CBC Run.
-      See: devlog 2026-09-30, the delivery to CBC Run 3.
-
 - [ ] Read the frozen CLAUDE template's stance bullets against a
       full CBC Run's derived Entry File (2026-09-06, the reviewer).
       Context: the template's method half, from the method's first
@@ -976,49 +961,6 @@
       Trigger: the concept's rewrite reaches the Backend Kit's Entry
       File, whose body keeps today's words until then.
       See: devlog 2026-09-06 (the template re-cut).
-
-- [ ] Decide whether an Idea Model ships to a CBC Run (2026-10-24, the
-      reviewer).
-      Context: no manual and no Idea Model ships
-      (`docs/conventions/exchange/` §3.2, *What goes*). A manual may now stand on
-      an Idea Model, as the exchange manual does; a CBC Run gets the files made
-      from it, never the reasoning above them.
-      Ideas:
-      - the Tiers Model's top tier holds the Idea Models in the
-        Concept Repo "until three repos have lived".
-      Trigger: a CBC Run's CBC Run Reading finds a convention misread for want
-               of the Idea Model behind it.
-      See: ADR-0063.
-
-- [ ] Look again at where a CBC Run learns how to treat an Agent Skill
-      Template (2026-10-28, the reviewer).
-      Context: four shipped files told the off-template rule in
-      their own words, and drifted: deviate from an Agent Skill Template,
-      derive from what it implements, log it, expect a Record Harvest,
-      never bend a decided constraint to fit it. On 2026-10-28 it went to the Exchange Convention
-      (`docs/conventions/exchange/` §5.8, *Agent Skill Templates*) and the CBC Run's `delivered-copies.md`, chosen on
-      one CBC Run Reading, with no CBC Run having lived it.
-      Ideas:
-      - (a) one Agent Skill states it; the others point.
-      - (b) delivered copies: the Exchange Convention
-        (`docs/conventions/exchange/` §5.8, *Agent Skill Templates*) and the CBC Run's
-        `delivered-copies.md`; today's choice.
-      - (c) each Agent Skill Template states it in its own header,
-        where a CBC Run meets the choice.
-      - (d) an Output Shape for Agent Skill Templates.
-      - weigh each by maintenance, readability, future-proofing and
-        complexity.
-      - check that every manual and shipped text that speaks of an
-        Agent Skill's templates agrees with the Exchange Convention (`docs/conventions/exchange/` §5.8, *Agent Skill Templates*) and
-        `delivered-copies.md`,
-        and that `delivery/README.md` and ADR-0008 still match.
-      - check that each use says whose template it is: an Agent Skill's,
-        repo-hygiene's, or a Record Stub. Of 97 uses in Living Text,
-        only some say.
-      Trigger: a CBC Run Reading that shows a CBC Run deviating from an
-               Agent Skill Template, or a second stack's Stack Overlays arriving,
-               whichever comes first.
-      See: devlog 2026-10-28; ADR-0070.
 
 - [ ] Decide whether a single commit's subject is counted by script
       when it is written (2026-11-19, the reviewer).
@@ -1177,8 +1119,8 @@
       identical on 2026-10-15. Made one, the cbc-slice Agent Skill could not be
       installed without the cbc-framing Agent Skill.
       Ideas:
-      - a diff of the two in the exchange-deliver Agent Skill's gates, since a
-        delivery is when the copies leave.
+      - a diff of the two in the deliver-the-kit-update Agent Skill's
+        gates, since a Kit Update is when the copies leave.
       - one document, once one Agent Skill is wanted without the other.
       Trigger: the two found different, the worked example's next
                edit, or a reason to install one Agent Skill without the
@@ -1194,7 +1136,7 @@
       CBC Run 4 rebuilt CBC Run 3's problem from CBC Run 3's copies, so it
       cannot be the second CBC Run. CBC Run 5's CBC Run Reading of
       2026-10-22 has nothing on it.
-      Trigger: a CBC Run Reading finds a CBC Run writing it unprompted.
+      Trigger: a Backend Repo's work shows it writing one unprompted.
       See: devlog 2026-09-17, later still.
 
 - [ ] Move the Agent Skills' `foundation` to concept v2 at the release
@@ -1271,18 +1213,6 @@
       Trigger: a third slip — then the rule gets its guard.
       See: devlog 2026-09-04.
 
-- [ ] Decide whether a receiver needs a rule for claims it cannot
-      check (2026-09-18).
-      Context: the sending half is in force — a Delivery Note says when it
-      claims what the receiver cannot check. Two receivers, the
-      handbook, the repo that held the working arrangement before this
-      one, and CBC Run 3, took such claims as attributed
-      rather than checked, unprompted; a rule now would tell them
-      to keep doing what they do.
-      Trigger: the first receiver that acts on an unmarked
-      uncheckable claim as fact.
-      See: devlog 2026-09-18, later still.
-
 - [ ] Decide whether the cbc-bootstrap Agent Skill points at the Spring
       Stack Overlay, or "grow, never overwrite" stands (2026-09-18).
       Context: the `.part` files under
@@ -1302,75 +1232,19 @@
       See: devlog 2026-09-18; `temp/reading-run-6-2026-11-26.md` §6,
       *The work*.
 
-- [ ] Weigh three candidate rules for what makes a Delivery Note land
+- [ ] Weigh three candidate rules for what makes an Update Note land
       (2026-09-17, the reply of the handbook).
-      Context: the only outside reading of our Delivery Notes. The
-      three candidates:
+      Context: the only outside reading of a note like it, one of our
+      Delivery Notes of the day. The three candidates:
       - an opening ordered by weight let them plan their commit split
         from four lines;
       - "we are not asking you to write the convention" removed a
         pressure we did not have to name;
       - all four additions were usable with no follow-up question. None
-      of the three is in the exchange manual.
-      Trigger: the Delivery Note that answers CBC Run 5's CBC Run Reading, before it is
-               written.
-
-- [ ] Decide whether an overtaken CBC Run Reading still owes the CBC Run a Delivery Note
-      (2026-09-30, the CBC Run Reading of CBC Run 3).
-      Context: the CBC Run Reading of 2026-09-24 was overtaken on 09-26 and
-      deleted without one, so what CBC Run 3 had addressed to us since
-      its Delivery Pin had no verdict until the CBC Run Reading of 2026-09-30 read it
-      again — three edits to copies, ten CBC Run Asks.
-      The Exchange Convention closes an overtaken CBC Run Reading
-      (`docs/conventions/exchange/` §6.4, *How a CBC Run Reading closes*)
-      "the same way", one pass over its items, and is silent on the Delivery Note every read ends with
-      (`docs/conventions/exchange/` §6.6, *The Delivery Note after a read*). Once so far.
-      Ideas:
-      - the overtaken CBC Run Reading sends a Delivery Note: read, asks
-        open.
-      - the next read goes back to the last Delivery Note's
-        Read-Through Commit.
-      Trigger: the next CBC Run Reading overtaken.
-      See: devlog 2026-09-30, the delivery to CBC Run 3.
-
-- [ ] Name when a CBC Run is read (2026-10-01, from the draft of
-      working a reading, now gone).
-      Context: a CBC Run Reading happens when the reviewer says. A CBC Run Ask
-      arriving, a Plan Step closing at the CBC Run, a calendar — none is
-      named, so a CBC Run Reading happens when someone remembers, and both
-      sides drift further from the Delivery Pin while it waits. CBC Run 3's RETRO
-      D24 names one moment: after a CBC Run's apply-retrospective Plan Step, so its
-      decisions arrive tried. CBC Run 3's next Plan Step waited on our Delivery Note:
-      recording the Read-Through Commit was on its path (2026-10-18).
-      Trigger: a CBC Run Ask found waiting for a CBC Run Reading nobody called.
-      See: devlog 2026-10-01.
-
-- [ ] Decide how CBC Run Readings work with more than one live CBC Run
-      (2026-10-01, from the draft of working a reading, now gone).
-      Context: the rules for reading and working a CBC Run Reading are
-      written for one CBC Run. Two live CBC Runs mean two CBC Run Readings, and
-      their items may be the same finding twice.
-      Trigger: a second live CBC Run.
-      See: devlog 2026-10-01.
-
-- [ ] Say once that a CBC Run Reading's decisions are the reviewer's
-      (2026-10-01, from the draft of working a reading, now gone).
-      Context: the agent proposes and builds, the reviewer settles —
-      every CBC Run Reading has gone so, and nothing says it. Probably
-      agent files' to say, not the CBC Run Reading's.
-      Trigger: an agent found settling what was the reviewer's.
-      See: devlog 2026-10-01.
-
-- [ ] Could a project need its own variant of a shipped Agent Skill?
-      (2026-09-17, the reviewer)
-      Context: an Agent Skill is the same for every project; what one
-      project needs goes in its own records, never the copy. The
-      gap: an edit the project needs in the Agent Skill's behaviour,
-      declined.
-      Ideas: an overlay file per Agent Skill beside the copy — CBC Run 3's,
-             which it declined to build.
-      Trigger: declined-but-needed becoming a pattern.
-      See: devlog 2026-09-17, later.
+      of the three is in Change, in keeping knowledge
+      (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+      §3.5, *Deliver the Kit Update*).
+      Trigger: the first Update Note, before it is written.
 
 - [ ] Add a level for System Guarantees held by absence to the enforcement
       hierarchy (2026-09-14, CBC Run 3's SL-1).
@@ -1382,8 +1256,8 @@
       is a second CBC Run, and CBC Run 5's CBC Run Reading of 2026-10-22 has nothing on it. The hierarchy lives in
       `concept/02-guarantees-and-walls.md` and both of the cbc-slice Agent Skill's files: a
       concept change, with an ADR and the version question (ADR-0003).
-      Trigger: a CBC Run Reading finds another CBC Run meeting a System
-               Guarantee held by absence.
+      Trigger: a Backend Repo's work shows another System Guarantee
+               held by absence.
       See: devlog 2026-09-15; and 2026-10-10.
 
 - [ ] Decide whether the worked example shows an Invariant Slice that
@@ -1427,16 +1301,6 @@
       Context: unoptimized since import (archive STATUS).
       Trigger: an Agent Skill under- or over-firing in a CBC Run.
 
-- [ ] Consider a held-insight kind in the Record Harvest discipline
-      (2026-08-29, safe-reservations' close).
-      Context: safe-reservations sent its lessons back in two kinds:
-      sure adoptions, landed in the Master Copies, and insights held
-      as evidence, each with a named way to be promoted later. ADR-0007 has only the first kind; adding
-      one is an amendment, decided deliberately.
-      Trigger: a CBC Run Reading holds an insight it cannot land yet and
-      has nowhere to put it.
-      See: devlog 2026-08-29 (framing shape decided).
-
 - [ ] Harvest how public docs beyond the README live, when a CBC Run
       lives it (2026-08-30).
       Context: public docs beyond the README, written once there is
@@ -1445,19 +1309,6 @@
       safe-reservations repo, never lived by a CBC Run of ours.
       Trigger: a CBC Run first writing public docs beyond its README.
       See: devlog 2026-08-30 (doc projection checked).
-
-- [ ] Decide how a CBC Run learns that the rule for taking deliveries
-      changed (2026-10-18, the reviewer).
-      Context: a CBC Run takes a delivery under the `delivered-copies.md`
-      it holds, so a delivery that changes that rule is taken under
-      the old one. The rule cannot be delivered alone: one Delivery Pin covers every
-      copy (`docs/conventions/exchange/` §2.2, *The CBC Run*). CBC Run 3's copy lacked
-      `4de6ba2`'s Output Shapes; no files went, so it never acted.
-      Ideas: the Delivery Note's "why it matters" names a change to the rule
-             first, so the CBC Run takes it knowingly.
-      Trigger: the first files delivered to a CBC Run still building,
-               with `delivered-copies.md` changed since its Delivery Pin.
-      See: devlog 2026-10-18.
 
 ## Known issues (deferred deliberately — each entry: what, why accepted, when to revisit)
 

@@ -236,6 +236,9 @@ The Update Note is no summary of the Maintainer Repo's work, which the Backend R
 
 **Its Adapted Case.** The Maintainer Repo's own, for making and staging a Kit Update. It holds this part's own steps, and why each is so.
 
+**Open:**
+- whether a Kit Update checks each path new to the Backend Repo against the Backend Repo's own files. Every Kit Copy is taken whole, so a Backend Kit file at a path the Backend Repo already uses for a file of its own lands over it. Its trigger: the first Kit Update that brings a path new to the Backend Repo.
+
 ### 3.6 Take the Kit Update
 
 The Backend Repo takes a waiting Kit Update, at the opening of its next Plan Step. How it takes one, from its own side, is Change, in CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §3, *Taking a Kit Update*). This section keeps what the Maintainer Repo relies on.
