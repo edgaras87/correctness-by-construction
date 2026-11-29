@@ -149,7 +149,7 @@ Goal: every part of the concept, `concept/`, and of the Idea-to-Output
 Model's §5 is held by CBC design, at layer 1, or by CBC design, in CBC
 backend design, at layer 2, or was judged not needed; `concept/` stays
 shipped, its text unchanged, as their follower.
-Now: stage 2, CBC design, in CBC backend design.
+Now: stage 4, the followers.
 Gate:
 
 **At the opening.**
@@ -166,27 +166,35 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] `knowledge/backbone-ideas/cbc-design.md`, CBC design, holds every
+- [x] `knowledge/backbone-ideas/cbc-design.md`, CBC design, holds every
       part the part check labelled general, and gives no example from
       one Problem Domain's work. A word bound to software, such as
       "code" or "request", is reworded; every other sentence keeps the
-      concept's words (decision B).
-- [ ] `knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md`
+      concept's words (decision B)
+      (2026-11-29, `c8d78684`).
+- [x] `knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md`
       holds every part the part check labelled backend: the concept's
       examples, each beside the claim it shows; the six ranks of the
       Structural Walls; a store refusing by withholding a right; one
       request followed through its whole life; no language, store or
       framework before CBC Framing ends; the proof as a test in code.
-      It points at CBC design, and never retells it.
-- [ ] Each section of the five chapters ends as the part check labelled
+      It points at CBC design, and never retells it
+      (2026-11-29, `8c36df30`).
+- [x] Each section of the five chapters ends as the part check labelled
       it, and the commit that writes it names where. A part found in
       neither text is named, with the reviewer's word that it is not
-      needed. A last read, chapter by chapter, finds nothing lost.
-- [ ] The concept's 24 Names are Defined Terms, each defined once, at
+      needed. A last read, chapter by chapter, finds nothing lost
+      (2026-11-29: of 298 sentences, 245 stand word for word in the two
+      texts, 47 in a changed form, and 6 only directed the reader
+      between chapters, judged not needed (decision E); the three code
+      blocks stand whole).
+- [x] The concept's 24 Names are Defined Terms, each defined once, at
       the highest layer it holds, by the defined-terms Agent Rule; each
       bold mark is searched for a collision before it is defined. The
       shipped method glossary, `delivery/method/docs/glossary/method.md`,
-      keeps pointing at `docs/concept/` (decision A).
+      keeps pointing at `docs/concept/` (decision A)
+      (2026-11-29, `c8d78684`: all in CBC design §1; the search found
+      each only in the method glossary).
 - [ ] Each of the five chapters carries one header line naming the two
       texts it follows. No other line of `concept/` changes (decision A).
 - [ ] The Idea-to-Output Model's §5 points at its new homes, and its
@@ -282,6 +290,16 @@ Decisions, each on the reviewer's word:
   claim it shows. TODO's "Decide whether the concept, the conventions
   and the Approaches on Trial keep examples" is not due: its trigger is
   the cbc-framing Agent Skill's rewrite.
+- C, at stage 1: refusal by withholding a right is general in its
+  principle, so CBC design §5.4 says it; the store and the identity
+  stay in layer 2, as labelled.
+- D, at stage 1: the two texts have no Rules paragraphs, since the
+  concept states its rules in its sentences; the named practices of
+  CBC design §3 and §8 stay at layer 1, as where the idea comes from.
+- E, at stages 1 and 3: the sentences that only direct the reader
+  between chapters go: chapter 00's "The main document. Read this
+  first", and its "Described fully in its own chapter" and "each with
+  its own chapter".
 Not decisions: the method glossary follows A; the stack's question,
 whether infra is only more input to the backend case, and the layers
 document's §5 question 5, on the cbc-framing Agent Skill, wait with the
