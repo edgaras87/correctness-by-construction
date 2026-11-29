@@ -23,8 +23,9 @@
 usable to CBC Runs, and reads back what the CBC Runs learn.**
 
 Two bodies of writing are stated here and never ship: the concept,
-`concept/`, and the conventions, `docs/conventions/`, under the
-Idea Models in `docs/models/`. Each is made usable as something that
+`concept/`, and the conventions, now the ideas of the layers in
+`knowledge/` (§1.2, *The conventions*), beside the Idea Models in
+`docs/models/`. Each is made usable as something that
 does ship: the concept as the method, the conventions as the
 Container Group (§1, *What is stated here*). A CBC Run is born from
 that delivery. It takes newer copies at each Delivery Pin, and is
@@ -70,7 +71,7 @@ built around. The Idea Models ship nothing either:
 |---|---|
 | the concept (§1.1, *The concept*) | the Method Group (§2.1, *The Method Group*) |
 | the conventions (§1.2, *The conventions*) | the Container Group (§2.3, *The Container Group*) |
-| the Idea Models (§1.3, *The Idea Models*) | nothing: a manual may stand on one |
+| the Idea Models (§1.3, *The Idea Models*) | nothing |
 
 ### 1.1 The concept
 
@@ -91,24 +92,20 @@ built around. The Idea Models ship nothing either:
 
 ### 1.2 The conventions
 
-`docs/conventions/`: how work is done here, and why each rule is as
-it is. None of it is about correctness by construction: the concept
-is about how a system is built,
-the conventions about how a repo is kept. What a convention is, its
-manual and the Work Approaches made from it, is the Idea-to-Output
-Model's (`docs/models/idea-to-output.md` §6, *A convention*). How
-they hand work to each other is the conventions' Local Map,
-`docs/conventions/README.md`.
-
-- `docs/conventions/conventions/` — how a way of working is written
-  down and made usable.
+How work is done here, and why each rule is as it is. The manuals
+that said it, under `docs/conventions/`, are rewritten into the
+layers, `knowledge/`: each idea is a Backbone Idea or this repo's
+Problem Domain Idea, with this repo's own Adapted Cases in `.claude/`
+(`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
+§3, *The layers*). None of it is about correctness by construction:
+the concept is about how a system is built, the conventions about how
+a repo is kept.
 
 ### 1.3 The Idea Models
 
 `docs/models/`: ideas any repo can adapt, their rules varying by repo
 (`docs/models/idea-to-output.md` §2, *The kinds*): the Tiers Model
-and the Idea-to-Output Model. A manual that stands on one names it in
-its Foundation Line. The Agent Model's ideas moved to
+and the Idea-to-Output Model. The Agent Model's ideas moved to
 `knowledge/backbone-ideas/how-an-agent-works.md`.
 
 ## 2. The delivery and the CBC Runs
@@ -127,7 +124,7 @@ cbc-slice Agent Skills, under `.claude/skills/`, the Output Shapes their Plan
 Step Gates read, under `.claude/shapes/`, and the concept's and the
 method's Glossary Names, `docs/glossary/method.md`. Each Agent Skill is derived
 from the concept, as its
-Foundation Line says (`docs/conventions/conventions/` §1.3, *The Foundation Line*).
+Foundation Line says (`docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0`).
 
 ### 2.2 The Stack Group
 
@@ -135,7 +132,7 @@ Foundation Line says (`docs/conventions/conventions/` §1.3, *The Foundation Lin
 project taught: the infra-establish, infra-serve and cbc-bootstrap
 Agent Skills. Not derived from the concept but
 checked against it, as their Foundation Lines say
-(`docs/conventions/conventions/` §1.3, *The Foundation Line*). Beside
+(`docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0`). Beside
 them, the stack's Glossary Names, `docs/glossary/stack.md`. A CBC Run on
 another stack takes no `spring-postgres/` (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`); another stack's Agent
 Skills would be a group beside this one.
@@ -194,10 +191,10 @@ layout of the tree, or a check at commit review.
 |---|---|---|
 | The concept is canonical here; the archive repo it came from, `system-design-method`, is a frozen snapshot, never a source | §1.1, *The concept* | commit review |
 | A concept change that could invalidate what derives from it lands with a version entry | `CHANGELOG.md`'s header comment (ADR-0003) | commit review |
-| Every Agent Skill of the method states the concept version it derives from | `docs/conventions/conventions/` §1.3, *The Foundation Line* (ADR-0004, ADR-0036) | its Foundation Line, which every copy carries |
+| Every Agent Skill of the method states the concept version it derives from | `docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0` (ADR-0004, ADR-0036) | its Foundation Line, which every copy carries |
 | Every file a Backend Repo receives has its original here, in the Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*, the Backend Kit | the deliver-the-kit-update Agent Skill, which makes a Kit Update only from the Backend Kit's files |
 | An idea never ships: a Backend Repo receives only what is adapted from it | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3, *The layers* | the tree: ideas sit under `knowledge/backbone-ideas/` and `knowledge/problem-domain-ideas/`, and a Kit Update takes only the Backend Kit's files |
-| No manual explains a rule that no longer holds | `knowledge/backbone-ideas/one-home.md` §7, *What stands on a text* and §8, *A disagreement* (ADR-0025) | the Foundation Check, `.claude/rules/foundation-check.md`, at each commit |
+| No text explains a rule that no longer holds | `knowledge/backbone-ideas/one-home.md` §7, *What stands on a text* and §8, *A disagreement* (ADR-0025) | the Foundation Check, `.claude/rules/foundation-check.md`, at each commit |
 | Agent side and project side never share a commit | (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*) | the commit-messages Agent Skill, and commit review |
 | The *settled snapshot* never moves past what was read, judged and acted on | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes* | the judge-copy-changes Agent Skill, whose Stage 6 moves it last |
 | An Agent Skill never spans two groups, and nothing that needs Spring, PostgreSQL, Maven or podman sits under `method/` | `docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`; it waits with the Backend Kit's files (`TODO.md`, the item "Bring the Backend Kit's waiting files to Change's way") | the tree: a group is a directory, so a misfiled file shows as a path |
@@ -229,7 +226,6 @@ knowledge/           the layers model, one folder per layer (ADR-0084)
                      layer 2: the Problem Domain Ideas, by Problem Domain
 docs/
 ├── adr/             record
-├── conventions/     the manuals and their index (§1.2)
 ├── glossary.md      record
 ├── models/          the Idea Models (§1.3)
 └── baselines/       trial evidence withheld from CBC Runs (ADR-0035)

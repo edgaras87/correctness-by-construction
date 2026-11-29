@@ -150,7 +150,7 @@ and of the Idea-to-Output Model's §6 is held by a text of the layers,
 or was judged not needed; what no text held lands in agent files; the
 manual, the convention-manual Agent Rule and the conventions index are
 gone.
-Now: stage 3, the glossary.
+Now: stage 4, the manual and the index go.
 Gate:
 
 **At the opening.**
@@ -208,8 +208,9 @@ Gate:
       born" (the exchange manual's Plan Step, decision F, for Change as
       the main text) (2026-11-29, stage 1's commit; the birth entry
       waits with the Backend Kit's Decisions Log stub).
-- [ ] The manual's §2 and its own sections go by QUESTION-4
-      (`temp/rewrite-map.md` §10, *Shared questions*).
+- [x] The manual's §2 and its own sections go by QUESTION-4
+      (`temp/rewrite-map.md` §10, *Shared questions*) (2026-11-29,
+      stage 4's commit).
 - [ ] The Foundation Line stays only in the 6 shipped files that wait.
       TODO's "Bring the Backend Kit's waiting files to Change's way"
       says their line goes then. TODO's "Decide how texts are checked
@@ -225,13 +226,15 @@ Gate:
 - [ ] The Foundation Check Agent Rule's step 1 lists only files that
       still carry a Foundation Line: `.claude/skills/`, `.claude/rules/`
       and the manuals leave. Its Adapted Understanding Text agrees.
-- [ ] The Idea-to-Output Model's §6 points at agent files, and its
+- [x] The Idea-to-Output Model's §6 points at agent files, and its
       header no longer lists §6 as waiting. The model stays, for §1 to
-      §3.1 and §5.
+      §3.1 and §5 (2026-11-29, stage 4's commit).
 - [ ] The convention-manual Agent Rule is gone, with an entry in
       `.claude/decisions.md`.
-- [ ] The conventions index, `docs/conventions/README.md`, is gone, and
-      `ARCHITECTURE.md` §1.2, *The conventions*, says what stands now.
+- [x] The conventions index, `docs/conventions/README.md`, is gone, and
+      `ARCHITECTURE.md` §1.2, *The conventions*, says what stands now
+      (2026-11-29, stage 4's commit: the ideas of the layers, its
+      number and title kept).
 - [x] TODO's four items on the manual, the index and the model's §6
       are each reworded, or leave, with why in the commit: "Make the
       conventions index a full Local Map", "Choose whether a manual is
@@ -245,12 +248,15 @@ Gate:
       home, or at the manual's last state in git while a text still
       uses it (`docs/glossary.md`, its header comment; QUESTION-2):
       Convention Seat, Convention Manual, Foundation Line, Agent Skill
-      Stage, and the Agent Skill entry's pointer on naming.
+      Stage, and the Agent Skill entry's pointer on naming (2026-11-29,
+      `5b0df8dc`; Convention Manual gone in stage 4's commit, since no
+      Living Text uses it once the manual and its form's Agent Rule go).
 - [ ] Each part the map's §9 lists for the manual, the convention-manual
       Agent Rule and the index has landed, or was judged not needed,
       and the commit that ends it names where. QUESTION-5 and
       QUESTION-7 no longer plan a new idea of how instructions are
-      written for an agent (decision A).
+      written for an agent (decision A) (2026-11-29, stage 4's commit;
+      the Agent Rule's file goes in the agent commit after it).
 - [ ] The manual is gone, and every Living Text that named its path,
       sections or name names where each part now stands
       (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*).

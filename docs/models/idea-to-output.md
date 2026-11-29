@@ -6,7 +6,7 @@ Its job is to answer, for any text, *what kind is this, and what
 does it stand on* — instead of each session re-deriving the picture.
 
 It is shrinking, as today's texts are rewritten into the layers
-(ADR-0082, decision 2). §3.2, §3.3 and §4 point at their new homes,
+(ADR-0082, decision 2). §3.2, §3.3, §4 and §6 point at their new homes,
 and so do Output Shape in §2 and *governs* in §3.1. What it still
 holds waits for a home not yet written:
 
@@ -15,8 +15,6 @@ holds waits for a home not yet written:
   that use them are rewritten.
 - §5, an Idea Model and a concept: to CBC design, written from
   `concept/`.
-- §6, a convention: to the idea of how instructions are written for
-  an agent, written with the conventions manual.
 
 The model goes when the last of them has landed.
 
@@ -106,40 +104,4 @@ of what a concept is waits for a second Concept Repo.
 
 ## 6. A convention
 
-### 6.1 The manual's level
-
-A convention is the Canonical Description of a way of working: its
-manual. The manual says what the way of working is, how it works and
-why, with the decisions behind it. It is written for a person, and
-for whoever keeps the convention.
-
-The Work Approaches made from it sit one level down, as for any
-Canonical Description (§2, *The kinds*): the Agent Skills, Agent Rules
-and Output Forms a project acts on. They state the rules, one
-sentence each, and explain nothing. Each names the manual in its
-Foundation Line.
-
-### 6.2 What a convention asserts
-
-That its rules are rules, not a method the work must follow: the
-work may ignore one, with a reason it can give. The worker may use
-that freedom one case at a time, and writes the reason in that
-project's records.
-
-What falsifies it: a project ignores a convention, gives no reason,
-and comes to no harm. Then the convention asked for nothing a
-project needs: it is a method filed in the wrong place.
-
-### 6.3 A convention and the concept
-
-Both are Canonical Descriptions with Work Approaches below them. They
-differ in four things:
-
-| | A convention | The concept |
-|---|---|---|
-| Its description | stays with whoever keeps the convention | copied whole into each project born from it (§5, *An Idea Model and a concept*) |
-| What a project holds | the Work Approaches only | the description, and the Work Approaches made from it |
-| What it asserts | rules: the work may break one, with a reason it gives (§6.2, *What a convention asserts*) | a method the work follows; a project edits its copy only from a mistake lived (§5, *An Idea Model and a concept*) |
-| A version | none (ADR-0039) | versioned as a whole (ADR-0039) |
-
-A project holds no convention, only the Work Approaches made from one.
+How a rule in an Agent Skill or Agent Rule is written, and what it asserts, is agent files' (`knowledge/backbone-ideas/agent-files.md` §7, *Agent Skills and Agent Rules*). The rest of this section was judged not needed (PLAN.md, the conventions manual's Plan Step, 2026-11-29). The manual's level is one home's: an Instruction Text applies its Understanding Text, and does not explain it (`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*). A convention against the concept is §5's.

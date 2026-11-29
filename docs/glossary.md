@@ -143,9 +143,6 @@ delivered files below.
   (`docs/models/idea-to-output.md` §2, *The kinds*, and §5, *An Idea
   Model and a concept*). A particular one is named by its name: the
   Tiers Model, the Idea-to-Output Model.
-- **Convention Manual** — a convention's Canonical Description, at
-  `docs/conventions/<name>/README.md` (`docs/conventions/conventions/`
-  §2, *The Convention Manual*).
 - **Exchange Convention** — the convention that was at
   `docs/conventions/exchange/`, in git at `cd521300`: everything that passes between the
   Concept Deliverer and a CBC Run. The one convention with a Name of

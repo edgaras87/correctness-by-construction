@@ -269,7 +269,7 @@ it for, and nothing goes before the rewrite decides.
 | `.claude/approaches-on-trial/model-placing.md` | an Idea Model taking what it borrows from a text below it | goes (QUESTION-5): Change's arrow *lesson* does its job | none |
 | `.claude/approaches-on-trial/refinement.md` | bringing old text up to a new rule: Refinement Rounds, Finding Kinds, the last read | idea: 1 or 2; the stages: 4 | none |
 | `.claude/decisions.md` and `delivery/container/.claude/decisions.md`, its form | the Decisions Log's form; the entries are history | form: 4, open (QUESTION-1) | `docs/conventions/agent-arrangement/` |
-| `.claude/rules/convention-manual.md` | the manual's form, as an Agent Rule | QUESTION-4; it goes with the conventions manual (QUESTION-5) | `docs/conventions/conventions/` |
+| `.claude/rules/convention-manual.md` | the manual's form, as an Agent Rule | QUESTION-4; goes with the conventions manual, in the agent commit that follows it (the conventions manual's Plan Step, 2026-11-29) | `docs/conventions/conventions/` |
 | `.claude/rules/defined-terms.md` | our Defined Terms: the Instruction Text, a Paths Rule | 4, in place | none |
 | `.claude/rules/exchange-reading.md` | the CBC Run Reading's form | 4: each part to our change Adapted Case in place that holds it, the rest beside them | `docs/conventions/exchange/` |
 | `.claude/rules/foundation-check.md` | the check before a commit | 4, its steps as they work until depth c decides what replaces it (the facts-in-sync manual's Plan Step, 2026-11-27, decision B) | `docs/conventions/facts-in-sync/` |
@@ -363,11 +363,11 @@ it for, and nothing goes before the rewrite decides.
 | `docs/baselines/cbc-startup-snippet.md` | a held baseline: the startup snippet, its comparison used up on 2026-09-04 (ADR-0014) | 4, in place; moved only by §8's baselines row, which decides whether it stays | none |
 | `docs/baselines/claude-md-template-v1.md` | a held baseline: the `CLAUDE.md` template, frozen 2026-09-06, blind | 4, in place; moved only by §8's baselines row; it waits on TODO's "Read the frozen CLAUDE template's stance bullets against a full CBC Run's derived Entry File" | none |
 | `docs/baselines/spring-slice-reference.md` | held material: one Invariant Slice's Spring shapes, opened once, at a CBC Run's Release | 3, the Backend Kit's, held: never shipped at birth; moved only by §8's baselines row | `concept/`; the cbc-slice Agent Skill |
-| `docs/conventions/README.md` | a Local Map: the order the conventions act in | 4; goes with the manuals it maps | every manual |
+| `docs/conventions/README.md` | a Local Map: the order the conventions act in | gone with the last manual (the conventions manual's Plan Step, 2026-11-29) | every manual |
 | `docs/conventions/agent-arrangement/README.md` | the idea: §1 to §4, an arrangement, the Entry File, `.claude/`; §5, the Claude Code Tool Binding; both seats; the form's sections | idea: 1 or 2 (§8, the Idea Models row); §5: QUESTION-6; the CBC Run's seat: 3; ours: 4; the form's sections: QUESTION-4 | `docs/models/agent.md` |
 | `docs/conventions/commit-messages/README.md` | the idea: §1, §2; §3, our habit; the seats, alike; the form's sections | idea: 1 or 2 (§8, the Idea Models row); §3: 4; the CBC Run's seat: 3; ours: 4; the form's sections: QUESTION-4 | `docs/conventions/agent-arrangement/`, for §2.3 |
 | `docs/conventions/commit-plan/README.md` | the idea: §1, §2; the seats, alike; the form's sections | idea: 1 or 2 (§8, the Idea Models row); the CBC Run's seat: 3; ours: 4; the form's sections: QUESTION-4 | `docs/conventions/commit-messages/` |
-| `docs/conventions/conventions/README.md` | how a Work Approach is written, §1; the manual's form, §2; adding a convention, §3 | goes (QUESTION-5): §1, the new idea of how instructions are written; §2: QUESTION-4; §3: Change | none: the layers, in place |
+| `docs/conventions/conventions/README.md` | how a Work Approach is written, §1; the manual's form, §2; adding a convention, §3 | gone (the conventions manual's Plan Step, 2026-11-29): four facts of §1 in agent files §7, no new idea (decision A); §2 by QUESTION-4; the rest held by the layers' texts or judged not needed, as that Plan Step's notes list | none: the layers, in place |
 | `docs/conventions/exchange/README.md` | the idea: §1, §2; down to a CBC Run, §3, §4; editing a copy, §5; up from a CBC Run, §6; the body by seat; the form's sections | §1, §2: 1 or 2 (§8, the Idea Models row); §3 to §6: each to the change text in place that holds it, at layers 2 to 4, the rest beside them; the form's sections: QUESTION-4; the lines that name the exchange in the Backend Kit's Record Stubs, its scratch space's README and its Entry File, kept as they are until then (records' Plan Step, 2026-11-27; the agent-arrangement manual's, 2026-11-27); the shipped commit-messages Agent Skill, which moves then beside its understanding text (the commit-messages manual's Plan Step, 2026-11-27, decision C); from commit sets' walk, a CBC Run Reading's work of several commits is a Commit Set, to the exchange's change text (the commit-plan manual's Plan Step, 2026-11-28); §8's row on our own forms, for the CBC Run Reading's form (the shapes manual's Plan Step, 2026-11-29, decision A) | `docs/models/tiers.md`; `docs/conventions/facts-in-sync/` |
 | `docs/conventions/facts-in-sync/README.md` | the idea: §1 to §5, one home, the Fact Reference, a Canonical Description's rule, a disagreement; both seats; the form's sections | idea: 1 or 2 (§8, the Idea Models row); the CBC Run's seat: 3; ours: 4; the form's sections: QUESTION-4 | `docs/models/idea-to-output.md`, for §4 |
 | `docs/conventions/project-recording/README.md` | the idea of records: §1, §11 to §13; each record, §2 to §8, and its form; the playbook, §9; supporting records, §10; Conversation Memory, §14; both seats; the form's sections | idea: 1 or 2 (§8, the Idea Models row); each record's form: QUESTION-1; §14: 4, on trial; the CBC Run's seat: 3; ours: 4; the form's sections: QUESTION-4 | none |
@@ -381,7 +381,7 @@ it for, and nothing goes before the rewrite decides.
 | `docs/conventions/writing/README.md` | the idea: §1, §2, what it governs, why each rule; the seats; the form's sections | idea: 1 or 2 (§8, the Idea Models row); rule 9: QUESTION-2; the CBC Run's seat: 3; ours: 4; the form's sections: QUESTION-4; one item waits here (§8) | `docs/conventions/facts-in-sync/`, for §1.1 |
 | `docs/glossary.md` | its form; the Glossary Names, each pointing at its home | open (QUESTION-2) | `docs/conventions/writing/`; each text a Name points at |
 | `docs/models/agent.md` | how an agent works: §1 to §8, §11, §12; where each convention lands, §9; the Tool Bindings, §10 | §1 to §8, §11, §12: 1 or 2 (§8, the Idea Models row); §9: 4; §10: QUESTION-6 | none |
-| `docs/models/idea-to-output.md` | the chain, its kinds and links, the two directions, a convention: §1 to §8 | goes (QUESTION-5), once all it holds has landed: §3.2, the layers document, §3.3, one home, and §4, Change, landed; §1 to §3.1 stay, the home of 5 Glossary Names, until the texts that use them are rewritten; §5, CBC design; §6, the idea of how instructions are written for an agent; Output Shape and *governs*, the shapes manual (this text's Plan Step, 2026-11-27, decisions A and B; §3.3, the facts-in-sync manual's Plan Step, 2026-11-27) | none: the layers, in place |
+| `docs/models/idea-to-output.md` | the chain, its kinds and links, the two directions, a convention: §1 to §8 | goes (QUESTION-5), once all it holds has landed: §3.2, the layers document, §3.3, one home, and §4, Change, landed; §1 to §3.1 stay, the home of 5 Glossary Names, until the texts that use them are rewritten; §5, CBC design; §6, agent files, landed (the conventions manual's Plan Step, 2026-11-29); Output Shape and *governs*, the shapes manual (this text's Plan Step, 2026-11-27, decisions A and B; §3.3, the facts-in-sync manual's Plan Step, 2026-11-27) | none: the layers, in place |
 | `docs/models/tiers.md` | the tiers, Concept Repos and Run Repos, and the flows between them: §1 to §4 | goes (QUESTION-5), once all it holds has landed: §2.1, the layers document's open question 1, in keeping knowledge; §3.2, how an agent works, in CBC backend design; §3.4, §3.5 and §4.1, Change and the layers documents; §4.2, Change, in keeping knowledge, and the layers document in keeping knowledge, landed; §1 judged not needed; §2.2, §2.3, §3.1 and §3.3 stay, the home of 7 Glossary Names, until the texts that use them are rewritten (this text's Plan Step, 2026-11-27, decisions A to D) | none: the layers, in place |
 | `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md` | the Backend Kit's Defined Terms, an Instruction Text alone | 3, in place | none |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-a-kit-copy/rule.md` | changing a Kit Copy: its Instruction Text, a Paths Rule | 3, in place | none |
@@ -532,7 +532,9 @@ Each text it touches names it in §9.
     conventions manual. It takes the Agent Model's §9 too: which kind
     of file carries a rule, chosen by the channel table, and no field
     in a file names a channel (the Agent Model's Plan Step,
-    2026-11-27).
+    2026-11-27). **Changed 2026-11-29:** no new idea; what no text
+    held landed in agent files §7, and the rest was held or judged not
+    needed (the conventions manual's Plan Step, decision A).
 - **QUESTION-6. Where the Tool Bindings go.** How the Agent Model's
   channels map onto Claude Code: agent-arrangement §5, *The Claude
   Code Tool Binding*, and the Agent Model's §10, *The Tool Bindings*.
@@ -570,7 +572,9 @@ Each text it touches names it in §9.
     the project-recording manual; commit messages; a set of commits,
     from the commit-plan manual; repo hygiene; visual comparison;
     trying a new way of working, from the approach-drafting Approach
-    on Trial; how instructions are written for an agent (QUESTION-5).
+    on Trial. How instructions are written for an agent, once listed
+    here, landed in agent files (the conventions manual's Plan Step,
+    2026-11-29, decision A).
     Agent files lists the folder of ways of working on trial in plain
     words until the idea of trying a new way of working defines
     Approach on Trial; the line takes the Defined Term then (the
