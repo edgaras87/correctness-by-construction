@@ -7,7 +7,7 @@ Status: Accepted (2026-11-29, the reviewer, at the opening of the exchange manua
 
 Two written ways stood for one job: sending the kit's files to a project repo, and reading back what it learned.
 
-- **Today's exchange,** `docs/conventions/exchange/` (ADR-0036), written for CBC Runs. Its Agent Skills and Agent Rules run it: exchange-read, exchange-deliver, exchange-reading and working-a-reading here, and delivered-copies in each CBC Run.
+- **Today's exchange,** `docs/conventions/exchange/`, in git at `cd521300` (ADR-0036), written for CBC Runs. Its Agent Skills and Agent Rules run it: exchange-read, exchange-deliver, exchange-reading and working-a-reading here, and delivered-copies in each CBC Run.
 - **Change,** simulated for Backend Repos: the Backbone Idea and its two Problem Domain Ideas (ADR-0087, ADR-0088), with read-copy-changes, judge-copy-changes and deliver-the-kit-update here, and change-a-kit-copy and take-the-kit-update in the Backend Kit.
 
 The two disagree. A CBC Run records where it was last read; Change keeps that in the Maintainer Repo's Repo Register. A Delivery Note carries every verdict down; Change sends none. A CBC Run's edit is recorded in its Decisions Log and backlog; Change puts the Change Record beside the Kit Copy.

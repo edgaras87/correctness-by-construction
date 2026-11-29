@@ -166,20 +166,23 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] Each part of the manual that Change and the texts of the layers
+- [x] Each part of the manual that Change and the texts of the layers
       do not say is checked against Change, which is the main text
       (decision F): where Change missed it, Change takes an open point
       with its trigger, or a rule only where it follows from a text
       already written (`knowledge/backbone-ideas/change.md` §3, *How
       the layers fill*, its **Rules**); otherwise it is judged not
-      needed. The commit that ends each names which.
+      needed. The commit that ends each names which (2026-11-29, the one
+      Change missed in `0f85115a`, decision G; the rest named not needed
+      in `a72724c0`).
 - [x] TODO's "Land two facts from the agent's memory in the exchange
       convention" is ended the same way, and the item leaves
       (2026-11-29, `0f85115a`: the first lands in Change, decision G;
       the second is not needed).
-- [ ] Each lesson in §7 of the three CBC Run Readings,
+- [x] Each lesson in §7 of the three CBC Run Readings,
       `temp/reading-run-4-2026-11-26.md`, `-5-` and `-6-`, and WORK-7,
-      CBC Run Asks checked at Release's close, is ended the same way.
+      CBC Run Asks checked at Release's close, is ended the same way
+      (2026-11-29, `a72724c0`: none needed in Change, each with why).
 - [x] Each TODO item about today's exchange, its Delivery Notes, CBC
       Run Readings, CBC Run Asks and Delivery Takes, is reworded for
       Change, or leaves, each with why in its commit (decision A)
@@ -193,7 +196,7 @@ Gate:
       names where. Every agent file that named them names the new
       home: PLAN's Plan Step Form, the Foundation Check, the one-home
       and writing Agent Rules among them (2026-11-29, `6288ed3c`, and
-      this commit for PLAN's form and the conventions manual's
+      `6259d610` for PLAN's form and the conventions manual's
       examples; the one-home Agent Rule named none of the four).
 - [x] The Backend Kit's files that hold today's way, the
       delivered-copies Agent Rule, the Record Stubs, the Entry File and
@@ -216,59 +219,78 @@ Gate:
       but for one line at its top: it is rewritten at the next birth, by
       TODO's "Write the birth Agent Skill while the first Backend Repo
       is born" (decision B) (2026-11-29, `9c703e26`).
-- [ ] The glossary's Names of today's exchange each keep their plain
+- [x] The glossary's Names of today's exchange each keep their plain
       meaning, point at the manual's last state in git, and are marked
       kept until the texts that use them are rewritten, Agent Skill
       Template among them (decision D). The Tiers Model's §3.3,
       *Upward harvest*, has gone the same way, and its header no
-      longer lists it.
-- [ ] The map's §8 row on our own forms ends: the CBC Run Reading's
+      longer lists it (2026-11-29, `2d1efaf2`: 16 Names).
+- [x] The map's §8 row on our own forms ends: the CBC Run Reading's
       form goes with decision A; the Repo Reading's form stays in
       Change, in keeping knowledge §3.2, and whether it becomes an
       Output Shape is an open point there, its trigger the first Repo
-      Reading written (decision C).
-- [ ] `ARCHITECTURE.md` §2.5, *The CBC Runs*, says that no CBC Run is
+      Reading written (decision C) (2026-11-29, `a72724c0`).
+- [x] `ARCHITECTURE.md` §2.5, *The CBC Runs*, says that no CBC Run is
       read or delivered by today's way again, and that a CBC Run whose
       work resumes becomes a Backend Repo first, an open point with
-      that trigger (decision A). CBC Run 3's state is true by git.
-- [ ] Each part the map's §9 lists for the manual has landed, or was
-      judged not needed, and the commit that ends it names where.
-- [ ] The manual is gone, and every Living Text that named its path,
+      that trigger (decision A). CBC Run 3's state is true by git
+      (2026-11-29, `a72724c0`: idle since 2026-10-18).
+- [x] Each part the map's §9 lists for the manual has landed, or was
+      judged not needed, and the commit that ends it names where
+      (2026-11-29, `a72724c0`).
+- [x] The manual is gone, and every Living Text that named its path,
       sections or name names where each part now stands
-      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*).
+      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*)
+      (2026-11-29, `a72724c0` and `a6e99419`; a grep finds the path only
+      in history, the `temp/` drafts, the map's snapshot rows, the
+      waiting texts pinned to git, and this Plan Step's goal).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section; the own items stand alone.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves (2026-11-29, by
+      script over the branch's added lines: all resolve but a Backend
+      Repo's own paths, two relative names in old TODO text, the map's
+      row and this Plan Step's goal; ADR-0091's pin added here).
+- [x] Every ADR a record cites exists (2026-11-29, by script over the
+      branch's added lines).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill
+      (2026-11-29, `cmp`: identical).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `exchange-2026-11-29` follows the commit-messages Agent Skill.
+      about something the Plan Step changed (2026-11-29, by grep over
+      the added lines; each hit still true).
+- [x] New and changed text meets `.claude/rules/writing.md`
+      (2026-11-29, read as each commit was staged).
+- [x] Every commit on `exchange-2026-11-29` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-11-29, 15 subjects before this commit, the longest 51).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-11-29, by script over the branch).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-11-29, none noticed).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept (2026-11-29, three Ideas
+      of TODO's rewrite item, in this commit, since no convention
+      changes before the rewrite).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-11-29, one line reworded in the agent commit after this one).
+- [x] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
       (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
       None is used: the idea reread opens when a Plan Step writes or
       rewrites a Problem Domain Idea, and this one adds lines to three.
-      Its four questions are asked of each added line at staging.
+      Its four questions are asked of each added line at staging
+      (2026-11-29, none used).
 
 Notes: opened 2026-11-29, chosen by the reviewer: the last manual
 before the conventions manual, 606 lines, with 735 lines in its five

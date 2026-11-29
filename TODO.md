@@ -97,6 +97,18 @@
         and a search for it finds the idea, not noise: "Writing" stood
         on 149 lines of Living Text, "plain writing" on 1 (2026-11-28,
         the writing manual's Plan Step, decision E).
+      - at a Plan Step's opening, a text of the layers already written
+        on the subject, from its own sources, is the main text: today's
+        text is input, checked against it for what it missed, never
+        brought in as a rule (2026-11-29, the exchange manual's Plan
+        Step, decision F).
+      - at a Plan Step's opening, the part check greps what points at
+        each file planned to go: 45 lines in 25 shipped files pointed
+        at the delivered-copies Agent Rule, found only at stage 4
+        (2026-11-29, the same Plan Step, decision I).
+      - a waiting text's trigger names the first moment it is needed:
+        the Backend Kit's files first leave at a birth, before any Kit
+        Update (2026-11-29, the same Plan Step, decision I).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
