@@ -76,6 +76,8 @@ The evaluation at its tenth use, counting the run it was drafted from, changes n
 
 *This repo, the writing manual's Plan Step, 2026-11-28.* Read one Backbone Idea, plain writing, whole, with its two Problem Domain Ideas side by side: 3 findings, all fixed. Taught: question 2 found two lines that retold the Backbone Idea, though stage 2 had planned each idea as what differs; the questions were asked of the Problem Domain Ideas only. Still not known: whether the questions fit a Backbone Idea.
 
+*This repo, the shapes manual's Plan Step, 2026-11-29.* Read one Backbone Idea, Output Shapes, whole, with its one Problem Domain Idea beside it, the four questions asked of the Backbone Idea too: 7 findings, 2 in the Backbone Idea and 5 in the Problem Domain Idea, all fixed. Taught: questions 3 and 4 each found one in the Backbone Idea, and question 2 fit it, asked as "does it hold anything only one Problem Domain holds?"; a Problem Domain Idea drafted right after its Backbone Idea still retold it, or another idea, in 3 places (S4 to S6). Still not known: whether an Adapted Case is checked the same way.
+
 ---
 
 ## Decisions
