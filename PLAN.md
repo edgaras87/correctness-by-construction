@@ -151,7 +151,7 @@ Goal: every part of the shapes manual, `docs/conventions/shapes/`,
 stands at its layer, and the manual is gone; Output Shapes is a
 Backbone Idea, with a Problem Domain Idea in CBC backend design and
 the Backend Kit's Adapted Case for the shapes-lifecycle Agent Rule.
-Now: stage 3, the Problem Domain Idea.
+Now: stage 4, the Backend Kit's Adapted Case.
 Gate:
 
 **At the opening.**
@@ -187,11 +187,11 @@ Gate:
       output (decision B). The three untried cases are its open
       questions, each with its trigger (decision B). CBC Run 3's case
       is named in its header's first sources (2026-11-29, `cff4e269`).
-- [ ] Output Shapes has a Problem Domain Idea in CBC backend design,
+- [x] Output Shapes has a Problem Domain Idea in CBC backend design,
       `knowledge/problem-domain-ideas/cbc-backend-design/output-shapes-in-cbc-backend-design.md`,
       with its row in §3.2.2's table. It holds what CBC backend design
       adds, a lived case only as the reason for a line, in its
-      header's first sources.
+      header's first sources (2026-11-29, `d7c2a503`).
 - [ ] Keeping knowledge has no Problem Domain Idea of Output Shapes,
       and this repo no Adapted Case of it (decision A).
 - [ ] The Backend Kit's shapes-lifecycle Agent Rule,

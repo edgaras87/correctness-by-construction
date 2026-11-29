@@ -1,7 +1,3 @@
----
-foundation: practice, under the shapes convention
----
-
 # The Enemy Collision Kill Shape
 
 **Governs:** how an Enemy Collision Kill is written in the System
@@ -14,7 +10,7 @@ Collision.
 <!-- An Output Shape: what a kind of output looks like, its form and never
      its content. Read at CBC Framing's Plan Step Gate, never while the
      Enemy Collision Kills are written. How Output Shapes live is
-     .claude/rules/shapes-lifecycle.md, and not repeated here. -->
+     .claude/rules/shapes-lifecycle.md, and not repeated here. Why it is as it is: the Adapted Understanding Text of the Backend Kit's Adapted Case for Output Shapes, kept in the Maintainer Repo. -->
 
 ## What this document controls
 

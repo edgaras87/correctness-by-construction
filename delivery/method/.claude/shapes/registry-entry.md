@@ -1,7 +1,3 @@
----
-foundation: practice, under the shapes convention
----
-
 # The Invariant Slice Entry Shape
 
 **Governs:** how one Invariant Slice Entry is written in the
@@ -15,7 +11,7 @@ Slice Record.
      its content. Read at CBC Framing's Plan Step Gate, and at each
      Invariant Slice Close, never while the Invariant Slice Entry is written. How Output Shapes
      live is .claude/rules/shapes-lifecycle.md, and not repeated
-     here. -->
+     here. Why it is as it is: the Adapted Understanding Text of the Backend Kit's Adapted Case for Output Shapes, kept in the Maintainer Repo. -->
 
 ## What this document controls
 

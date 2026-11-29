@@ -1,8 +1,9 @@
 ---
 paths:
   - ".claude/shapes/**"
-foundation: the shapes convention
 ---
+
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for Output Shapes, a Paths Rule. Why it is as it is: its Adapted Understanding Text, kept in the Maintainer Repo. -->
 
 # Output Shapes
 

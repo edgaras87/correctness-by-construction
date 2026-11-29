@@ -1,7 +1,3 @@
----
-foundation: practice, under the shapes convention
----
-
 # The Evidence Test Shape
 
 **Governs:** how an Evidence Test is written: the first line of its
@@ -14,7 +10,7 @@ Guarantee it answers, come from the Invariant Slice Record.
      while a test is written. How Output Shapes live is
      .claude/rules/shapes-lifecycle.md, and not repeated here. When a
      Red Run counts is the cbc-slice Agent Skill's Stage 3
-     (.claude/skills/cbc-slice/SKILL.md), not this Output Shape's. -->
+     (.claude/skills/cbc-slice/SKILL.md), not this Output Shape's. Why it is as it is: the Adapted Understanding Text of the Backend Kit's Adapted Case for Output Shapes, kept in the Maintainer Repo. -->
 
 ## What this document controls
 

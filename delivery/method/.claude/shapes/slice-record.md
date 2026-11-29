@@ -1,7 +1,3 @@
----
-foundation: practice, under the shapes convention
----
-
 # The Invariant Slice Record Shape
 
 **Governs:** how an Invariant Slice Record is laid out, and how each
@@ -12,7 +8,7 @@ attack, and what holds it comes from the plan.
 <!-- An Output Shape: what a kind of output looks like, its form and never
      its content. Read at an Invariant Slice's Plan Step Gate, never
      while the Invariant Slice Record is written. How Output Shapes live is
-     .claude/rules/shapes-lifecycle.md, and not repeated here. -->
+     .claude/rules/shapes-lifecycle.md, and not repeated here. Why it is as it is: the Adapted Understanding Text of the Backend Kit's Adapted Case for Output Shapes, kept in the Maintainer Repo. -->
 
 ## What this document controls
 
