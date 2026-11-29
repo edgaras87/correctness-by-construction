@@ -149,7 +149,7 @@ Goal: every part of the concept, `concept/`, and of the Idea-to-Output
 Model's §5 is held by CBC design, at layer 1, or by CBC design, in CBC
 backend design, at layer 2, or was judged not needed; `concept/` stays
 shipped, its text unchanged, as their follower.
-Now: stage 4, the followers.
+Now: stage 5, the idea reread.
 Gate:
 
 **At the opening.**
@@ -195,30 +195,36 @@ Gate:
       keeps pointing at `docs/concept/` (decision A)
       (2026-11-29, `c8d78684`: all in CBC design §1; the search found
       each only in the method glossary).
-- [ ] Each of the five chapters carries one header line naming the two
-      texts it follows. No other line of `concept/` changes (decision A).
-- [ ] The Idea-to-Output Model's §5 points at its new homes, and its
+- [x] Each of the five chapters carries one header line naming the two
+      texts it follows. No other line of `concept/` changes (decision A)
+      (2026-11-29, `edc509ab`).
+- [x] The Idea-to-Output Model's §5 points at its new homes, and its
       header no longer lists §5 as waiting. The model stays, for §1 to
-      §3.1.
-- [ ] The layers of knowledge, in keeping knowledge, names the two
+      §3.1 (2026-11-29, `edc509ab`).
+- [x] The layers of knowledge, in keeping knowledge, names the two
       texts as homes in §3.1's and §3.2.2's tables; its §3's item 5
       and §5's question 2 say the description's form, and whether a
-      Backend Repo may change it, waits for the delivery's Plan Step.
-- [ ] `ARCHITECTURE.md` §1.1, *The concept*, says the concept's
+      Backend Repo may change it, waits for the delivery's Plan Step
+      (2026-11-29: the tables in `c8d78684` and `8c36df30`, item 5 and
+      question 2 in `edc509ab`).
+- [x] `ARCHITECTURE.md` §1.1, *The concept*, says the concept's
       canonical text is now the two texts, and `concept/` their
-      shipped follower.
-- [ ] TODO's "Split the concept into general understanding, the Backend
+      shipped follower (2026-11-29, `edc509ab`).
+- [x] TODO's "Split the concept into general understanding, the Backend
       Kit's backend case and their instructions, losing nothing" is
       reworded for what is left: the Method Group's labels and split,
       and the description's form. "Try CBC design on the finished
       Common Ground Problem" is checked against its trigger, the
       concept's split done. The map's five rows for `concept/` say
-      where each chapter's parts went.
-- [ ] Every Living Text that names `concept/` as the concept's one home
+      where each chapter's parts went (2026-11-29, `032dce5a`: the
+      trial now waits for the way chosen).
+- [x] Every Living Text that names `concept/` as the concept's one home
       names the two texts, or is a shipped file that keeps
       `docs/concept/` (decision A). The Foundation Check Agent Rule's
       step 1 is read against this: it lists `concept/` as a Canonical
-      Description.
+      Description (2026-11-29, `edc509ab`; the step stands unchanged,
+      on the reviewer's word: a Change Walk on `concept/` still finds
+      the Agent Skills on it).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section. The idea-reread Approach on Trial has no *Gates* section; its
