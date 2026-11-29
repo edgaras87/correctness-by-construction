@@ -4,7 +4,7 @@
 What it is: a Backbone Idea, bound to no Problem Domain, and its one home (knowledge/backbone-ideas/layers-of-knowledge.md §3.1, The Backbone Idea layer).
 Its place in the repo: knowledge/backbone-ideas/ (ADR-0084).
 Why it is an idea of its own: both Problem Domains work by it (temp/rewrite-map.md §10, Shared questions, QUESTION-7; PLAN.md, the agent-arrangement manual's Plan Step, decision A).
-Its first sources, input and not rules: the agent-arrangement manual, docs/conventions/agent-arrangement/README.md, deleted on 2026-11-27, its last state in git at bd6941d6: its opening; What it is for; §1 to §4; from §5, what holds for any tool: a Paths Rule's condition is a place, and a comment the tool drops costs nothing; from Why it arrives this way, the Entry File's rules in its comments.
+Its first sources, input and not rules: the agent-arrangement manual, docs/conventions/agent-arrangement/README.md, deleted on 2026-11-27, its last state in git at bd6941d6: its opening; What it is for; §1 to §4; from §5, what holds for any tool: a Paths Rule's condition is a place, and a comment the tool drops costs nothing; from Why it arrives this way, the Entry File's rules in its comments. For §7's last three paragraphs: the conventions manual, docs/conventions/conventions/README.md, its last state in git at 422fb626: §1.4, Agent Skill Stages, whose story is devlog 2026-10-17, later, the skill rewrite; from §1.5, the search before a name, after three shared names (ADR-0078), and a new Agent Skill named by a verb; and the Idea-to-Output Model, docs/models/idea-to-output.md §6.2, What a convention asserts, at 422fb626: that a rule may be broken with a reason.
 The evidence of the failure §2 names, seen in a Problem Domain's work: the handbook, the repo that held the working arrangement before the Maintainer Repo, restated its ideas' rules in its Entry File, which grew to 98 lines, split across two files, with three copies of one rule that disagreed (the agent-arrangement manual, What it is for, at bd6941d6; ADR-0038, 1c).
 What stands on it: its Problem Domain Ideas, one for each Problem Domain. Each points here, and never retells it.
 How it is edited:
@@ -23,6 +23,7 @@ Its neighbours: the records the Entry File's Records Table lists are records' (`
 
 - **Agent Rule:** a file of instructions the tool loads by itself, not by the agent's choice: in every session, or, as a Paths Rule, when the agent touches a file at a path it names.
 - **Agent Skill:** a file of instructions for one kind of work, read when that work begins.
+- **Agent Skill Stage:** one phase of an Agent Skill, numbered, under its own heading.
 - **Decisions Log:** the record of how a repo's agent files changed: each entry dated, with what changed, why, and what was rejected.
 - **Local Rule:** a rule of one repo only that has no moment, written in its Entry File.
 - **Paths Rule:** an Agent Rule loaded when the agent touches a file at a path it names.
@@ -35,6 +36,7 @@ Borrowed:
 | Backbone Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Enforcement Gate | `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms* |
 | Entry File | `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms* |
+| Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 | Problem Domain | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Pushed Channel | `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms* |
@@ -135,11 +137,20 @@ An Agent Rule is loaded by the tool, not chosen by the agent. A Paths Rule loads
 
 An Agent Rule loaded in every session is the Entry File by another name, and fails its first test (§5), since it is true in any repo. It passes in one case: an idea whose moment is every task, such as every answer and every record written, which no path, Agent Skill or record header reaches at all of them. Then the Agent Rule is that idea's own channel, made from its home. It is paid in every session, like the Entry File (§6), so few ideas qualify.
 
+A rule in an Agent Skill or Agent Rule is a rule, not a method the work must follow. The work may break one in a case it does not fit, and writes down why in its records. Where the work shows that the rule does not fit, the text is changed by the arrow *fit* (`knowledge/backbone-ideas/change.md` §4, *The arrows*).
+
+An Agent Skill's phases are Agent Skill Stages, each under its own heading: "Stage 2 — <its act>". They are numbered from 0 when the first opens the work or checks that it can start, and from 1 when the first is the work itself. They are never called steps: a Plan Step's live status names the Agent Skill Stage it is in, and one word for both would read "Step 3" inside a Step. A numbered instruction inside an Agent Skill Stage is not a phase, and may be called a step.
+
+A new name for an Agent Skill or Agent Rule repeats no idea's, Agent Skill's or Agent Rule's: a search for it, before it is given, finds none, since a shared name makes every search for one find both. A new Agent Skill is named by its act, a verb. It names the work about to begin, and never shares a name with the idea it applies, which is a noun.
+
 **Rules:**
 
 - A rule whose moment is an action goes in an Agent Skill. A rule bound to a place goes in a Paths Rule.
 - An Agent Rule loaded in every session carries one idea whose moment is every task. Any other rule in one fails the Entry File's tests.
 - Each such Agent Rule is one idea's own file, made from its home, never a restatement.
+- A rule may be broken in a case it does not fit, with the reason written in the work's records.
+- An Agent Skill's phases are Agent Skill Stages: numbered from 0 when the first opens or checks the work, from 1 otherwise, and never called steps.
+- A new name is searched for first, and repeats no idea's, Agent Skill's or Agent Rule's. A new Agent Skill is named by its act, a verb.
 
 ## 8. The Decisions Log
 

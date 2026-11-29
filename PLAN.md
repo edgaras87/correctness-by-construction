@@ -166,36 +166,48 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] Agent files holds the facts the part check found in no text of
+- [x] Agent files holds the facts the part check found in no text of
       the layers (decision A)
       (`knowledge/backbone-ideas/agent-files.md` §7, *Agent Skills and
       Agent Rules*):
-      - a rule is one sentence, in the imperative;
-      - a worked example in a code block is exempt;
-      - what a rule is not is said only when a project lived the
-        misreading;
-      - a rule may be broken, with the reason written down; a rule
+      - ~~a rule is one sentence, in the imperative~~ (struck at stage
+        1, decision C: 29 of our 49 numbered rules go on after the
+        bold lead, and one home §7 already says a rule explains
+        nothing);
+      - ~~a worked example in a code block is exempt~~ (struck at
+        stage 1, decision C: it qualified the line above);
+      - ~~what a rule is not is said only when a project lived the
+        misreading~~ (struck at stage 1, decision C: no record of its
+        case, and plain writing cuts what adds nothing);
+      - a rule may be broken, with the reason written down; ~~a rule
         broken with no reason and no harm asked for nothing a project
-        needs, a lesson by Change's arrow *lesson*;
-      - an Agent Skill's trigger says when to read it, never what its
-        rule is;
+        needs, a lesson by Change's arrow *lesson*~~ (the second half
+        struck at stage 1, decision C: never seen, and Change's arrow
+        *fit* takes a rule that does not fit);
+      - ~~an Agent Skill's trigger says when to read it, never what its
+        rule is~~ (struck at stage 1, decision C: all 6 of our Agent
+        Skills say what, then when);
       - Agent Skill Stages: the heading, the numbering, and why not
         "Step";
       - a name is grepped before it is given, an Agent Skill is named
-        by its act, a verb, and a file is written with its kind in
-        text.
-      No section of agent files is renumbered.
-- [ ] Agent Skill Stage is a Defined Term in agent files §1, by the
+        by its act, a verb, ~~and a file is written with its kind in
+        text~~ (struck at stage 1, decision C: the writing Agent Rule's
+        rule 6 says it).
+      No section of agent files is renumbered (2026-11-29, stage 1's
+      commit: four facts, in §7's last three paragraphs and **Rules**).
+- [x] Agent Skill Stage is a Defined Term in agent files §1, by the
       defined-terms Agent Rule, and agent files' Problem Domain Ideas
-      still point at it and retell nothing.
-- [ ] Each part of the manual's §1 and §3, and of the Idea-to-Output
+      still point at it and retell nothing (2026-11-29, stage 1's
+      commit; neither Problem Domain Idea speaks of stages or names).
+- [x] Each part of the manual's §1 and §3, and of the Idea-to-Output
       Model's §6, ends as the part check found it, and the commit that
       ends it names where: in agent files, held already by a text of
       the layers, or judged not needed. §3's last step, the birth entry
       in a Backend Repo's Decisions Log, is checked against TODO's
       "Write the birth Agent Skill while the first Backend Repo is
       born" (the exchange manual's Plan Step, decision F, for Change as
-      the main text).
+      the main text) (2026-11-29, stage 1's commit; the birth entry
+      waits with the Backend Kit's Decisions Log stub).
 - [ ] The manual's §2 and its own sections go by QUESTION-4
       (`temp/rewrite-map.md` §10, *Shared questions*).
 - [ ] The Foundation Line stays only in the 6 shipped files that wait.
@@ -289,9 +301,14 @@ the Idea-to-Output Model's §6 and the Agent Model's §9, in git at
 - not needed, on the reviewer's word: the Agent Model's §9, "no field
   in a file names a channel": a file's kind and place give its
   channel, and nobody proposed such a field;
-- still to be judged, at stage 1: §1.2's "`name` equals the folder's
-  name", the tool's own rule; the Idea-to-Output Model's §6.3, a
-  convention against the concept.
+- not needed, on the reviewer's word at stage 1: §1.2's "`name`
+  equals the folder's name", the tool's own rule, whose path the Tool
+  Binding gives; the Idea-to-Output Model's §6.3, a convention against
+  the concept, since no convention is left, and the concept's half is
+  the model's §5 and QUESTION-3;
+- not needed: §3's last step, the birth entry, which sits in the
+  Backend Kit's Decisions Log stub and waits with TODO's "Bring the
+  Backend Kit's waiting files to Change's way".
 Decisions, each on the reviewer's word:
 - A: no new idea. The map planned one, how instructions are written
   for an agent (QUESTION-5 and QUESTION-7). The seven facts are about
@@ -305,6 +322,17 @@ Decisions, each on the reviewer's word:
   rewrite. One home §7 already says a text names what it stands on,
   and fixes no form. Whether the line comes back, as a field a script
   reads, is left to TODO's checks item; nothing here rules it out.
+- C, at stage 1: each of the seven facts was measured against our own
+  Agent Skills and Agent Rules before it was written. Four stand,
+  each true of our files and needed: a rule may be broken with a
+  reason; Agent Skill Stages; a name searched for first; a new Agent
+  Skill named by a verb, which every Agent Skill since the rule,
+  3 of 3, follows. The rest are struck in the gate item, each with
+  why. Of the two facts decision A took in on the reviewer's word, it
+  undoes one, what a rule is not, and half of the other, the test of
+  what a rule asserts, which was never seen.
+  The 3 noun names of ours stay; TODO's "Consider renaming our three
+  noun-named Agent Skills" weighs them.
 Not a decision: the glossary's Names follow its header comment and
 QUESTION-2.
 Stages:
