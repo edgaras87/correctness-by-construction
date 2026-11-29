@@ -151,7 +151,7 @@ Goal: every part of the shapes manual, `docs/conventions/shapes/`,
 stands at its layer, and the manual is gone; Output Shapes is a
 Backbone Idea, with a Problem Domain Idea in CBC backend design and
 the Backend Kit's Adapted Case for the shapes-lifecycle Agent Rule.
-Now: stage 4, the Backend Kit's Adapted Case.
+Now: stage 5, the map's §8 rows.
 Gate:
 
 **At the opening.**
@@ -194,28 +194,30 @@ Gate:
       header's first sources (2026-11-29, `d7c2a503`).
 - [ ] Keeping knowledge has no Problem Domain Idea of Output Shapes,
       and this repo no Adapted Case of it (decision A).
-- [ ] The Backend Kit's shapes-lifecycle Agent Rule,
+- [x] The Backend Kit's shapes-lifecycle Agent Rule,
       `delivery/container/.claude/rules/shapes-lifecycle.md`, is the
       Instruction Text of an Adapted Case at layer 3, with its Adapted
       Understanding Text at
       `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/shapes-lifecycle/understanding.md`.
       It stays where it is until the exchange is rewritten, and carries
-      no Foundation Line (decision C).
-- [ ] The method's four Output Shapes,
+      no Foundation Line (decision C) (2026-11-29, `35c1ac8e`).
+- [x] The method's four Output Shapes,
       `delivery/method/.claude/shapes/`, carry no Foundation Line; each
       names the Backend Kit's Adapted Understanding Text for Output
       Shapes as what it stands on. The conventions manual's §1.3, *The
       Foundation Line*, no longer lists a shipped Output Shape or the
-      value `practice, under the shapes convention` (decision C).
+      value `practice, under the shapes convention` (decision C)
+      (2026-11-29, `35c1ac8e`).
 - [x] Output Shape is defined in the Backbone Idea. Every Borrow Table
       row, glossary entry and Defined Terms line that named the manual
       or the Idea-to-Output Model for it names the Backbone Idea. The
       Idea-to-Output Model's Output Shape and *governs* have landed,
       and its list of what waits no longer names them (2026-11-29,
       `2f5604e3`; its follower `2b28b920`).
-- [ ] The map's §8 row on how a Work Approach and an Output Shape
+- [x] The map's §8 row on how a Work Approach and an Output Shape
       divide an output ends here (decision B); its row on our own
-      forms lands with the exchange manual (decision A).
+      forms lands with the exchange manual (decision A) (2026-11-29,
+      in the commit that ticks this).
 - [ ] Each part the map's §9 lists for the manual has landed, or was
       judged not needed, and the commit that ends it names where.
 - [ ] The manual is gone, and every Living Text that named its path,
