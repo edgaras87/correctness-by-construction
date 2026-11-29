@@ -142,3 +142,178 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: Rewrite the conventions manual into the layers  (the commit-messages Agent Skill)    [~]
+
+Goal: every part of the conventions manual, `docs/conventions/conventions/`,
+and of the Idea-to-Output Model's §6 is held by a text of the layers,
+or was judged not needed; what no text held lands in agent files; the
+manual, the convention-manual Agent Rule and the conventions index are
+gone.
+Now: stage 1, the missing facts into agent files.
+Gate:
+
+**At the opening.**
+
+- [x] The Plan Step's branch `conventions-2026-11-29`, if it has one, is
+      cut from main, and nothing of the Plan Step was done on main
+      (2026-11-29, cut at `ab9c2950`, before the opening commit).
+- [x] This Plan Step Gate was written before the work started
+      (2026-11-29, in the Plan Step's opening commit).
+- [x] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the map, `temp/rewrite-map.md` §9, *Every text*, and
+      §10, *Shared questions*, and from the exchange manual's Plan Step.
+
+**The Plan Step's own items.**
+
+- [ ] Agent files holds the facts the part check found in no text of
+      the layers (decision A)
+      (`knowledge/backbone-ideas/agent-files.md` §7, *Agent Skills and
+      Agent Rules*):
+      - a rule is one sentence, in the imperative;
+      - a worked example in a code block is exempt;
+      - what a rule is not is said only when a project lived the
+        misreading;
+      - a rule may be broken, with the reason written down; a rule
+        broken with no reason and no harm asked for nothing a project
+        needs, a lesson by Change's arrow *lesson*;
+      - an Agent Skill's trigger says when to read it, never what its
+        rule is;
+      - Agent Skill Stages: the heading, the numbering, and why not
+        "Step";
+      - a name is grepped before it is given, an Agent Skill is named
+        by its act, a verb, and a file is written with its kind in
+        text.
+      No section of agent files is renumbered.
+- [ ] Agent Skill Stage is a Defined Term in agent files §1, by the
+      defined-terms Agent Rule, and agent files' Problem Domain Ideas
+      still point at it and retell nothing.
+- [ ] Each part of the manual's §1 and §3, and of the Idea-to-Output
+      Model's §6, ends as the part check found it, and the commit that
+      ends it names where: in agent files, held already by a text of
+      the layers, or judged not needed. §3's last step, the birth entry
+      in a Backend Repo's Decisions Log, is checked against TODO's
+      "Write the birth Agent Skill while the first Backend Repo is
+      born" (the exchange manual's Plan Step, decision F, for Change as
+      the main text).
+- [ ] The manual's §2 and its own sections go by QUESTION-4
+      (`temp/rewrite-map.md` §10, *Shared questions*).
+- [ ] The Foundation Line stays only in the 6 shipped files that wait.
+      TODO's "Bring the Backend Kit's waiting files to Change's way"
+      says their line goes then. TODO's "Decide how texts are checked
+      to stay true after the rewrite" gains the Idea: whether a text
+      names what it stands on in a field a script reads, such as the
+      Foundation Line, or in its header comment (decision B).
+- [ ] The Foundation Check Agent Rule's step 1 lists only files that
+      still carry a Foundation Line: `.claude/skills/`, `.claude/rules/`
+      and the manuals leave. Its Adapted Understanding Text agrees.
+- [ ] The Idea-to-Output Model's §6 points at agent files, and its
+      header no longer lists §6 as waiting. The model stays, for §1 to
+      §3.1 and §5.
+- [ ] The convention-manual Agent Rule is gone, with an entry in
+      `.claude/decisions.md`.
+- [ ] The conventions index, `docs/conventions/README.md`, is gone, and
+      `ARCHITECTURE.md` §1.2, *The conventions*, says what stands now.
+- [ ] TODO's four items on the manual, the index and the model's §6
+      are each reworded, or leave, with why in the commit: "Make the
+      conventions index a full Local Map", "Choose whether a manual is
+      called a concept", "Write an Agent Rule that writes an Agent
+      Skill or Agent Rule from its convention", and "Read text for its
+      level in the chain, the Levels Finding Kind, both ways across
+      each boundary".
+- [ ] Each Glossary Name whose home is the manual points at its new
+      home, or at the manual's last state in git while a text still
+      uses it (`docs/glossary.md`, its header comment; QUESTION-2):
+      Convention Seat, Convention Manual, Foundation Line, Agent Skill
+      Stage, and the Agent Skill entry's pointer on naming.
+- [ ] Each part the map's §9 lists for the manual, the convention-manual
+      Agent Rule and the index has landed, or was judged not needed,
+      and the commit that ends it names where. QUESTION-5 and
+      QUESTION-7 no longer plan a new idea of how instructions are
+      written for an agent (decision A).
+- [ ] The manual is gone, and every Living Text that named its path,
+      sections or name names where each part now stands
+      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*).
+
+**Known already.** The commit-messages Agent Skill has no *Gates*
+section; the own items stand alone.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `conventions-2026-11-29` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      use's dated note, and was handed over for evaluation
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      None is planned: the idea reread opens when a Plan Step writes a
+      Problem Domain Idea, and this one writes none.
+
+Notes: opened 2026-11-29, the last manual: 371 lines, with the
+convention-manual Agent Rule, 102 lines, and the conventions index,
+51 lines. 46 lines in 18 Living Text files name the manual, 12 of
+them in the two files that go.
+The part check, run before this opening: of the manual's §1 and §3,
+the Idea-to-Output Model's §6 and the Agent Model's §9, in git at
+`bd6941d6`, seven facts are in no text of the layers. The rest:
+- held already: §1's three kinds and our own files, agent files §1
+  and §7, records §13; the Master Copy, Change, in keeping knowledge;
+  a rule explains nothing, one home §7; a decision in a footer, one
+  home §6; a Fact Reference, one home, in keeping knowledge §2; §3's
+  steps, Change §3, layers §3.4, layers in keeping knowledge §3.5,
+  records, commit messages §4 and agent files §8; the Agent Model's
+  §9, which file carries a rule, agent files §7 and how an agent works
+  §7;
+- going: §2 and the manual's own sections, by QUESTION-4; §1.3's list
+  of the kinds that carry no Foundation Line; §1.5's three shared
+  names, whose manuals are gone; §3's index step, CHANGELOG line and
+  "no Plan Step";
+- not needed, on the reviewer's word: the Agent Model's §9, "no field
+  in a file names a channel": a file's kind and place give its
+  channel, and nobody proposed such a field;
+- still to be judged, at stage 1: §1.2's "`name` equals the folder's
+  name", the tool's own rule; the Idea-to-Output Model's §6.3, a
+  convention against the concept.
+Decisions, each on the reviewer's word:
+- A: no new idea. The map planned one, how instructions are written
+  for an agent (QUESTION-5 and QUESTION-7). The seven facts are about
+  what goes in an Agent Skill or Agent Rule, and the rules in them,
+  which is agent files' subject: a new idea would point back at agent
+  files §7 for nearly everything, and two texts on one subject can
+  drift. Two of the seven are in on the reviewer's word: what a rule
+  is not, said only when lived; and what a rule asserts. A first
+  opening, `5781c1fa`, planned the new idea, and was reset.
+- B: the Foundation Line is not brought into the layers by this
+  rewrite. One home §7 already says a text names what it stands on,
+  and fixes no form. Whether the line comes back, as a field a script
+  reads, is left to TODO's checks item; nothing here rules it out.
+Not a decision: the glossary's Names follow its header comment and
+QUESTION-2.
+Stages:
+1. the missing facts into agent files, and the part check's endings;
+2. TODO's four items and two Ideas;
+3. the agent files: the convention-manual Agent Rule goes, the
+   Foundation Check's step 1, the decisions log;
+4. the glossary;
+5. the manual and the index go; every pointer, `ARCHITECTURE.md`,
+   the Idea-to-Output Model and the map follow;
+6. the close.
+Noticed for other ideas: none yet.
