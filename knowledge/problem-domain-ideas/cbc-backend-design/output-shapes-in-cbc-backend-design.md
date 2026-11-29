@@ -8,7 +8,7 @@ Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0
 Its first sources, input and not rules:
 - the shapes manual, docs/conventions/shapes/README.md, deleted on 2026-11-29, its last state in git at d53123af: The seats, both; §2.4, where trial evidence is kept; §3, its folder and its example; §4, but §4.1 and §4.3; §4.2's second paragraph (PLAN.md, the shapes manual's Plan Step, its part check);
 - the Backend Kit's shapes-lifecycle Agent Rule, delivery/container/.claude/rules/shapes-lifecycle.md: §3, a delivered Output Shape changed; §4, an Output Shape naming work; §5, offering one back.
-The reason for §4: an Output Shape the Backend Kit held was written from CBC Run 3's records, a Backend Repo when Backend Repos were called CBC Runs, and the next Backend Repo may build the same problem (the shapes manual, §4.2; ADR-0052).
+The reason for §4: an Output Shape the Backend Kit held was written from CBC Run 3's records, a Backend Repo when Backend Repos were called CBC Runs, and the next Backend Repo may build the same problem (the shapes manual, What this is made usable as, its second item, and §4.2; ADR-0052).
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
 
@@ -40,7 +40,7 @@ A Backend Repo keeps its Output Shapes in one folder, which nothing loads (`know
 
 **Rules:**
 
-- A Backend Repo's Output Shapes, the Backend Kit's and its own, sit in one folder.
+- The Backend Kit's Output Shapes and the Backend Repo's own share that one folder.
 
 ## 3. Output Shapes from the Backend Kit
 
@@ -48,13 +48,12 @@ An Output Shape the Backend Kit holds reaches a Backend Repo as a Backend Kit Co
 
 When a difference at the Plan Step Gate ends with the Output Shape wrong, or with both moving, a Backend Kit Copy changes. It is a Backend Kit Copy Change like any other (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*).
 
-When an Output Shape is changed so that it names a part only the work can produce, the Instruction Text that runs the work is checked. A check seen failing at the moment it should can only be known by looking at that moment. If the Instruction Text does not ask for the part, its Backend Kit Copy changes too, as a Backend Kit Copy Change.
+When an Output Shape comes to name a part only the work can produce, the Instruction Text that runs the work must ask for it (`knowledge/backbone-ideas/output-shapes.md` §5, *Read only after the work*). A check seen failing at the moment it should is such a part: it can only be known by looking at that moment. In a Backend Repo both are Backend Kit Copies, so when the Instruction Text does not ask, its change is a Backend Kit Copy Change too.
 
 **Rules:**
 
 - The Backend Kit's Output Shape reaches a Backend Repo with the part of the Backend Kit whose output it shapes.
-- A change to the Backend Repo's Backend Kit Copy of an Output Shape is a Backend Kit Copy Change.
-- When an Output Shape comes to name a part only the work can produce, the Instruction Text that runs the work asks for it, or changes too.
+- A change to a Backend Kit Copy of an Output Shape, or of the Instruction Text that must ask for a part it names, is a Backend Kit Copy Change.
 
 ## 4. The Backend Kit's illustrations
 
@@ -66,16 +65,15 @@ An Output Shape the Backend Kit holds carries its illustrations from the Backend
 
 ## 5. A Backend Repo's own Output Shapes
 
-A Backend Repo writes its own Output Shapes from its own outputs (`knowledge/backbone-ideas/output-shapes.md` §3, *How an Output Shape is written*). An Output Shape it wrote is Knowledge on Trial: a text's form, used before it is judged. It reaches the Maintainer Repo when it is handed over at the Backend Repo's close, and the Maintainer Repo takes its skeleton and leaves its illustrations. How Knowledge on Trial travels back is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §5, *Open questions*, question 5).
+A Backend Repo writes its own Output Shapes from its own outputs (`knowledge/backbone-ideas/output-shapes.md` §3, *How an Output Shape is written*). An Output Shape it wrote is Knowledge on Trial: a text's form, used before it is judged. It reaches the Maintainer Repo when it is handed over at the Backend Repo's close (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.7, *The cases*), and the Maintainer Repo takes its skeleton and leaves its illustrations (`knowledge/backbone-ideas/output-shapes.md` §6, *Its two layers*). How Knowledge on Trial travels back is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §5, *Open questions*, question 5).
 
 **Rules:**
 
 - A Backend Repo's own Output Shape is Knowledge on Trial, handed over at its close.
-- The Maintainer Repo takes its skeleton, never its illustrations.
 
 ## 6. Trial evidence
 
-The Maintainer Repo keeps trial evidence of its own: outputs of earlier Backend Repos, kept so that a later one can be measured for independence. No Backend Repo is ever shown it. Which of what it keeps is trial evidence, and which could be an Output Shape, is not yet sorted.
+The Maintainer Repo keeps trial evidence of its own: outputs of earlier Backend Repos, kept so that a later one can be measured for independence. No Backend Repo is ever shown it. Which of what it keeps is trial evidence, and which could be an Output Shape, is not yet sorted (`temp/rewrite-map.md` §8, *Items from TODO*, its row on `docs/baselines/`).
 
 **Rules:**
 
