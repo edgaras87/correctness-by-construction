@@ -78,6 +78,8 @@ The evaluation at its tenth use, counting the run it was drafted from, changes n
 
 *This repo, the shapes manual's Plan Step, 2026-11-29.* Read one Backbone Idea, Output Shapes, whole, with its one Problem Domain Idea beside it, the four questions asked of the Backbone Idea too: 7 findings, 2 in the Backbone Idea and 5 in the Problem Domain Idea, all fixed. Taught: questions 3 and 4 each found one in the Backbone Idea, and question 2 fit it, asked as "does it hold anything only one Problem Domain holds?"; a Problem Domain Idea drafted right after its Backbone Idea still retold it, or another idea, in 3 places (S4 to S6). Still not known: whether an Adapted Case is checked the same way.
 
+*This repo, the concept split's Plan Step, 2026-11-29.* Read one Backbone Idea, CBC design, whole, with its one Problem Domain Idea beside it, the four questions asked of both: 6 findings, 1 in the Backbone Idea and 5 in the Problem Domain Idea, all fixed. Taught: question 2 found 5 retellings in a Problem Domain Idea written to keep a source's words whole, as the shapes run found 3 in one drafted right after its Backbone Idea; question 4 found a word made general that changed a claim, "care" for code review. Still not known: whether an Adapted Case is checked the same way.
+
 ---
 
 ## Decisions
