@@ -1,5 +1,10 @@
 # CBC Framing
 
+<!-- Follows CBC design and its backend case, kept in the Concept Deliverer:
+     knowledge/backbone-ideas/cbc-design.md and
+     knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md.
+     A change is made there first, then here. -->
+
 The first part of the work: turning an idea into a defined system — on
 paper, before any code and before any technology choice. CBC Framing
 ends when the Falsifiable Promise is stated, the world is described,

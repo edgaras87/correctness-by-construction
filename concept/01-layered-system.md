@@ -1,5 +1,10 @@
 # The Layered System
 
+<!-- Follows CBC design and its backend case, kept in the Concept Deliverer:
+     knowledge/backbone-ideas/cbc-design.md and
+     knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md.
+     A change is made there first, then here. -->
+
 The world model half of the discipline: a containment description of
 reality, five nested boxes. The layering is not administrative. Each
 layer produces the precondition the next one needs to be a well-posed

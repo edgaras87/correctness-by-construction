@@ -1,5 +1,10 @@
 # System Guarantees and Structural Walls
 
+<!-- Follows CBC design and its backend case, kept in the Concept Deliverer:
+     knowledge/backbone-ideas/cbc-design.md and
+     knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md.
+     A change is made there first, then here. -->
+
 What the discipline actually produces: not documents, which only
 carry them, but *objects*, whatever their recorded form. Five of them, in
 dependency order, and then the hierarchy that decides whether a System

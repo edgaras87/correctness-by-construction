@@ -101,7 +101,7 @@ The Backend Kit is layer 3's set for the Backend Repos' Problem Domain, the pict
 2. their Adapted Cases for designing a backend: agent work, and CBC system design (§3.3.2);
 3. the Defined Terms the Adapted Cases use;
 4. the forms a Backend Repo's records start from. They go once, at birth, and are the Backend Repo's own after it;
-5. a description of CBC system design for the Backend Repo's readers, as adapted to its kind of system. Its form is decided when the concept is split, and so is whether a Backend Repo may change it.
+5. a description of CBC system design for the Backend Repo's readers, as adapted to its kind of system. Today it is `concept/`, shipped as `docs/concept/`, following CBC design and CBC design, in CBC backend design (§3.1, §3.2.2). Whether it is retired, its form, and whether a Backend Repo may change it, are decided when the Backend Kit's Adapted Cases for CBC system design are rewritten into the layers.
 
 ### 3.1 The Backbone Idea layer
 
@@ -233,7 +233,7 @@ How knowledge enters the layers and moves between them is Change's (`knowledge/b
 None is answered by the text above. Each is answered when work reaches it: its answer goes into the text above, and the question leaves this list.
 
 1. **A kit for new Maintainer Repos:** should there be a kit a new Maintainer Repo is born from, as a Backend Repo is born from the Backend Kit? There is one Maintainer Repo so far. Until a kit is weighed, a second Maintainer Repo copies the parts it needs from this one, and so does a third (ADR-0038). §3.4 says what such a kit would be made from. Its trigger: three Maintainer Repos have lived, and the kit is weighed from what they lived.
-2. **What the Backend Kit holds:** only its Problem Domain's Adapted Cases, or the Backend Repos' Problem Domain Ideas too. CBC system design adapted for backends (§3, the Backend Kit's item 2) may already be layer 2. Two cases the rule that each part is an Adapted Case (§3) does not yet cover:
+2. **What the Backend Kit holds:** only its Problem Domain's Adapted Cases, or the Backend Repos' Problem Domain Ideas too. CBC design adapted for backends is layer 2 (§3.2.2); the Backend Kit's CBC system design (§3, item 2) is written from it. Two cases the rule that each part is an Adapted Case (§3) does not yet cover:
    - an Understanding Text with no Instruction Text, such as the description of CBC system design for a Backend Repo's readers (§3, the Backend Kit's item 5);
    - Knowledge on Trial in the Backend Kit: today's, for ways of working, is one text of both kinds, not yet split, and today's Kit Updates carry it.
 3. **Which other ideas are Backbone Ideas:** of today's project-agnostic ideas, beyond how an agent works and CBC design (§3.1).

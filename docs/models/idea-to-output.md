@@ -6,15 +6,13 @@ Its job is to answer, for any text, *what kind is this, and what
 does it stand on* — instead of each session re-deriving the picture.
 
 It is shrinking, as today's texts are rewritten into the layers
-(ADR-0082, decision 2). §3.2, §3.3, §4 and §6 point at their new homes,
+(ADR-0082, decision 2). §3.2, §3.3, §4, §5 and §6 point at their new homes,
 and so do Output Shape in §2 and *governs* in §3.1. What it still
 holds waits for a home not yet written:
 
 - §1 to §3.1, the home of 4 Glossary Names: Idea Model, Work
   Approach, Output Form and Chain Link. They stay until the texts
   that use them are rewritten.
-- §5, an Idea Model and a concept: to CBC design, written from
-  `concept/`.
 
 The model goes when the last of them has landed.
 
@@ -91,16 +89,20 @@ the layers fill*, and §4, *The arrows*).
 
 ## 5. An Idea Model and a concept
 
-Both sit at the top of a chain. They differ in where things vary:
-
-- **An Idea Model's rules vary by repo.** Each repo adapts it in its own
-  manual.
-- **A concept has one form and one home.** It is copied whole, and
-  only its outputs vary. A project edits its copy of a concept only
-  from a mistake it met, and the concept's repo reads the edit.
-
-No Idea Model sits above correctness by construction. An Idea Model
-of what a concept is waits for a second Concept Repo.
+The concept is now a Backbone Idea, CBC design
+(`knowledge/backbone-ideas/cbc-design.md`), adapted in each Problem
+Domain as any Backbone Idea is
+(`knowledge/backbone-ideas/layers-of-knowledge.md` §3.2, *The Problem
+Domain layer*). The Backend Repos' adaptation is CBC design, in CBC
+backend design
+(`knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md`).
+How a project changes its copy, and how this repo reads the
+change, is Change, in CBC backend design
+(`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md`
+§2, *Changing a Kit Copy*). The rest of this section was judged not
+needed (PLAN.md, the concept split's Plan Step, 2026-11-29): a concept
+with one form, copied whole, and an Idea Model of what a concept is,
+are answered by the layers.
 
 ## 6. A convention
 

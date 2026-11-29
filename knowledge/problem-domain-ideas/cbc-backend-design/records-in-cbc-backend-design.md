@@ -81,7 +81,7 @@ A Backend Repo builds a running system, released in versions, so four records ho
 - An ADR records one choice in the build, in under a page: an ADR not written because it is heavy is worse than a short one.
 - The architecture describes the modules, the invariants the system holds while it runs, and a map of the code. Its invariants are a table, one row each; how one was proved is the record of the work that proved it.
 - The release Plan Step's Plan Step Gate holds "the README is checked on a clean machine".
-- What the system promises, and what must never happen, sit in `docs/system/`, written by CBC design (`concept/03-cbc-framing.md`).
+- What the system promises, and what must never happen, sit in `docs/system/`, written by CBC design (`knowledge/backbone-ideas/cbc-design.md` §6, *CBC Framing*).
 
 ## 6. Open questions
 

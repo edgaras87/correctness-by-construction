@@ -1,5 +1,10 @@
 # Correctness-by-construction
 
+<!-- Follows CBC design and its backend case, kept in the Concept Deliverer:
+     knowledge/backbone-ideas/cbc-design.md and
+     knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md.
+     A change is made there first, then here. -->
+
 *The main document. Read this first. The other chapters go deeper:
 the Layered System, System Guarantees and Structural Walls, CBC
 Framing, and the Invariant Slice.*

@@ -1,5 +1,10 @@
 # The Invariant Slice
 
+<!-- Follows CBC design and its backend case, kept in the Concept Deliverer:
+     knowledge/backbone-ideas/cbc-design.md and
+     knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md.
+     A change is made there first, then here. -->
+
 The second part of the work, and the unit of construction: **one
 invariant made real, end to end.** Not a feature, not a screen, not a
 sprint's worth of tickets — one System Never-Event from the System

@@ -23,7 +23,8 @@
 usable to CBC Runs, and reads back what the CBC Runs learn.**
 
 Two bodies of writing are stated here and never ship: the concept,
-`concept/`, and the conventions, now the ideas of the layers in
+now CBC design and its backend case in `knowledge/` (§1.1, *The
+concept*), and the conventions, now the ideas of the layers in
 `knowledge/` (§1.2, *The conventions*), beside the Idea Models in
 `docs/models/`. Each is made usable as something that
 does ship: the concept as the method, the conventions as the
@@ -75,11 +76,20 @@ built around. The Idea Models ship nothing either:
 
 ### 1.1 The concept
 
-`concept/`: five chapters, `concept/00-cbc.md` first.
+Two texts of the layers: CBC design,
+`knowledge/backbone-ideas/cbc-design.md`, for no one kind of system,
+and CBC design, in CBC backend design,
+`knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md`,
+what a backend adds.
 
-- **Canonical here.** The concept's one canonical text is here. A CBC
-  Run's `docs/concept/` holds a copy. What a project repo may do to its copy is Change's
-  (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*). The concept changes only here.
+- **Canonical here.** The two texts are the concept's canonical text.
+  `concept/`, five chapters, `concept/00-cbc.md` first, follows them
+  and is what ships: a CBC Run's `docs/concept/` holds a copy. Whether
+  it is retired, and what a Backend Repo's reader gets in its place,
+  is open
+  (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3, *The layers*, the Backend Kit's item 5).
+  What a project repo may do to its copy is Change's
+  (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*). The concept changes only here: in the two texts first, then in `concept/`.
 - **Imported once.** The chapters came from the archive repo,
   `system-design-method`, at its commit `fe0075d`. The copy there is
   a frozen snapshot, never a source.
