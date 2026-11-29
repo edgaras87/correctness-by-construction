@@ -276,8 +276,8 @@
       the agent chooses the checks each time. On 2026-11-12 nine
       checks were run on `temp/common-ground/backend-repo-change-simulation.md`. An
       Output Shape is read after the work, and changes when an output
-      differs from it (`docs/conventions/shapes/` §2.3, *Not a convention*;
-      §3, *Where an Output Shape lives*). One run on one document is
+      differs from it (`knowledge/backbone-ideas/output-shapes.md` §4, *What an Output Shape is not*;
+      §5, *Read only after the work*). One run on one document is
       not yet a form to derive from.
       Ideas:
       - the Adapted Case describes a refinement broadly, names no
@@ -304,7 +304,7 @@
 - [ ] Decide where small work is gated when it is too small for a
       Plan Step (2026-11-12, the reviewer).
       Context: an Output Shape is read at a Plan Step Gate, when the
-      Plan Step closes (`docs/conventions/shapes/` §3, *Where an Output Shape lives*).
+      Plan Step closes (`knowledge/backbone-ideas/output-shapes.md` §5, *Read only after the work*).
       A document is refined inside a Plan Step, when it needs it, and
       that work is too small to be a Plan Step. So nothing reads its
       Output Shape. Any small work that needs a check at its end has
@@ -1249,7 +1249,7 @@
       the reviewer)
       Context: records, in CBC backend design, describes it
       (`knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §4, *The playbook*), and one playbook exists, the CBC Run's. It is not an Output Shape: an Output Shape is form, never content
-      (`docs/conventions/shapes/` §1.1, *What an Output Shape says*, and §2, *What an
+      (`knowledge/backbone-ideas/output-shapes.md` §2, *What an Output Shape says*, and §4, *What an
       Output Shape is not*), and a filled-in template is not one; a
       playbook is content, copied and filled at birth.
       Ideas: a convention of its own, split from records' playbook part

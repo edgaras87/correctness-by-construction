@@ -196,7 +196,7 @@ least a manual has, and content that fits none of it takes its own
 heading in the body. A section that two manuals need becomes a
 candidate for the list. It is the same test by which an Output Shape
 is written: a pair of outputs that recur
-(`docs/conventions/shapes/` §1.2, *How an Output Shape is born*). The list grows no other way.
+(`knowledge/backbone-ideas/output-shapes.md` §3, *How an Output Shape is written*). The list grows no other way.
 
 *Its story: ADR-0039.*
 
@@ -355,7 +355,7 @@ what a file stands on has to travel with the file.
   `knowledge/backbone-ideas/records.md`.
 - **How an Agent Rule or an Agent Skill reaches an agent, and which files
   are the agent's** — `knowledge/backbone-ideas/agent-files.md`.
-- **What an Output Shape is and how one lives** — `docs/conventions/shapes/`.
+- **What an Output Shape is and how one lives** — `knowledge/backbone-ideas/output-shapes.md`.
   The form of a manual is an Agent Rule held here, not an Output Shape.
 - **The concept's edges, its version and its changelog** —
   ADR-0003 and `CHANGELOG.md`'s header comment.
@@ -368,5 +368,3 @@ what a file stands on has to travel with the file.
 - The rule for every description: `knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*.
 - What `foundation` holds for each kind of file: `docs/conventions/conventions/` §1.3, *The Foundation Line*.
 - That it travels with a copy: `docs/conventions/exchange/` §3.5, *The Foundation Line in a copy*.
-- A convention whose Work Approach is an Agent Rule, not an Agent Skill:
-  `docs/conventions/shapes/`.

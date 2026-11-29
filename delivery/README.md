@@ -18,8 +18,8 @@ another *are* the CBC Run's tree. No mapping, and nothing to forget. A
 group is left out by not naming its directory (ADR-0029, ADR-0036).
 
 An Output Shape travels with the group of the thing it shapes, as a copy
-into the CBC Run's `.claude/shapes/`; the rest is the shapes manual's
-(`docs/conventions/shapes/` §4, *An Output Shape between repos*).
+into the CBC Run's `.claude/shapes/`; the rest is in Output Shapes, in
+CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/output-shapes-in-cbc-backend-design.md` §3, *Output Shapes from the Backend Kit*).
 
 The method's own files, such as `docs/system/`, which the
 cbc-framing Agent Skill writes, sit beside the records in the CBC Run,

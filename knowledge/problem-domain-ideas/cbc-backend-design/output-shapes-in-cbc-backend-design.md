@@ -6,7 +6,7 @@ What it stands on: knowledge/backbone-ideas/output-shapes.md, the Backbone Idea 
 What stands on it: the Backend Kit's Adapted Case for Output Shapes, the shapes-lifecycle Agent Rule and its Adapted Understanding Text.
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
 Its first sources, input and not rules:
-- the shapes manual, docs/conventions/shapes/README.md: The seats, both; §2.4, where trial evidence is kept; §3, its folder and its example; §4, but §4.1 and §4.3; §4.2's second paragraph (PLAN.md, the shapes manual's Plan Step, its part check);
+- the shapes manual, docs/conventions/shapes/README.md, deleted on 2026-11-29, its last state in git at d53123af: The seats, both; §2.4, where trial evidence is kept; §3, its folder and its example; §4, but §4.1 and §4.3; §4.2's second paragraph (PLAN.md, the shapes manual's Plan Step, its part check);
 - the Backend Kit's shapes-lifecycle Agent Rule, delivery/container/.claude/rules/shapes-lifecycle.md: §3, a delivered Output Shape changed; §4, an Output Shape naming work; §5, offering one back.
 The reason for §4: an Output Shape the Backend Kit held was written from CBC Run 3's records, a Backend Repo when Backend Repos were called CBC Runs, and the next Backend Repo may build the same problem (the shapes manual, §4.2; ADR-0052).
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.

@@ -596,7 +596,7 @@ Reading written new is written without it (`knowledge/adapted-cases/cbc-backend-
   `knowledge/backbone-ideas/agent-files.md`, and its two Problem Domain Ideas.
 - **What `foundation` holds for each kind of file** —
   `docs/conventions/conventions/` §1.3, *The Foundation Line*.
-- **How an Output Shape reaches a CBC Run** — `docs/conventions/shapes/` §4, *An Output Shape between repos*.
+- **How an Output Shape reaches a CBC Run** — `knowledge/problem-domain-ideas/cbc-backend-design/output-shapes-in-cbc-backend-design.md` §3, *Output Shapes from the Backend Kit*.
 - **The commits and decisions of working a CBC Run Reading** — a Commit
   Plan when it takes more than one commit,
   `knowledge/backbone-ideas/commit-sets.md`, and an ADR when a decision has

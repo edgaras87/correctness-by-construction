@@ -151,7 +151,7 @@ Goal: every part of the shapes manual, `docs/conventions/shapes/`,
 stands at its layer, and the manual is gone; Output Shapes is a
 Backbone Idea, with a Problem Domain Idea in CBC backend design and
 the Backend Kit's Adapted Case for the shapes-lifecycle Agent Rule.
-Now: stage 5, the map's §8 rows.
+Now: stage 6, the manual goes.
 Gate:
 
 **At the opening.**
