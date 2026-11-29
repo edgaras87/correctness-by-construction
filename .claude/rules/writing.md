@@ -21,7 +21,7 @@ Borrowed:
 | Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line* |
 | Glossary Name | `.claude/understanding/writing.md` §1, *Its Defined Terms* |
 | Master Copy | `docs/conventions/exchange/` §1, *What cannot change*, fact 3 |
-| Output Shape | `docs/conventions/shapes/` §1, *What an Output Shape is* |
+| Output Shape | `knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms* |
 | Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 
 ## The rules

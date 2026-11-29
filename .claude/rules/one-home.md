@@ -15,7 +15,7 @@ Borrowed:
 | Fact Reference | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Living Text | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
-| Output Shape | `docs/conventions/shapes/` §1, *What an Output Shape is* |
+| Output Shape | `knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 
 ## The rules
