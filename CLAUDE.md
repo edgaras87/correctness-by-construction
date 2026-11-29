@@ -2,9 +2,9 @@
 
 A Concept Repo (`docs/models/tiers.md` §2.2, *Concept Repos*): one
 concept in plain words, and what is made from it. It is the
-Concept Deliverer. A CBC Run is a separate repository that builds a
-real system by the concept. Each is born from what this repo ships,
-and is read back from here. Documents only — no code, no CBC Runs
+Concept Deliverer. A project repo builds a real system by the
+concept: a CBC Run, born before 2026-11-29, or a Backend Repo, born
+from the Backend Kit and read back from here. Documents only — no code, no CBC Runs
 (`README.md`).
 
 ## Records
