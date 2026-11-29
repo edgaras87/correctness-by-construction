@@ -1119,6 +1119,21 @@
       Maintainer Repo into the layers model, by the map".
       See: devlog 2026-11-28, the Problem Domain Ideas' reread, G1.
 
+- [ ] Decide whether looking back and refinement each get a
+      Backbone Idea (2026-11-29, the reviewer).
+      Context: an idea that can be said without a Problem Domain's
+      details is a Backbone Idea, even when one Problem Domain alone
+      adapts it (`knowledge/backbone-ideas/layers-of-knowledge.md`
+      §1, *Its Defined Terms*, and §3.1, *The Backbone Idea layer*).
+      Taken at the shapes manual's Plan Step's opening, in place of
+      the map's test, both Problem Domains working by it today
+      (`temp/rewrite-map.md` §10, QUESTION-7). Looking back, in CBC
+      backend design, and refinement, planned for keeping knowledge,
+      were placed by the map's test.
+      Trigger: for looking back, its next change; for refinement,
+      the writing of its idea.
+      See: devlog 2026-11-29, the shapes manual's Plan Step.
+
 ## Later / someday
 
 - [ ] Release concept v2 (2026-10-17, from PLAN's Step N).
