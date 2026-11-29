@@ -71,7 +71,7 @@ What a backend adds to what the design produces (`knowledge/backbone-ideas/cbc-d
 
 A System Never-Event against a named adversity: "The same submission is never recorded twice — *against* retries and duplicated deliveries" (CBC design §5.3, *The System Guarantee Inventory*).
 
-### 5.2 The ranking of Structural Walls
+### 5.2 Structural Wall ranks
 
 In a backend, the Structural Walls, ranked strongest to weakest (CBC design §5.4, *The ownership map*):
 

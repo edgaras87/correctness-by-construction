@@ -149,7 +149,7 @@ Goal: every part of the concept, `concept/`, and of the Idea-to-Output
 Model's §5 is held by CBC design, at layer 1, or by CBC design, in CBC
 backend design, at layer 2, or was judged not needed; `concept/` stays
 shipped, its text unchanged, as their follower.
-Now: stage 5, the idea reread.
+Now: stage 6, the close.
 Gate:
 
 **At the opening.**
@@ -233,32 +233,46 @@ Idea, the four questions asked of both.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves (2026-11-29: by
+      script, every path in the added lines, but the Backend Repo paths
+      `docs/concept/` and `docs/system/`, and all 51 Fact References).
+- [x] Every ADR a record cites exists (2026-11-29: no new one cited).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill
+      (2026-11-29: identical, by `diff`).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `concept-split-2026-11-29` follows the commit-messages Agent Skill.
+      about something the Plan Step changed (2026-11-29: each hit is
+      true, such as `concept/` shipped "today").
+- [x] New and changed text meets `.claude/rules/writing.md`
+      (2026-11-29: one title past 30 characters renamed, the backend
+      case's §5.2; CBC design keeps the concept's sentences, dashes
+      and semicolons included, by decision B).
+- [x] Every commit on `concept-split-2026-11-29` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-11-29: 13 subjects to this commit, the longest 61).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-11-29, by script).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-11-29: none was noticed).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept (2026-11-29, `fd41c0b4`:
+      one Idea of TODO's rewrite item).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-11-29: every line stands).
+- [x] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
       (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*):
       the idea-reread Approach on Trial, with its findings counted by
-      script.
+      script (2026-11-29, `5a94ca44`: 6 findings, 1 in CBC design and
+      5 in its backend case, all fixed; its next evaluation stays at
+      its tenth use, by TODO's item).
 
 Notes: opened 2026-11-29. The concept: 5 chapters, 507 lines. A grep
 for `concept/0`, `` `concept/` ``, "concept v1" and `docs/concept`,
