@@ -662,10 +662,12 @@
 - [ ] Evaluate the idea-reread Approach on Trial (2026-11-28, the
       retrospective manual's Plan Step).
       Context: drafted from the reread of the Problem Domain Ideas,
-      it was used once since, at the retrospective manual's Plan
-      Step's close (`.claude/approaches-on-trial/idea-reread.md`, its
-      Uses). Its open points are its *Not known yet*.
-      Trigger: its third use, counting the run it was drafted from.
+      it was used twice since, at the closes of the retrospective
+      manual's and the writing manual's Plan Steps
+      (`.claude/approaches-on-trial/idea-reread.md`, its Uses). Its
+      first evaluation, on 2026-11-29, set the next at its tenth use.
+      Its open points are its *Not known yet*.
+      Trigger: its tenth use, counting the run it was drafted from.
       See: devlog 2026-11-28, the retrospective manual's Plan Step.
 
 - [ ] Choose whether a manual is called a concept (2026-10-19, the
