@@ -142,3 +142,157 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: Split the concept into CBC design and its backend case  (the commit-messages Agent Skill; the idea-reread Approach on Trial)    [~]
+
+Goal: every part of the concept, `concept/`, and of the Idea-to-Output
+Model's §5 is held by CBC design, at layer 1, or by CBC design, in CBC
+backend design, at layer 2, or was judged not needed; `concept/` stays
+shipped, its text unchanged, as their follower.
+Now: stage 1, CBC design.
+Gate:
+
+**At the opening.**
+
+- [x] The Plan Step's branch `concept-split-2026-11-29`, if it has one, is
+      cut from main, and nothing of the Plan Step was done on main
+      (2026-11-29, cut at `9c5fa549`, before the opening commit).
+- [x] This Plan Step Gate was written before the work started
+      (2026-11-29, in the Plan Step's opening commit).
+- [x] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the map, `temp/rewrite-map.md` §9, *Every text*, and
+      from the conventions manual's Plan Step; the idea-reread Approach
+      on Trial at the close.
+
+**The Plan Step's own items.**
+
+- [ ] `knowledge/backbone-ideas/cbc-design.md`, CBC design, holds every
+      part the part check labelled general, and gives no example from
+      one Problem Domain's work. A word bound to software, such as
+      "code" or "request", is reworded; every other sentence keeps the
+      concept's words (decision B).
+- [ ] `knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md`
+      holds every part the part check labelled backend: the concept's
+      examples, each beside the claim it shows; the six ranks of the
+      Structural Walls; a store refusing by withholding a right; one
+      request followed through its whole life; no language, store or
+      framework before CBC Framing ends; the proof as a test in code.
+      It points at CBC design, and never retells it.
+- [ ] Each section of the five chapters ends as the part check labelled
+      it, and the commit that writes it names where. A part found in
+      neither text is named, with the reviewer's word that it is not
+      needed. A last read, chapter by chapter, finds nothing lost.
+- [ ] The concept's 25 Names are Defined Terms, each defined once, at
+      the highest layer it holds, by the defined-terms Agent Rule; each
+      bold mark is searched for a collision before it is defined. The
+      shipped method glossary, `delivery/method/docs/glossary/method.md`,
+      keeps pointing at `docs/concept/` (decision A).
+- [ ] Each of the five chapters carries one header line naming the two
+      texts it follows. No other line of `concept/` changes (decision A).
+- [ ] The Idea-to-Output Model's §5 points at its new homes, and its
+      header no longer lists §5 as waiting. The model stays, for §1 to
+      §3.1.
+- [ ] The layers of knowledge, in keeping knowledge, names the two
+      texts as homes in §3.1's and §3.2.2's tables; its §3's item 5
+      and §5's question 2 say the description's form, and whether a
+      Backend Repo may change it, waits for the delivery's Plan Step.
+- [ ] `ARCHITECTURE.md` §1.1, *The concept*, says the concept's
+      canonical text is now the two texts, and `concept/` their
+      shipped follower.
+- [ ] TODO's "Split the concept into general understanding, the Backend
+      Kit's backend case and their instructions, losing nothing" is
+      reworded for what is left: the Method Group's labels and split,
+      and the description's form. "Try CBC design on the finished
+      Common Ground Problem" is checked against its trigger, the
+      concept's split done. The map's five rows for `concept/` say
+      where each chapter's parts went.
+- [ ] Every Living Text that names `concept/` as the concept's one home
+      names the two texts, or is a shipped file that keeps
+      `docs/concept/` (decision A). The Foundation Check Agent Rule's
+      step 1 is read against this: it lists `concept/` as a Canonical
+      Description.
+
+**Known already.** The commit-messages Agent Skill has no *Gates*
+section. The idea-reread Approach on Trial has no *Gates* section; its
+stages run at the close, on CBC design and its one Problem Domain
+Idea, the four questions asked of both.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `concept-split-2026-11-29` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      use's dated note, and was handed over for evaluation
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*):
+      the idea-reread Approach on Trial, with its findings counted by
+      script.
+
+Notes: opened 2026-11-29. The concept: 5 chapters, 507 lines. A grep
+for `concept/0`, `` `concept/` ``, "concept v1" and `docs/concept`,
+outside the devlog, the ADRs, `temp/` and the concept itself, finds
+87 lines in 32 files, 25 of them in the shipped method glossary. The five
+Agent Skills that stand on it, 4,876 lines, are not this Plan Step's:
+they move with the delivery's.
+The split item's trigger, the way to keep what we know true chosen, is
+lifted on the reviewer's word: ADR-0082's decision 2 counts as the way.
+The part check, run before this opening, labelled each section:
+- general, to CBC design: chapter 00 whole in its claims; chapter 01's
+  five layers and two readings; chapter 02's five objects, one owner
+  and one Structural Wall each, the walls ranked by who they bind,
+  carefulness no wall, prevented and not detected; chapter 03's paper
+  first, six steps, why this order and three exports; chapter 04's
+  unit, four phases, proof standard, and the slices and the whole;
+- backend, to CBC design, in CBC backend design: every example, such as
+  money counted twice, a retried order, "use database constraints", a
+  monolith or services, hammering an endpoint; the six ranks; refusal
+  by withholding a right; one request's whole life; no language, store
+  or framework before CBC Framing ends; the proof as a test in code;
+- the Idea-to-Output Model's §5: a concept with one form, copied whole,
+  is now an idea adapted in each Problem Domain (the layers of
+  knowledge §3.2); a project's edit of its copy is Change, in CBC
+  backend design; the Idea Model above the concept is CBC design
+  itself. To be ended at stage 4.
+Decisions, each on the reviewer's word:
+- A: `concept/` stays shipped, its text unchanged, as the Backend Kit's
+  description of CBC system design for a Backend Repo's readers, and
+  follows the two texts. Its form, and whether a Backend Repo may
+  change it, waits for the delivery's Plan Step, which moves the Agent
+  Skills that stand on it.
+- B: CBC design follows the other 13 Backbone Ideas: no example from
+  one Problem Domain's work. Every example lands in layer 2, beside the
+  claim it shows. TODO's "Decide whether the concept, the conventions
+  and the Approaches on Trial keep examples" is not due: its trigger is
+  the cbc-framing Agent Skill's rewrite.
+Not decisions: the method glossary follows A; the stack's question,
+whether infra is only more input to the backend case, and the layers
+document's §5 question 5, on the cbc-framing Agent Skill, wait with the
+Agent Skills.
+Stages:
+1. CBC design, with its Defined Terms;
+2. CBC design, in CBC backend design;
+3. the last read, chapter by chapter, for anything lost;
+4. the followers: `concept/`'s header lines, the Idea-to-Output Model's
+   §5, the layers of knowledge, in keeping knowledge, `ARCHITECTURE.md`,
+   TODO and the map; the agent files in a follower commit;
+5. the idea reread, on CBC design and its Problem Domain Idea;
+6. the close.
+Noticed for other ideas: none yet.
