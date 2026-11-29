@@ -31,7 +31,7 @@ Borrowed:
 | Kit Version | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Local Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Output Shape | `docs/conventions/shapes/` §1, *What an Output Shape is* |
+| Output Shape | `knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms* |
 | Plan Step Gate | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 | Problem Domain | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |

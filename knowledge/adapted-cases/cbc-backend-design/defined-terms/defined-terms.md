@@ -33,7 +33,7 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **Instruction Text:** a text of an Adapted Case that the agent acts on in its work. Its home: `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms*.
 - **Maintainer Repo:** the repo that keeps the Backend Kit, and reads back what this repo learns. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*.
 - **Observed Channel:** the results of commands the agent runs: file contents, search hits, test output, diffs. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
-- **Output Shape:** a presumed output, written from outputs that exist, and read only at a Plan Step's gate to check what was made. Its home: `docs/conventions/shapes/` §1, *What an Output Shape is*.
+- **Output Shape:** a presumed output, written from outputs that exist, and read only at a Plan Step's gate to check what was made. Its home: `knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms*.
 - **Paths Rule:** a rule file with a `paths:` list, loaded when a file it names is touched. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
 - **Plan Step:** one piece of this repo's plan, closed at its gate. Its home: `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms*.
 - **Pulled Channel:** a file the agent reads because it decided to. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.

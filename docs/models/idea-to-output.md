@@ -6,18 +6,17 @@ Its job is to answer, for any text, *what kind is this, and what
 does it stand on* — instead of each session re-deriving the picture.
 
 It is shrinking, as today's texts are rewritten into the layers
-(ADR-0082, decision 2). §3.2, §3.3 and §4 point at their new homes. What
-it still holds waits for a home not yet written:
+(ADR-0082, decision 2). §3.2, §3.3 and §4 point at their new homes,
+and so do Output Shape in §2 and *governs* in §3.1. What it still
+holds waits for a home not yet written:
 
-- §1 to §3.1, the home of 5 Glossary Names: Idea Model, Work
-  Approach, Output Form, Output Shape and Chain Link. They stay
-  until the texts that use them are rewritten.
+- §1 to §3.1, the home of 4 Glossary Names: Idea Model, Work
+  Approach, Output Form and Chain Link. They stay until the texts
+  that use them are rewritten.
 - §5, an Idea Model and a concept: to CBC design, written from
   `concept/`.
 - §6, a convention: to the idea of how instructions are written for
   an agent, written with the conventions manual.
-- Output Shape in §2, and *governs* in §3.1: to wherever the shapes
-  manual's rewrite places them.
 
 The model goes when the last of them has landed.
 
@@ -48,14 +47,14 @@ written from the one before it. A chain may start below an Idea Model.
 | Canonical Description | how one thing is understood today, written down | a convention's manual; the concept, `concept/` |
 | Work Approach | how a piece of work is done | an Agent Skill, an Agent Rule, an Approach on Trial, an Output Form |
 | output | what the work produces | a record's entries, a CBC Run's Invariant Slices and code |
-| Output Shape | a presumed output, written from outputs that exist | a CBC Run's `.claude/shapes/`, read only at a Plan Step Gate |
+| Output Shape | its home: Output Shapes (`knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms*) | a CBC Run's `.claude/shapes/` |
 
 An **Output Form** is how one output is written, read while it is
 written, such as a record's header comment.
 
-An Output Shape is not a step after the Work Approach. It is written from
-outputs and governs the next one. Written from the Work Approach, it
-would describe intent, as a template does.
+An Output Shape is not a step after the Work Approach: it is written
+from outputs (`knowledge/backbone-ideas/output-shapes.md` §3, *How an
+Output Shape is written*).
 
 ## 3. The Chain Links
 
@@ -65,7 +64,7 @@ would describe intent, as a template does.
 |---|---|---|
 | stands on | a file | what the whole of it was written from |
 | points | a line | the home of a fact it relies on: the one place that fact is written |
-| governs | an output | the Output Shape it is checked against, at a Plan Step Gate |
+| governs | an output | the Output Shape it is checked against (`knowledge/backbone-ideas/output-shapes.md` §7, *A difference at the Plan Step Gate*) |
 | written from | an output or Work Approach | the kind written from it (`knowledge/backbone-ideas/change.md` §4, *The arrows*) |
 
 A file stands on one thing; a line may point at a fact's home in

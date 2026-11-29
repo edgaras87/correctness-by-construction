@@ -153,8 +153,7 @@ delivered files below.
   rewrite's map (`temp/rewrite-map.md` §8, *Items from TODO*).
 - **Output Shape** — a presumed output, written from outputs that
   exist, and read only at a Plan Step Gate to check what was made
-  (`docs/models/idea-to-output.md` §2, *The kinds*;
-  `docs/conventions/shapes/`). A particular one is named by its
+  (`knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms*). A particular one is named by its
   output: the Enemy Collision Kill Shape, the Invariant Slice Record Shape. Not an Output
   Form, which is read while writing.
 - **Entry File** — the file the tool loads at session start, before
