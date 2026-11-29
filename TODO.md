@@ -545,6 +545,9 @@
       - decided with deliver-the-kit-update's open point on where each
         kind of file lands, whose input is today's staging
         (`.claude/understanding/deliver-the-kit-update.md` §6, *Open*).
+      - the method's and the stack's files take their place by the
+        item that splits the concept; a birth before it copies them
+        from `delivery/` as they are.
       Trigger: the first time the Backend Kit's files leave the
       Maintainer Repo: the first Backend Repo's birth, or a CBC Run
       made a Backend Repo.
