@@ -149,7 +149,7 @@ Goal: every part of the concept, `concept/`, and of the Idea-to-Output
 Model's §5 is held by CBC design, at layer 1, or by CBC design, in CBC
 backend design, at layer 2, or was judged not needed; `concept/` stays
 shipped, its text unchanged, as their follower.
-Now: stage 1, CBC design.
+Now: stage 2, CBC design, in CBC backend design.
 Gate:
 
 **At the opening.**

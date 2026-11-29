@@ -161,7 +161,7 @@ The Backend Repos' Problem Domain. The Maintainer Repo keeps its Problem Domain 
 
 | Problem Domain Idea | Adapted from | What it adds | Home |
 |---|---|---|---|
-| CBC design, in CBC backend design | CBC design | backends as the kind of system | planned, from `concept/` (`TODO.md`, the item that splits the concept) |
+| CBC design, in CBC backend design | CBC design | backends as the kind of system | `knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md` |
 | How an agent works, in CBC backend design | How an agent works | the Backend Repo seen only at read-back; warnings told by hand; a test of P2 | `knowledge/problem-domain-ideas/cbc-backend-design/how-an-agent-works-in-cbc-backend-design.md` |
 | Defined Terms, in CBC backend design | Defined Terms | the Backend Kit's Defined Terms, read in a Backend Repo without layers 1 and 2 | `knowledge/problem-domain-ideas/cbc-backend-design/defined-terms-in-cbc-backend-design.md` |
 | Change, in CBC backend design | Change | how a Backend Repo changes a Kit Copy, and takes a Kit Update | `knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` |
