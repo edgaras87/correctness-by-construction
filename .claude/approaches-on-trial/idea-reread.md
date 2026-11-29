@@ -35,7 +35,7 @@ Idea by idea. The Backbone Idea is read whole, then each of its Problem Domain I
 Each section is asked four questions:
 
 1. Is it understanding of what holds, or an account of what happened?
-2. Does it hold what differs in this Problem Domain, not what holds in both? For an idea adapted from no Backbone Idea: does only this Problem Domain work by it?
+2. Does it hold what differs in this Problem Domain, not what its Backbone Idea already holds? For an idea adapted from no Backbone Idea: can it be said without this Problem Domain's details?
 3. Is its subject this idea's, or does it hold a fact of another idea, a rule included? An idea that names another idea's moment, as its user, does not hold that idea's fact (`knowledge/backbone-ideas/one-home.md` §3, *A fact and its home*).
 4. Does a source set each limit it states?
 
