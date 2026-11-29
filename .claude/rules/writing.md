@@ -38,7 +38,7 @@ Why each rule is so: (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each
 5. **Use plain words, not metaphor.** Say what happens. Not "a third
    act of the exchange", but "a third step of the exchange."
 6. **Keep names as labels.** Write defined names and references
-   exactly: ADR-0052, FINDING-7, WORK-9, the exchange-read Agent Skill.
+   exactly: ADR-0052, FINDING-7, WORK-9, the read-copy-changes Agent Skill.
    List each Glossary Name once in `docs/glossary.md`, in plain words,
    pointing at the home that defines it. Coin a
    word only when plain English cannot say it. A number
@@ -65,7 +65,7 @@ Why each rule is so: (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each
    the line that defines it. A bold lead, of a list item or a paragraph, may
    begin with a Name. Written otherwise:
    - a numbered thing carries its owner and number,
-     "working-a-reading rule 2", "the walk's step 3";
+     "one-home rule 2", "the walk's step 3";
    - a label inside its owner keeps its case, "Step 0";
    - a path is written as it is;
    - a Foundation Line's value is written as the conventions manual

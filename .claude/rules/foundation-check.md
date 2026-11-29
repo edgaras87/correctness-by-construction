@@ -75,7 +75,7 @@ sentence for what it now claims.
 - **What a Canonical Description and what stands on it are** —
   `knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*.
 - **How a Backend Repo's Copy Change is taken** —
-  `.claude/rules/working-a-reading.md`, step 4.
+  `.claude/skills/judge-copy-changes/SKILL.md`, Stage 5.
 - **How a Backend Repo changes a Kit Copy it holds** —
   `delivery/container/.claude/rules/delivered-copies.md`.
 

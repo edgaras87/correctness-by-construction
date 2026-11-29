@@ -21,9 +21,9 @@ started CBC Run 4 (in git at `4ef580f6^:temp/RUN-4.md`). Never on our Convention
 1. **Read the last full-auto CBC Run, lightly.** Its CBC Run Hand-off, its
    Decisions Log and its `RETRO.md`: how full auto went, and what
    it skipped, deferred or did by hand for want of a way. Each
-   finding says keep, change or add, for this CBC Run. This is not
-   a CBC Run Reading of it (the exchange-read Agent Skill), which harvests its
-   lessons. Those lessons do not reach this CBC Run. The reviewer is
+   finding says keep, change or add, for this CBC Run. It harvests
+   none of the last CBC Run's lessons, and nothing else reads a CBC
+   Run back, so they do not reach this CBC Run. The reviewer is
    told that cost.
 2. **The intent is the reviewer's.** The agent may draft it when
    the reviewer asks, and the reviewer's version is what goes. The

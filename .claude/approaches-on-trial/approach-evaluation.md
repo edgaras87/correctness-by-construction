@@ -111,10 +111,11 @@ evaluation closes on the agent's word.
 - **Whether generalizing is work of its own.** Today it is Stage 6.
   Both are the Concept Deliverer's, so no Convention Seat splits them; a first use
   that shows it big enough splits it.
-- **How a CBC Run's offered Approach on Trial reaches this evaluation.** Only
-  *When it opens* says so. Weighed on 2026-10-20: an Agent Skill opening
-  when a CBC Run Reading meets the offer line; the working-a-reading Agent Rule
-  pointing here; or nothing, the CBC Run Reading working it by hand.
+- **How a Backend Repo's offered Approach on Trial reaches this evaluation.** Only
+  *When it opens* says so. Change leaves it open: Knowledge on Trial a
+  Backend Repo hands over at its close travels by no arrow yet
+  (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+  §5, *Open questions*, question 5).
 
 ## Ways rejected
 

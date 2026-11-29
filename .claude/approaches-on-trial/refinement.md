@@ -412,8 +412,8 @@ goes, and its evaluation at the close places its pieces
 
 - **Checking one change at its commit** —
   `.claude/rules/foundation-check.md`.
-- **Reading a CBC Run** — `docs/conventions/exchange/` §6, *Up from the CBC Run*, and
-  `.claude/rules/working-a-reading.md`.
+- **Reading a Backend Repo** — `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+  §3.2, *Read Copy Changes*, and `.claude/skills/read-copy-changes/SKILL.md`.
 - **How text reads, and where a fact lives** —
   `.claude/rules/writing.md`, `.claude/rules/one-home.md`.
 - **How the work's commits are planned** —

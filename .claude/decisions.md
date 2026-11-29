@@ -1353,3 +1353,13 @@
   Rejected: the three moved out of `.claude/skills/`, breaking the
   pointers in 8 Living Text files, fixed again on the way back; no
   guard, the agent's care alone.
+
+- 2026-11-29 The exchange-read and exchange-deliver Agent Skills and
+  the exchange-reading and working-a-reading Agent Rules go. Their
+  parts are held by read-copy-changes, judge-copy-changes and
+  deliver-the-kit-update, or judged not needed; the agent files that
+  named them point at those three. Today's staging is kept as input
+  to deliver-the-kit-update's open point on where each file lands.
+  Why: ADR-0091.
+  Rejected: the four kept beside the three, for CBC Runs alone
+  (ADR-0091).
