@@ -557,6 +557,10 @@
       - decided with deliver-the-kit-update's open point on where each
         kind of file lands, whose input is today's staging
         (`.claude/understanding/deliver-the-kit-update.md` §6, *Open*).
+      - the Foundation Line leaves the 6 shipped files that carry it:
+        the delivered-copies Agent Rule goes, and the method's and the
+        stack's 5 lose it when they take their place (the conventions
+        manual's Plan Step, decision B).
       - the method's and the stack's files take their place by the
         item that splits the concept; a birth before it copies them
         from `delivery/` as they are.
@@ -704,22 +708,6 @@
       Trigger: its tenth use, counting the run it was drafted from.
       See: devlog 2026-11-28, the retrospective manual's Plan Step.
 
-- [ ] Choose whether a manual is called a concept (2026-10-19, the
-      reviewer).
-      Context: one idea should have one word. The reviewer saw a
-      manual as a concept: an idea written down, with sub-ideas,
-      and its rules and Agent Skills as the convention. "Concept" already
-      names this repo's concept and the Tiers Model's concepts tier.
-      The Idea-to-Output Model calls both a Canonical Description
-      (`docs/models/idea-to-output.md` §2, *The kinds*).
-      Ideas:
-      - a manual is a concept; its rules and Agent Skills, the convention.
-      - "description" stays the general word, as the Idea-to-Output
-        Model has it (`docs/models/idea-to-output.md` §2, *The kinds*).
-      Trigger: a second Concept Repo, when what a concept is gets
-               decided (`docs/models/idea-to-output.md` §5, *An Idea Model and a concept*).
-      See: devlog 2026-10-19, the redesign's ideas.
-
 - [ ] Decide how texts are checked to stay true after the rewrite: a
       one-home sweep, a standing full read for missing Fact
       References, and a test of Fact References and foundations as a
@@ -774,6 +762,16 @@
         commit-messages manual's §2.1, and was found unplaced only at
         the manual's deletion (2026-11-27, the commit-messages manual's
         Plan Step).
+      - whether a text names what it stands on in a field a script
+        reads, such as the Foundation Line, or in its header comment: a
+        script reads a field, a person reads either, and the agent may
+        be given neither (2026-11-29, the conventions manual's Plan
+        Step, decision B).
+      - a sweep of the texts a rule governs, when the rule changes: one
+        home's re-reads cover what stands on a text and what points at
+        it, never what a rule such as a writing rule governs (from
+        "Make the conventions index a full Local Map", 2026-09-30,
+        which left at the conventions manual's Plan Step).
       Trigger: the rewrite done.
       See: `TODO-CONVERSATION-MEMORY.md` §14, *A sweep, and what
       looking back is*, §21, *A full read for missing fact
@@ -865,34 +863,6 @@
       Trigger: a Commit Set wants a regroup, and its hashes are cited.
       See: devlog 2026-10-19, regrouping.
 
-- [ ] Make the conventions index a full Local Map (2026-09-30, the
-      reviewer).
-      Context: its order shows only the conventions that act in
-      sequence during a piece of work. The other seven relate by what
-      they govern, read or describe, stated as about thirty Fact References across the manuals' *What this does not cover*, and seen
-      together nowhere. Records' Local Map part now exists
-      (`knowledge/backbone-ideas/records.md` §10, *The architecture*, ADR-0045).
-      Ideas:
-      - all ten and how each touches the others, derived from those references, built by the visual-comparison Agent Skill.
-      - the four Chain Links (`docs/models/idea-to-output.md` §3.1, *The four Chain Links*),
-        each with its upkeep: stands on
-        (`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*; the Foundation
-        Check), points (one home, the grep at a commit that moves a
-        section, a Plan Step's close), governs
-        (none: a change to a rule that governs other text could
-        sweep that text or file the sweep, a rule beside
-        `knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*),
-        written from (none named yet).
-      - scenarios as entries into one procedure, the Foundation
-        Check: a manual, an Agent Skill or Agent Rule, a CBC Run's finding. Two
-        exits it lacks: the governs sweep, and what must run again
-        after.
-      - rename "The chain": the Idea-to-Output Model's chain is
-        another thing. Not "hand-off", which names the full-auto
-        CBC Run Hand-off and a CBC Run Ask.
-      Trigger: due — the pair it waited on was made on 2026-09-30.
-      See: devlog 2026-09-30, Local Maps; `cb41ade`.
-
 - [ ] Try a readability pass, the reviewer marking where text is
       hard to read (2026-10-18, the reviewer).
       Context: a refinement's finding names a broken rule, so text
@@ -914,54 +884,25 @@
       Trigger: the first rewritten texts land.
       See: devlog 2026-10-18, readability.
 
-- [ ] Write an Agent Rule that writes an Agent Skill or Agent Rule from its convention
-      (2026-10-17, the reviewer).
-      Context: the conventions manual says how an Agent Skill or Agent Rule is
-      written (`docs/conventions/conventions/` §1, *A convention's Work Approaches*), and nothing puts it in front of the
-      writer: a manual has `convention-manual.md`, an Agent Skill or Agent Rule
-      has no such rule. An Approach on Trial writes freely, and its
-      pieces are input: what the work needed. When an evaluation
-      places one, the lasting form comes from the conventions manual: the manual by
-      (`docs/conventions/conventions/` §2, *The Convention Manual*), each Agent Skill or
-      Agent Rule from it by (`docs/conventions/conventions/` §1, *A convention's Work Approaches*).
-      Ideas:
-      - an Agent Rule derived from the conventions manual's Work Approaches part
-        (`docs/conventions/conventions/` §1, *A convention's Work Approaches*), as
-        `convention-manual.md` is from its manual part
-        (`docs/conventions/conventions/` §2, *The Convention Manual*), on `.claude/skills/`,
-        `.claude/rules/` and `delivery/`.
-      - a Paths Rule loads only when a file is touched, and the
-        commit is the other moment
-        (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/claude-code-tool-binding/understanding.md` §6, *Paths Rules*).
-      - the approach-evaluation Approach on Trial's placing hands each piece to the
-        rule, for a Work Approach of ours and of a CBC Run's alike.
-      Trigger: the first evaluation that places a piece as an Agent Skill
-               or Agent Rule, at Stage 5 of
-               `.claude/approaches-on-trial/approach-evaluation.md`.
-      See: devlog 2026-10-17, later, the Agent Skill rewrite.
-
 - [ ] Read text for its level in the chain, the Levels Finding Kind,
       both ways across each boundary (2026-10-31, the reviewer).
-      Context: each level has its own job. An Idea Model states an
-      idea any repo adapts; a manual says what a way of working is, how
-      and why; the Work Approaches made from it state the rules, one
-      sentence each, and explain nothing (`docs/models/idea-to-output.md`
-      §6.1, *The manual's level*, ADR-0078). Text at the wrong level
-      breaks that. Found at commit 5 of ADR-0078's Commit Plan: facts-in-sync §3.4
-      first listed its six rules with almost no why; the conventions
-      manual §1 holds the rules for writing an Agent Skill or Agent
-      Rule, and no Work Approach carries them to the writer.
+      Context: each kind of text has its own job. An Understanding Text
+      says what is known, and why; an Instruction Text built on it
+      applies it, and does not explain it (`knowledge/backbone-ideas/one-home.md`
+      §7, *What stands on a text*). A Backbone Idea names no Problem
+      Domain, and a Problem Domain Idea no Adapted Case (`knowledge/backbone-ideas/change.md`
+      §4, *The arrows*, its **Rules**). Text at the wrong level breaks
+      that. Found at commit 5 of ADR-0078's Commit Plan: the facts-in-sync
+      manual's §3.4 first listed its six rules with almost no why.
       Ideas:
-      - the four cells: an Idea Model holding this repo's own rules; a
-        manual retelling its model's idea; a manual stating rules
-        with no why; an Agent Skill or Agent Rule explaining why.
+      - the four cells: a Backbone Idea holding one Problem Domain's
+        details; a Problem Domain Idea retelling its Backbone Idea; an
+        Understanding Text stating rules with no why; an Instruction
+        Text explaining why.
       - per passage: which level it belongs to, and whether the level
         it belongs to already holds it.
-      - the conventions manual §1 is the item above, "Write an Agent Rule that
-        writes an Agent Skill or Agent Rule from its convention".
-      - a passage with no Work Approach: an Agent Rule is made, or the
-        passage stays as the manual's reason for a rule held
-        elsewhere.
+      - a passage of why in an Instruction Text moves to its
+        Understanding Text, or goes.
       - a Finding Kind of the next refinement, if one comes again
         (`.claude/approaches-on-trial/refinement.md` §3, *Not known
         yet*); ADR-0078 is the new rule that makes it due.

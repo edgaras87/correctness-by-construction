@@ -150,7 +150,7 @@ and of the Idea-to-Output Model's §6 is held by a text of the layers,
 or was judged not needed; what no text held lands in agent files; the
 manual, the convention-manual Agent Rule and the conventions index are
 gone.
-Now: stage 1, the missing facts into agent files.
+Now: stage 2, TODO's four items and two Ideas.
 Gate:
 
 **At the opening.**
@@ -216,6 +216,12 @@ Gate:
       to stay true after the rewrite" gains the Idea: whether a text
       names what it stands on in a field a script reads, such as the
       Foundation Line, or in its header comment (decision B).
+      At stage 2, on the reviewer's word: the waiting-files item says
+      the delivered-copies Agent Rule's line goes then, and that the
+      method's and the stack's 5 lose theirs when they take their place,
+      by the item that splits the concept, since a birth before it
+      copies them as they are. Ticked once the convention-manual Agent
+      Rule and the manual are gone, the last others that carry one.
 - [ ] The Foundation Check Agent Rule's step 1 lists only files that
       still carry a Foundation Line: `.claude/skills/`, `.claude/rules/`
       and the manuals leave. Its Adapted Understanding Text agrees.
@@ -226,13 +232,15 @@ Gate:
       `.claude/decisions.md`.
 - [ ] The conventions index, `docs/conventions/README.md`, is gone, and
       `ARCHITECTURE.md` §1.2, *The conventions*, says what stands now.
-- [ ] TODO's four items on the manual, the index and the model's §6
+- [x] TODO's four items on the manual, the index and the model's §6
       are each reworded, or leave, with why in the commit: "Make the
       conventions index a full Local Map", "Choose whether a manual is
       called a concept", "Write an Agent Rule that writes an Agent
       Skill or Agent Rule from its convention", and "Read text for its
       level in the chain, the Levels Finding Kind, both ways across
-      each boundary".
+      each boundary" (2026-11-29, stage 2's commit: the first three
+      leave, the fourth is reworded for the layers; the Local Map
+      item's governs sweep moves to the checks item).
 - [ ] Each Glossary Name whose home is the manual points at its new
       home, or at the manual's last state in git while a text still
       uses it (`docs/glossary.md`, its header comment; QUESTION-2):
