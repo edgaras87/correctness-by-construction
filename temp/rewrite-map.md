@@ -552,11 +552,15 @@ Each text it touches names it in §9.
   (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
   §5, *Open questions*). In the layers model an Idea Model is a
   Backbone Idea. It settles "1 or 2" in every manual's line of §9.
-  **Decided 2026-11-26, the reviewer:** an idea goes to layer 1 when
-  both Problem Domains, keeping knowledge and CBC backend design, work
-  by it today. One only one works by stays that Problem Domain's idea
-  at layer 2, and goes up by Change's arrow *lesson* when a second
-  needs it.
+  **Decided 2026-11-26, the reviewer; its test changed 2026-11-29:**
+  an idea that can be said without a Problem Domain's details goes to
+  layer 1, even when one Problem Domain alone adapts it. One bound to
+  one Problem Domain stays that Problem Domain's idea at layer 2, and
+  goes up by Change's arrow *lesson* when a second needs it. The
+  first test, both Problem Domains working by it today, placed the
+  lists below; the shapes manual's Plan Step changed it (decision E),
+  and TODO's "Decide whether looking back and refinement each get a
+  Backbone Idea" weighs the two it kept at layer 2.
   - **Layer 1, in place or planned:** change, Defined Terms, the
     layers, how an agent works, CBC design; agent files, from the
     agent-arrangement manual, which this list did not name (its Plan
@@ -571,10 +575,12 @@ Each text it touches names it in §9.
     words until the idea of trying a new way of working defines
     Approach on Trial; the line takes the Defined Term then (the
     agent-arrangement manual's Plan Step, 2026-11-27, decision D).
+  - **Layer 1, one Problem Domain adapts it:** Output Shapes,
+    adapted in CBC backend design (the shapes manual's Plan Step,
+    2026-11-29, decision E).
   - **Layer 2, keeping knowledge only:** refinement.
   - **Layer 2, CBC backend design only:** looking back, from the
-    retrospective manual, our trial never run; Output Shapes, until
-    §8's row on our own forms decides.
+    retrospective manual, our trial never run.
   - **No idea of its own:** birth, the Pure Seed's, lands in Change;
     the Tiers Model and the Idea-to-Output Model go (QUESTION-5).
   - **§8's candidates:** one home, Output Shapes and records stand as

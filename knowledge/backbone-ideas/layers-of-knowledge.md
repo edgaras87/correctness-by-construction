@@ -21,7 +21,7 @@ This document says what the layers of knowledge are, in any Problem Domain, and 
 - **Instruction Text:** a text built on an Understanding Text, to apply it: what the agent acts on.
 - **Knowledge on Trial:** new knowledge used before it is judged: a way of working, an Understanding Text, or a text's form.
 - **Problem Domain:** a kind of project, set by the problem its projects share, such as CBC backend design. A different problem is a different Problem Domain.
-- **Problem Domain Idea:** an idea as one Problem Domain understands it: a Backbone Idea adapted to it, with what the Problem Domain adds, or an idea that Problem Domain alone works by.
+- **Problem Domain Idea:** an idea as one Problem Domain understands it: a Backbone Idea adapted to it, with what the Problem Domain adds, or an idea bound to that Problem Domain.
 - **Understanding Text:** a text that holds what is known, and how it is understood.
 
 ## 2. The picture
@@ -92,10 +92,11 @@ Layer 1 holds Backbone Ideas. A Backbone Idea may stand under several Problem Do
 
 - It holds no instruction (§3): an instruction applies an idea to some piece of work, and work always belongs to a Problem Domain.
 - A Backbone Idea may stand on another: it points at it, and never retells it.
+- An idea that can be said without a Problem Domain's details is a Backbone Idea, even when one Problem Domain alone adapts it.
 
 ### 3.2 The Problem Domain layer
 
-Layer 2 holds a Problem Domain's understanding, as Problem Domain Ideas. In each, the backbone stays; its details differ. An idea only one Problem Domain works by has no backbone above it: it is that Problem Domain's alone.
+Layer 2 holds a Problem Domain's understanding, as Problem Domain Ideas. In each, the backbone stays; its details differ. An idea that cannot be said without one Problem Domain's details has no backbone above it: it is that Problem Domain's alone.
 
 One Backbone Idea may be adapted more than once in the same Problem Domain, as the picture's Idea 1 is. Each Problem Domain that needs a Backbone Idea writes its own adaptation, never one shared with other Problem Domains.
 
@@ -103,7 +104,7 @@ One Backbone Idea may be adapted more than once in the same Problem Domain, as t
 
 - Each adaptation is a Problem Domain Idea of its own: written whole, read alone, and changed alone. A change to one does not reach the other.
 - A Problem Domain Idea names the Problem Domain it is adapted to, and the Backbone Idea it is adapted from, if any.
-- An idea only one Problem Domain works by is a Problem Domain Idea adapted from no Backbone Idea. It goes up to layer 1 when a second Problem Domain works by it, by the arrow *lesson* (`knowledge/backbone-ideas/change.md` §4, *The arrows*).
+- An idea bound to one Problem Domain is a Problem Domain Idea adapted from no Backbone Idea. It goes up to layer 1 when a second Problem Domain works by it, by the arrow *lesson* (`knowledge/backbone-ideas/change.md` §4, *The arrows*).
 - Text shared by several Problem Domains, but not by all, is written into each one's own adaptation. Only what is true for every Problem Domain goes up to layer 1.
 - A Defined Term is the one exception: one several Problem Domains share is defined in one adaptation and borrowed by the others. A change to it is checked against every text that borrows it (`knowledge/backbone-ideas/defined-terms.md` §4, *Where it is defined*).
 
