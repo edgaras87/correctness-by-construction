@@ -151,7 +151,7 @@ Goal: every part of the exchange manual, `docs/conventions/exchange/`,
 is held by a text of the layers, or was judged not needed, and the
 manual and its five Agent Skills and Agent Rules are gone; Change is
 the one way a change travels between this repo and a project repo.
-Now: stage 1, what Change does not say, checked against it.
+Now: stage 2, the TODO items about today's exchange.
 Gate:
 
 **At the opening.**
@@ -175,8 +175,10 @@ Gate:
       already written (`knowledge/backbone-ideas/change.md` §3, *How
       the layers fill*, its **Rules**); otherwise it is judged not
       needed. The commit that ends each names which.
-- [ ] TODO's "Land two facts from the agent's memory in the exchange
-      convention" is ended the same way, and the item leaves.
+- [x] TODO's "Land two facts from the agent's memory in the exchange
+      convention" is ended the same way, and the item leaves
+      (2026-11-29, `0f85115a`: the first lands in Change, decision G;
+      the second is not needed).
 - [ ] Each lesson in §7 of the three CBC Run Readings,
       `temp/reading-run-4-2026-11-26.md`, `-5-` and `-6-`, and WORK-7,
       CBC Run Asks checked at Release's close, is ended the same way.
@@ -289,6 +291,10 @@ Decisions at the opening, each on the reviewer's word:
   as a rule from today's way: Change leaves some cases open on
   purpose, such as a Kit Copy no longer used (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
   §3.7, *The cases*, its *Known, not ruled*).
+- G, at stage 1: main is never rewritten, in either repo, since each
+  finds the other's work by commits on it. Change, in keeping
+  knowledge §3 says it, and Change, in CBC backend design §2 follows
+  for the Backend Repo's half (`0f85115a`).
 The part check: §1 to §6 are held by Change, its two Problem Domain
 Ideas, the layers document in keeping knowledge and one home, in CBC
 backend design. Four parts no text says in the manual's words, each
