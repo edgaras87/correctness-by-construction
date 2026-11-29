@@ -120,6 +120,11 @@
         shows what it would hold: the 7 facts were all agent files'
         subject, so no new idea was written (2026-11-29, the same Plan
         Step, decision A).
+      - a Problem Domain Idea that keeps a source's words, so that
+        nothing is lost, takes only the words that differ from its
+        Backbone Idea, never the whole sentence: CBC design's backend
+        case retold CBC design in 5 places, found by the idea reread
+        (2026-11-29, the concept split's Plan Step, R2 to R6).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
@@ -703,8 +708,9 @@
 - [ ] Evaluate the idea-reread Approach on Trial (2026-11-28, the
       retrospective manual's Plan Step).
       Context: drafted from the reread of the Problem Domain Ideas,
-      it was used twice since, at the closes of the retrospective
-      manual's and the writing manual's Plan Steps
+      it was used four times since, at the closes of the retrospective
+      manual's, the writing manual's, the shapes manual's and the
+      concept split's Plan Steps
       (`.claude/approaches-on-trial/idea-reread.md`, its Uses). Its
       first evaluation, on 2026-11-29, set the next at its tenth use.
       Its open points are its *Not known yet*.
