@@ -150,7 +150,7 @@ and of the Idea-to-Output Model's §6 is held by a text of the layers,
 or was judged not needed; what no text held lands in agent files; the
 manual, the convention-manual Agent Rule and the conventions index are
 gone.
-Now: stage 2, TODO's four items and two Ideas.
+Now: stage 3, the glossary.
 Gate:
 
 **At the opening.**
@@ -343,13 +343,16 @@ Decisions, each on the reviewer's word:
   noun-named Agent Skills" weighs them.
 Not a decision: the glossary's Names follow its header comment and
 QUESTION-2.
-Stages:
+Stages, reordered at stage 3 on the reviewer's word, so that the
+Foundation Check's step 1 and the convention-manual Agent Rule change
+only once the manual is gone:
 1. the missing facts into agent files, and the part check's endings;
 2. TODO's four items and two Ideas;
-3. the agent files: the convention-manual Agent Rule goes, the
-   Foundation Check's step 1, the decisions log;
-4. the glossary;
-5. the manual and the index go; every pointer, `ARCHITECTURE.md`,
-   the Idea-to-Output Model and the map follow;
+3. the glossary;
+4. the manual and the index go; the project's pointers,
+   `ARCHITECTURE.md`, the Idea-to-Output Model and the map follow;
+5. the agent files follow: the convention-manual Agent Rule goes, the
+   Foundation Check's step 1, every pointer in `.claude/`, the
+   decisions log;
 6. the close.
 Noticed for other ideas: none yet.

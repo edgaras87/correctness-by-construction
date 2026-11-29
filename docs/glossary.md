@@ -48,7 +48,8 @@ delivered files below.
   until its agent finishes the CBC Run Birth. It holds what the Pure
   Seed put there, one Delivery Pin included, and no earlier state.
 - **Convention Seat** — a side a convention has, this repo's or a
-  CBC Run's (`docs/conventions/conventions/` §2.4, *The seats*).
+  CBC Run's (`docs/conventions/conventions/` §2.4, *The seats*, in git at `a72724c0`).
+  The conventions manual's, kept while a text uses it.
 
 ## Between them
 
@@ -197,7 +198,7 @@ delivered files below.
   `SKILL.md` and what it references, read when its moment comes
   (`knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*). Always written with its
   kind, the commit-plan Agent Skill
-  (`docs/conventions/conventions/` §1.5, *Naming a Work Approach*).
+  (`.claude/rules/writing.md`, rule 6).
 - **Agent Skill Template** — a file under an Agent Skill's `templates/`, copied
   and filled by the project, never edited in place
   (`docs/conventions/exchange/` §5.8, *Agent Skill Templates*, in git at `cd521300`).
@@ -243,13 +244,12 @@ delivered files below.
   points.
 - **Foundation Line** — the line by which a file names the one thing
   the whole of it stands on: its Canonical Description, or the
-  practice it was written under. An Agent Skill, an Agent Rule, an Output
-  Shape and a Convention Manual standing on an Idea
-  Model carry one, but for one whose understanding sits in
-  `.claude/understanding/`; a line that uses a part of a document carries a
-  Fact Reference to that part instead
-  (`docs/conventions/conventions/` §1.3, *The Foundation Line*;
+  practice it was written under. The shipped Agent Skills and Agent
+  Rules that wait carry one. A text of the layers carries none: it
+  names what it stands on by one home's rule
+  (`docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0`;
   `knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*).
+  The conventions manual's, kept while a text uses it.
   Not *source*: that was a CBC Run's word for the Concept Deliverer, and is not
   ours.
 - **Change Walk** — what a change to a Canonical Description sets
@@ -270,8 +270,8 @@ delivered files below.
 - **Agent Skill Stage** — one phase of an Agent Skill, numbered, and
   named by its Agent Skill outside it: the cbc-slice Agent Skill's
   Stage 3, the cbc-framing Agent Skill's Stage 2. A Plan Step's Now line names the Agent Skill
-  Stage it is in. How an Agent Skill names them is the conventions manual's
-  (`docs/conventions/conventions/` §1.4, *Agent Skill Stages*).
+  Stage it is in
+  (`knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*).
 - **Approach on Trial Stage** — one phase of an Approach on Trial, numbered
   the same way (`.claude/approaches-on-trial/approach-drafting.md`,
   *Stages*).
