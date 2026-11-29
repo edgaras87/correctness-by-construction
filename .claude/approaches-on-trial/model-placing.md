@@ -30,9 +30,9 @@ text below it (`knowledge/backbone-ideas/layers-of-knowledge.md` §3, *The layer
 3. **Write the general facts into the Idea Model,** in general words,
    where its own subject puts them, with one line pointing at the
    story of where they were learned, as a lesson does in a manual
-   (`docs/conventions/conventions/` §2.6, *A lesson taken*).
+   (`docs/conventions/conventions/` §2.6, *A lesson taken*, in git at `a72724c0`).
 4. **The lower text stands on the Idea Model.** A manual's Foundation Line
-   names the Idea Model (`docs/conventions/conventions/` §1.3, *The Foundation Line*). Its lines that told the general facts point
+   names the Idea Model (`docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0`). Its lines that told the general facts point
    up and keep what each means here, numbered as before, so every
    reference to them still lands.
 5. **This repo's facts leave the Idea Model:** about the repo, to
@@ -51,10 +51,9 @@ text below it (`knowledge/backbone-ideas/layers-of-knowledge.md` §3, *The layer
   only when its whole idea is the Idea Model's.
 - Whether an Idea Model may list its own facts again, each with its
   reference, so a reader sees them together.
-- Where it is placed when settled. A Work Approach never stands on an
-  Idea Model (`docs/models/idea-to-output.md` §3.1, *The four Chain Links*), so
-  a manual: likely the conventions manual, `docs/conventions/conventions/`, beside its part on adding one
-  (`docs/conventions/conventions/` §3, *Adding a convention*).
+- Where it is placed when settled: it goes with the Idea Models,
+  since Change's arrow *lesson* does its job (`temp/rewrite-map.md`
+  §10, *Shared questions*, QUESTION-5).
 
 ## Ways rejected
 

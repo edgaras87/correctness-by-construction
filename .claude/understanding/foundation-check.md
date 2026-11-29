@@ -21,7 +21,7 @@ Borrowed:
 | Agent Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Ambient Channel | `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms* |
 | Change Walk | `knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line* |
+| Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0` |
 | Paths Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 
 ## 2. Why at the commit

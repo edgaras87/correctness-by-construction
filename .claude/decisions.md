@@ -1363,3 +1363,18 @@
   Why: ADR-0091.
   Rejected: the four kept beside the three, for CBC Runs alone
   (ADR-0091).
+
+- 2026-11-29 The convention-manual Agent Rule,
+  `.claude/rules/convention-manual.md`, goes: no manual is left for it
+  to govern. The Foundation Check's step 1 lists only the shipped
+  files that still carry a Foundation Line, `docs/models/` and
+  `concept/`. The agent files that pointed at the conventions manual
+  point at agent files, Change or one home, or at the manual's last
+  state in git, `a72724c0`.
+  Why: the conventions manual's Plan Step, decisions A and B (devlog
+  2026-11-29); the map's QUESTION-4, the manual's form going with the
+  conventions manual.
+  Rejected: the Foundation Line brought into the layers, each
+  Instruction Text carrying one again. One home already says a text
+  names what it stands on, and whether a field comes back is TODO's
+  item on the checks after the rewrite.

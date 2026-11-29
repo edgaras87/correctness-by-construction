@@ -5,7 +5,7 @@ What it is: the Adapted Understanding Text of this repo's own Adapted Case for D
 What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md, the Problem Domain Idea it is written from. It adapts that text, and never retells it.
 What stands on it: .claude/rules/defined-terms.md, its Instruction Text, a Paths Rule.
 Its place in the repo: .claude/understanding/ (ADR-0084). It never loads; it is read when its Instruction Text changes.
-Why it carries no Foundation Line: docs/conventions/conventions/ §1.3, The Foundation Line.
+Why it carries no Foundation Line: this header names what it stands on (knowledge/backbone-ideas/one-home.md §7, What stands on a text).
 -->
 
 This text says how this repo keeps its Defined Terms while its texts stand in two sets, the layers model's and today's. The Paths Rule built on it is what the agent acts on.

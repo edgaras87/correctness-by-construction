@@ -24,7 +24,7 @@ Borrowed:
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Change Walk | `knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line* |
+| Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0` |
 | Paths Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 
 ## 2. Why every session
@@ -42,7 +42,7 @@ So the rules reach the agent as an Agent Rule with no `paths:` line. It costs on
 Rule 9 writes a Glossary Name in a fixed form: two or more words, owner or kind first, each capitalized. Why it is written so is Defined Terms' (`knowledge/backbone-ideas/defined-terms.md` §2, *Why it is marked*). It binds outside `knowledge/` and `.claude/understanding/`, and outside the Agent Skills and Agent Rules whose understanding sits there. Inside, the defined-terms Agent Rule governs, and the glossary lists none of those names (ADR-0085). Three parts of rule 9 are this repo's own:
 
 - **The hyphen count.** A hyphenated word counts as one word, toward the two words a Glossary Name needs and toward the 4 past which a shorter one is looked for: "never-event" is one word. The 4 is a count, so a script can find a Glossary Name past it.
-- **Four things written otherwise.** A numbered thing is written by its owner and number; a label inside its owner keeps its case; a path is written as it is; and a Foundation Line's value is written as the conventions manual gives it, since the Change Walk searches for it exactly (`docs/conventions/conventions/` §1.3, *The Foundation Line*).
+- **Four things written otherwise.** A numbered thing is written by its owner and number; a label inside its owner keeps its case; a path is written as it is; and a Foundation Line's value is written as the file carries it, since the Change Walk searches for it exactly (`docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0`).
 - **The glossary,** `docs/glossary.md`. A word coined and never defined is a word the reader cannot check. So each Glossary Name is listed there once, in plain words, pointing at the home that defines it; the glossary's header comment holds the form of an entry. A Glossary Name a rewritten text now defines stays listed, pointing at its new home, until no text outside the layers model uses it (QUESTION-2). The Backend Kit's glossary files are its own Adapted Case's.
 
 ## 4. What is ours alone

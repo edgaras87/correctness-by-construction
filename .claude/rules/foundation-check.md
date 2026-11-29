@@ -18,25 +18,22 @@ Borrowed:
 | Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Fact Reference | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
 | Foundation Check | `.claude/understanding/foundation-check.md` §1, *Its Defined Terms* |
-| Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line* |
+| Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0` |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Living Text | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
 
 ## The check
 
-1. **Look at the staged paths first.** Only these are checked
-   (`docs/conventions/conventions/` §1.3, *The Foundation Line*, for
-   the first):
-   - files with a Foundation Line: `.claude/skills/`,
-     `.claude/rules/`, `.claude/` under `delivery/`, and a manual
-     that names the model under `docs/models/` it stands on;
-   - Canonical Descriptions: `docs/models/`, `docs/conventions/*/README.md`,
-     `concept/` (`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*).
+1. **Look at the staged paths first.** Only these are checked:
+   - files with a Foundation Line: `.claude/` under `delivery/`, the
+     shipped files that still carry one;
+   - Canonical Descriptions: `docs/models/` and `concept/`
+     (`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*).
 
    If none is staged, the check is done.
 2. **A file with a Foundation Line changed:** open what the line
-   names beside the change. For a convention, its manual,
-   `docs/conventions/<name>/README.md`. For a model,
+   names beside the change. For a convention, its manual, in git
+   at its last state. For a model,
    `docs/models/<name>.md`. For `concept v1`, the chapters under
    `concept/`. Read the parts the change touches. A file names one
    `foundation`; a second is a Fact Reference to a part

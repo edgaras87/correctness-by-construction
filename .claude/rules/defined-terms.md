@@ -6,8 +6,8 @@ paths:
 
 <!-- This repo's own Adapted Case for Defined Terms: its Instruction
      Text. Why it is as it is: .claude/understanding/defined-terms.md.
-     It carries no Foundation Line (docs/conventions/conventions/ §1.3,
-     The Foundation Line). -->
+     It carries no Foundation Line: that text names what it stands on
+     (knowledge/backbone-ideas/one-home.md §7, What stands on a text). -->
 
 # Defined Terms
 

@@ -59,10 +59,13 @@ either.
    Backend Repo is open
    (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
    §5, *Open questions*, question 5).
-5. **Place what is placed,** as a Commit Plan. A new convention is added as the conventions manual says
-   (`docs/conventions/conventions/` §3, *Adding a convention*). A section of an
-   existing one goes into its manual first, and the Foundation
-   Check carries it to what derives from it.
+5. **Place what is placed,** as a Commit Plan. A piece is written in
+   the layer it belongs to (`knowledge/backbone-ideas/change.md` §3,
+   *How the layers fill*), an Agent Skill or Agent Rule as agent files
+   says (`knowledge/backbone-ideas/agent-files.md` §7, *Agent Skills
+   and Agent Rules*). A part of an existing idea goes into that idea
+   first, and each text built on it is checked
+   (`knowledge/backbone-ideas/change.md` §4, *The arrows*).
 6. **Rewrite what stays on trial, in general.** The general
    statement comes first, in its own terms. Each use stands beside
    it as a dated note, the evidence its next evaluation reads. The Approach on Trial names what

@@ -33,8 +33,9 @@ Borrowed:
    (`knowledge/backbone-ideas/one-home.md` §3, *A fact and its home*;
    the form: `knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §2, *Writing a Fact Reference*).
 3. **Make a summary say it is one.** It names its owner, and nobody
-   reads it in the owner's place. `ARCHITECTURE.md` does this (`ARCHITECTURE.md` §1.2, *The conventions*):
-   a phrase for each convention, and the manual for the rest.
+   reads it in the owner's place. The table of Backbone Ideas does this
+   (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3.1, *The Backbone Idea layer*):
+   a phrase for each idea, and its home for the rest.
 4. **Change a fact at its home.** The links don't change, unless
    the home itself moves, or its section is renamed, renumbered or
    retitled. Then every Fact Reference to it is grepped and fixed in

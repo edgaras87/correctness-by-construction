@@ -23,7 +23,7 @@ then predated four rules:
 - the writing and one-home Agent Rules;
 - the Foundation Check (2026-10-17);
 - a lesson written in general (`docs/conventions/conventions/`
-  §2.6, *A lesson taken*, 2026-10-18).
+  §2.6, *A lesson taken*, 2026-10-18, in git at `a72724c0`).
 
 Done once before, unnamed: the eval of 2026-09-30 to 2026-10-02
 read the whole repo, listed 68 findings and 10 decisions in six
@@ -128,7 +128,9 @@ their counts. Every refinement starts from these six Refinement Layers, in an
 order that puts a source before what derives from it:
 
 1. the conventions manual, `docs/conventions/conventions/`, which
-   every other manual is read against;
+   every other manual was read against; gone on 2026-11-29, in git at
+   `a72724c0`, with the other manuals, so the next refinement sets
+   these Refinement Layers again (§3, *Not known yet*, the order);
 2. records, `knowledge/backbone-ideas/records.md`, with its list of the records, which other
    text points to;
 3. the other manuals, and the concept chapters;
