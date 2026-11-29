@@ -7,8 +7,8 @@ answer, for any lesson or file, *which repo does this belong
 to* — instead of each session re-deriving the picture.
 
 It is shrinking, as today's texts are rewritten into the layers
-(ADR-0082, decision 2). §1, §2.1, §3.2, §3.4, §3.5 and §4 point at
-their new homes. What it still holds waits for a home not yet
+(ADR-0082, decision 2). §1, §2.1, §3.2, §3.3, §3.4, §3.5 and §4
+point at their new homes. What it still holds waits for a home not yet
 written:
 
 - §2.2 and §2.3, the home of 5 Glossary Names: Concept Repo, Run
@@ -16,8 +16,6 @@ written:
   until the texts that use them are rewritten.
 - §3.1, the home of CBC Run Birth: to Change, when the Pure Seed is
   rewritten.
-- §3.3, the home of Record Harvest: to wherever the exchange
-  manual's rewrite places it.
 
 The model goes when the last of them has landed.
 
@@ -110,13 +108,12 @@ above, not delivered, is Change, in keeping knowledge's
 
 ### 3.3 Upward harvest
 
-Up is the Record Harvest, and only through what the Run Repo committed:
-its records, and the diff of its copies. The tier above reads them,
-read-only, and the Run Repo sends nothing. A Run Repo's
-surprise about the concept becomes a concept change, and what is
-made usable is re-derived from it. A method lesson stops at the
-Concept Repo while it holds the method. Work in one repo never edits
-another as a side effect, up or down.
+How a lesson comes up from a project repo is Change, in keeping
+knowledge's: the Maintainer Repo reads a Backend Repo's Copy Changes,
+and writes nothing there
+(`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+§3, *How a change travels*). Record Harvest is today's exchange's
+Name, kept in the glossary (ADR-0091).
 
 ### 3.4 The Delivery Pin and documents
 

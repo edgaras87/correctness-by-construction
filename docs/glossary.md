@@ -6,7 +6,10 @@
      Name in bold, then what it means in plain words, and, where a
      manual or a model owns the thing, a Fact Reference to it; the
      home defines, the entry points. A Name is added in the commit
-     that first uses it; an entry goes when its thing does. A word
+     that first uses it; an entry goes when its thing does, but the
+     Name of a thing gone that a text still uses stays, its Fact
+     Reference to its home's last state in git, until no text uses
+     it. A word
      whose English meaning is ours has no Name and no entry. A
      convention is named in one of three ways: by its path in
      backticks; by its word with its kind word, the exchange manual;
@@ -50,45 +53,56 @@ delivered files below.
 ## Between them
 
 - **Master Copy** — the Concept Deliverer's copy of a file; a CBC Run
-  holds copies of it (`docs/conventions/exchange/` §1, *What cannot change*, fact 3).
+  holds copies of it (`docs/conventions/exchange/` §1, *What cannot change*, fact 3, in git at `cd521300`).
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Read-Through Commit** — the CBC Run's own commit the Concept
   Deliverer last read up to, one of the two numbers a CBC Run
-  records for a delivery (`docs/conventions/exchange/` §2.2, *The CBC Run*).
+  records for a delivery (`docs/conventions/exchange/` §2.2, *The CBC Run*, in git at `cd521300`).
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Delivery Pin** — the Concept Deliverer's commit a CBC Run's
   copies equal, but for their *Decisions* footers. It is the second
   of the two numbers a CBC Run records for a delivery, beside the
-  Read-Through Commit (`docs/conventions/exchange/` §2.2, *The CBC Run*).
+  Read-Through Commit (`docs/conventions/exchange/` §2.2, *The CBC Run*, in git at `cd521300`).
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Delivery Note** — the text beside a delivery: what changed since
   the CBC Run's Delivery Pin, and a verdict on everything the CBC Run
-  asked (`docs/conventions/exchange/` §3.7, *The Delivery Note*).
+  asked (`docs/conventions/exchange/` §3.7, *The Delivery Note*, in git at `cd521300`).
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Delivery Staging** — a delivery as it arrives in a CBC Run's
   `temp/`: the files and their Delivery Note, in a directory named for
-  our commit (`docs/conventions/exchange/` §3.1, *Delivery Staging*).
+  our commit (`docs/conventions/exchange/` §3.1, *Delivery Staging*, in git at `cd521300`).
   The act is "stage a delivery", by the reviewer or by the agent when
   told to; the verb names its object, since git's verb is the same
   word. The CBC Run does nothing until it has happened.
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Delivery Take** — the CBC Run's act: moving delivered files from
   `temp/` into place and recording the Delivery Pin
-  (`docs/conventions/exchange/` §4, *The Delivery Take*).
+  (`docs/conventions/exchange/` §4, *The Delivery Take*, in git at `cd521300`).
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Receipt Branch** — a branch holding a delivery as it arrived,
   never merged: the Pure Seed's `birth-seed`, its Delivery Pin in each
   commit's subject, or one a CBC Run cuts at its Delivery Take, named
   by the Delivery Pin, so the next diff of its edits is exact (`docs/conventions/exchange/` §4,
-  *The Delivery Take*, step 3; `delivery/installs/pure-seed.md`).
+  *The Delivery Take*, step 3, in git at `cd521300`; `delivery/installs/pure-seed.md`).
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Delivery Fill** — text one group writes at Delivery Staging into
   a marked place in another group's file, the playbook's Plan Steps
   into `PLAN.md`; the only delivery that is not a copy
-  (`docs/conventions/exchange/` §3.4, *One group per file*).
+  (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **CBC Run Ask** — a line in a CBC Run's backlog, under *To the
   deliverer*, asking us for a verdict: on an edit to a copy, a file
   it offers, or a question. Every CBC Run Reading lists each
-  (`docs/conventions/exchange/` §5.1, *When a copy may be edited*).
+  (`docs/conventions/exchange/` §5.1, *When a copy may be edited*, in git at `cd521300`).
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **CBC Run Reading** — the Concept Deliverer reading a CBC Run
   since it last read it, and the text that records what it found
-  (`docs/conventions/exchange/` §6.3, *The CBC Run Reading*).
+  (`docs/conventions/exchange/` §6.3, *The CBC Run Reading*, in git at `cd521300`).
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Record Harvest** — us reading a CBC Run's records and changing
   our Master Copies from what it learned
-  (`docs/models/tiers.md` §3.3, *Upward harvest*).
+  (`docs/models/tiers.md` §3.3, *Upward harvest*, in git at `c658a068`).
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **CBC Run Birth** — the making of a CBC Run from this repo at one
   Delivery Pin, and the first state it leaves
   (`docs/models/tiers.md` §3.1, *Downward delivery*).
@@ -101,13 +115,16 @@ delivered files below.
   work (`.claude/approaches-on-trial/auto-run.md`, *Stages*).
 - **Container Group** — the group of files every CBC Run receives,
   its records and working arrangement: `delivery/container/`
-  (`docs/conventions/exchange/` §3.3, *A group's place in the tree*).
+  (`docs/conventions/exchange/` §3.3, *A group's place in the tree*, in git at `cd521300`).
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Method Group** — the group that carries the method, its Agent
   Skills and Output Shapes: `delivery/method/`
-  (`docs/conventions/exchange/` §3.3, *A group's place in the tree*).
+  (`docs/conventions/exchange/` §3.3, *A group's place in the tree*, in git at `cd521300`).
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Stack Group** — the group for one stack, swapped with the stack:
   `delivery/spring-postgres/`
-  (`docs/conventions/exchange/` §3.3, *A group's place in the tree*).
+  (`docs/conventions/exchange/` §3.3, *A group's place in the tree*, in git at `cd521300`).
+  Today's exchange's, kept while a text uses it (ADR-0091).
 
 ## Kinds of text
 
@@ -128,10 +145,11 @@ delivered files below.
 - **Convention Manual** — a convention's Canonical Description, at
   `docs/conventions/<name>/README.md` (`docs/conventions/conventions/`
   §2, *The Convention Manual*).
-- **Exchange Convention** — the convention at
-  `docs/conventions/exchange/`: everything that passes between the
+- **Exchange Convention** — the convention that was at
+  `docs/conventions/exchange/`, in git at `cd521300`: everything that passes between the
   Concept Deliverer and a CBC Run. The one convention with a Name of
   its own; the others are named by path or with their kind word.
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Made Usable** — what a body of text becomes in the delivery: the
   concept becomes the method, the conventions become the Container
   Group.
@@ -182,8 +200,9 @@ delivered files below.
   (`docs/conventions/conventions/` §1.5, *Naming a Work Approach*).
 - **Agent Skill Template** — a file under an Agent Skill's `templates/`, copied
   and filled by the project, never edited in place
-  (`docs/conventions/exchange/` §5.8, *Agent Skill Templates*).
+  (`docs/conventions/exchange/` §5.8, *Agent Skill Templates*, in git at `cd521300`).
   A particular one is named by its file: `templates/registry.md`.
+  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Record Stub** — a record as it is born: the shipped file with its
   header comment and headings, which a project fills from its first
   entry on. The Backend Kit holds one per record, each named by
