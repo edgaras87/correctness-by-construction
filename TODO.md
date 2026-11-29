@@ -531,6 +531,25 @@
       See: devlog 2026-09-26, evening; and 2026-09-30, night,
       later, where `pure-seed.md` was brought up to date for it.
 
+- [ ] Bring the Backend Kit's waiting files to Change's way
+      (2026-11-29, the reviewer).
+      Context: the Backend Kit's files that hold today's way, or wait
+      to move, stay as they are until they first leave the Maintainer
+      Repo, since nothing reads them in their new form before (ADR-0091;
+      the exchange manual's Plan Step, decisions B and I). The 8
+      Instruction Texts in `delivery/container/` move beside their
+      Adapted Understanding Texts; the delivered-copies Agent Rule goes;
+      the Record Stubs, the Entry File and the scratch space README drop
+      today's way; 45 lines in 25 shipped files follow.
+      Ideas:
+      - decided with deliver-the-kit-update's open point on where each
+        kind of file lands, whose input is today's staging
+        (`.claude/understanding/deliver-the-kit-update.md` §6, *Open*).
+      Trigger: the first time the Backend Kit's files leave the
+      Maintainer Repo: the first Backend Repo's birth, or a CBC Run
+      made a Backend Repo.
+      See: devlog 2026-11-29, the exchange manual's Plan Step.
+
 - [ ] Decide whether the concept, the conventions and the
       Approaches on Trial keep examples (2026-10-21, the reviewer).
       Context: CBC Run 4 read CBC Run 3's real Enemy Collision Kills in the Output Shapes' examples

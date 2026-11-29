@@ -28,6 +28,6 @@ ADR-0089 kept today's exchange for CBC Runs 4, 5 and 6, read on 2026-11-26. None
 
 - The delivery waiting for the CBC Runs is not sent. Their kept lessons land with the texts they change (ADR-0089, decision 3).
 - TODO's items about today's exchange end: each answered by Change, reworded, or moved into it as an open point.
-- The Backend Kit's 8 Instruction Texts in `delivery/container/` stay there until the first Kit Update, and the Pure Seed until the next birth.
+- The Backend Kit's 8 Instruction Texts in `delivery/container/` stay there until the Backend Kit's files first leave the Maintainer Repo, with the delivered-copies Agent Rule, the Record Stubs, the Entry File and the scratch space README; the Pure Seed stays until the first Backend Repo's birth.
 - The glossary keeps the Names of today's exchange, pointing at the manual in git, until the texts that use them are rewritten.
 - ADR-0036's and ADR-0089's statuses name this ADR.

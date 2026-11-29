@@ -147,8 +147,9 @@ work.
 
 Goal: every part of the exchange manual, `docs/conventions/exchange/`,
 is held by a text of the layers, or was judged not needed, and the
-manual and its five Agent Skills and Agent Rules are gone; Change is
-the one way a change travels between this repo and a project repo.
+manual and our four exchange files are gone, the Backend Kit's waiting
+until its files first leave this repo; Change is the one way a change
+travels between this repo and a project repo.
 Now: stage 4, the Backend Kit.
 Gate:
 
@@ -194,16 +195,17 @@ Gate:
       and writing Agent Rules among them (2026-11-29, `6288ed3c`, and
       this commit for PLAN's form and the conventions manual's
       examples; the one-home Agent Rule named none of the four).
-- [ ] The Backend Kit's delivered-copies Agent Rule,
-      `delivery/container/.claude/rules/delivered-copies.md`, is gone;
-      change-a-kit-copy holds what a Backend Repo needs of it. The
-      shapes-lifecycle Agent Rule's §3 to §5 point at change-a-kit-copy,
-      and its Adapted Understanding Text's open point on this rewrite
-      leaves. The Backend Kit's Entry File, Record Stubs and scratch
-      space README say nothing of today's exchange.
+- [ ] The Backend Kit's files that hold today's way, the
+      delivered-copies Agent Rule, the Record Stubs, the Entry File and
+      the scratch space README, stay as they are. TODO's "Bring the
+      Backend Kit's waiting files to Change's way" holds them with the
+      8, its trigger the first time the Backend Kit's files leave the
+      Maintainer Repo (decision I). The shapes-lifecycle Adapted
+      Understanding Text's open point names that moment.
 - [ ] The 8 Adapted Understanding Texts whose Instruction Text waits
-      in `delivery/container/` name the first Kit Update as the moment
-      it moves, not this rewrite (decision B). The deliver-the-kit-update
+      in `delivery/container/` name the first time the Backend Kit's
+      files leave the Maintainer Repo as the moment it moves, not this
+      rewrite (decisions B and I). The deliver-the-kit-update
       Agent Skill's open point on where each file lands names, as its
       input, today's `delivery/<group>/` paths and the footer each
       shipped file there still carries.
@@ -277,7 +279,7 @@ Decisions at the opening, each on the reviewer's word:
 - B: the 8 shipped Instruction Texts stay in `delivery/container/`
   until the first Kit Update, where deliver-the-kit-update's open point
   on where each file lands is due; the Pure Seed stays until the next
-  birth.
+  birth. Its moment corrected by decision I.
 - C: our own forms do not become Output Shapes now; the Repo Reading's
   form waits for the first Repo Reading.
 - D: the glossary keeps the Names of today's exchange, pointing at the
@@ -298,6 +300,13 @@ Decisions at the opening, each on the reviewer's word:
   for the Backend Repo's half (`0f85115a`).
 - H, at stage 3: ADR-0091 records decision A, superseding ADR-0036
   in whole and ADR-0089 in part (`3c5f686b`).
+- I, at stage 4: the Backend Kit's files that hold today's way, the
+  delivered-copies Agent Rule, the Record Stubs, the Entry File and the
+  scratch space README, wait with the 8, since 45 lines in 25 shipped
+  files point at delivered-copies. Decision B's moment was wrong: the
+  Backend Kit's files first leave this repo at a birth, before any Kit
+  Update. All wait for the first time they leave: the first Backend
+  Repo's birth, or a CBC Run made one. One TODO item holds them.
 The part check: §1 to §6 are held by Change, its two Problem Domain
 Ideas, the layers document in keeping knowledge and one home, in CBC
 backend design. Four parts no text says in the manual's words, each
@@ -312,9 +321,8 @@ Stages:
 2. the TODO items about today's exchange;
 3. our four exchange files go, and the agent files that name them
    follow;
-4. the Backend Kit: delivered-copies goes; shapes-lifecycle, the Entry
-   File, the Record Stubs and the scratch space README follow; the 8
-   headers and deliver-the-kit-update's open point;
+4. the Backend Kit: its waiting files, one TODO item, the headers that
+   name their moment, and the Pure Seed's line (decision I);
 5. the glossary and the Tiers Model's §3.3;
 6. the manual goes; every pointer, `ARCHITECTURE.md` and the map
    follow;

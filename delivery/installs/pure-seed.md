@@ -1,5 +1,10 @@
 # Install: the Pure Seed — material only, the agent finishes
 
+Today's birth of a CBC Run, kept after today's exchange went
+(ADR-0091). It stays until the first Backend Repo's birth, when
+TODO's "Write the birth Agent Skill while the first Backend Repo is
+born" replaces it.
+
 The birth procedure of record (ADR-0016). One idea: the Pure Seed
 delivers everything and decides nothing.
 
