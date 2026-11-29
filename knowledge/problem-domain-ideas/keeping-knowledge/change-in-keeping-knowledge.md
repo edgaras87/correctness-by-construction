@@ -37,6 +37,7 @@ Borrowed:
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Commit Set | `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms* |
 | Defined Term | `knowledge/backbone-ideas/defined-terms.md` §1, *Its Defined Terms* |
 | Failure Case | `temp/common-ground/common-ground-problem.md`, *Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
@@ -191,7 +192,7 @@ Lines under one reason share one verdict, and each line says how its own Kit Cop
 
 ### 3.4 Act on the verdicts
 
-The Maintainer Repo makes what each verdict asks, then moves the *settled snapshot*.
+The Maintainer Repo makes what each verdict asks, then moves the *settled snapshot*. When that work needs more than one commit, it is a Commit Set (`knowledge/backbone-ideas/commit-sets.md` §2, *What a Commit Set is*).
 
 **What each verdict asks.** From each verdict, the Maintainer Repo makes what its depth asks, the agent drafting and the human deciding. For depth b, the lesson is reworded for every Backend Repo, and the Backend Kit's Adapted Case gains it. It is committed in the Maintainer Repo, and the Backend Kit stands at a new Kit Version. The Backend Repo the lesson came from gets it back with the next Kit Update, though its Kit Copy already holds the Copy Change in its own words. Two other ways were weighed for depth b. The Copy Change taken into the Backend Kit as the Backend Repo wrote it carries one project's words to every Backend Repo (§3.1). Waiting until a second Backend Repo makes the same Copy Change waits for a second proof of what judging already found.
 
