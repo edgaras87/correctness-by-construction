@@ -91,7 +91,7 @@ what the tool reads to load it:
 
 ```yaml
 ---
-name: <its act, a verb, never a name already used: exchange-read>
+name: <its act, a verb, never a name already used: read-copy-changes>
 description: <when to read this file — the trigger>
 foundation: <what the file stands on, as §1.3 gives it>
 ---
@@ -157,7 +157,7 @@ inside an Agent Skill Stage is not a phase, and its list may call it a step.
 A new name never repeats a manual's, an Agent Skill's or an Agent
 Rule's: a grep for it, before it is given, finds none. A shared name
 makes every grep for one find both. A new Agent Skill is named by
-its act, a verb: exchange-read, infra-establish.
+its act, a verb: read-copy-changes, infra-establish.
 
 In text, a Work Approach is always written with its kind: the
 commit-plan Agent Skill, the one-home Agent Rule. A manual is written

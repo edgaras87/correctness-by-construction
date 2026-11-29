@@ -60,9 +60,7 @@ does not set a standard the work was held to.
 **At the opening.**
 
 - [ ] The Plan Step's branch `<branch>`, if it has one, is cut from main,
-      and nothing of the Plan Step was done on main except a CBC Run Reading's
-      read, which comes before the branch
-      (`.claude/rules/working-a-reading.md`, step 1).
+      and nothing of the Plan Step was done on main.
 - [ ] This Plan Step Gate was written before the work started.
 - [ ] The Plan Step's Work Approach is known: the Agent Skills and Agent Rules it uses;
       an Approach on Trial in `.claude/approaches-on-trial/` that
@@ -151,14 +149,13 @@ Goal: every part of the exchange manual, `docs/conventions/exchange/`,
 is held by a text of the layers, or was judged not needed, and the
 manual and its five Agent Skills and Agent Rules are gone; Change is
 the one way a change travels between this repo and a project repo.
-Now: stage 2, the TODO items about today's exchange.
+Now: stage 4, the Backend Kit.
 Gate:
 
 **At the opening.**
 
 - [x] The Plan Step's branch `exchange-2026-11-29`, if it has one, is cut
       from main, and nothing of the Plan Step was done on main
-      (`.claude/rules/working-a-reading.md`, step 1)
       (2026-11-29, cut at `eed0c9bf`, before the opening commit).
 - [x] This Plan Step Gate was written before the work started
       (2026-11-29, in the Plan Step's opening commit).
@@ -182,17 +179,21 @@ Gate:
 - [ ] Each lesson in §7 of the three CBC Run Readings,
       `temp/reading-run-4-2026-11-26.md`, `-5-` and `-6-`, and WORK-7,
       CBC Run Asks checked at Release's close, is ended the same way.
-- [ ] Each TODO item about today's exchange, its Delivery Notes, CBC
+- [x] Each TODO item about today's exchange, its Delivery Notes, CBC
       Run Readings, CBC Run Asks and Delivery Takes, is reworded for
-      Change, or leaves, each with why in its commit (decision A).
-- [ ] Our four exchange files are gone: the exchange-read and
+      Change, or leaves, each with why in its commit (decision A)
+      (2026-11-29, `3f0f949b`: 10 leave, 5 reworded, 1 into Change as
+      an open point).
+- [x] Our four exchange files are gone: the exchange-read and
       exchange-deliver Agent Skills, the exchange-reading and
       working-a-reading Agent Rules. Each part of each is held by our
       change Adapted Cases, read-copy-changes, judge-copy-changes and
       deliver-the-kit-update, or was judged not needed, and the commit
       names where. Every agent file that named them names the new
       home: PLAN's Plan Step Form, the Foundation Check, the one-home
-      and writing Agent Rules among them.
+      and writing Agent Rules among them (2026-11-29, `6288ed3c`, and
+      this commit for PLAN's form and the conventions manual's
+      examples; the one-home Agent Rule named none of the four).
 - [ ] The Backend Kit's delivered-copies Agent Rule,
       `delivery/container/.claude/rules/delivered-copies.md`, is gone;
       change-a-kit-copy holds what a Backend Repo needs of it. The
@@ -295,6 +296,8 @@ Decisions at the opening, each on the reviewer's word:
   finds the other's work by commits on it. Change, in keeping
   knowledge §3 says it, and Change, in CBC backend design §2 follows
   for the Backend Repo's half (`0f85115a`).
+- H, at stage 3: ADR-0091 records decision A, superseding ADR-0036
+  in whole and ADR-0089 in part (`3c5f686b`).
 The part check: §1 to §6 are held by Change, its two Problem Domain
 Ideas, the layers document in keeping knowledge and one home, in CBC
 backend design. Four parts no text says in the manual's words, each
