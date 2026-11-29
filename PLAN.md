@@ -151,7 +151,7 @@ Goal: every part of the shapes manual, `docs/conventions/shapes/`,
 stands at its layer, and the manual is gone; Output Shapes is a
 Backbone Idea, with a Problem Domain Idea in CBC backend design and
 the Backend Kit's Adapted Case for the shapes-lifecycle Agent Rule.
-Now: stage 1, the layers Backbone Idea's test.
+Now: stage 2, the Backbone Idea.
 Gate:
 
 **At the opening.**
@@ -170,13 +170,13 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] The layers Backbone Idea says that an idea that can be said
+- [x] The layers Backbone Idea says that an idea that can be said
       without a Problem Domain's details is a Backbone Idea, even when
       one Problem Domain alone adapts it, and its §3.2 no longer says
       such an idea has no backbone above it
       (`knowledge/backbone-ideas/layers-of-knowledge.md` §3.2, *The
       Problem Domain layer*) (decision E). The map's QUESTION-7 names
-      the new test.
+      the new test (2026-11-29, `e811fdd9`; its follower `7a2abc48`).
 - [ ] Output Shapes is a Backbone Idea, `knowledge/backbone-ideas/output-shapes.md`,
       with its row in §3.1's table of the layers document in keeping
       knowledge. It defines Output Shape. It holds what an Output
