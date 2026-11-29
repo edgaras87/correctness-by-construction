@@ -1,6 +1,6 @@
 # Idea reread
 
-**On trial.** How ideas under `knowledge/` are read again, to check that each sits rightly in its layer. Drafted on 2026-11-28 from one run, the Plan Step "Reread the Problem Domain Ideas", before its first use.
+**On trial.** How ideas under `knowledge/` are read again, to check that each sits rightly in its layer. Drafted on 2026-11-28 from one run, the Plan Step "Reread the Problem Domain Ideas". First evaluated on 2026-11-29, after two uses.
 
 Borrowed:
 
@@ -36,12 +36,12 @@ Each section is asked four questions:
 
 1. Is it understanding of what holds, or an account of what happened?
 2. Does it hold what differs in this Problem Domain, not what holds in both? For an idea adapted from no Backbone Idea: does only this Problem Domain work by it?
-3. Is its subject this idea's, or does it hold a fact of another idea, a rule included?
+3. Is its subject this idea's, or does it hold a fact of another idea, a rule included? An idea that names another idea's moment, as its user, does not hold that idea's fact (`knowledge/backbone-ideas/one-home.md` §3, *A fact and its home*).
 4. Does a source set each limit it states?
 
 ### 3. List
 
-Every finding goes into `temp/<the ideas read>-reread.md`, under its Backbone Idea, before any fix. Each names its file, section and quote, the question it answers, and the agent's recommendation. A Backbone Idea with nothing found says so. The list for one Backbone Idea is a commit before its findings are decided.
+Every finding goes into `temp/<the ideas read>-reread.md`, under its Backbone Idea, before any fix, even for one text (*Ways rejected*). Each names its file, section and quote, the question it answers, and the agent's recommendation. A Backbone Idea with nothing found says so. The list for one Backbone Idea is a commit before its findings are decided.
 
 ### 4. Decide
 
@@ -57,15 +57,18 @@ The findings file is deleted, since git keeps it. The findings are counted by sc
 
 ## Not known yet
 
-- **Whether the questions fit a Backbone Idea.** The one run asked them of Problem Domain Ideas only.
+- **Whether the questions fit a Backbone Idea.** Three runs asked them of Problem Domain Ideas only. The next run that reads a Backbone Idea asks them of it too.
 - **Whether an Adapted Case is checked the same way.**
-- **Whether a few texts need a file,** or the chat would do.
 - **When all the ideas are read again.** No trigger is set.
 
 ## Ways rejected
 
 - **The findings in the chat, with no file.** Nothing is kept if the session ends midway.
 - **A subagent reads.** The one run chose no delegations. A reader handed the questions tends to confirm them.
+
+## Settled when
+
+The evaluation at its tenth use, counting the run it was drafted from, changes nothing, and at least one use was on a Backbone Idea.
 
 ## Uses
 

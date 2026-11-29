@@ -19,7 +19,8 @@ manual before anyone judged whether it was one.
 1. **Drafted:** during its first use, specific to that work, by
    the approach-drafting Approach on Trial.
 2. **On trial:** rewritten in general at its first evaluation. Each
-   later use adds a dated note and is evaluated again.
+   later use adds a dated note and is evaluated again, at the moment
+   *When it opens* sets.
 3. **Placed or dropped:** a piece is placed into a convention when
    it meets what its Approach on Trial said would settle it. A piece
    can be dropped at any evaluation. The Approach on Trial's file goes when nothing is left in it.
@@ -30,7 +31,8 @@ manual before anyone judged whether it was one.
   the approach-drafting Approach on Trial. A CBC Run's, when a CBC Run Reading meets its offer line
   under *To the deliverer*.
 - **An Approach on Trial has a new dated note** from a later use,
-  ours or a CBC Run's.
+  ours or a CBC Run's. When its TODO item names a later use, the
+  evaluation waits for that use.
 
 Placing is not a third moment: it is the "placed" ending, reached at
 either.
@@ -125,6 +127,17 @@ piece into a convention, and those evaluations changed nothing in
 it.
 
 ## Uses
+
+*The Concept Deliverer, `idea-reread.md`'s first evaluation, 2026-11-29.*
+Its third use. Three runs stood behind the Approach on Trial, the
+one it was drafted from among them. It was written in general at
+its draft, so Stage 6 was small. The pieces were decided in the
+chat, one at a time, with no draft in `temp/`. Every piece stayed
+on trial. Three changed: question 3, the list file, and the open
+point on a Backbone Idea; *Settled when* was added. The reviewer
+set the next evaluation at its tenth use, for that Approach on
+Trial alone. Taught: an evaluation can set when the next one opens;
+*When it opens* took the clause.
 
 *The Concept Deliverer, `refinement.md`'s first evaluation, 2026-11-02.*
 Its second use. Stages 1 to 4 went into a draft in `temp/`, which the
