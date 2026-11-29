@@ -150,7 +150,7 @@ and of the Idea-to-Output Model's §6 is held by a text of the layers,
 or was judged not needed; what no text held lands in agent files; the
 manual, the convention-manual Agent Rule and the conventions index are
 gone.
-Now: stage 4, the manual and the index go.
+Now: stage 6, the close.
 Gate:
 
 **At the opening.**
@@ -211,7 +211,7 @@ Gate:
 - [x] The manual's §2 and its own sections go by QUESTION-4
       (`temp/rewrite-map.md` §10, *Shared questions*) (2026-11-29,
       stage 4's commit).
-- [ ] The Foundation Line stays only in the 6 shipped files that wait.
+- [x] The Foundation Line stays only in the 6 shipped files that wait.
       TODO's "Bring the Backend Kit's waiting files to Change's way"
       says their line goes then. TODO's "Decide how texts are checked
       to stay true after the rewrite" gains the Idea: whether a text
@@ -222,15 +222,19 @@ Gate:
       method's and the stack's 5 lose theirs when they take their place,
       by the item that splits the concept, since a birth before it
       copies them as they are. Ticked once the convention-manual Agent
-      Rule and the manual are gone, the last others that carry one.
-- [ ] The Foundation Check Agent Rule's step 1 lists only files that
+      Rule and the manual are gone, the last others that carry one
+      (2026-11-29, ticked at the close: a grep for `foundation:` finds
+      the 6 alone, after `b777c6f3` and `82649259`).
+- [x] The Foundation Check Agent Rule's step 1 lists only files that
       still carry a Foundation Line: `.claude/skills/`, `.claude/rules/`
-      and the manuals leave. Its Adapted Understanding Text agrees.
+      and the manuals leave. Its Adapted Understanding Text agrees
+      (2026-11-29, `82649259`; its §4 already said it, and took only
+      its pin).
 - [x] The Idea-to-Output Model's §6 points at agent files, and its
       header no longer lists §6 as waiting. The model stays, for §1 to
       §3.1 and §5 (2026-11-29, stage 4's commit).
-- [ ] The convention-manual Agent Rule is gone, with an entry in
-      `.claude/decisions.md`.
+- [x] The convention-manual Agent Rule is gone, with an entry in
+      `.claude/decisions.md` (2026-11-29, `82649259`).
 - [x] The conventions index, `docs/conventions/README.md`, is gone, and
       `ARCHITECTURE.md` §1.2, *The conventions*, says what stands now
       (2026-11-29, stage 4's commit: the ideas of the layers, its
@@ -244,54 +248,71 @@ Gate:
       each boundary" (2026-11-29, stage 2's commit: the first three
       leave, the fourth is reworded for the layers; the Local Map
       item's governs sweep moves to the checks item).
-- [ ] Each Glossary Name whose home is the manual points at its new
+- [x] Each Glossary Name whose home is the manual points at its new
       home, or at the manual's last state in git while a text still
       uses it (`docs/glossary.md`, its header comment; QUESTION-2):
       Convention Seat, Convention Manual, Foundation Line, Agent Skill
       Stage, and the Agent Skill entry's pointer on naming (2026-11-29,
       `5b0df8dc`; Convention Manual gone in stage 4's commit, since no
       Living Text uses it once the manual and its form's Agent Rule go).
-- [ ] Each part the map's §9 lists for the manual, the convention-manual
+- [x] Each part the map's §9 lists for the manual, the convention-manual
       Agent Rule and the index has landed, or was judged not needed,
       and the commit that ends it names where. QUESTION-5 and
       QUESTION-7 no longer plan a new idea of how instructions are
       written for an agent (decision A) (2026-11-29, stage 4's commit;
       the Agent Rule's file goes in the agent commit after it).
-- [ ] The manual is gone, and every Living Text that named its path,
+- [x] The manual is gone, and every Living Text that named its path,
       sections or name names where each part now stands
-      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*).
+      (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*)
+      (2026-11-29, `b777c6f3` and `82649259`; a grep finds the path only
+      in history, the map's rows, this Plan Step, and lines pinned to
+      git at `a72724c0`).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section; the own items stand alone.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves (2026-11-29, by
+      script over the branch's added lines: all resolve but the files
+      that went, each pinned to git or said to be deleted).
+- [x] Every ADR a record cites exists (2026-11-29, by script over
+      the branch's added lines).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill
+      (2026-11-29, `cmp`: identical).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `conventions-2026-11-29` follows the commit-messages Agent Skill.
+      about something the Plan Step changed (2026-11-29, by grep over
+      the added lines: one hit, `ARCHITECTURE.md`'s "now the ideas of
+      the layers", true).
+- [x] New and changed text meets `.claude/rules/writing.md`
+      (2026-11-29, read as each commit was staged).
+- [x] Every commit on `conventions-2026-11-29` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-11-29, 7 subjects before this commit, the longest 50).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-11-29, by script over the branch).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-11-29, one, placed: the refinement's own open question on
+      its order holds it).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept (2026-11-29, two Ideas of
+      TODO's rewrite item, in this commit).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-11-29, no line names the manual or the index; each passes).
+- [x] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
       (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
       None is planned: the idea reread opens when a Plan Step writes a
-      Problem Domain Idea, and this one writes none.
+      Problem Domain Idea, and this one writes none (2026-11-29, none
+      used).
 
 Notes: opened 2026-11-29, the last manual: 371 lines, with the
 convention-manual Agent Rule, 102 lines, and the conventions index,
@@ -361,4 +382,8 @@ only once the manual is gone:
    Foundation Check's step 1, every pointer in `.claude/`, the
    decisions log;
 6. the close.
-Noticed for other ideas: none yet.
+Noticed for other ideas:
+- the refinement's Refinement Layers name the manuals, all gone now
+  (`.claude/approaches-on-trial/refinement.md` §2.2, *List the files*):
+  placed, since its §3's "whether the order holds" opens at the next
+  refinement; layer 1 says so, from `82649259`.

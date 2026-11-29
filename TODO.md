@@ -109,6 +109,17 @@
       - a waiting text's trigger names the first moment it is needed:
         the Backend Kit's files first leave at a birth, before any Kit
         Update (2026-11-29, the same Plan Step, decision I).
+      - at a Plan Step's opening, each fact a source holds is measured
+        against the files that live by it before it is planned to land:
+        of the conventions manual's 7 facts no text held, 4 were struck
+        whole and 2 in part: 2 were false in our own Agent Skills and
+        Agent Rules, and the rest never seen, said elsewhere, or resting
+        on a struck one (2026-11-29, the conventions manual's Plan Step,
+        decision C).
+      - a new idea the map planned is weighed again once the part check
+        shows what it would hold: the 7 facts were all agent files'
+        subject, so no new idea was written (2026-11-29, the same Plan
+        Step, decision A).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
