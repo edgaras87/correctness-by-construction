@@ -80,7 +80,7 @@ This Adapted Case is on trial from 2026-11-30. Its first use is the Plan Step "T
 
 ## 7. Open
 
-- **Which texts the Exploration Repo gets,** so a session there knows what a brief holds. Its trigger: the first use's stage 3, where the exploring sessions show where they run.
+- **Where the exploring runs.** The first exploring runs from the Maintainer Repo, on the reviewer's word. Later it is to run in the Exploration Repo itself, isolated, with the context it needs delivered there. What that context is stays open. Its trigger: the first use's close, or a brief that took context from the Maintainer Repo.
 - **The Maintainer Repo's context in the brief.** A session run from here can carry this repo's understanding, or what other Backend Repos found, into a brief a Backend Repo is meant to start without. No Failure Case covers it yet. Until then, it comes in only on the human's word. Its trigger: the first brief that took such context.
 - **A citation of an `exploring` commit** points at nothing on main. Either the cleanup fixes each, or nothing written on `exploring` cites a commit. Its trigger: the first cleanup.
 - **"Never pushed" is only told:** a push of every branch takes `exploring` too. Its trigger: the Exploration Repo's first remote.
