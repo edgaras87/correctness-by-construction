@@ -152,7 +152,7 @@ beside cbc-framing, with its Adapted Understanding Text and its
 Defined Terms in the Backend Kit's terms text; its other lines word
 for word; a birth installs it at `.claude/skills/cbc-slice/`;
 `concept/` unchanged.
-Now: stage 1, the move.
+Now: stage 3, the Defined Terms.
 Gate:
 
 **At the opening.**
@@ -294,3 +294,7 @@ Noticed for other ideas:
   Readiness out: its only home is the Backend Kit's terms text.
   READINESS-2, "the repo builds, runs, and tests run", is a backend
   fact, which §7 may lack (decision 4).
+- Defined Terms, in CBC backend design: 9 of the Backend Kit's files
+  say Backbone Idea in their header's "What it stands on" line, and
+  the terms text has no entry for it. Whether a header line is a use
+  is not said (stage 2).
