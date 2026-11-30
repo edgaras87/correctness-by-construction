@@ -125,6 +125,16 @@
         Backbone Idea, never the whole sentence: CBC design's backend
         case retold CBC design in 5 places, found by the idea reread
         (2026-11-29, the concept split's Plan Step, R2 to R6).
+      - at a Plan Step's opening, the count of what a move breaks
+        greps the paths that change, not the name: 79 lines named
+        cbc-framing, and 6 held a path that moved, since the shipped
+        files point at where it lands (2026-11-30, the cbc-framing
+        Plan Step).
+      - a word reworded in one Backend Kit file is first searched
+        across the whole Backend Kit: "this repo" stood on 52 lines
+        in 22 other files, "CBC Run" on 10 in 6, and 10 rewordings
+        became a kit-wide sweep
+        (2026-11-30, the same Plan Step, stage 1).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
