@@ -445,6 +445,12 @@
         reviewer's word, and the 4 Output Shapes take illustrations
         from real outputs (2026-11-30, the cbc-framing Plan Step's
         opening).
+      - whether System Readiness, the checklist that must pass before
+        each Invariant Slice, becomes an Adapted Case of its own: it
+        stands between CBC Framing and the Invariant Slices, and four
+        of the five Agent Skills use it. It moves inside the cbc-slice
+        Agent Skill, as one of its references, unchanged (2026-11-30,
+        the cbc-slice Plan Step's opening, decision 3).
       - the order: the rename item's sweep, if it has not run; then
         the worked example's fate; then each Defined
         Term the five use, checked against the Backend Kit's terms
