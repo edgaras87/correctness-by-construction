@@ -44,11 +44,13 @@ concept versions — whole numbers, not SemVer (ADR-0003).
   their Plan Step Gates read: the Invariant Slice Record Shape, the
   Evidence Test Shape, the Enemy Collision Kill Shape and the
   Invariant Slice Entry Shape, from CBC Run 3's records (ADR-0052).
-- **The Stack Group**, checked against concept v1 and not derived
-  from it: the infra-establish, infra-serve and cbc-bootstrap Agent
-  Skills, for
-  a Spring and PostgreSQL CBC Run, with the Agent Skill Templates a
-  CBC Run fills and then owns (ADR-0029).
+- **The stack's Agent Skills:** the infra-establish, infra-serve and
+  cbc-bootstrap Agent Skills, for a Spring and PostgreSQL CBC Run,
+  with the Agent Skill Templates a CBC Run fills and then owns
+  (ADR-0029). They are kept in the Backend Kit's layer 3 beside the
+  method's, and carry no Foundation Line: each stands on what must
+  stand before an Invariant Slice, in CBC design's backend case. The
+  Stack Group keeps the stack's Glossary Names.
 
 ### Changed
 
