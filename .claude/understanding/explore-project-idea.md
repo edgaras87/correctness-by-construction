@@ -6,7 +6,7 @@ What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/change-in-ke
 What stands on it: .claude/skills/explore-project-idea/SKILL.md, its Instruction Text, an Agent Skill.
 Its place in the repo: .claude/understanding/ (ADR-0084). It never loads; it is read when its Instruction Text changes.
 Why it carries no Foundation Line: this header names what it stands on (knowledge/backbone-ideas/one-home.md §7, What stands on a text).
-Its first source, input and not rules: temp/common-ground/between-repos-simulation.md §5.0, An idea's repo, frozen; its "briefing" branch is named exploring here, and its brief widened.
+Its first source, input and not rules: temp/common-ground/between-repos-simulation.md §5.0, An idea's repo, frozen; its "briefing" branch is named exploring here, and its brief made true of any kind of project (§4).
 -->
 
 This text says why a project idea is explored in a repo of its own before anything is built, and why the Agent Skill runs as it does. What the birth does after it is Change, in keeping knowledge's (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §2, *The arrows*).
@@ -52,14 +52,17 @@ The repo's first commit sits on `exploring`, and main does not exist yet. The ex
 
 ## 4. What the brief holds
 
-The brief holds:
+The brief is what the exploring produces: the text main holds once the exploring is done. It holds:
 
-- the situation: who meets the problem, and where;
-- what is hostile in it: what can go wrong, and what it costs;
-- whether the project idea is worth building, and why;
-- what it needs to be built.
+- the project idea: what it would do;
+- who it is for, and the problem they have;
+- whether it is worth building, and why;
+- what it needs: skills, data, tools, time;
+- what can go wrong, as risks;
+- what is in and what is out, each with its why, so a later reader can tell what can change;
+- what kind of project it is, so the birth can tell which kit fits, or that none does.
 
-Each include and exclude carries its why, so a later reader can tell what can change.
+Each part is true of any kind of project. The brief came from the text a CBC Run was given before it started (`docs/glossary.md`, *CBC Run Briefing*), and the frozen draft kept its CBC words: "the situation, and what is hostile in it". What is hostile is the world a system defends against (`knowledge/backbone-ideas/cbc-design.md` §4.1, *Environment*), and only a system built by CBC design needs it. So the brief leaves it out. In a Backend Repo, the cbc-framing Agent Skill takes the brief in as the problem as brought, and works out what is hostile from it.
 
 The brief sets no Falsifiable Promise. Setting one is CBC Framing's work, after the birth, inside the Backend Repo.
 

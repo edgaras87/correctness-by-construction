@@ -30,7 +30,7 @@ Borrowed:
 
 ## Stage 2 — explore
 
-1. **Work the brief** in `BRIEF.md`, on `exploring`, at the human's pace. It holds the situation, what is hostile in it, whether the project idea is worth building, and what it needs. It sets no Falsifiable Promise.
+1. **Work the brief** in `BRIEF.md`, on `exploring`, at the human's pace. It holds the project idea; who it is for, and their problem; whether it is worth building, and why; what it needs; what can go wrong; what is in and out; and what kind of project it is. It sets no Falsifiable Promise.
 2. **The human decides each include and exclude.** Draft on the human's word; the human's version is what stays. Write each with its why.
 3. **Bring in nothing from the Maintainer Repo** unless the human says so: no understanding text, no other Backend Repo's findings.
 4. **Commit on `exploring`** as the work needs. Never rewrite it.
