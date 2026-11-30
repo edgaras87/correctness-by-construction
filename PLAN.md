@@ -151,7 +151,7 @@ Kit's CBC system design, under
 with its Adapted Understanding Text, its Defined Terms in the Backend
 Kit's terms text, and no Agent Skill Template; its other lines word
 for word; `concept/` unchanged.
-Now: stage 4, the Defined Terms.
+Now: stage 5, the followers.
 Gate:
 
 **At the opening.**
@@ -217,10 +217,11 @@ Gate:
       `understanding.md`, "Agent Skill Template" became "a template".)
 - [ ] The worked example's two copies, cbc-framing's and cbc-slice's,
       are identical.
-- [ ] `delivery/installs/pure-seed.md` copies the folder: `SKILL.md`
+- [x] `delivery/installs/pure-seed.md` copies the folder: `SKILL.md`
       and the references to `.claude/skills/cbc-framing/`, and
       `understanding.md` to `.claude/understanding/cbc-framing.md`. Its
-      copy lines, run into a scratch folder, land each file there.
+      copy lines, run into a scratch folder, land each file there
+      (2026-11-30: the 3 references identical to their source).
 - [ ] The layers of knowledge, in keeping knowledge, §3.3.2 says a CBC
       system design Adapted Case is written from CBC design, in CBC
       backend design, and says why its work is an Agent Skill in its

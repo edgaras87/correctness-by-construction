@@ -164,6 +164,13 @@ git commit -m "chore: seed — the concept, pin @ $deliverer_pin"
 for g in method spring-postgres; do
   cp -r "$deliverer_dir"/delivery/$g/. .
 done
+# The cbc-framing Agent Skill is kept in the layers, with its understanding
+# text (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md
+# §3.5, Where each layer is kept); each lands where the tool reads it.
+framing_dir="$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/cbc-system-design/cbc-framing
+mkdir -p .claude/skills/cbc-framing .claude/understanding
+cp -r "$framing_dir"/SKILL.md "$framing_dir"/references .claude/skills/cbc-framing/
+cp "$framing_dir"/understanding.md .claude/understanding/cbc-framing.md
 # Their footers are stripped, as the container's were in step 2.
 find .claude/skills .claude/rules .claude/shapes .claude/approaches-on-trial \
   -name '*.md' -exec python3 -c '
@@ -173,7 +180,7 @@ for p in sys.argv[1:]:
     n = re.sub(r"\n+---\n+## Decisions\n.*\Z", "\n", t, flags=re.S)
     if n != t: open(p, "w", encoding="utf-8").write(n)
 ' {} + 2>/dev/null
-git add .claude/skills .claude/rules .claude/shapes docs/glossary
+git add .claude/skills .claude/rules .claude/shapes .claude/understanding docs/glossary
 git commit -m "chore: seed — method and stack Agent Skills, Output Shapes, pin @ $deliverer_pin"
 
 sed -i -e "/<!-- STEPS-BEGIN/r "<(echo; sed -n '/^## The Plan Step Form/,$p' \
