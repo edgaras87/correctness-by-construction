@@ -32,10 +32,8 @@ Borrowed:
 
    If none is staged, the check is done.
 2. **A file with a Foundation Line changed:** open what the line
-   names beside the change. For a convention, its manual, in git
-   at its last state. For a model,
-   `docs/models/<name>.md`. For `concept v1`, the chapters under
-   `concept/`. Read the parts the change touches. A file names one
+   names beside the change: a convention's manual, in git at its
+   last state. Read the parts the change touches. A file names one
    `foundation`; a second is a Fact Reference to a part
    (`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*).
 3. **A Canonical Description changed:** run the Change Walk on what derives from it
