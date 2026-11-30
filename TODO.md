@@ -644,7 +644,11 @@
       Adapted Understanding Texts; the delivered-copies Agent Rule goes;
       the Record Stubs, the Entry File and the scratch space README drop
       today's way; 42 lines in 23 shipped files follow, by `git grep` on
-      2026-11-30.
+      2026-11-30. The 11 lines in 10 understanding texts that say a
+      file moves "the first time the Backend Kit's files leave" change
+      with this item, as does this Context's "until they first leave":
+      none holds once the first Backend Repo is born (2026-11-30, the
+      reviewer).
       Ideas:
       - decided with deliver-the-kit-update's open point on where each
         kind of file lands, whose input is today's staging
@@ -662,9 +666,10 @@
         (2026-11-30, their Plan Steps); the method's Output Shapes and
         the method's and the stack's glossaries are still copied from
         `delivery/` as they are.
-      Trigger: the first time the Backend Kit's files leave the
-      Maintainer Repo: the first Backend Repo's birth, or a CBC Run
-      made a Backend Repo.
+      Trigger: the first Backend Repo's run shows where today's way
+      gets in its way. That repo is born from the files as they
+      stand, and does not wait for this item (2026-11-30, the
+      reviewer).
       See: devlog 2026-11-29, the exchange manual's Plan Step.
 
 - [ ] Consider renaming five noun-named Agent Skills, and the
@@ -698,11 +703,11 @@
       Problem Domain and Records Table have none, most in the
       understanding texts' headers (2026-11-30, the cbc-slice Plan
       Step's close).
-      Trigger: the first time the Backend Kit's files leave the
-      Maintainer Repo, before they go, or the five CBC Agent Skills'
-      restyle, whichever comes first: after the files leave, a rename
-      reaches every Backend Repo's copy too, and the restyle changes
-      the same lines.
+      Trigger: the first Backend Repo's run shows a name that misleads
+      it, or the five CBC Agent Skills' restyle, whichever comes
+      first: the restyle changes the same lines. That repo is born
+      before this sweep, from the files as they stand; a rename then
+      reaches its copies too (2026-11-30, the reviewer).
       See: devlog 2026-11-29, the conventions manual's Plan Step;
       `TODO-CONVERSATION-MEMORY.md` §37, *The Backend Kit's old words*.
 
