@@ -129,15 +129,14 @@ Stack Group* and §2.4, *What does not ship*). This list is kept here: the chapt
 
 ### 2.1 The Method Group
 
-`delivery/method/`: the concept made usable. The cbc-slice Agent
-Skill, under `.claude/skills/`, the Output Shapes the method's Plan
-Step Gates read, under `.claude/shapes/`, and the concept's and the
-method's Glossary Names, `docs/glossary/method.md`. The cbc-framing
-Agent Skill is kept in the layers, at
-`knowledge/adapted-cases/cbc-backend-design/cbc-system-design/cbc-framing/`,
-and the birth copies it beside them (`delivery/README.md` §1, *The groups and the tree*). The cbc-slice Agent Skill is derived
-from the concept, as its
-Foundation Line says (`docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0`).
+`delivery/method/`: the concept made usable. The Output Shapes the
+method's Plan Step Gates read, under `.claude/shapes/`, and the
+concept's and the method's Glossary Names, `docs/glossary/method.md`.
+The method's two Agent Skills, cbc-framing and cbc-slice, are kept in
+the layers, at
+`knowledge/adapted-cases/cbc-backend-design/cbc-system-design/`,
+and the birth copies them beside these (`delivery/README.md` §1, *The groups and the tree*). Each is written from CBC design, in
+CBC backend design, as its understanding text says.
 
 ### 2.2 The Stack Group
 
@@ -204,7 +203,7 @@ layout of the tree, or a check at commit review.
 |---|---|---|
 | The concept is canonical here; the archive repo it came from, `system-design-method`, is a frozen snapshot, never a source | §1.1, *The concept* | commit review |
 | A concept change that could invalidate what derives from it lands with a version entry | `CHANGELOG.md`'s header comment (ADR-0003) | commit review |
-| Every Agent Skill of the method states the concept version it derives from | `docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0` (ADR-0004, ADR-0036) | its Foundation Line, which every copy carries |
+| Every Agent Skill of the method names the idea it is written from | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3.3.2, *Designing a backend by CBC* | its understanding text's header, "What it stands on", and commit review |
 | Every file a Backend Repo receives has its original here, in the Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*, the Backend Kit | the deliver-the-kit-update Agent Skill, which makes a Kit Update only from the Backend Kit's files |
 | An idea never ships: a Backend Repo receives only what is adapted from it | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3, *The layers* | the tree: ideas sit under `knowledge/backbone-ideas/` and `knowledge/problem-domain-ideas/`, and a Kit Update takes only the Backend Kit's files |
 | No text explains a rule that no longer holds | `knowledge/backbone-ideas/one-home.md` §7, *What stands on a text* and §8, *A disagreement* (ADR-0025) | the Foundation Check, `.claude/rules/foundation-check.md`, at each commit |
@@ -245,7 +244,7 @@ docs/
 └── baselines/       trial evidence withheld from CBC Runs (ADR-0035)
 delivery/
 ├── container/       what a CBC Run is born into (§2.3)
-├── method/          the cbc-slice Agent Skill, the method's Output Shapes and Glossary Names (§2.1)
+├── method/          the method's Output Shapes and Glossary Names (§2.1)
 ├── spring-postgres/ the Stack Group (§2.2)
 ├── fills/           text written into a Newborn CBC Run's own files (§2.4)
 ├── installs/        how a CBC Run is seeded (§2.4)

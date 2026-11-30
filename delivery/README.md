@@ -12,15 +12,16 @@ Convention, `docs/conventions/exchange/`, in git at `cd521300`.
 `container/`, `method/` and `spring-postgres/` are each laid out as
 the part of the CBC Run's tree they land as: inside `delivery/<group>/`,
 every path is the path it lands at. So
-`delivery/method/.claude/skills/cbc-slice/` lands at
-`.claude/skills/cbc-slice/`, and the three copied on top of one
+`delivery/method/.claude/shapes/evidence-test.md` lands at
+`.claude/shapes/evidence-test.md`, and the three copied on top of one
 another *are* the CBC Run's tree. No mapping, and nothing to forget. A
 group is left out by not naming its directory (ADR-0029, ADR-0036).
 
-The cbc-framing Agent Skill is kept in the layers instead, at
-`knowledge/adapted-cases/cbc-backend-design/cbc-system-design/cbc-framing/`.
-The birth copies it to `.claude/skills/cbc-framing/`, and its
-understanding text to `.claude/understanding/cbc-framing.md`
+The method's two Agent Skills, cbc-framing and cbc-slice, are kept in
+the layers instead, at
+`knowledge/adapted-cases/cbc-backend-design/cbc-system-design/<name>/`.
+The birth copies each to `.claude/skills/<name>/`, and its
+understanding text to `.claude/understanding/<name>.md`
 (`delivery/installs/pure-seed.md`).
 
 An Output Shape travels with the group of the thing it shapes, as a copy
