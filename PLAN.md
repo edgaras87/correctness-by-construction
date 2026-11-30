@@ -142,3 +142,168 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: Move the stack's three Agent Skills into the Backend Kit's layer 3  (the commit-messages Agent Skill)    [~]
+
+Goal: the cbc-bootstrap, infra-establish and infra-serve Agent Skills
+are each one Adapted Case of the Backend Kit's CBC system design,
+under `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/`,
+beside cbc-framing and cbc-slice, each with its Adapted Understanding
+Text and its Defined Terms in the Backend Kit's terms text; their
+other lines word for word; a birth on Spring and PostgreSQL installs
+them at `.claude/skills/`; `concept/` unchanged.
+Now: stage 1, the move.
+Gate:
+
+**At the opening.**
+
+- [x] The Plan Step's branch `stack-2026-11-30`, if it has one, is
+      cut from main, and nothing of the Plan Step was done on main
+      (2026-11-30, cut at `0dc37e56`, before the opening commit).
+- [x] This Plan Step Gate was written before the work started
+      (2026-11-30, in the Plan Step's opening commit).
+- [x] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the cbc-slice Plan Step.
+
+**The Plan Step's own items.**
+
+- [ ] `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/`
+      holds `cbc-bootstrap/`, `infra-establish/` and `infra-serve/`.
+      Each holds its `SKILL.md`, its references and Agent Skill
+      Templates as they stood, and `understanding.md`, and nothing
+      else. `delivery/spring-postgres/.claude/` is gone, and
+      `delivery/spring-postgres/docs/glossary/stack.md` stays,
+      unchanged (decisions 2, 3 and 4).
+- [ ] Each `SKILL.md` differs from its state at this Plan Step's
+      opening commit only by: the Foundation Line gone; a header
+      comment naming `understanding.md`; one line saying where its
+      Defined Terms are; the Decisions footer gone, from cbc-bootstrap
+      and infra-establish. The 16 references and Agent Skill Templates
+      show no change. The lines that say CBC Run stay, for TODO's
+      rename item to sweep across the Backend Kit. A diff against that
+      commit shows nothing else (decision 5).
+- [ ] Each `understanding.md` stands on CBC design, in CBC backend
+      design, §7, *Ready for an Invariant Slice*, alone; says its
+      Agent Skill is for a Backend Repo on Spring and PostgreSQL; and
+      names among its first sources the ADRs its old footer cited,
+      ADR-0008 and ADR-0013 where it had one. No moved file holds a
+      Fact Reference into `concept/` (decisions 3 and 5).
+- [ ] Every Defined Term the moved files use has an entry in the
+      Backend Kit's terms text,
+      `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`,
+      each naming its home: one under `knowledge/` where it has one,
+      else the terms text itself. Each new entry was searched for a
+      collision before it was written. The method and stack
+      glossaries are unchanged (decision 4).
+- [ ] `delivery/installs/pure-seed.md` copies the three in a loop of
+      their own: `SKILL.md`, the references and the Agent Skill
+      Templates to `.claude/skills/<name>/`, and `understanding.md`
+      to `.claude/understanding/<name>.md`. Its comment says a
+      Backend Repo on another stack leaves the loop out. Its copy
+      lines, run into a scratch folder, land each file there
+      (decision 2).
+- [ ] `delivery/README.md` and `ARCHITECTURE.md` name where the three
+      are kept and copied from, and what the Stack Group still holds.
+- [ ] The Foundation Check's step 2 and the Change Walk's search for
+      Foundation Lines name only the convention kind. TODO's "Bring
+      the Backend Kit's waiting files to Change's way" counts the
+      shipped files with a Foundation Line by `git grep`, and holds
+      the Idea on the 3 lines that give `concept v1` as an example
+      (decision 7).
+- [ ] TODO's "Split the concept's Agent Skills into the Backend Kit's
+      CBC system design" holds one job, what a Backend Repo's reader
+      gets in place of `concept/`, with its trigger the layers' §5
+      question 2 answered (decision 6).
+- [ ] TODO's rename item counts the CBC Run lines across the Backend
+      Kit by script. Each count of shipped files in TODO matches `git
+      grep`. The map's rows for the 19 moved files say where each went.
+- [ ] The layers of knowledge, in keeping knowledge, says nothing this
+      move makes untrue.
+- [ ] `concept/` is unchanged.
+- [ ] `CHANGELOG.md`'s Unreleased section names the move, or the
+      reviewer said it needs no entry.
+
+**Known already.** The commit-messages Agent Skill has no *Gates*
+section.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `stack-2026-11-30` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      use's dated note, and was handed over for evaluation
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+
+Notes: opened 2026-11-30, the nineteenth Plan Step of TODO's "Rewrite
+today's Maintainer Repo into the layers model, by the map", and the
+last three of the split item's five. The three Agent Skills: 2,554
+lines in 19 files, by `wc`. Of the shipped glossaries' Glossary Names,
+their files use 50, by script: 26 already entries in the Backend
+Kit's terms text, 24 new, 22 of them the stack glossary's and 2 the
+container's, Agent Skill Template and Master Copy. They land in a
+Backend Repo at the same paths, `.claude/skills/<name>/`, so the
+shipped files that point there keep working.
+Decisions, each on the reviewer's word, before the opening:
+1. the three in one Plan Step: one idea, CBC design §7, one stack,
+   one copy loop at the birth;
+2. each beside cbc-framing and cbc-slice, under
+   `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/`,
+   since the layers keep a group, then a folder per Adapted Case; the
+   stack is said by the birth's loop of their own and by each
+   understanding text; the Stack Group keeps the stack glossary;
+3. one Adapted Case per Agent Skill, each with its `understanding.md`;
+   the Agent Skill Templates move as they are, since they are stack
+   files a Backend Repo copies, not text an Agent Skill or an Output
+   Shape holds;
+4. the Defined Terms in the Backend Kit's terms text, the 24 new
+   ones added with the terms text as their home; the stack glossary
+   unchanged;
+5. 4 kinds of change, in the `SKILL.md` files alone: the Foundation
+   Line goes; a header comment and a line on the Defined Terms come;
+   the Decisions footer goes, its ADRs to the understanding text's
+   first sources, as at cbc-framing. The rest word for word, the
+   CBC Run lines among it;
+6. `concept/` stays shipped and unchanged; the split item narrows to
+   what replaces it, triggered by the layers' §5 question 2: 43 lines
+   in 13 shipped files besides the three name the concept, by `git grep`;
+7. the 2 lines that tell the agent what to do with a `concept v1` or
+   a model Foundation Line change now; the 3 that use `concept v1`
+   as an example go with the last Foundation Line, an Idea on TODO's
+   waiting-files item.
+Found at the opening:
+- TODO's rename item counts "CBC Run" on 10 lines in 6 files; the
+  three add 58 lines in 15 files, by `grep`. Fixed in stage 4.
+- no file has carried a model Foundation Line since before this Plan
+  Step; the Foundation Check's step 2 still names one. Decision 7
+  covers it.
+- the map's §8 rows: none lands with the stack; the method's row on
+  Fact References into the concept is decided, and decision 5 keeps
+  to it.
+Stages:
+1. the move, with the 4 changes;
+2. the three `understanding.md` texts;
+3. the Defined Terms;
+4. the followers: the birth, `delivery/README.md`, `ARCHITECTURE.md`,
+   the Change Walk, TODO and the map, `CHANGELOG.md`; then the
+   Foundation Check, in an agent commit of its own;
+5. the close.
+Noticed for other ideas: none yet.
