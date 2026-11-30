@@ -199,7 +199,7 @@ delivered files below.
 - **Agent Skill Template** — a file under an Agent Skill's `templates/`, copied
   and filled by the project, never edited in place
   (`docs/conventions/exchange/` §5.8, *Agent Skill Templates*, in git at `cd521300`).
-  A particular one is named by its file: `templates/registry.md`.
+  A particular one is named by its file: `templates/compose.yaml`.
   Today's exchange's, kept while a text uses it (ADR-0091).
 - **Record Stub** — a record as it is born: the shipped file with its
   header comment and headings, which a project fills from its first

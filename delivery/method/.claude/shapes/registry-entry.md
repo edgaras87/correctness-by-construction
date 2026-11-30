@@ -52,8 +52,7 @@ method's worked example, a tiny order service.
 
 *Skeleton:*
 
-- **Every field is present,** as the Agent Skill Template gives them
-  (`.claude/skills/cbc-framing/templates/registry.md`). An empty one says "none" (or
+- **Every field is present,** as the shape above gives them. An empty one says "none" (or
   "nothing", for what an Invariant Slice presumes), so a reader can tell
   empty from forgotten.
 - **The status sits in the heading,** one of the Invariant Slice

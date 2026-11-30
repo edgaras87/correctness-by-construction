@@ -253,14 +253,15 @@ What the file must carry, whatever its layout:
    cannot be created the normal way, sit on the Invariant Slice Entry they concern;
 4. any grouping is headings for the reader, never a boundary;
 5. the CBC Framing Reconciliation accounts for every Enemy Collision
-   Kill, and states even its absences, the written zero;
+   Kill, one by one, so a dropped one shows by counting, and states
+   even its absences, the written zero;
 6. exactly one Invariant Slice is `chosen-next` while open work
-   remains.
-
-The default layout is the Agent Skill Template
-`.claude/skills/cbc-framing/templates/registry.md`. Declining it is
-off-template: derive your own layout from the outcomes above. How it
-is used is the delivered-copies Agent Rule's (`.claude/rules/delivered-copies.md`, rule 8, *An Agent Skill Template is…*).
+   remains;
+7. one line, kept current, says which Invariant Slices stand open.
+   New work enters by a new CBC Framing, or as a new Invariant Slice
+   in the Invariant Slice Registry, never around it;
+8. where the derivation overrode the CBC Run Briefing, each
+   divergence is written, with its reason.
 
 ## The README
 
@@ -301,10 +302,3 @@ System Readiness defines what must stand
 (`.claude/skills/cbc-slice/references/system-readiness.md`). Invariant
 Slice work begins only when the reviewer signs off System Readiness.
 The cbc-slice Agent Skill will check.
-
----
-
-## Decisions
-
-- ADR-0008 — *The Invariant Slice Registry's outcomes*: the Invariant Slice Registry's
-  default layout is an Agent Skill Template, copied and filled

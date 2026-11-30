@@ -151,7 +151,7 @@ Kit's CBC system design, under
 with its Adapted Understanding Text, its Defined Terms in the Backend
 Kit's terms text, and no Agent Skill Template; its other lines word
 for word; `concept/` unchanged.
-Now: stage 1, the move.
+Now: stage 2, the template dropped.
 Gate:
 
 **At the opening.**
@@ -175,18 +175,27 @@ Gate:
       Plan Step's opening commit only by: the Foundation Line gone; a
       header comment naming `understanding.md`; one line saying where
       its Defined Terms are; the template's sentence and the Decisions
-      footer gone; Agent Skill Template gone with the template. CBC
+      footer gone; Agent Skill Template gone with the template; the
+      outcomes the template's check adds. CBC
       Run, CBC Run Reading, CBC Run Briefing and Glossary Name stay,
       for TODO's rename item to sweep across the Backend Kit. A diff
       against that commit shows nothing else (decision 7).
-- [ ] `templates/registry.md` is gone. Each of its lines is found in
+- [x] `templates/registry.md` is gone. Each of its lines is found in
       `SKILL.md`'s *The Invariant Slice Registry's outcomes* or in the
       Invariant Slice Entry Shape, or is added to the outcomes in their
       own words, or is named with the reviewer's word that it is not
       needed; CBC Run 5's two slot fixes, its FINDING-2, are checked
       first. The Invariant Slice Entry Shape's skeleton no longer
       points at the template, and `docs/glossary.md`'s Agent Skill
-      Template entry names another file (decision 5).
+      Template entry names another file (decision 5). (2026-11-30:
+      most found in `SKILL.md`, the workflow, the Shape or cbc-slice,
+      CBC Run 5's two fixes in the Shape's skeleton; 3 added as
+      outcomes 5, 7 and 8: each kill one by one, the open-slices line,
+      the divergences from the CBC Run Briefing; 4 not needed, on the
+      reviewer's word: the close date and verdict owner, since the
+      Export Filter refuses the arrangement; "source of truth", since
+      cbc-slice starts from `chosen-next`; "never a HOLDS id"; the
+      order's reasons and links, held by the workflow and the Shape.)
 - [ ] `understanding.md` stands on CBC design, in CBC backend design,
       alone. It says why framing is an Agent Skill and why it has no
       Agent Skill Template, and names another idea only where a reason
