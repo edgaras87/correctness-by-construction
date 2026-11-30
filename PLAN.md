@@ -151,7 +151,7 @@ Kit's CBC system design, under
 with its Adapted Understanding Text, its Defined Terms in the Backend
 Kit's terms text, and no Agent Skill Template; its other lines word
 for word; `concept/` unchanged.
-Now: stage 2, the template dropped.
+Now: stage 3, the Adapted Understanding Text.
 Gate:
 
 **At the opening.**
@@ -196,10 +196,12 @@ Gate:
       Export Filter refuses the arrangement; "source of truth", since
       cbc-slice starts from `chosen-next`; "never a HOLDS id"; the
       order's reasons and links, held by the workflow and the Shape.)
-- [ ] `understanding.md` stands on CBC design, in CBC backend design,
+- [x] `understanding.md` stands on CBC design, in CBC backend design,
       alone. It says why framing is an Agent Skill and why it has no
       Agent Skill Template, and names another idea only where a reason
-      relies on it (decision 4).
+      relies on it (decision 4). (2026-11-30: no other idea named in
+      its body; Output Shapes only among its first sources, since a
+      Backend Repo cannot open the Maintainer Repo.)
 - [ ] Every Defined Term the moved files use has an entry in the
       Backend Kit's terms text,
       `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`,
