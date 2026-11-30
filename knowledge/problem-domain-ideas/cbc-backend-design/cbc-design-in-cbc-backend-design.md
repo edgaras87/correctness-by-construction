@@ -113,17 +113,17 @@ Nothing in the CBC Framing Exports names a language, a store, or a framework (CB
 
 ## 7. The Invariant Slice
 
-What a backend adds to the Invariant Slice (`knowledge/backbone-ideas/cbc-design.md` §7, *The Invariant Slice*).
+What a backend adds to the Invariant Slice (`knowledge/backbone-ideas/cbc-design.md` §8, *The Invariant Slice*).
 
-An Invariant Slice is not a feature, not a screen, not a sprint's worth of tickets. Cutting by invariant keeps the derivation direction intact all the way into code (CBC design §7.1, *Why the invariant is the unit*).
+An Invariant Slice is not a feature, not a screen, not a sprint's worth of tickets. Cutting by invariant keeps the derivation direction intact all the way into code (CBC design §8.1, *Why the invariant is the unit*).
 
-A specification that says "use a unique constraint" has answered the next phase's question in this one (CBC design §7.2, *The four phases*, Specify).
+A specification that says "use a unique constraint" has answered the next phase's question in this one (CBC design §8.2, *The four phases*, Specify).
 
-The proof is a test in code that creates the attack. It hammers the endpoint concurrently, injects the duplicate, or kills the process mid-write. It doesn't check that the code does the right thing (CBC design §7.2, Build).
+The proof is a test in code that creates the attack. It hammers the endpoint concurrently, injects the duplicate, or kills the process mid-write. It doesn't check that the code does the right thing (CBC design §8.2, Build).
 
 ## 8. What it is not
 
-What a backend adds to what CBC design is not (`knowledge/backbone-ideas/cbc-design.md` §9, *What it is not*).
+What a backend adds to what CBC design is not (`knowledge/backbone-ideas/cbc-design.md` §10, *What it is not*).
 
 For throwaway code, experiments, and low-stakes tools, iterate-and-fix is cheaper and not wrong.
 
@@ -131,7 +131,7 @@ Two teams following it could produce a monolith and a set of services from the s
 
 ## 9. How it fails
 
-What a backend adds to how CBC design fails (`knowledge/backbone-ideas/cbc-design.md` §10, *How it fails*).
+What a backend adds to how CBC design fails (`knowledge/backbone-ideas/cbc-design.md` §11, *How it fails*).
 
 - **The Escape Hatch, in a backend:** an admin path or a raw script goes around the single enforced code path.
 - **Testing Theater, in a backend:** System Guarantees drift out of structure and back into test suites.

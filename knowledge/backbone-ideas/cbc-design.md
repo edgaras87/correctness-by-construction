@@ -5,7 +5,8 @@ What it is: a Backbone Idea, bound to no Problem Domain, and its one home (knowl
 Its place in the repo: knowledge/backbone-ideas/ (ADR-0084).
 Its first sources, input and not rules:
 - the concept, concept/, its five chapters, in git at 71c1fcdc (PLAN.md, the concept split's Plan Step, decisions A and B);
-- the concept's Names, delivery/method/docs/glossary/method.md, The concept's, in git at 71c1fcdc, for its Defined Terms.
+- the concept's Names, delivery/method/docs/glossary/method.md, The concept's, in git at 71c1fcdc, for its Defined Terms;
+- the three Agent Skills of the stack, cbc-bootstrap, infra-establish and infra-serve, and the cbc-slice Agent Skill's System Readiness, in git at a9042901, for §7.
 What stands on it: knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md, its Problem Domain Idea of CBC backend design, which points here and never retells it. concept/, still shipped, follows the two (PLAN.md, the concept split's Plan Step, decision A).
 How it is edited:
 - It gives no example from one Problem Domain's work. Its examples are its Problem Domain Ideas'.
@@ -216,17 +217,47 @@ The Falsifiable Promise comes first because "ours or not ours" is unanswerable w
 
 Three CBC Framing Exports, whatever their recorded form: the **CBC Framing Intent** (the Falsifiable Promise and the purposes refused), the **System Definition** (authority, boundary, adversary, owners), and the **Invariant Slice Registry** (the work, cut into invariants). Nothing in them names a means of building. Technology arrives only after CBC Framing, each choice answerable to the Invariant Slice Registry it must serve, never the other way around.
 
-## 7. The Invariant Slice
+## 7. Ready for an Invariant Slice
+
+Between CBC Framing and the first Invariant Slice, the means of building arrive. This section says what must stand before an Invariant Slice is worked, and why. It names what must be true, never the activities. How each thing is made to stand is left to the Problem Domain and the work.
+
+### 7.1 Means chosen from need
+
+Technology arrives only after CBC Framing (§6.4). Each means of building is chosen for what the Invariant Slices' adversities demand the proof be able to do. A means no Invariant Slice needs is refused, and the refusal is stated with its reason. Among the means that serve, the builders' fluency and the readers' decide: the System Guarantees should be the visible work, not a new tool.
+
+A means needed later goes through the same question when it is needed, never before. "We will probably need it" is not a need.
+
+### 7.2 The walls' ground
+
+The place a Structural Wall will live is real before any Invariant Slice, and the proof reaches it. A stand-in is never enough there: evidence against a stand-in proves the stand-in.
+
+The means carry rules of their own, such as who may change the structure of what the system holds. They are not System Guarantees: no audience was promised them. The Structural Walls stand on them. So each is held as a System Guarantee is: by the strongest enforcement the means offer, never by carefulness (§5.4). Each is seen to refuse an attempt before anything is built on it.
+
+### 7.3 What the proof can do
+
+The proof can create the adversity the next Invariant Slice names. Only that one: a later Invariant Slice's adversity is checked when that Invariant Slice comes. The proof starts the system in the form the system ships. A proof against a form nobody runs proves nothing about the form that runs.
+
+The proof can also fail. With a Structural Wall removed, in a state that never lands, the proof goes red. A proof that has never failed proves nothing when it passes. While no Structural Wall stands yet, this is shown inside the first Invariant Slice, before its wall stands.
+
+### 7.4 Nothing ahead of need
+
+Nothing the Falsifiable Promise does not need stands yet: no feature, and no stored structure before its invariant. A stand-in feature that gives the proof something to attack is scaffolding, removed at the first Invariant Slice.
+
+### 7.5 The readiness check
+
+Invariant Slice work begins only when all of this stands. It is checked against what stands, never against a report. The check runs again at every Invariant Slice, for the adversity that Invariant Slice names.
+
+## 8. The Invariant Slice
 
 The second part of the work, and the unit of construction: **one invariant made real, end to end.** Not a feature, nor a batch of tasks — one System Never-Event from the System Guarantee Inventory, taken from specification to a Structural Wall, proven to survive its specific attack. This section says what an Invariant Slice is. The procedural detail of working one is left outside this idea.
 
-### 7.1 Why the invariant is the unit
+### 8.1 Why the invariant is the unit
 
 Cutting by invariant keeps the derivation direction intact all the way into what is built. Every unit of work is a System Guarantee becoming enforceable. The feature surface grows only as a side effect, where a System Guarantee needs somewhere to live. Cutting work by feature brings back the order the discipline exists to reverse: features first, correctness later.
 
 An Invariant Slice is *closed* when its invariant demonstrably survives the adversity that attacks it. Closed means the question is over: the Structural Wall stands, the proof exists, and later work is allowed to build on it without re-arguing it.
 
-### 7.2 The four phases
+### 8.2 The four phases
 
 **Specify.** State what must hold and what attacks it — the invariant and its named adversity, taken from CBC Framing. No mechanisms. A specification that names a mechanism has answered the next phase's question in this one. The mechanism was then chosen before the requirement was fully stated.
 
@@ -236,15 +267,15 @@ An Invariant Slice is *closed* when its invariant demonstrably survives the adve
 
 **Document.** The claim and its proof, kept readable: what is promised, what Structural Wall holds it, and how it was shown to survive. The Invariant Slice then stays closed for a reader months later, not just for the person who built it.
 
-### 7.3 The proof standard
+### 8.3 The proof standard
 
 Structure forbids; tests sample. The Invariant Slice does not pretend otherwise. The attack-creating test is not the Structural Wall; it is the *demonstration that the Structural Wall exists*. If the Structural Wall is ever weakened and only the test remains, the System Guarantee has silently moved from structure to sampling. The Invariant Slice is then no longer closed, whatever the tests say.
 
-### 7.4 Invariant Slices and the whole
+### 8.4 Invariant Slices and the whole
 
 The Invariant Slice Registry orders the Invariant Slices, but the ordering is re-decided as evidence arrives. A built Invariant Slice is allowed to teach that the next expected one is wrong, split, or unnecessary. And a closed Invariant Slice is not immune to the future: a later change touching the state it governs re-opens the question of whether its Structural Wall still holds. Closed means proven, not forgotten.
 
-## 8. Where it comes from
+## 9. Where it comes from
 
 None of the parts are new:
 
@@ -264,13 +295,13 @@ Each of those practices covers one part and stops:
 
 What is claimed as original here is the **composition**. These are not five practices but five phases of one derivation. One question organizes them: *what must never happen, and what structure makes it impossible*. Each phase asks it in its own vocabulary.
 
-## 9. What it is not
+## 10. What it is not
 
 - **Not universal.** It prices correctness above speed of exploration. For throwaway work, experiments, and low-stakes tools, iterate-and-fix is cheaper and not wrong. The discipline earns its cost when breaking the Falsifiable Promise is expensive or irreversible (money, safety, trust), or when the system will live long. A method that does not know its limits is a slogan.
 - **Not formal methods.** It keeps the stance of the correctness-by-construction lineage while dropping universal proof. Rigor is chosen, not applied everywhere: it goes to the few invariants whose violation is expensive or irreversible.
 - **Not architecture.** Two teams following it could build two different shapes from the same design. It constrains what must be *answerable*, not what must be *built*.
 
-## 10. How it fails
+## 11. How it fails
 
 The known failure modes, named so they can be caught:
 
@@ -279,6 +310,6 @@ The known failure modes, named so they can be caught:
 - **Testing Theater.** System Guarantees drift out of structure and back into tests. Tests sample; structure forbids.
 - **Theory Swamp.** Deep rigor is tried before the layers have made the problem small. It theorizes about a world not yet bounded.
 
-## 11. Open questions
+## 12. Open questions
 
 None is open now. A question joins this list when work meets one, and leaves it once its answer is in the text above.
