@@ -152,7 +152,7 @@ beside cbc-framing and cbc-slice, each with its Adapted Understanding
 Text and its Defined Terms in the Backend Kit's terms text; their
 other lines word for word; a birth on Spring and PostgreSQL installs
 them at `.claude/skills/`; `concept/` unchanged.
-Now: stage 1, the move.
+Now: stage 2, the three `understanding.md` texts.
 Gate:
 
 **At the opening.**
@@ -306,4 +306,9 @@ Stages:
    the Change Walk, TODO and the map, `CHANGELOG.md`; then the
    Foundation Check, in an agent commit of its own;
 5. the close.
-Noticed for other ideas: none yet.
+Noticed for other ideas:
+- two of the Agent Skill Templates, `readme-prerequisites.md` and
+  `readme-run-test.md`, are README section skeletons: forms the agent
+  fills with its own words, which cbc-framing's understanding text §2
+  argues against. The other 7 are stack files. For TODO's restyle
+  item (stage 2).
