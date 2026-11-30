@@ -152,95 +152,119 @@ beside cbc-framing, with its Adapted Understanding Text and its
 Defined Terms in the Backend Kit's terms text; its other lines word
 for word; a birth installs it at `.claude/skills/cbc-slice/`;
 `concept/` unchanged.
-Now: stage 3, the Defined Terms.
+Now: stage 5, the close.
 Gate:
 
 **At the opening.**
 
-- [ ] The Plan Step's branch `cbc-slice-2026-11-30`, if it has one, is
-      cut from main, and nothing of the Plan Step was done on main.
-- [ ] This Plan Step Gate was written before the work started.
-- [ ] The Plan Step's Work Approach is known: the stages its Notes
+- [x] The Plan Step's branch `cbc-slice-2026-11-30`, if it has one, is
+      cut from main, and nothing of the Plan Step was done on main
+      (2026-11-30, cut at `a3ef72b8`, before the opening commit).
+- [x] This Plan Step Gate was written before the work started
+      (2026-11-30, in the Plan Step's opening commit, `4c9a43e7`).
+- [x] The Plan Step's Work Approach is known: the stages its Notes
       list, from the cbc-framing Plan Step.
 
 **The Plan Step's own items.**
 
-- [ ] `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/cbc-slice/`
+- [x] `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/cbc-slice/`
       holds `SKILL.md`, its 3 references and `understanding.md`, and
       nothing else; `delivery/method/.claude/skills/cbc-slice/` is
-      gone (decisions 2 and 3).
-- [ ] `SKILL.md` and the 3 references differ from their state at this
+      gone (decisions 2 and 3)
+      (2026-11-30, by `find`).
+- [x] `SKILL.md` and the 3 references differ from their state at this
       Plan Step's opening commit only by: the Foundation Line gone; a
       header comment naming `understanding.md`; one line saying where
       its Defined Terms are. The two lines that say CBC Run stay, for
       TODO's rename item to sweep across the Backend Kit. A diff
-      against that commit shows nothing else (decision 7).
-- [ ] The worked example's two copies, cbc-framing's and cbc-slice's,
-      are identical.
-- [ ] `understanding.md` stands on CBC design, in CBC backend design,
+      against that commit shows nothing else (decision 7)
+      (2026-11-30: the references 0 lines; `SKILL.md` 4 in, 1 out).
+- [x] The worked example's two copies, cbc-framing's and cbc-slice's,
+      are identical
+      (2026-11-30, by `diff`).
+- [x] `understanding.md` stands on CBC design, in CBC backend design,
       §7, *The Invariant Slice*, alone, and names
       `concept/04-cbc-slice.md` among its first sources. No moved file
-      holds a Fact Reference into `concept/` (decisions 4 and 5).
-- [ ] Every Defined Term the moved files use has an entry in the
+      holds a Fact Reference into `concept/` (decisions 4 and 5)
+      (2026-11-30: its body names no other idea; the chapter is its one first source).
+- [x] Every Defined Term the moved files use has an entry in the
       Backend Kit's terms text,
       `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`,
       each naming its home: one under `knowledge/` where it has one,
       else the terms text itself. Each new entry was searched for a
       collision before it was written. The method glossary,
       `delivery/method/docs/glossary/method.md`, is unchanged
-      (decision 6).
-- [ ] Defined Terms, in CBC backend design, holds the answer to its
+      (decision 6)
+      (2026-11-30: 65 Names by script, the understanding text's included; 55 already entries, 9 added, 8 with this text as home and Plan Step Gate from records. The clash search found only the same things. The Red Run entry capitalizes Evidence Test).
+- [x] Defined Terms, in CBC backend design, holds the answer to its
       §5 question 2 in §2's rules: a Defined Term no text under
       `knowledge/` defines has the Backend Kit's terms text as its
-      home. The question is gone from §5 (decision 6).
-- [ ] `delivery/installs/pure-seed.md` copies the folder: `SKILL.md`
+      home. The question is gone from §5 (decision 6)
+      (2026-11-30, `39f1b32b`, with the terms text's header).
+- [x] `delivery/installs/pure-seed.md` copies the folder: `SKILL.md`
       and the references to `.claude/skills/cbc-slice/`, and
       `understanding.md` to `.claude/understanding/cbc-slice.md`. Its
-      copy lines, run into a scratch folder, land each file there.
-- [ ] `delivery/README.md` and `ARCHITECTURE.md` name where the
-      cbc-slice Agent Skill is kept and copied from.
-- [ ] The layers of knowledge, in keeping knowledge, says nothing this
-      move makes untrue.
-- [ ] TODO's "Split the concept's Agent Skills into the Backend Kit's
+      copy lines, run into a scratch folder, land each file there
+      (2026-11-30: a loop over both Agent Skills; 10 files landed, each identical to its source).
+- [x] `delivery/README.md` and `ARCHITECTURE.md` name where the
+      cbc-slice Agent Skill is kept and copied from
+      (2026-11-30, `4750a273`, with ARCHITECTURE's rule row rewritten on the reviewer's word).
+- [x] The layers of knowledge, in keeping knowledge, says nothing this
+      move makes untrue
+      (2026-11-30: §3 item 5, §3.3.2, §3.5 and §5 read; nothing changed).
+- [x] TODO's "Split the concept's Agent Skills into the Backend Kit's
       CBC system design" names the three Agent Skills left and their
       lines, by script. Each count of shipped Foundation Lines in TODO
       matches `git grep`. The map's rows for cbc-slice's 4 files say
       where each went, and its §8 row on Fact References into the
-      concept says how it was decided (decision 5).
-- [ ] `concept/` is unchanged, and so is the Foundation Check Agent
-      Rule.
-- [ ] `CHANGELOG.md`'s Unreleased section names the move, or the
-      reviewer said it needs no entry.
+      concept says how it was decided (decision 5)
+      (2026-11-30: 2,554 lines; 4 Foundation Lines by `git grep`).
+- [x] `concept/` is unchanged, and so is the Foundation Check Agent
+      Rule
+      (2026-11-30, an empty diff from main).
+- [x] `CHANGELOG.md`'s Unreleased section names the move, or the
+      reviewer said it needs no entry
+      (2026-11-30, on the reviewer's word: the Added entry edited for both Agent Skills).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves
+      (2026-11-30: each path in the branch's new lines, by script; 6 name what is gone or where a file lands, on purpose).
+- [x] Every ADR a record cites exists
+      (2026-11-30: none cited in new lines).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill
+      (2026-11-30, by `diff`).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `cbc-slice-2026-11-30` follows the commit-messages Agent Skill.
+      about something the Plan Step changed
+      (2026-11-30, by script: 3 hits, the Now line, the Form and a title).
+- [x] New and changed text meets `.claude/rules/writing.md`.
+- [x] Every commit on `cbc-slice-2026-11-30` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-11-30: 13 before this one, the longest 51).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-11-30, by script).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-11-30: both folded into TODO, `cc5badac` and `34b4236a`).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept
+      (2026-11-30: two Ideas of TODO's rewrite item, `054193b2`).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-11-30: nothing in it touched by this Plan Step).
+- [-] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*):
+      none is used.
 
 Notes: opened 2026-11-30, the eighteenth Plan Step of TODO's "Rewrite
 today's Maintainer Repo into the layers model, by the map", and the
@@ -293,8 +317,11 @@ Noticed for other ideas:
 - CBC design and CBC design, in CBC backend design, both leave System
   Readiness out: its only home is the Backend Kit's terms text.
   READINESS-2, "the repo builds, runs, and tests run", is a backend
-  fact, which §7 may lack (decision 4).
+  fact, which §7 may lack (decision 4). Placed: the restyle item's
+  System Readiness Idea, on the reviewer's word (`cc5badac`).
 - Defined Terms, in CBC backend design: 9 of the Backend Kit's files
   say Backbone Idea in their header's "What it stands on" line, and
   the terms text has no entry for it. Whether a header line is a use
-  is not said (stage 2).
+  is not said (stage 2). Placed: TODO's rename item, on the
+  reviewer's word; a header line counts, and Backend Repo, Problem
+  Domain and Records Table lack entries too (`34b4236a`).
