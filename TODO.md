@@ -453,7 +453,8 @@
       Trigger: the last of the five moved into layer 3, so each line
       changes once.
       See: the item "Try a readability pass", for marks by the
-      reviewer.
+      reviewer; `TODO-CONVERSATION-MEMORY.md` §36, *Restyling the CBC
+      Agent Skills*.
 
 - [ ] Check `cbc-concept` for ideas not yet taken in here, then drop
       it (2026-11-19, the reviewer).
@@ -649,7 +650,8 @@
       restyle, whichever comes first: after the files leave, a rename
       reaches every Backend Repo's copy too, and the restyle changes
       the same lines.
-      See: devlog 2026-11-29, the conventions manual's Plan Step.
+      See: devlog 2026-11-29, the conventions manual's Plan Step;
+      `TODO-CONVERSATION-MEMORY.md` §37, *The Backend Kit's old words*.
 
 - [ ] Decide whether the concept, the conventions and the
       Approaches on Trial keep examples (2026-10-21, the reviewer).

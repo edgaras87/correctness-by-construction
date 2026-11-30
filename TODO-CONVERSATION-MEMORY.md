@@ -26,7 +26,7 @@
      changed the work. It goes in the commit that works its item;
      the file stays, empty or not.
 
-     Last touched: 2026-11-28.
+     Last touched: 2026-11-30.
      Why the form is as it is: (.claude/understanding/conversation-memory.md). -->
 
 # TODO's Conversation Memory
@@ -1345,3 +1345,117 @@ The other decisions keep their words; each is a "yes" to the agent's recommendat
 #### What the reviewer took
 
 Depths are layers, c split in two; question 4 as 4a and 4b. What follows from a rule already written is defined, by pointer; each choice of how is an Open item with its trigger, so practice is not steered by a guess. The survey, depth d and depth e follow that split; verdicts are named by layer; the work reaches three files. Depth f keeps its label. This commit plan finishes first. Where Change goes is decided next, before the change flow; which of the three ways is open.
+
+## 36. Restyling the CBC Agent Skills
+
+Item: "Rewrite the five CBC Agent Skills in today's plain style".
+
+### 2026-11-30
+
+#### What the reviewer said
+
+At the cbc-framing Plan Step's opening, on decision 7, changing only
+what the decisions need: "yes, option 1, change only what the
+decisions need, but i have a question. should we mark as todo after
+we finish rewriting to "Rewrite the whole Agent Skill in today's
+plain style."?"
+
+On decision 8, the worked example moved unchanged: "i agree with
+option 1, but should we put that next to rewrite into plain ? maybe
+when we will be rewriting we could drop example by taking info which
+needs to keep?"
+
+At stage 1, on the old words: "why we want to keep them? doesnt they
+deprecated? should we also make this as check after we rewrite?
+maybe also in plain rewriting as some stage of? like rewrite in
+plain, check example, check defined terms?"
+
+#### What the reviewer said, edited
+
+"Yes, option 1, change only what the decisions need. But I have a
+question: should we add a TODO item, for after the move, to rewrite
+the whole Agent Skill in today's plain style?"
+
+"I agree with option 1. But should we put that next to the plain
+rewrite? Maybe when we rewrite, we could drop the example, taking
+the information that needs to be kept."
+
+"Why do we want to keep them? Aren't they deprecated? Should we also
+make this a check after we rewrite, maybe as a stage of the plain
+rewrite: rewrite in plain, check the example, check the Defined
+Terms?"
+
+#### What the reviewer asked, as the agent would ask it
+
+1. Should the plain rewrite of the moved Agent Skill wait in a TODO item of its own, since this Plan Step moves its lines word for word?
+2. Should the worked example's fate be decided in that rewrite, keeping what it carries and dropping the rest, rather than in an item of its own?
+3. Should that rewrite run in stages: the plain rewrite, the worked example, the Defined Terms?
+
+#### What the agent added
+
+- **One item for the five,** since each of the five CBC Agent Skills moves word for word in its own Plan Step; its trigger the last of them moved, so each line changes once.
+- **The readability pass is another item:** there the reviewer marks what is hard to read; here the agent rewrites to the rules that exist. The new item points at it.
+- **The worked example first:** decided before any of its lines is restyled, so none is restyled and then dropped. If it goes, each fact it carries lands somewhere, and the four Output Shapes that take their illustrations from it need real outputs instead.
+- **The order with a real dependency:** the worked example, then the Defined Terms, then the plain rewrite, each changing lines the next would change again.
+
+#### What the reviewer took
+
+The item, with the worked example's fate as its first Idea and the order as its second (`ffff5c8c`, `42d2d369`, `3979e087`); later the rename item's sweep put before them all (`5bc35b64`).
+
+## 37. The Backend Kit's old words
+
+Item: "Consider renaming five noun-named Agent Skills, and the Backend
+Kit's old words".
+
+### 2026-11-30
+
+#### What the reviewer said
+
+At the cbc-framing Plan Step's opening, the folder chosen: "yes, that
+folder. do we rename or leave that for later?"
+
+At stage 1, on CBC Run, CBC Run Briefing and Glossary Name: "why we
+want to keep them? doesnt they deprecated?"
+
+On the rewording to "this repo": "this repo sounds ambigues. how else
+we can go with it? when maintainer will check texts, it can confuse
+about what this repo we here talking"
+
+Then: "should we leave renaming for rewrite in plain?"
+
+And, seeing the rewordings still in the working tree: "why u still
+renaming CBC Run's?"
+
+#### What the reviewer said, edited
+
+"Yes, that folder. Do we rename it now, or leave that for later?"
+
+"Why do we want to keep them? Aren't they deprecated?"
+
+"'This repo' sounds ambiguous. How else can we say it? When the
+Maintainer Repo checks these texts, it may not be clear which repo
+'this repo' means."
+
+"Should we leave the renaming for the plain rewrite?"
+
+"Why are you still renaming the CBC Runs?"
+
+#### What the reviewer asked, as the agent would ask it
+
+1. Should the cbc-framing Agent Skill be renamed by its act now, at its move, or later?
+2. Are CBC Run, CBC Run Briefing and Glossary Name deprecated, and if so, why keep them in the moved files?
+3. What can a Backend Kit text say instead of "this repo", which reads as the Maintainer Repo when read there?
+4. Should the old words wait for the five CBC Agent Skills' plain rewrite?
+5. Why do the rewordings still show in the working tree after the decision to hold them?
+
+#### What the agent added
+
+- **The name later:** the rule binds a new Agent Skill; the move already changed the lines that name it; the rename item fires before the Backend Kit's files first leave, the last cheap moment, and cbc-slice shares the case.
+- **Only CBC Run is deprecated,** for repos born after 2026-11-29. CBC Run Briefing has no new name, and Glossary Name is still how a Backend Repo names its own words, an open question of Defined Terms, in CBC backend design.
+- **The words stand across the Backend Kit:** "this repo" on 52 lines in 22 files, "CBC Run" on 10 in 6. The layers' rule writes each Instruction Text as it loads in a Backend Repo, which is where "this repo" comes from. Fixed in cbc-framing alone, the Backend Kit would disagree with itself. "This Backend Repo" reads right from both sides.
+- **Not the plain rewrite alone:** it reaches five Agent Skills, not the Record Stubs, the Entry File and the understanding texts, and a Backend Repo may be born before it. So the sweep runs at the first of the two.
+- **The rewordings were unstaged, not yet undone;** they were undone in the files at once.
+
+#### What the reviewer took
+
+cbc-framing and cbc-slice join the rename item (`8acd6516`); the old words and the form for the Backend Repo join its sweep, kit-wide (`3979e087`, `5bc35b64`); its trigger the first Backend Kit files leaving or the restyle, whichever comes first. The 10 rewordings in cbc-framing were undone (`684f47fd`).
