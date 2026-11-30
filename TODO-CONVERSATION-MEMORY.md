@@ -966,6 +966,42 @@ The question the reviewer was asking, put by the agent:
 
 Kept for the trial: the simulation is its natural input.
 
+### 2026-11-30
+
+#### What the reviewer said
+
+At the session's start, on the split item's question whether the stack is only more input to the backend case: "read the three skills and answer the question".
+
+On the answer, that the method the three hold goes to Adapted Cases written from the backend case, which gains a section on the moment between CBC Framing and the first Invariant Slice: "should these be as sep backbone ideas?"
+
+Then: "explain simpler".
+
+#### What the reviewer said, edited
+
+"Read the three Agent Skills, and answer the question."
+
+"Should these be separate Backbone Ideas?"
+
+"Explain it more simply."
+
+#### What the reviewer asked, as the agent would ask it
+
+1. Is the stack, cbc-bootstrap, infra-establish and infra-serve, only more input to the backend case, or a complexity of its own?
+2. Should the method the three hold become Backbone Ideas of their own, beside CBC design?
+3. In plain words, why or why not?
+
+#### What the agent added
+
+- **Read whole:** the 3 SKILL.md files and 7 references, 2,216 lines; the 338 lines of templates were not read. 1,633 lines, the Spring and PostgreSQL references and the templates, are one stack's facts.
+- **Each method rule is a CBC design rule applied to the means:** a service only from need, CBC design's derived surface; a constraint held by enforcement, the Structural Wall ranking; verified both ways, the attack-creating test; infra-serve's re-entry, System Guarantee Erosion; the form it ships, never a proof of a shape nobody runs. None asks a question CBC design does not.
+- **One gap:** CBC design names the moment between CBC Framing and the first Invariant Slice in one sentence, §6.4, and no text said what it holds. System Readiness calls itself the contract for that moment.
+- **Not separate Backbone Ideas:** their subject is CBC design's, and each would only point back at it.
+- **A correction:** the agent first placed the gap in the backend case alone. Said without a backend, it passes the layers' test for a Backbone Idea (`knowledge/backbone-ideas/layers-of-knowledge.md` §3.1), so it goes into CBC design.
+
+#### What the reviewer took
+
+No new Backbone Idea. CBC design gains §7, *Ready for an Invariant Slice* (`1d62a6e9`), and the backend case adapts it in its own §7 (`127e7c91`). The split item's question is answered (`aea8f205`).
+
 ## 34. Refining a document
 
 Items: "Design how a document is refined: a broad Adapted Case, an
