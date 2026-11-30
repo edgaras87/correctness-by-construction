@@ -1002,6 +1002,38 @@ Then: "explain simpler".
 
 No new Backbone Idea. CBC design gains §7, *Ready for an Invariant Slice* (`1d62a6e9`), and the backend case adapts it in its own §7 (`127e7c91`). The split item's question is answered (`aea8f205`).
 
+### 2026-11-30, later
+
+#### What the reviewer said
+
+At the session's start, after the stack's question was answered: "open the stack Plan Step".
+
+On decision 1, the three Agent Skills in one Plan Step: "yes, all three in one Plan Step".
+
+On decision 6, whether `concept/` is retired in this Plan Step: "yes, leave concept/ and narrow the split item".
+
+#### What the reviewer said, edited
+
+"Open the stack Plan Step."
+
+"Yes, all three in one Plan Step."
+
+"Yes, leave `concept/` and narrow the split item."
+
+#### What the reviewer asked, as the agent would ask it
+
+1. Open the Plan Step that moves cbc-bootstrap, infra-establish and infra-serve into the Backend Kit's layer 3.
+
+#### What the agent added
+
+- **The split item had two jobs:** move the five Agent Skills out from under `concept/`, and decide what a Backend Repo's reader gets in its place. The stack's move ends the first.
+- **The second is bigger:** besides the three, 43 lines in 13 shipped files name the concept, by `git grep`, and the birth copies it to `docs/concept/`. What takes its place is the case the layers leave open: an understanding text with no Instruction Text, the layers' §5 question 2.
+- **A line the deferral made untrue:** the layers' item 5 said `concept/`'s fate is decided once CBC system design's Adapted Cases are rewritten into the layers. All five now are. Found only at the close's read of the layers.
+
+#### What the reviewer took
+
+`concept/` stays shipped and unchanged. The split item becomes "Decide what a Backend Repo's reader gets in place of `concept/`", triggered by the layers' question 2 answered (`33baef52`). The layers' item 5 ties `concept/`'s fate to that question (`fc1d2c08`).
+
 ## 34. Refining a document
 
 Items: "Design how a document is refined: a broad Adapted Case, an
