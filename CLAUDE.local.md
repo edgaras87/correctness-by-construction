@@ -1,13 +1,13 @@
 # How I work with Claude, in this repo
 
-- Before any commit: stage it, show me the diff, and stop. Commit
+- Before any commit: stage it, show me a short summary of the diff, and stop; the full diff only when I ask. Commit
   only when I say so, one commit at a time. Never push unless I ask.
 - A commit subject up to 70 characters is used without asking me
   about its length; only one past 70 is raised.
 - A commit not yet pushed that I want gone is undone, by a reset,
   never removed by a new commit.
 - In a Commit Set, stop once its plan is written, for my word on it.
-  Then stage each planned commit, show me the diff, and stop, as for
+  Then stage each planned commit, show me a short summary of the diff, and stop, as for
   any commit. No commit runs without my word.
   When I say "auto" for a Commit Set, commit its planned commits
   without stopping, for that Commit Set only.
