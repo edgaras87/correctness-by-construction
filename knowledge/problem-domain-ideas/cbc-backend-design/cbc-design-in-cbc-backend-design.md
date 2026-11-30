@@ -6,7 +6,8 @@ What it stands on: knowledge/backbone-ideas/cbc-design.md, the Backbone Idea it 
 What stands on it: concept/, still shipped to each Backend Repo, follows the two (PLAN.md, the concept split's Plan Step, decision A). The Backend Kit's Adapted Cases for CBC system design are written from it once they are rewritten into the layers.
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
 Its first sources, input and not rules:
-- the concept, concept/, its five chapters, in git at 71c1fcdc: its examples and its claims bound to software (PLAN.md, the concept split's Plan Step, decision B).
+- the concept, concept/, its five chapters, in git at 71c1fcdc: its examples and its claims bound to software (PLAN.md, the concept split's Plan Step, decision B);
+- the three Agent Skills of the stack, cbc-bootstrap, infra-establish and infra-serve, and the cbc-slice Agent Skill's System Readiness, in git at a9042901, for §7.
 How it is edited: its sections follow CBC design's, and hold only what a backend adds to each. No Rules paragraphs, as in CBC design: the concept states its rules in its sentences.
 -->
 
@@ -111,7 +112,23 @@ An Enemy Collision Kill is named, never its cure: "a retry lands twice and the o
 
 Nothing in the CBC Framing Exports names a language, a store, or a framework (CBC design §6.4, *What CBC Framing produces*).
 
-## 7. The Invariant Slice
+## 7. Ready for an Invariant Slice
+
+What a backend adds to what stands before an Invariant Slice (`knowledge/backbone-ideas/cbc-design.md` §7, *Ready for an Invariant Slice*).
+
+The means are a language, a framework, a store, and the services around them, such as a cache or a queue. A cache or a queue no Invariant Slice's evidence needs is refused, with its reason (CBC design §7.1, *Means chosen from need*).
+
+The store the Structural Walls will live in is provisioned, and reachable from the tests. It is never mocked: the strongest Structural Walls, a unique constraint or an atomic conditional update, are how the store behaves (CBC design §7.2, *The walls' ground*).
+
+The store's own rule: the running application never changes the store's structure. Structure changes only by versioned migrations, run outside the application, as an identity of their own. The application connects as an identity that can change rows and nothing else. The store's grants enforce it. A structure change attempted as the application's identity is seen refused (CBC design §7.2).
+
+The proof creates the adversity through the real door: many truly concurrent requests at one endpoint; a request replayed, or a duplicate after a lost response; the process killed mid-write, then restarted (CBC design §7.3, *What the proof can do*).
+
+The proof starts the system as it ships: a plain process from the build's output, or the image when an image ships. When the system runs as more than one instance, the proof starts at least two, as separate processes against one store. A race inside one process could pass on a lock that two real instances do not share (CBC design §7.3).
+
+Before the first Invariant Slice, the system is a skeleton. It builds, starts, answers a health check, and reaches the store as the application's identity. Its one endpoint, a probe the proof can attack, carries no business meaning, and is deleted at the first Invariant Slice. No table exists before its invariant (CBC design §7.4, *Nothing ahead of need*).
+
+## 8. The Invariant Slice
 
 What a backend adds to the Invariant Slice (`knowledge/backbone-ideas/cbc-design.md` §8, *The Invariant Slice*).
 
@@ -121,7 +138,7 @@ A specification that says "use a unique constraint" has answered the next phase'
 
 The proof is a test in code that creates the attack. It hammers the endpoint concurrently, injects the duplicate, or kills the process mid-write. It doesn't check that the code does the right thing (CBC design §8.2, Build).
 
-## 8. What it is not
+## 9. What it is not
 
 What a backend adds to what CBC design is not (`knowledge/backbone-ideas/cbc-design.md` §10, *What it is not*).
 
@@ -129,13 +146,13 @@ For throwaway code, experiments, and low-stakes tools, iterate-and-fix is cheape
 
 Two teams following it could produce a monolith and a set of services from the same design.
 
-## 9. How it fails
+## 10. How it fails
 
 What a backend adds to how CBC design fails (`knowledge/backbone-ideas/cbc-design.md` §11, *How it fails*).
 
 - **The Escape Hatch, in a backend:** an admin path or a raw script goes around the single enforced code path.
 - **Testing Theater, in a backend:** System Guarantees drift out of structure and back into test suites.
 
-## 10. Open questions
+## 11. Open questions
 
 None is open now. A question joins this list when work meets one, and leaves it once its answer is in the text above.
