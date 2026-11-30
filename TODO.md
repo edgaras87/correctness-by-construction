@@ -734,6 +734,8 @@
       Trigger: a reader, agent or human, takes a project idea for a
       knowledge Idea, or the reverse; or a text gives "project idea" a
       meaning plain English does not, which makes it a Name.
+      See: devlog 2026-11-30, late night, the first Exploration Repo;
+      `TODO-CONVERSATION-MEMORY.md` §38, *Knowledge in the Ideas' Names*.
 
 - [ ] Decide whether the concept, the conventions and the
       Approaches on Trial keep examples (2026-10-21, the reviewer).

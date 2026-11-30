@@ -1034,6 +1034,33 @@ On decision 6, whether `concept/` is retired in this Plan Step: "yes, leave conc
 
 `concept/` stays shipped and unchanged. The split item becomes "Decide what a Backend Repo's reader gets in place of `concept/`", triggered by the layers' question 2 answered (`33baef52`). The layers' item 5 ties `concept/`'s fate to that question (`fc1d2c08`).
 
+### 2026-11-30, night
+
+#### What the reviewer said
+
+At the first Exploration Repo's Plan Step, closing the session: "remmeber we say later when we work from explore repo we will deliver context? i thinking to have as open question maybe or what, where we could deliver some cbc design concept, maybe even the same we use project for public readers where its as public reviewer to understand about what cbc desing we are talking in projects. so maybe we could use same as context to agent when we want to explore cbc design project or more specifc when we want cbc backend projects. what u think on this? for me it sounds that if we will write some public doc which we use in project repos for public reader to get a grispt about what we useing in project, very same doc should help agent model also get on track about exploration is, what u think?"
+
+#### What the reviewer said, edited
+
+"Remember we said that later, when we work from the Exploration Repo, we will deliver context? I am thinking of an open question, or something, about where we could deliver some of the CBC design concept. Maybe even the same text a project uses for its public readers, so a public reviewer understands which CBC design the project means. We could use that same text as the agent's context when we explore a CBC design project, or more specifically a CBC backend project. What do you think? To me, a public doc that project repos use to give readers a grasp of what the project uses should also help the agent get on track while exploring."
+
+#### What the reviewer asked, as the agent would ask it
+
+1. Can the description of CBC design written for a Backend Repo's public readers also be the context an isolated exploring session gets?
+2. Where is that idea kept: an open question, or elsewhere?
+
+#### What the agent added
+
+- **One text, two readers:** both need a short, plain picture of what CBC design is and why, not how.
+- **No leak:** §7 of the explore-project-idea understanding text warns of this repo's working context in a brief; a public text is not working context, and the born Backend Repo gets it anyway.
+- **It follows the kind of project:** a CBC project gets it, another kit its own, a project with no kit none; exploring stays universal.
+- **A caution:** a text about CBC can pull a brief into framing, the drift §7's last point watches.
+- **Its home exists:** this item already holds the reader text as an Idea, so one Idea line, not a new item.
+
+#### What the reviewer took
+
+The Idea line on this item (`70e94866`).
+
 ## 34. Refining a document
 
 Items: "Design how a document is refined: a broad Adapted Case, an
@@ -1604,3 +1631,80 @@ Then, quoting the agent's list of the two items TODO set before the first birth,
 #### What the reviewer took
 
 Start a small Backend Repo now, from the files as they stand, and fix what its run shows. The two items' triggers became what that run shows; the 11 lines change with the waiting files' item (`428258c0`). The sweep's draft Plan Step was dropped, never placed. Its three decisions stand for when the sweep runs: cbc-framing renamed `frame-the-system` and cbc-slice `build-the-next-slice`, the other three noun-named Agent Skills kept; one Plan Step for the renames, the old words and the missing terms entries; the plain "CBC Run" in layer 3 changed to "this Backend Repo" where it means the reader's own repo, kept where it names a real past CBC Run, and the terms text's entry narrowed to the repos born before 2026-11-29. Decision 3b, the compound Names, was left open.
+
+## 38. Knowledge in the Ideas' Names
+
+Item: "Consider adding "Knowledge" to the Names of the layers' Ideas, and making "project idea" a Name".
+
+### 2026-11-30
+
+#### What the reviewer said
+
+At the first Exploration Repo's Plan Step, before its opening, on the name "Idea Repo": "Idea Repo Maybe is good, but we already using Idea Layers, doesnt we?"
+
+On the Agent Skill's name: "Agent Skill, but i want to have distinction between knowledge idea and project idea. so should we go with explore-project-idea or what?"
+
+On the agent's line that "Idea", capitalized in a Name, means a knowledge text: "if we should include Knowledge here, like "Backbone Knowledge Idea", "Problem Domain Knowledge Idea" and etc? should we put this as todo to reconsider later?"
+
+Then: "yes, add it and stage and include to it when we consider to make project idea as Project Idea"
+
+#### What the reviewer said, edited
+
+"Idea Repo may be good, but don't we already use Idea for the layers?"
+
+"An Agent Skill, but I want a distinction between a knowledge idea and a project idea. Should we go with explore-project-idea, or something else?"
+
+"Should we include Knowledge in those Names, such as Backbone Knowledge Idea and Problem Domain Knowledge Idea? Should we put this in TODO to reconsider later?"
+
+"Yes, add it, stage it, and include in it when we would consider making "project idea" the Name Project Idea."
+
+#### What the reviewer asked, as the agent would ask it
+
+1. Does "Idea Repo" clash with the layers' Names built on Idea?
+2. Does explore-project-idea keep a project idea apart from a knowledge Idea?
+3. Should the layers' Idea Names carry "Knowledge", and is that a TODO item for later?
+4. When would "project idea" become the Name Project Idea?
+
+#### What the agent added
+
+- **The clash is real:** Backbone Idea and Problem Domain Idea are a knowledge text's Names; "Idea Repo" reads as one of their family. The name became Exploration Repo.
+- **explore-project-idea works by case:** "project idea", lowercase, is plain English, as the cbc-framing Agent Skill already says it; "Idea" capitalized in a Name is a knowledge text.
+- **No rename now:** 205 uses of Backbone Idea in 65 files, 225 of Problem Domain Idea in 63, by `git grep`; "Problem Domain Knowledge Idea" is 4 words, and a Name built on it passes writing rule 9's limit; no reader has been confused yet.
+- **Project Idea** would lose the case that tells the two apart, so it joins the same item.
+
+#### What the reviewer took
+
+The item, with two triggers: a reader confusing the two, or a text giving "project idea" a meaning plain English does not (`a18da4f8`).
+
+## 39. Where the exploring runs
+
+Open question: the explore-project-idea understanding text, §7, *Open*, its first point, "Where the exploring runs".
+
+### 2026-11-30
+
+#### What the reviewer said
+
+At stage 2 of the first Exploration Repo's Plan Step: "so will i explore idea from this repo agent or from Explore Repo?"
+
+Then: "so i thinking to explore first from this repo and have idea for later to make explore isolated maybe we some context delivered. do we need for this a todo?"
+
+#### What the reviewer said, edited
+
+"So will I explore the project idea with this repo's agent, or from the Exploration Repo?"
+
+"I think we explore from this repo first, and keep for later the idea of exploring in isolation, maybe with some context delivered. Do we need a TODO item for that?"
+
+#### What the reviewer asked, as the agent would ask it
+
+1. Does the exploring run from this repo's agent, or in a session of the Exploration Repo?
+2. Is "explore in isolation later, with context delivered" a TODO item, or kept elsewhere?
+
+#### What the agent added
+
+- **From this repo:** the Agent Skill, the register and the Plan Step are here; nothing extra is written first; the reviewer filters each include, and the trial records whether context slipped in.
+- **In the Exploration Repo:** a clean context, closer to what the Backend Repo sees, but its agent has no Agent Skill and does not know what a brief holds; texts for it would be written ahead of need.
+- **No TODO item:** the open point is its home; a TODO item would be a second. At the Plan Step's close, if its trigger then lies outside any text a reader meets, it becomes one.
+
+#### What the reviewer took
+
+The first exploring runs from this repo; isolation later, its context open (`c6e91163`, `5cf9b26e`). What the context may be: the reader text of section 33's items (`70e94866`).
