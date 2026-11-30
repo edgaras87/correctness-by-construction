@@ -61,3 +61,4 @@ An agent opens a whole file unless told otherwise, and the terms text grows with
 A question joins this list when work meets one, and leaves it once its answer is in the text above.
 
 1. **A Defined Term a Backend Repo coins:** where its own texts define it, and whether it goes up as a lesson. Its trigger: the first Defined Term a Backend Repo coins.
+2. **A Defined Term the Backend Kit alone defines:** §2's rules have each entry adapted from its one home in the Maintainer Repo. Of the entries added with the cbc-framing Agent Skill, 44 name the terms text itself as home, since no text under `knowledge/` defines them. Whether each gets a home in a Problem Domain Idea, or the terms text is a home of its own, is open. Its trigger: the cbc-slice Agent Skill's move into layer 3, the next to bring Names no text under `knowledge/` defines.

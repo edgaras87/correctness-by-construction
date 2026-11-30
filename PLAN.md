@@ -321,4 +321,5 @@ Noticed for other ideas:
 - Defined Terms, in CBC backend design, §2's rules have each entry
   adapted from a home elsewhere; 44 entries now have the Backend
   Kit's terms text itself as home, a case the rules do not name
-  (stage 4).
+  (stage 4). Placed: that idea's §5, question 2, on the reviewer's
+  word.
