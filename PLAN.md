@@ -222,13 +222,14 @@ Gate:
       `understanding.md` to `.claude/understanding/cbc-framing.md`. Its
       copy lines, run into a scratch folder, land each file there
       (2026-11-30: the 3 references identical to their source).
-- [ ] The layers of knowledge, in keeping knowledge, §3.3.2 says a CBC
+- [x] The layers of knowledge, in keeping knowledge, §3.3.2 says a CBC
       system design Adapted Case is written from CBC design, in CBC
       backend design, and says why its work is an Agent Skill in its
       own Adapted Understanding Text; its line on how CBC system design
       meets agent work, and §5's question 5, are gone. §5's question 4
-      and §3's item 5 are unchanged (decisions 3 and 4).
-- [ ] `delivery/README.md` and `ARCHITECTURE.md` name where the
+      and §3's item 5 are unchanged (decisions 3 and 4). (2026-11-30:
+      question 6 is now 5; no Living Text pointed at it by number.)
+- [x] `delivery/README.md` and `ARCHITECTURE.md` name where the
       cbc-framing Agent Skill is kept and copied from.
 - [ ] TODO's "Split the concept's Agent Skills into the Backend Kit's
       CBC system design" names the four Agent Skills left; the map's

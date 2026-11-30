@@ -129,10 +129,13 @@ Stack Group* and §2.4, *What does not ship*). This list is kept here: the chapt
 
 ### 2.1 The Method Group
 
-`delivery/method/`: the concept made usable. The cbc-framing and
-cbc-slice Agent Skills, under `.claude/skills/`, the Output Shapes their Plan
+`delivery/method/`: the concept made usable. The cbc-slice Agent
+Skill, under `.claude/skills/`, the Output Shapes the method's Plan
 Step Gates read, under `.claude/shapes/`, and the concept's and the
-method's Glossary Names, `docs/glossary/method.md`. Each Agent Skill is derived
+method's Glossary Names, `docs/glossary/method.md`. The cbc-framing
+Agent Skill is kept in the layers, at
+`knowledge/adapted-cases/cbc-backend-design/cbc-system-design/cbc-framing/`,
+and the birth copies it beside them (`delivery/README.md` §1, *The groups and the tree*). The cbc-slice Agent Skill is derived
 from the concept, as its
 Foundation Line says (`docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0`).
 
@@ -232,8 +235,9 @@ devlog/              record
 concept/             the concept: five chapters, 00-cbc.md first (§1.1)
 knowledge/           the layers model, one folder per layer (ADR-0084)
 ├── backbone-ideas/  layer 1: the Backbone Ideas
-└── problem-domain-ideas/
-                     layer 2: the Problem Domain Ideas, by Problem Domain
+├── problem-domain-ideas/
+│                    layer 2: the Problem Domain Ideas, by Problem Domain
+└── adapted-cases/   layer 3: the Backend Kit's Adapted Cases, by Problem Domain and group
 docs/
 ├── adr/             record
 ├── glossary.md      record
@@ -241,7 +245,7 @@ docs/
 └── baselines/       trial evidence withheld from CBC Runs (ADR-0035)
 delivery/
 ├── container/       what a CBC Run is born into (§2.3)
-├── method/          the cbc-framing and cbc-slice Agent Skills, their Output Shapes and Glossary Names (§2.1)
+├── method/          the cbc-slice Agent Skill, the method's Output Shapes and Glossary Names (§2.1)
 ├── spring-postgres/ the Stack Group (§2.2)
 ├── fills/           text written into a Newborn CBC Run's own files (§2.4)
 ├── installs/        how a CBC Run is seeded (§2.4)

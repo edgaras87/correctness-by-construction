@@ -195,7 +195,7 @@ The Backend Repos' Adapted Cases for keeping a Backend Repo's own knowledge, suc
 The Backend Repos' Adapted Cases for designing a backend, in two groups so far, one for each Problem Domain Idea of §3.2.2 they are written from:
 
 - **Agent work,** from how an agent works, designing a backend.
-- **CBC system design,** from CBC design for backends. How it meets agent work in one Adapted Case is open (§5).
+- **CBC system design,** from CBC design for backends. Each of its Adapted Cases is written from CBC design, in CBC backend design, alone, and says why its work is an Agent Skill in its own Adapted Understanding Text, as the cbc-framing Agent Skill's does.
 
 With the Backend Repos' group of §3.3.1, they are part of the Backend Kit (§3). Each Backend Repo works from Kit Copies of them (§3.4).
 
@@ -238,5 +238,4 @@ None is answered by the text above. Each is answered when work reaches it: its a
    - Knowledge on Trial in the Backend Kit: today's, for ways of working, is one text of both kinds, not yet split, and today's Kit Updates carry it.
 3. **Which other ideas are Backbone Ideas:** of today's project-agnostic ideas, beyond how an agent works and CBC design (§3.1).
 4. **What one Adapted Case holds:** one Agent Skill or Agent Rule under its understanding text, or several. Most of this repo's own understanding texts stand under one Instruction Text, such as the commit-plan Agent Skill's; a few stand under several, such as repo hygiene's three files at the root, and the Entry File's `CLAUDE.md`, `CLAUDE.local.md` and a section of `.gitignore`.
-5. **An Adapted Case from two ideas:** the cbc-framing Agent Skill holds CBC design's content, written as a piece of agent work. Is it adapted from two Problem Domain Ideas, or from one, with the other giving only its form?
-6. **A table of this repo's own Adapted Cases:** §3.1 and §3.2 list their layers' texts in tables, and §3.4 lists none. Should it, beside them? Its trigger, the second of this repo's own Adapted Cases, has passed; it is due at the rewrite's close (`TODO.md`, the item on this table).
+5. **A table of this repo's own Adapted Cases:** §3.1 and §3.2 list their layers' texts in tables, and §3.4 lists none. Should it, beside them? Its trigger, the second of this repo's own Adapted Cases, has passed; it is due at the rewrite's close (`TODO.md`, the item on this table).
