@@ -175,9 +175,10 @@ Gate:
       Plan Step's opening commit only by: the Foundation Line gone; a
       header comment naming `understanding.md`; one line saying where
       its Defined Terms are; the template's sentence and the Decisions
-      footer gone; CBC Run, CBC Run Reading, CBC Run Briefing, Glossary
-      Name and Agent Skill Template reworded. A diff against that
-      commit shows nothing else (decision 7).
+      footer gone; Agent Skill Template gone with the template. CBC
+      Run, CBC Run Reading, CBC Run Briefing and Glossary Name stay,
+      for TODO's rename item to sweep across the Backend Kit. A diff
+      against that commit shows nothing else (decision 7).
 - [ ] `templates/registry.md` is gone. Each of its lines is found in
       `SKILL.md`'s *The Invariant Slice Registry's outcomes* or in the
       Invariant Slice Entry Shape, or is added to the outcomes in their
@@ -276,6 +277,13 @@ Decisions, each on the reviewer's word, before the opening:
    method glossary unchanged, as the concept split kept it;
 7. only what the decisions need changes; the rest word for word;
 8. the worked example moves unchanged.
+Diverged, at stage 1, on the reviewer's word: of decision 7's 5 words
+to reword, 4 stay: CBC Run, CBC Run Reading, CBC Run Briefing and
+Glossary Name. The Backend Kit's Record Stubs and Entry File use
+them too, and "this repo", the rewording first tried, reads as the
+Maintainer Repo when read here. TODO's rename item sweeps them and
+"this repo" kit-wide, at the first Backend Kit files leaving or the
+restyle (`3979e087`, `5bc35b64`).
 Taken to TODO before the opening: the renames widened to cbc-framing
 and cbc-slice (`8acd6516`); the five CBC Agent Skills' restyle
 (`ffff5c8c`), and in it whether the worked example stays

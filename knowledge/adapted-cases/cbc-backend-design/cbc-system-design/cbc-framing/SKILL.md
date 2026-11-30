@@ -1,8 +1,9 @@
 ---
 name: cbc-framing
 description: Frame a new backend system with correctness-driven design. Turn a standing project idea into one Falsifiable Promise, a System Definition of five layers, and an Invariant Slice Registry, BEFORE any code or tech choices. Use this whenever the user wants to start, design, or plan a backend or service where being wrong is expensive, such as orders, payments, inventory, bookings, anything owning facts or money. Use it too when they mention framing, a promise, invariants, idempotency, "what must never happen", CbC, or correctness-driven design, even if they just say "I have an idea for a service" or "help me design a backend". Do NOT use for throwaway prototypes, experiments, or low-stakes tools. Do NOT use for implementing code: that is the cbc-slice Agent Skill, which runs only after CBC Framing AND the system's bootstrap.
-foundation: concept v1
 ---
+
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for CBC Framing, an Agent Skill. Why it is as it is: .claude/understanding/cbc-framing.md. -->
 
 # CBC Framing — one Falsifiable Promise worked into an Invariant Slice Registry
 
@@ -15,6 +16,8 @@ Turn a standing project idea into three CBC Framing Exports:
 Documents only: no code, no tech choices. They live in the CBC Run's
 repo, born from Record Stubs. A CBC Framing may end in "no
 project". That is a valid exit.
+
+Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 The full procedure is `.claude/skills/cbc-framing/references/cbc-framing-workflow.md`.
 Read it before Stage 0 and keep it open. This file is the operating
