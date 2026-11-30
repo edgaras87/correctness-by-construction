@@ -150,7 +150,7 @@ worked on an `exploring` branch and made main by a cleanup, and it is
 born as the first Backend Repo with the Backend Kit copies the
 reviewer chose; how it was explored is kept as this repo's own
 Adapted Case, on trial.
-Now: stage 1, the Adapted Case drafted.
+Now: stage 2, the Exploration Repo made.
 Gate:
 
 **At the opening.**
@@ -237,6 +237,9 @@ a small Backend Repo first, the Backend Kit as it stands. The
 Exploration Repo is §5.0 of
 `temp/common-ground/between-repos-simulation.md`, taken on the
 reviewer's word: brief first, birth after. The birth is its §5.1.
+The project idea: a prepaid balance, chosen by the reviewer from the
+agent's suggestion, kept in `temp/prepaid-balance-suggestion.md` and
+deleted at the close.
 Decisions, each on the reviewer's word, before the opening:
 1. the Exploration Repo for any kind of project; only the birth is
    for backends, the Backend Kit being the only kit;
@@ -270,7 +273,11 @@ Open, each with its trigger:
   The birth writes the Backend Repo's row in it (§3.2 there).
   Decided at stage 5. The first choice weighed: the same table,
   `ARCHITECTURE.md` §2.5, the Exploration Repo's row taking the
-  *settled snapshot*.
+  *settled snapshot*;
+- how the birth meets a repo that already exists: the Pure Seed makes
+  a new repo and its hygiene commit, `.gitignore`, `.gitattributes`
+  and `.editorconfig`, and the Exploration Repo has none, its main
+  holding the brief. Decided at stage 5.
 Stages:
 1. the Adapted Case drafted: the understanding text and the Agent
    Skill, in an agent commit;
