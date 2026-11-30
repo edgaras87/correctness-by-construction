@@ -257,7 +257,14 @@ Decisions, each on the reviewer's word, before the opening:
 Open, each with its trigger:
 - which texts the Exploration Repo gets, so a session there knows
   what a brief holds: decided at stage 3, when it shows where the
-  exploring sessions run.
+  exploring sessions run;
+- where the Repo Register lives: Change, in keeping knowledge
+  defines it, and no file holds it yet
+  (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*).
+  The birth writes the Backend Repo's row in it (§3.2 there).
+  Decided at stage 5. The first choice weighed: the same table,
+  `ARCHITECTURE.md` §2.5, the Exploration Repo's row taking the
+  *settled snapshot*.
 Stages:
 1. the Adapted Case drafted: the understanding text and the Agent
    Skill, in an agent commit;
