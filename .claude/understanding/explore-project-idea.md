@@ -1,0 +1,83 @@
+# Explore a project idea, in this repo
+
+<!--
+What it is: the Adapted Understanding Text of this repo's own Adapted Case for exploring a project idea, at layer 4 (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md §3.4, The layer of a repo's work), and Knowledge on Trial. It says why its Instruction Text is as it is.
+What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md, the Problem Domain Idea nearest it: the exploring ends where that text's arrow birth starts (§2, The arrows). It adds what comes before the arrow, which that text does not hold, and never retells it.
+What stands on it: .claude/skills/explore-project-idea/SKILL.md, its Instruction Text, an Agent Skill.
+Its place in the repo: .claude/understanding/ (ADR-0084). It never loads; it is read when its Instruction Text changes.
+Why it carries no Foundation Line: this header names what it stands on (knowledge/backbone-ideas/one-home.md §7, What stands on a text).
+Its first source, input and not rules: temp/common-ground/between-repos-simulation.md §5.0, An idea's repo, frozen; its "briefing" branch is named exploring here, and its brief widened.
+-->
+
+This text says why a project idea is explored in a repo of its own before anything is built, and why the Agent Skill runs as it does. What the birth does after it is Change, in keeping knowledge's (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §2, *The arrows*).
+
+## 1. Its Defined Terms
+
+- **Exploration Repo:** a repo where one project idea is explored, and decided on, before anything is built. Born, it is a Backend Repo.
+
+Borrowed:
+
+| Defined Term | Defined in |
+|---|---|
+| Adapted Case | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
+| Adapted Understanding Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
+| Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
+| Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| CBC Framing | `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms* |
+| Failure Case | `temp/common-ground/common-ground-problem.md`, *Defined Terms* |
+| Falsifiable Promise | `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms* |
+| Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
+| Knowledge on Trial | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
+| Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
+| Repo Register | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+
+## 2. A repo of its own
+
+A project idea is explored in its own repo, not in the Maintainer Repo. Two reasons:
+
+- **The exploring stays with the project.** Born, the Exploration Repo keeps its brief and how it was reached. Drafted in the Maintainer Repo's `temp/`, as before, the brief's history stayed there, where the Backend Repo never sees it.
+- **A dropped project idea is kept.** Its repo stays on disk, and the register marks it *dropped*. Nothing is deleted, so it can be taken up again.
+
+Any kind of project can be explored: a backend, a frontend, a data tool. Only the birth needs a kit, and the Backend Kit is the only one. A project idea no kit fits waits, its brief finished, until one does.
+
+## 3. The exploring branch
+
+The repo's first commit sits on `exploring`, and main does not exist yet. The exploring is untidy: options tried, dropped, taken up again. Main is made once, from a clean branch, when the human says the brief is finished. So:
+
+- **The untidy work never reaches main.** The Backend Repo starts from a clean brief.
+- **The lessons do.** Before the cleanup, each dead end and each rejected option is written, with its why, in what main keeps. The cleanup drops commits, never lessons (Failure Case 9).
+- **`exploring` is never rewritten,** and stays local. The clean branch is built beside it.
+
+## 4. What the brief holds
+
+The brief holds:
+
+- the situation: who meets the problem, and where;
+- what is hostile in it: what can go wrong, and what it costs;
+- whether the project idea is worth building, and why;
+- what it needs to be built.
+
+Each include and exclude carries its why, so a later reader can tell what can change.
+
+The brief sets no Falsifiable Promise. Setting one is CBC Framing's work, after the birth, inside the Backend Repo.
+
+The human decides what the brief holds. The agent drafts on the human's word, and the human's version is what stays: a brief the agent wrote holds the agent's understanding, not the human's (Failure Case 4).
+
+## 5. The register row
+
+The Maintainer Repo cannot see the Exploration Repo. Without a row, only the human knows it exists (Failure Case 1). So the Agent Skill writes its row when the repo is made: its name, where it lives, and its state. The states are *exploring*, *paused*, *dropped*, *brief done* and *born*. The row changes on the human's word, at each change of state. A row left at *exploring* for a project idea the human let go is older than the human's understanding (Failure Case 2).
+
+The row sits in `ARCHITECTURE.md` §2.5's table. At the birth, the row also becomes the Backend Repo's in the Repo Register. Where the Repo Register lives is decided then (`PLAN.md`, the Plan Step "The first Exploration Repo, from project idea to birth", its Notes).
+
+## 6. The trial
+
+This Adapted Case is on trial from 2026-11-30. Its first use is the Plan Step "The first Exploration Repo, from project idea to birth" (`PLAN.md`). Its stages are changed when the work shows them wrong, each change a commit of its own, its body saying what the work taught. At that Plan Step's close, a dated note here says what the work did, what it taught, and what is still not known. The close's verdict is one line: kept, changed or dropped.
+
+## 7. Open
+
+- **Which texts the Exploration Repo gets,** so a session there knows what a brief holds. Its trigger: the first use's stage 3, where the exploring sessions show where they run.
+- **The Maintainer Repo's context in the brief.** A session run from here can carry this repo's understanding, or what other Backend Repos found, into a brief a Backend Repo is meant to start without. No Failure Case covers it yet. Until then, it comes in only on the human's word. Its trigger: the first brief that took such context.
+- **A citation of an `exploring` commit** points at nothing on main. Either the cleanup fixes each, or nothing written on `exploring` cites a commit. Its trigger: the first cleanup.
+- **"Never pushed" is only told:** a push of every branch takes `exploring` too. Its trigger: the Exploration Repo's first remote.
