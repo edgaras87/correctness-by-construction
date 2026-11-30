@@ -159,18 +159,22 @@ git commit -m "chore: seed — the concept, pin @ $deliverer_pin"
 # place is the whole of the mapping (docs/conventions/exchange/
 # §3.3, A group's place in the tree, in git at cd521300). This CBC Run is
 # Spring and PostgreSQL; a CBC Run on another stack names `method` alone,
-# and is born with the Method Group's two Agent Skills, not the five of both groups
+# and is born with the method's two Agent Skills, copied below, not the five of both groups
 # (docs/conventions/exchange/ §3.4, One group per file, in git at cd521300; ADR-0029).
 for g in method spring-postgres; do
   cp -r "$deliverer_dir"/delivery/$g/. .
 done
-# The cbc-framing Agent Skill is kept in the layers, with its understanding
-# text (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md
+# The method's two Agent Skills, cbc-framing and cbc-slice, are kept in the
+# layers, each with its understanding text
+# (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md
 # §3.5, Where each layer is kept); each lands where the tool reads it.
-framing_dir="$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/cbc-system-design/cbc-framing
-mkdir -p .claude/skills/cbc-framing .claude/understanding
-cp -r "$framing_dir"/SKILL.md "$framing_dir"/references .claude/skills/cbc-framing/
-cp "$framing_dir"/understanding.md .claude/understanding/cbc-framing.md
+design_dir="$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/cbc-system-design
+mkdir -p .claude/understanding
+for s in cbc-framing cbc-slice; do
+  mkdir -p .claude/skills/$s
+  cp -r "$design_dir"/$s/SKILL.md "$design_dir"/$s/references .claude/skills/$s/
+  cp "$design_dir"/$s/understanding.md .claude/understanding/$s.md
+done
 # Their footers are stripped, as the container's were in step 2.
 find .claude/skills .claude/rules .claude/shapes .claude/approaches-on-trial \
   -name '*.md' -exec python3 -c '
