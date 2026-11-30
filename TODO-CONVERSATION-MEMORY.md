@@ -1459,3 +1459,43 @@ Maintainer Repo checks these texts, it may not be clear which repo
 #### What the reviewer took
 
 cbc-framing and cbc-slice join the rename item (`8acd6516`); the old words and the form for the Backend Repo join its sweep, kit-wide (`3979e087`, `5bc35b64`); its trigger the first Backend Kit files leaving or the restyle, whichever comes first. The 10 rewordings in cbc-framing were undone (`684f47fd`).
+
+### 2026-11-30, later
+
+#### What the reviewer said
+
+At the cbc-slice Plan Step's opening, on decision 6, the Names with no home under `knowledge/`: "explain simple".
+
+On the staged answer to the terms idea's question 2: "explain this change simpler".
+
+On adding words to the terms text's header note: "why is that? i dont get it".
+
+Then: "but why its this text is their home?"
+
+#### What the reviewer said, edited
+
+"Explain it simply."
+
+"Explain this change more simply."
+
+"Why is that? I don't get it."
+
+"But why is this text their home?"
+
+#### What the reviewer asked, as the agent would ask it
+
+1. In plain words, what is decided about the Names no idea defines?
+2. In plain words, what does the staged change to the terms idea do?
+3. Why must the terms text's header note change, when the rule already says it?
+4. Why is the terms text, and not another text, the home of a Name the Backend Kit alone defines?
+
+#### What the agent added
+
+- **A home is the one place a meaning is decided;** every other text points there. Red Run Tree and its like were made for the Agent Skills' steps, and no idea defines them, so the terms text is the first and only place their meaning is written.
+- **Not an idea:** they name how an Agent Skill works, not the idea. **Not the Agent Skill:** it points to the terms text, and some Names are used by more than one. **Not the understanding text:** each meaning would be written twice.
+- **The header note,** shown word for word against two entries: Plan Step Gate, copied from records, fits it; Red Run Tree, "Its home: this text", does not. So the note was misleading 52 entries.
+- **Found at the close:** the Backend Kit's older Adapted Cases use Backbone Idea, Backend Repo, Problem Domain and Records Table with no entry, most in the understanding texts' headers.
+
+#### What the reviewer took
+
+The terms text is home to the Backend Kit's own Names, question 2 answered in the terms idea's §2, and the header note says so (`39f1b32b`). The sweep this item plans gives every Defined Term the Backend Kit's texts use an entry, a header line's too (`34b4236a`).
