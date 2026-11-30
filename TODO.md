@@ -145,6 +145,21 @@
         it, is raised as a decision: the row on Fact References into
         the concept was missed at cbc-framing's opening (2026-11-30,
         the cbc-slice Plan Step, decision 5).
+      - a reason several Adapted Cases share lives in one
+        understanding text, the first one their work uses, and the
+        others point at it: infra-establish's holds why the stack's
+        three are one stack's and why two carry files to copy
+        (2026-11-30, the stack Plan Step, stage 2).
+      - a decision that puts a question off is followed by a grep for
+        the texts that say when it is decided: the layers' item 5 said
+        `concept/`'s fate was settled at the stack's move, found only
+        by the gate's read of the layers (2026-11-30, the stack Plan
+        Step, decision 6).
+      - a count written in a record says how it was measured: TODO's
+        45 lines pointing at the delivered-copies Agent Rule stood
+        against `git grep`'s 42 before the stack Plan Step, and no one
+        could say which search gave 45 (2026-11-30, the stack Plan
+        Step, stage 4).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
