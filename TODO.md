@@ -414,7 +414,10 @@
       moved, into layer 3 (2026-11-30, their Plan Steps). Left: three
       Agent Skills of the stack that stand on `concept/`,
       cbc-bootstrap, infra-establish and infra-serve, 2,554 lines,
-      labelled general or backend first. `concept/` stays shipped, unchanged, following the
+      labelled general or backend first. The stack is only more input
+      to the backend case: what the three hold of the method is CBC
+      design §7 and its backend case's §7 (`1d62a6e9`, `127e7c91`);
+      the rest stays stack knowledge. `concept/` stays shipped, unchanged, following the
       two texts. Whether it is retired is decided here
       (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
       §3, *The layers*, the Backend Kit's item 5). No fact or step of
@@ -424,10 +427,7 @@
         worked by in layer 4 (2026-11-16, the reviewer);
       - the labels as the split's input;
       - concept v2's release may carry it, since every CBC Run pins a
-        concept version;
-      - whether infra, the stack, is only a bigger set of input to
-        the backend case, not a complexity of its own (2026-11-07,
-        the reviewer's question, not yet answered).
+        concept version.
       Trigger: the rewrite's next Plan Step that reaches the method or
       the stack (TODO's "Rewrite today's Maintainer Repo into the
       layers model, by the map").
