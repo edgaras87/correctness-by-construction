@@ -413,6 +413,20 @@
       2026-11-29, the concept split; `TODO-CONVERSATION-MEMORY.md`
       §33, *CBC design beyond backends*.
 
+- [ ] Rewrite the five CBC Agent Skills in today's plain style
+      (2026-11-30, the reviewer, at the cbc-framing Plan Step's
+      opening).
+      Context: each moves into the Backend Kit's layer 3 word for
+      word, changing only what its Plan Step's decisions need. Older
+      text a Backend Repo reads is rewritten in work of its own
+      (`.claude/rules/writing.md`, *Where it applies*). Five: the
+      cbc-framing, cbc-slice, cbc-bootstrap, infra-establish and
+      infra-serve Agent Skills, with their references.
+      Trigger: the last of the five moved into layer 3, so each line
+      changes once.
+      See: the item "Try a readability pass", for marks by the
+      reviewer.
+
 - [ ] Check `cbc-concept` for ideas not yet taken in here, then drop
       it (2026-11-19, the reviewer).
       Context: the rebuild in `cbc-concept` ended (ADR-0082). The
