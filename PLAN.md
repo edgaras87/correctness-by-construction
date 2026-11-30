@@ -151,7 +151,7 @@ Kit's CBC system design, under
 with its Adapted Understanding Text, its Defined Terms in the Backend
 Kit's terms text, and no Agent Skill Template; its other lines word
 for word; `concept/` unchanged.
-Now: stage 5, the followers.
+Now: stage 6, the close.
 Gate:
 
 **At the opening.**
@@ -167,11 +167,11 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/cbc-framing/`
+- [x] `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/cbc-framing/`
       holds `SKILL.md`, its 3 references and `understanding.md`, and
       nothing else; `delivery/method/.claude/skills/cbc-framing/` is
-      gone (decisions 2 and 3).
-- [ ] `SKILL.md` and the 3 references differ from their state at this
+      gone (decisions 2 and 3) (2026-11-30, by `find`).
+- [x] `SKILL.md` and the 3 references differ from their state at this
       Plan Step's opening commit only by: the Foundation Line gone; a
       header comment naming `understanding.md`; one line saying where
       its Defined Terms are; the template's sentence and the Decisions
@@ -179,7 +179,8 @@ Gate:
       outcomes the template's check adds. CBC
       Run, CBC Run Reading, CBC Run Briefing and Glossary Name stay,
       for TODO's rename item to sweep across the Backend Kit. A diff
-      against that commit shows nothing else (decision 7).
+      against that commit shows nothing else (decision 7) (2026-11-30:
+      the references 0 lines; `SKILL.md` 12 in, 15 out, each listed).
 - [x] `templates/registry.md` is gone. Each of its lines is found in
       `SKILL.md`'s *The Invariant Slice Registry's outcomes* or in the
       Invariant Slice Entry Shape, or is added to the outcomes in their
@@ -215,8 +216,8 @@ Gate:
       the rename sweep, each naming its home outside `knowledge/`.
       The clash search found only those 4, each the same thing. In
       `understanding.md`, "Agent Skill Template" became "a template".)
-- [ ] The worked example's two copies, cbc-framing's and cbc-slice's,
-      are identical.
+- [x] The worked example's two copies, cbc-framing's and cbc-slice's,
+      are identical (2026-11-30, by `diff`).
 - [x] `delivery/installs/pure-seed.md` copies the folder: `SKILL.md`
       and the references to `.claude/skills/cbc-framing/`, and
       `understanding.md` to `.claude/understanding/cbc-framing.md`. Its
@@ -234,8 +235,9 @@ Gate:
 - [x] TODO's "Split the concept's Agent Skills into the Backend Kit's
       CBC system design" names the four Agent Skills left; the map's
       rows for cbc-framing's 5 files say where each went.
-- [ ] `concept/` is unchanged, and so is the Foundation Check Agent
-      Rule: cbc-slice still carries a Foundation Line.
+- [x] `concept/` is unchanged, and so is the Foundation Check Agent
+      Rule: cbc-slice still carries a Foundation Line (2026-11-30, an
+      empty diff from main).
 - [x] `CHANGELOG.md`'s Unreleased section names the Agent Skill
       Template gone and the Defined Terms moved, or the reviewer said
       it needs no entry. (2026-11-30, on the reviewer's word: the
@@ -247,26 +249,32 @@ section.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
+- [x] Every link and path in the records resolves (2026-11-30: each
+      path in the branch's new lines, by script; 4 name what is gone
+      or sits in git, on purpose).
+- [x] Every ADR a record cites exists (2026-11-30, by script).
+- [x] Each pair of copies agrees, such as the worked example in the
       cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
       about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `cbc-framing-2026-11-30` follows the commit-messages Agent Skill.
+- [x] New and changed text meets `.claude/rules/writing.md`.
+- [x] Every commit on `cbc-framing-2026-11-30` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-11-30: 14 before this one, the longest 52).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-11-30, by script).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-11-30, `a4fc05b5`).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept (2026-11-30: two Ideas of
+      TODO's rewrite item).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
       three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
 - [-] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
