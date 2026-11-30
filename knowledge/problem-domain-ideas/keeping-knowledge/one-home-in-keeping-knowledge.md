@@ -83,7 +83,7 @@ A home that moves is searched for by each old path, number and title (`knowledge
 **Rules:**
 
 - The Change Walk searches for the text's path, to find what points at it.
-- It searches for the text's name in Foundation Lines, to find what stands on it: `the <name> convention`, `the <name> model`, or `concept v1`. A text of the layers lists what stands on it in its header, and the walk reads that list.
+- It searches for the text's name in Foundation Lines, to find what stands on it: `the <name> convention`. A text of the layers lists what stands on it in its header, and the walk reads that list.
 - Each retelling whose Fact Reference names a changed section is re-read, with the paragraph around it. Each text that stands on the changed one is re-read whole.
 - A text that changes for it has its own Change Walk.
 - At each commit, each new or changed line is asked whether it relies on a fact written elsewhere, and whether it says where.
