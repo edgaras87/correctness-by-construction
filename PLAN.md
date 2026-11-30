@@ -152,7 +152,7 @@ beside cbc-framing and cbc-slice, each with its Adapted Understanding
 Text and its Defined Terms in the Backend Kit's terms text; their
 other lines word for word; a birth on Spring and PostgreSQL installs
 them at `.claude/skills/`; `concept/` unchanged.
-Now: stage 2, the three `understanding.md` texts.
+Now: stage 3, the Defined Terms.
 Gate:
 
 **At the opening.**
