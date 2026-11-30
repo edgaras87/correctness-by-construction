@@ -135,6 +135,16 @@
         in 22 other files, "CBC Run" on 10 in 6, and 10 rewordings
         became a kit-wide sweep
         (2026-11-30, the same Plan Step, stage 1).
+      - at a move's followers, what a moved file stops carrying, such
+        as its Foundation Line, is grepped too, not only its path:
+        TODO's count and ARCHITECTURE's rule row stood wrong from
+        cbc-framing's move until cbc-slice's (2026-11-30, the
+        cbc-slice Plan Step).
+      - at a Plan Step's opening, each of the map's §8 rows whose
+        "Lands with" names the text, or a folder or group that holds
+        it, is raised as a decision: the row on Fact References into
+        the concept was missed at cbc-framing's opening (2026-11-30,
+        the cbc-slice Plan Step, decision 5).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
