@@ -448,9 +448,13 @@
       - whether System Readiness, the checklist that must pass before
         each Invariant Slice, becomes an Adapted Case of its own: it
         stands between CBC Framing and the Invariant Slices, and four
-        of the five Agent Skills use it. It moves inside the cbc-slice
+        of the five Agent Skills use it. It sits inside the cbc-slice
         Agent Skill, as one of its references, unchanged (2026-11-30,
-        the cbc-slice Plan Step's opening, decision 3).
+        the cbc-slice Plan Step's opening, decision 3). With it,
+        whether CBC design, in CBC backend design, §7 says an
+        Invariant Slice opens only on a running system with its real
+        store, as READINESS-2 and 3 ask: neither idea names System
+        Readiness (2026-11-30, the cbc-slice Plan Step's close).
       - the order: the rename item's sweep, if it has not run; then
         the worked example's fate; then each Defined
         Term the five use, checked against the Backend Kit's terms
