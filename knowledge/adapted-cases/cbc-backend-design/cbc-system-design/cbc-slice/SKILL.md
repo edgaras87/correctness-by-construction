@@ -1,8 +1,9 @@
 ---
 name: cbc-slice
 description: Work one Invariant Slice of a correctness-driven backend. Take one invariant from the project's Invariant Slice Registry through specify-correctness, plan, build, and document, until a test that CREATES the adversity (concurrent hammering, injected duplicates, kill mid-transaction) proves the invariant survives. Use this whenever the user asks to work, implement, or close a slice, to implement an invariant or an idempotency, contention or recovery guarantee, or to continue a project that has a slice registry (docs/system/registry.md), even if they just say "let's build the next piece". It requires a completed CBC Framing AND a system already stood up: this Agent Skill's Stage 0 checks System Readiness first, and refuses to go on if the system is not ready. Do NOT use for framing a new project (that is the cbc-framing Agent Skill), or for ordinary feature work outside the Invariant Slice Registry.
-foundation: concept v1
 ---
+
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for the Invariant Slice, an Agent Skill. Why it is as it is: .claude/understanding/cbc-slice.md. -->
 
 # Invariant Slice — one invariant made real
 
@@ -10,6 +11,8 @@ Carry one Invariant Slice, one invariant × its adversity, to
 demonstrated evidence. The completion test is non-negotiable:
 **the Structural Wall stands, and the test that creates the
 adversity had its Red Run and passes.** No evidence, no closed Invariant Slice.
+
+Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 This file says what to do at each Agent Skill Stage, and each one's
 Gate. `.claude/skills/cbc-slice/references/cbc-slice-workflow.md`
