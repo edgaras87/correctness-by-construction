@@ -406,31 +406,29 @@
       See: devlog 2026-11-10, the simulation frozen;
       `TODO-CONVERSATION-MEMORY.md` §31, in git at `60f692d`.
 
-- [ ] Split the concept's Agent Skills into the Backend Kit's CBC
-      system design, losing nothing, and decide what a Backend Repo's
-      reader gets in place of `concept/` (2026-11-08, the reviewer).
+- [ ] Decide what a Backend Repo's reader gets in place of
+      `concept/` (2026-11-08, the reviewer; narrowed 2026-11-30).
       Context: the concept itself is split, into CBC design and its
-      backend case. The cbc-framing and cbc-slice Agent Skills are
-      moved, into layer 3 (2026-11-30, their Plan Steps). Left: three
-      Agent Skills of the stack that stand on `concept/`,
-      cbc-bootstrap, infra-establish and infra-serve, 2,554 lines,
-      labelled general or backend first. The stack is only more input
-      to the backend case: what the three hold of the method is CBC
-      design §7 and its backend case's §7 (`1d62a6e9`, `127e7c91`);
-      the rest stays stack knowledge. `concept/` stays shipped, unchanged, following the
-      two texts. Whether it is retired is decided here
+      backend case, and the five CBC Agent Skills are moved into
+      layer 3, each standing on the backend case (2026-11-29 and
+      2026-11-30, their Plan Steps). `concept/` stays shipped,
+      unchanged, following the two texts: the birth copies it to
+      `docs/concept/`, and 43 lines in 13 shipped files name it, by
+      `git grep` on 2026-11-30. Whether it is retired is decided here
       (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
       §3, *The layers*, the Backend Kit's item 5). No fact or step of
       the methods may be lost.
       Ideas:
-      - framing, slicing and the like as Adapted Cases in layer 3,
-        worked by in layer 4 (2026-11-16, the reviewer);
-      - the labels as the split's input;
+      - what takes its place may be the case the layers leave open:
+        an understanding text with no Instruction Text, such as the
+        description of CBC system design for a Backend Repo's readers
+        (the stack Plan Step, decision 6);
       - concept v2's release may carry it, since every CBC Run pins a
         concept version.
-      Trigger: the rewrite's next Plan Step that reaches the method or
-      the stack (TODO's "Rewrite today's Maintainer Repo into the
-      layers model, by the map").
+      Trigger: the layers' question 2, what the Backend Kit holds,
+      answered
+      (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
+      §5, *Open questions*).
       See: devlog 2026-11-08, CBC design beyond backends; devlog
       2026-11-29, the concept split; `TODO-CONVERSATION-MEMORY.md`
       §33, *CBC design beyond backends*.
@@ -623,18 +621,25 @@
       Instruction Texts in `delivery/container/` move beside their
       Adapted Understanding Texts; the delivered-copies Agent Rule goes;
       the Record Stubs, the Entry File and the scratch space README drop
-      today's way; 45 lines in 25 shipped files follow.
+      today's way; 42 lines in 23 shipped files follow, by `git grep` on
+      2026-11-30.
       Ideas:
       - decided with deliver-the-kit-update's open point on where each
         kind of file lands, whose input is today's staging
         (`.claude/understanding/deliver-the-kit-update.md` §6, *Open*).
-      - the Foundation Line leaves the 4 shipped files that carry it:
-        the delivered-copies Agent Rule goes, and the stack's 3 lose
-        it when they take their place (the conventions
-        manual's Plan Step, decision B).
-      - the method's and the stack's files take their place by the
-        item that splits the concept; a birth before it copies them
-        from `delivery/` as they are.
+      - the Foundation Line leaves the last shipped file that carries
+        it when the delivered-copies Agent Rule goes; the stack's 3
+        lost theirs at their move (the conventions manual's Plan Step,
+        decision B; the stack Plan Step). With it go the 3 lines that
+        give `concept v1` as an example of a Foundation Line's value:
+        writing rule 9, in `.claude/rules/writing.md` and in
+        `delivery/container/.claude/rules/writing.md`, and the
+        Backend Kit's writing understanding text, its four things
+        written otherwise (the stack Plan Step, decision 7).
+      - the five CBC Agent Skills took their place in layer 3
+        (2026-11-30, their Plan Steps); the method's Output Shapes and
+        the method's and the stack's glossaries are still copied from
+        `delivery/` as they are.
       Trigger: the first time the Backend Kit's files leave the
       Maintainer Repo: the first Backend Repo's birth, or a CBC Run
       made a Backend Repo.
@@ -656,13 +661,14 @@
       search for one finds both (2026-11-30, the cbc-framing Plan
       Step's opening: renamed here, not at its move). The old words go
       in the same pass: the Backend Kit's texts still say CBC Run, CBC
-      Run Briefing and Glossary Name, "CBC Run" on 10 lines in 6 files
-      besides cbc-framing's. Each is retired, renamed, or kept with an
+      Run Briefing and Glossary Name, "CBC Run" on 73 lines in 24
+      layer-3 files besides cbc-framing's, 58 of them in the stack's
+      three, by `git grep` on 2026-11-30. Each is retired, renamed, or kept with an
       entry in the Backend Kit's terms text, across the whole Backend
       Kit at once, so it never disagrees with itself (2026-11-30, the
       cbc-framing Plan Step's stage 1). The same pass settles one form
       for the Backend Repo in every Backend Kit text: "this repo", on
-      52 lines in 22 files besides cbc-framing's, reads as the
+      58 lines in 26 layer-3 files besides cbc-framing's, reads as the
       Maintainer Repo when read here; "this Backend Repo" reads right
       from both sides (2026-11-30, the reviewer). The same pass gives
       every Defined Term the Backend Kit's texts use an entry, a
