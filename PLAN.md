@@ -160,10 +160,12 @@ Gate:
       (2026-11-30, cut at `a18da4f8`, before the opening commit).
 - [x] This Plan Step Gate was written before the work started
       (2026-11-30, in the Plan Step's opening commit).
-- [ ] The Plan Step's Work Approach is known: none covers exploring a
+- [x] The Plan Step's Work Approach is known: none covers exploring a
       project idea, so the Plan Step writes this repo's own Adapted
       Case for it, on trial (decision 4); the birth uses
-      `delivery/installs/pure-seed.md`, or what stage 5 makes of it.
+      `delivery/installs/pure-seed.md`, or what stage 5 makes of it
+      (2026-11-30, `2c5c1ae3`: the explore-project-idea Agent Skill
+      and its understanding text).
 
 **The Plan Step's own items.**
 
@@ -181,9 +183,10 @@ Gate:
       and its state. The state matches the repo at the close
       (decision 7).
 - [ ] The brief on the Exploration Repo's main states the project
-      idea: the situation, what is hostile in it, whether it is worth
-      building, and what it needs; no promise set. Each include and
-      exclude carries its why (decision 2).
+      idea: what it would do; who it is for, and their problem;
+      whether it is worth building; what it needs; what can go wrong;
+      what is in and out; what kind of project it is; no promise set.
+      Each include and exclude carries its why (decision 2).
 - [ ] Each dead end and each rejected option of the exploring is
       written, with its why, on main, before main was made.
 - [ ] Main was made once, from a clean branch, on the reviewer's
@@ -237,8 +240,11 @@ reviewer's word: brief first, birth after. The birth is its §5.1.
 Decisions, each on the reviewer's word, before the opening:
 1. the Exploration Repo for any kind of project; only the birth is
    for backends, the Backend Kit being the only kit;
-2. the brief widened from the draft's: whether the project idea is
-   worth building, and what it needs;
+2. the brief made true of any kind of project: whether the project
+   idea is worth building, and what it needs, added; what is hostile
+   in it, the draft's CBC words, left to the cbc-framing Agent Skill
+   after a Backend Repo's birth (`9ea9a732`, on the reviewer's word
+   after stage 1's review);
 3. a Plan Step, not a small TODO item;
 4. the layers way: this repo's own Adapted Case at layer 4, on trial,
    not an Approach on Trial, since approach-drafting is not yet
@@ -274,3 +280,12 @@ Stages:
 5. the birth, its delivery decided first;
 6. the close: the trial's note in the understanding text.
 Noticed for other ideas:
+- the cbc-framing Agent Skill still calls its input the CBC Run
+  Briefing, an old word; the brief is its natural replacement. For
+  TODO's "Consider renaming five noun-named Agent Skills, and the
+  Backend Kit's old words".
+- the cbc-framing Agent Skill commits its input, unchanged, at
+  `docs/system/framing/briefing.md`; with `BRIEF.md` already on an
+  Exploration Repo's main, that is a second copy. A frozen record, or
+  a pointer to `BRIEF.md`: decided when cbc-framing first runs in a
+  born Exploration Repo.
