@@ -236,9 +236,11 @@ Gate:
       rows for cbc-framing's 5 files say where each went.
 - [ ] `concept/` is unchanged, and so is the Foundation Check Agent
       Rule: cbc-slice still carries a Foundation Line.
-- [ ] `CHANGELOG.md`'s Unreleased section names the Agent Skill
+- [x] `CHANGELOG.md`'s Unreleased section names the Agent Skill
       Template gone and the Defined Terms moved, or the reviewer said
-      it needs no entry.
+      it needs no entry. (2026-11-30, on the reviewer's word: the
+      Added entry edited for the template and the Foundation Line;
+      the Defined Terms are the delivery's, and need none.)
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section.

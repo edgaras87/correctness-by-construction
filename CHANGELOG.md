@@ -33,9 +33,14 @@ concept versions — whole numbers, not SemVer (ADR-0003).
     and document, until a test that creates its adversity shows it
     holds.
 
-  Each with its workflow, a worked example, and the Agent Skill
-  Template of the Invariant Slice Registry or System Readiness's
-  checklist it hands on (ADR-0008). Beside them, the Output Shapes
+  Each with its workflow and a worked example, and the cbc-slice
+  Agent Skill with System Readiness's checklist it hands on
+  (ADR-0008). The cbc-framing Agent Skill hands on no Agent Skill
+  Template: it lists what the Invariant Slice Registry must carry,
+  and the Invariant Slice Entry Shape checks it after the work. It is
+  kept in the Backend Kit's layer 3 and carries no Foundation Line:
+  it stands on the concept's canonical text, CBC design and its
+  backend case. Beside them, the Output Shapes
   their Plan Step Gates read: the Invariant Slice Record Shape, the
   Evidence Test Shape, the Enemy Collision Kill Shape and the
   Invariant Slice Entry Shape, from CBC Run 3's records (ADR-0052).
