@@ -11,8 +11,13 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 
 - **Adapted Case:** a part of the Backend Kit, written for one piece of work or for what all the work uses: an Adapted Understanding Text, with the Instruction Texts built on it. Its home: `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms*.
 - **Adapted Understanding Text:** the text of an Adapted Case that says why its Instruction Texts are as they are. It never loads, and is read when they change. Its home: `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms*.
+- **Adversity Class:** a kind of adversity an Invariant Slice needs created, such as contention, duplicate delivery or partial failure. Its home: this text.
+- **Adversity Flag:** a note on an Invariant Slice Entry that its adversity cannot be created the normal way, and what the evidence does instead. Its home: this text.
+- **Adversity Harness:** the test machinery that can create an Adversity Class, and fail when it does. Its home: this text.
+- **Agent Language:** words that name an Agent Skill, an Agent Skill Stage or this repo's arrangement; a CBC Framing Export never holds them. Its home: this text.
 - **Agent Rule:** a file under `.claude/rules/`, loaded by the tool itself, not by the agent's choice: in every session, or, as a Paths Rule, when a file it names is touched. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
 - **Agent Skill:** a file under `.claude/skills/<name>/`, its `SKILL.md`, read when its moment comes. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
+- **Agent Skill Stage:** one phase of an Agent Skill, numbered, under its own heading. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
 - **Ambient Channel:** text that reaches the agent at session start, before the first task: the Entry File and what it loads. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Backend Kit:** the set of Adapted Cases this repo was born with copies of. It is kept in the Maintainer Repo, and its changes reach this repo by a Backend Kit Update. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*.
 - **Backend Kit Copy:** a copy of a Backend Kit file, as it lives in this repo. Short form: **Kit Copy**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*.
@@ -22,15 +27,59 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **Backend Kit Update Note:** what the Maintainer Repo writes with a Backend Kit Update, for this repo to take it by. It names the *settled snapshot*: this repo's commit up to which the Maintainer Repo has read and judged its work. Short form: **Update Note**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
 - **Backend Kit Update Take:** this repo taking a Backend Kit Update into its Backend Kit Copies. Its *version snapshot* is this repo's commit where the Backend Kit Update Take put every Backend Kit Copy at the new Backend Kit Version. Short form: **Update Take**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
 - **Backend Kit Version:** the Backend Kit as it stood at one Maintainer Repo commit. This repo records the one its Backend Kit Copies came from. Short form: **Kit Version**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
+- **CBC Framing:** the first part of the work: an idea turned into a defined system on paper, before anything is built and before any technology choice. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **CBC Framing Concern:** one item the cbc-framing Agent Skill's Stage 6 sorts: Enemy Collision Kills that share a proof, or a gap in wording with no enemy. Its home: this text.
+- **CBC Framing Derivation:** `docs/system/framing/derivation.md`: how each Agent Skill Stage of CBC Framing ran, kept for good. Its home: this text.
+- **CBC Framing Derivation Appendix:** a file beside the CBC Framing Derivation, only for bulky sweep output. Its home: this text.
+- **CBC Framing Export:** one of the three things CBC Framing produces, whatever their recorded form: the CBC Framing Intent, the System Definition and the Invariant Slice Registry. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **CBC Framing Export Filter:** the rule that a CBC Framing Export never refers to the CBC Framing Derivation's working. Its home: this text.
+- **CBC Framing Export Revision:** a dated change to a CBC Framing Export, saying what changed, why, and what set it off, during CBC Framing or after. Its home: this text.
+- **CBC Framing Intent:** the first CBC Framing Export: the Falsifiable Promise, and the purposes refused. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **CBC Framing Reconciliation:** the Invariant Slice Registry's account of every Enemy Collision Kill as Invariant Slices, Invariant Slice Folds, deferrals or Scope Exclusions, a count of zero included. Its home: this text.
+- **CBC Run:** a repo born from the Maintainer Repo to build one real system by correctness by construction; one born before 2026-11-29 is named by its number, such as CBC Run 6. Its home: `docs/models/tiers.md` §2.3, *Run Repos*.
+- **CBC Run Briefing:** the text that names the problem this repo builds, read at CBC Framing and committed unchanged. Its home: `.claude/approaches-on-trial/auto-run.md`, *Stages*.
+- **CBC Run Reading:** the Maintainer Repo reading a CBC Run back, and the text that records what it found. Its home: `docs/conventions/exchange/` §6.3, *The CBC Run Reading*, in git at `cd521300`.
 - **Commit Plan:** the list of a Commit Set's commits, agreed before the first lands: one file at this repo's root, `COMMIT-PLAN.md`, deleted at the close. Its home: `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms*.
 - **Commit Set:** a body of work that needs more than one commit, planned as commits before it starts, reviewed as they land, and closed. Its home: `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms*.
+- **Correctness Specification:** the cbc-slice Agent Skill's Stage 1 output: the invariant, its Invariant Slice Guarantees, their Evidence Criteria, and the adversity they face. Its home: this text.
 - **Decisions Log:** this repo's `.claude/decisions.md`: how its agent files changed, each entry dated, with what changed, why, and what was rejected. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
 - **Defined Term:** a word, or words, given an exact meaning plain English does not give them, and written so it is told apart from plain words at every use. Its home: `knowledge/backbone-ideas/defined-terms.md` §1, *Its Defined Terms*.
+- **Delegated-Verdict Mode:** CBC Framing with the reviewer's verdicts handed to the agent, by a decision recorded in this repo's Decisions Log. Its home: this text.
+- **Demonstration Mode:** CBC Framing with its reasoning fully shown, to teach the moves; every verdict stays the reviewer's. Its home: this text.
+- **Enemy Census:** the list of Enemy Facts, done when fresh attempts to attack it stop finding anything new. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Enemy Census Audit Checklist:** the reviewer's four questions for checking the agent's Enemy Census. Its home: this text.
+- **Enemy Census Probe:** one fresh scan of the Enemy Census through an Enemy Census Probe Lens. Its home: this text.
+- **Enemy Census Probe Lens:** the angle an Enemy Census Probe scans by; the cbc-framing Agent Skill's workflow names three, each worked by fixed moves. Its home: this text.
+- **Enemy Census Probe Log:** each Enemy Census Probe's lens, stamps and findings, written into LAYER-1-ENVIRONMENT. Its home: this text.
+- **Enemy Census Saturation:** the Enemy Census's end: two Enemy Census Probes in a row find no new Enemy Fact. Its home: this text.
+- **Enemy Collision:** one Enemy Fact set against one System Possession, to see what dies. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Enemy Collision Kill:** what dies in an Enemy Collision, named without its cure. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Enemy Fact:** one attackable fact about something beyond the system's control: it can vanish, duplicate or lie. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Enforcement Gate:** a check outside the text that turns "should" into "cannot": a hook, CI, a human review. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Entry File:** the file the tool loads at session start, before the first task: this repo's `.claude/CLAUDE.md`. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
+- **Escape Hatch:** the second way CBC design fails: a side path goes around the single enforced path, and a System Guarantee stops being true, unseen. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Escape Hatch Hunt:** the search, at the cbc-slice Agent Skill's Stage 2, for any path around the Structural Wall. Its home: this text.
+- **Evidence Criterion:** what test would create an Invariant Slice Guarantee's adversity and show the invariant surviving, named before the test is built; EVIDENCE-n. Its home: this text.
+- **Evidence Precondition:** a structural condition checked but never put under attack, whose silent breaking voids the evidence. Its home: this text.
+- **Falsifiable Promise:** one commitment about the facts the system is the single authority on, made to a named audience, whose breaking can be imagined concretely. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Falsifiable Promise Audience:** who the Falsifiable Promise is made to; never someone who only uses the running system. Its home: this text.
+- **Glossary Name:** the name of a thing this repo defines, or one delivered to it: two or more words, each capitalized, written exactly. This repo's own are listed in `docs/glossary.md`, the delivered ones in `docs/glossary/`. Its home: `.claude/understanding/writing.md` §1, *Its Defined Terms*.
 - **Hygiene Base:** the three files `.gitignore`, `.gitattributes` and `.editorconfig` as this repo was born with them, true for any repo. Each ends at a marked line, for its Stack Overlay. Its home: `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms*.
 - **Installed Channel:** files that work by existing, such as `.gitignore`, and deliver nothing to the context window. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Instruction Text:** a text of an Adapted Case that the agent acts on in its work. Its home: `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms*.
+- **Invariant Slice:** the second part of the work, and its unit: one System Never-Event, taken from specification to a Structural Wall, and closed when it survives the adversity that attacks it. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Invariant Slice Close:** the moment an Invariant Slice is closed in the Invariant Slice Registry, with its answers. Its home: this text.
+- **Invariant Slice Entry:** one Invariant Slice's entry in the Invariant Slice Registry. Its home: this text.
+- **Invariant Slice Entry Shape:** the Output Shape for an Invariant Slice Entry. Its home: this text.
+- **Invariant Slice Fold:** a CBC Framing Concern with no enemy, folded into the first Invariant Slice that uses it, its checks carried with it; FOLD-n. Its home: this text.
+- **Invariant Slice Fold Candidate:** a CBC Framing Concern marked at the cbc-framing Agent Skill's Stage 3 as one that may become an Invariant Slice Fold. Its home: this text.
+- **Invariant Slice Guarantee:** one property the Invariant Slice's invariant needs, found by attacking it, stated without a mechanism; GUARANTEE-n. Its home: this text.
+- **Invariant Slice Guarantee Block:** one Invariant Slice Guarantee's section of the Invariant Slice Record. Its home: this text.
+- **Invariant Slice Guarantee Challenge:** the attack on the invariant that yields its Invariant Slice Guarantees, kept up until no new answer comes. Its home: this text.
+- **Invariant Slice Record:** one record per Invariant Slice, written as its Agent Skill Stages go, in the form its Output Shape sets. Its home: this text.
+- **Invariant Slice Registry:** the third CBC Framing Export: the work cut into Invariant Slices, each one invariant to be made real, in an order that evidence may change. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Invariant Slice Split Test:** the check that two Enemy Collision Kills are two Invariant Slices only if their evidence must create different adversity. Its home: this text.
+- **Layered System:** the world model of CBC design: five nested layers, from the environment the system lives in to what emerges between its Responsibility Areas. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Maintainer Repo:** the repo that keeps the Backend Kit, and reads back what this repo learns. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*.
 - **Observed Channel:** the results of commands the agent runs: file contents, search hits, test output, diffs. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Output Shape:** a presumed output, written from outputs that exist, and read only at a Plan Step's gate to check what was made. Its home: `knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms*.
@@ -39,6 +88,28 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **Pulled Channel:** a file the agent reads because it decided to. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Pushed Channel:** text put in the agent's context at a moment it did not choose: a task type matches, an event occurs. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Record Stub:** a record as this repo was born with it: the Backend Kit's file, its form in its header, its content still to be filled. Its home: `knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §1, *Its Defined Terms*.
+- **Red Run:** a run of an Invariant Slice's evidence test with its Structural Wall absent, failing on the State Witness; it never lands in history. Its home: this text.
+- **Responsibility Area:** one of the system's internal divisions by ownership, LAYER-3-AREAS; made only when the Enemy Collisions force it. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Responsibility Area Seam:** the line between two Responsibility Areas, drawn, or noted as not drawn. Its home: this text.
+- **Runtime Ground:** where the system runs: the machine, the instances, the store, the clock, the size. The System Definition names it, and the work after CBC Framing sets it up. Its home: this text.
+- **Scope Exclusion:** a written decision that some facts are outside the system, so they visibly stop at the cbc-framing Agent Skill's Stage 3; NOT-OURS-n. Its home: this text.
+- **Scope Verdict:** a boundary question answered by a named verdict: in, out, or censused and excluded; SYSTEM-BOUNDARY-n. Its home: this text.
 - **Stack Overlay:** the lines this repo's stack adds to each file of the Hygiene Base, appended below its marked line. Its home: `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms*.
+- **State Witness:** the state read from outside, where the truth is stored, that shows whether the invariant held. Its home: this text.
+- **Structural Wall:** what makes one System Guarantee impossible to break, not merely detected. Each System Guarantee gets the strongest one available, ranked by who can violate it. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Structural Wall Check:** a test that sends a Structural Wall its refusal directly, or reads it where it is defined; not evidence. Its home: this text.
+- **System Definition:** the second CBC Framing Export: the system's authority, boundary, adversary and owners. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **System Guarantee:** a System Never-Event stated against a named source of adversity, and held by structure. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **System Guarantee Erosion:** the first way CBC design fails: new features are added without the System Guarantees they might now break being checked again. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **System Layer:** one of the Layered System's five layers, LAYER-1-ENVIRONMENT to LAYER-5-INTERACTION. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **System Never-Event:** a thing that must never happen in the system. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **System Possession:** a fact or responsibility the system must own, since someone else owning it could break the Falsifiable Promise. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **System Possession Test:** the question each candidate System Possession must pass: if someone else owned this, could they break the Falsifiable Promise? Its home: this text.
+- **System Readiness:** the six checks a system passes before an Invariant Slice opens. Its home: this text.
+- **System Refusal:** a fact or responsibility the system deliberately does not own, written down as a decision. Its home: this text.
+- **System Refusal Test:** the question a candidate System Refusal must pass: can the Falsifiable Promise stay true if this goes wrong elsewhere? Its home: this text.
+- **Testing Theater:** the third way CBC design fails: System Guarantees drift out of structure and back into tests, which sample where structure forbids. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Theory Swamp:** the fourth way CBC design fails: deep rigor tried before the layers have made the problem small. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Told Channel:** what a human says in the session. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Tool Binding:** the mechanisms one tool gives the channels and the Enforcement Gate. For this repo it is Claude Code's, which the Backend Kit holds. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
+- **Trust Assumption:** something deliberately accepted as true and not defended against, written beside the Enemy Facts; ASSUMPTION-n. Its home: this text.

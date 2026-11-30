@@ -18,7 +18,7 @@ Its three references are long: the full procedure, a worked example and a one-pa
 
 ## 2. Why no form to fill
 
-The Invariant Slice Registry once came with an Agent Skill Template: a copy of its layout with gaps, filled in by the agent. A filled form looks complete even where something does not fit, so what does not fit stays hidden.
+The Invariant Slice Registry once came with a template: a copy of its layout with gaps, filled in by the agent. A filled form looks complete even where something does not fit, so what does not fit stays hidden.
 
 The Invariant Slice Entry Shape describes the same entries, and is read only after the work, to check it. A form handed over before the work would put that Shape in front of the agent while it writes. So `SKILL.md` lists what the Invariant Slice Registry must carry, in its own words, and leaves the layout to the work.
 

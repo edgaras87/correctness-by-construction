@@ -151,7 +151,7 @@ Kit's CBC system design, under
 with its Adapted Understanding Text, its Defined Terms in the Backend
 Kit's terms text, and no Agent Skill Template; its other lines word
 for word; `concept/` unchanged.
-Now: stage 3, the Adapted Understanding Text.
+Now: stage 4, the Defined Terms.
 Gate:
 
 **At the opening.**
@@ -202,14 +202,19 @@ Gate:
       relies on it (decision 4). (2026-11-30: no other idea named in
       its body; Output Shapes only among its first sources, since a
       Backend Repo cannot open the Maintainer Repo.)
-- [ ] Every Defined Term the moved files use has an entry in the
+- [x] Every Defined Term the moved files use has an entry in the
       Backend Kit's terms text,
       `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`,
       each naming its home: one under `knowledge/` where it has one,
       else the terms text itself. Each new entry was searched for a
       collision before it was written. The method glossary,
       `delivery/method/docs/glossary/method.md`, is unchanged
-      (decision 6).
+      (decision 6). (2026-11-30: 83 Names by script, 9 already
+      entries, 2 plain English; 71 added: 23 from CBC design and agent
+      files, 44 with this text as home, and the 4 old words kept for
+      the rename sweep, each naming its home outside `knowledge/`.
+      The clash search found only those 4, each the same thing. In
+      `understanding.md`, "Agent Skill Template" became "a template".)
 - [ ] The worked example's two copies, cbc-framing's and cbc-slice's,
       are identical.
 - [ ] `delivery/installs/pure-seed.md` copies the folder: `SKILL.md`
@@ -308,4 +313,8 @@ Stages:
 5. the followers: the birth, `delivery/README.md`, `ARCHITECTURE.md`,
    the layers, TODO and the map, `CHANGELOG.md`;
 6. the close.
-Noticed for other ideas: none yet.
+Noticed for other ideas:
+- Defined Terms, in CBC backend design, §2's rules have each entry
+  adapted from a home elsewhere; 44 entries now have the Backend
+  Kit's terms text itself as home, a case the rules do not name
+  (stage 4).
