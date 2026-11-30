@@ -152,7 +152,7 @@ beside cbc-framing and cbc-slice, each with its Adapted Understanding
 Text and its Defined Terms in the Backend Kit's terms text; their
 other lines word for word; a birth on Spring and PostgreSQL installs
 them at `.claude/skills/`; `concept/` unchanged.
-Now: stage 4, the followers.
+Now: stage 5, the close.
 Gate:
 
 **At the opening.**
@@ -167,91 +167,114 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/`
+- [x] `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/`
       holds `cbc-bootstrap/`, `infra-establish/` and `infra-serve/`.
       Each holds its `SKILL.md`, its references and Agent Skill
       Templates as they stood, and `understanding.md`, and nothing
       else. `delivery/spring-postgres/.claude/` is gone, and
       `delivery/spring-postgres/docs/glossary/stack.md` stays,
-      unchanged (decisions 2, 3 and 4).
-- [ ] Each `SKILL.md` differs from its state at this Plan Step's
+      unchanged (decisions 2, 3 and 4)
+      (2026-11-30, by `find`: 9, 11 and 2 files; `delivery/spring-postgres/` holds `docs/` alone; the glossary's diff from the opening empty).
+- [x] Each `SKILL.md` differs from its state at this Plan Step's
       opening commit only by: the Foundation Line gone; a header
       comment naming `understanding.md`; one line saying where its
       Defined Terms are; the Decisions footer gone, from cbc-bootstrap
       and infra-establish. The 16 references and Agent Skill Templates
       show no change. The lines that say CBC Run stay, for TODO's
       rename item to sweep across the Backend Kit. A diff against that
-      commit shows nothing else (decision 5).
-- [ ] Each `understanding.md` stands on CBC design, in CBC backend
+      commit shows nothing else (decision 5)
+      (2026-11-30: 12 lines in, 24 out, all in the 3 `SKILL.md` files; the 16 others 0 lines).
+- [x] Each `understanding.md` stands on CBC design, in CBC backend
       design, §7, *Ready for an Invariant Slice*, alone; says its
       Agent Skill is for a Backend Repo on Spring and PostgreSQL; and
       names among its first sources the ADRs its old footer cited,
       ADR-0008 and ADR-0013 where it had one. No moved file holds a
-      Fact Reference into `concept/` (decisions 3 and 5).
-- [ ] Every Defined Term the moved files use has an entry in the
+      Fact Reference into `concept/` (decisions 3 and 5)
+      (2026-11-30, `41eda47e`: infra-establish's says Spring and PostgreSQL in its §2; cbc-bootstrap's and infra-serve's point at that §2, so the reason has one home, on the reviewer's word; no `concept/` in the moved files, by `git grep`).
+- [x] Every Defined Term the moved files use has an entry in the
       Backend Kit's terms text,
       `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`,
       each naming its home: one under `knowledge/` where it has one,
       else the terms text itself. Each new entry was searched for a
       collision before it was written. The method and stack
-      glossaries are unchanged (decision 4).
-- [ ] `delivery/installs/pure-seed.md` copies the three in a loop of
+      glossaries are unchanged (decision 4)
+      (2026-11-30, `a02cf42c`: 50 Names by script, the understanding texts' included; 26 already entries, 24 added; the clash search found none).
+- [x] `delivery/installs/pure-seed.md` copies the three in a loop of
       their own: `SKILL.md`, the references and the Agent Skill
       Templates to `.claude/skills/<name>/`, and `understanding.md`
       to `.claude/understanding/<name>.md`. Its comment says a
       Backend Repo on another stack leaves the loop out. Its copy
       lines, run into a scratch folder, land each file there
-      (decision 2).
-- [ ] `delivery/README.md` and `ARCHITECTURE.md` name where the three
-      are kept and copied from, and what the Stack Group still holds.
-- [ ] The Foundation Check's step 2 and the Change Walk's search for
+      (decision 2)
+      (2026-11-30, `7031c2fe`: 32 files landed, the method's two included, each identical to its source).
+- [x] `delivery/README.md` and `ARCHITECTURE.md` name where the three
+      are kept and copied from, and what the Stack Group still holds
+      (2026-11-30, `f243ad31`).
+- [x] The Foundation Check's step 2 and the Change Walk's search for
       Foundation Lines name only the convention kind. TODO's "Bring
       the Backend Kit's waiting files to Change's way" counts the
       shipped files with a Foundation Line by `git grep`, and holds
       the Idea on the 3 lines that give `concept v1` as an example
-      (decision 7).
-- [ ] TODO's "Split the concept's Agent Skills into the Backend Kit's
+      (decision 7)
+      (2026-11-30, `b86d69dc` and `e0516816`; 1 Foundation Line left, by `git grep`; the Idea in `33baef52`).
+- [x] TODO's "Split the concept's Agent Skills into the Backend Kit's
       CBC system design" holds one job, what a Backend Repo's reader
       gets in place of `concept/`, with its trigger the layers' §5
-      question 2 answered (decision 6).
-- [ ] TODO's rename item counts the CBC Run lines across the Backend
+      question 2 answered (decision 6)
+      (2026-11-30, `33baef52`: retitled "Decide what a Backend Repo's reader gets in place of `concept/`").
+- [x] TODO's rename item counts the CBC Run lines across the Backend
       Kit by script. Each count of shipped files in TODO matches `git
-      grep`. The map's rows for the 19 moved files say where each went.
-- [ ] The layers of knowledge, in keeping knowledge, says nothing this
-      move makes untrue.
-- [ ] `concept/` is unchanged.
-- [ ] `CHANGELOG.md`'s Unreleased section names the move, or the
-      reviewer said it needs no entry.
+      grep`. The map's rows for the 19 moved files say where each went
+      (2026-11-30, `33baef52`: "CBC Run" 73 lines in 24 layer-3 files besides cbc-framing's; the delivered-copies count fixed to 42 in 23, on the reviewer's word).
+- [x] The layers of knowledge, in keeping knowledge, says nothing this
+      move makes untrue
+      (2026-11-30, `fc1d2c08`: item 5's moment for `concept/`'s fate tied to question 2; §3.3.2 and §3.5 read, nothing else changed).
+- [x] `concept/` is unchanged
+      (2026-11-30, an empty diff from main).
+- [x] `CHANGELOG.md`'s Unreleased section names the move, or the
+      reviewer said it needs no entry
+      (2026-11-30, `0955d9f8`: the stack's Added entry edited).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves
+      (2026-11-30: each path in the branch's new lines, by script; 27 name a Backend Repo's path, the map's old keys or pinned git, on purpose).
+- [x] Every ADR a record cites exists
+      (2026-11-30: ADR-0008, ADR-0013 and ADR-0029).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill
+      (2026-11-30, by `diff`).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `stack-2026-11-30` follows the commit-messages Agent Skill.
+      about something the Plan Step changed
+      (2026-11-30, by script: 7 hits, none about this change).
+- [x] New and changed text meets `.claude/rules/writing.md`
+      (2026-11-30: the new titles checked against rule 10).
+- [x] Every commit on `stack-2026-11-30` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-11-30: 13 before this one, the longest 62).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-11-30, by script).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-11-30: the one fact folded into TODO's restyle item, `6f1440bb`).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept
+      (2026-11-30: three Ideas of TODO's rewrite item, `9863e4d5`).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-11-30: nothing in it touched by this Plan Step).
+- [-] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*):
+      none is used.
 
 Notes: opened 2026-11-30, the nineteenth Plan Step of TODO's "Rewrite
 today's Maintainer Repo into the layers model, by the map", and the
@@ -311,4 +334,5 @@ Noticed for other ideas:
   `readme-run-test.md`, are README section skeletons: forms the agent
   fills with its own words, which cbc-framing's understanding text §2
   argues against. The other 7 are stack files. For TODO's restyle
-  item (stage 2).
+  item (stage 2) Placed: the restyle item, on the reviewer's
+  word (`6f1440bb`).
