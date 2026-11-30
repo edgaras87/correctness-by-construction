@@ -146,7 +146,7 @@ work.
 ## Step: The first Exploration Repo, from project idea to birth  (the commit-messages Agent Skill; the explore-project-idea Agent Skill, drafted here)    [~]
 
 Goal: the first Exploration Repo stands beside this repo, its brief
-worked on a `briefing` branch and made main by a cleanup, and it is
+worked on an `exploring` branch and made main by a cleanup, and it is
 born as the first Backend Repo with the Backend Kit copies the
 reviewer chose; how it was explored is kept as this repo's own
 Adapted Case, on trial.
@@ -175,7 +175,7 @@ Gate:
       when the work showed it wrong. `docs/glossary.md` does not list
       Exploration Repo (decisions 4 and 5).
 - [ ] The Exploration Repo exists at `~/IdeaProjects/<name>`. Its first
-      commit sits on `briefing`, and main did not exist before the
+      commit sits on `exploring`, and main did not exist before the
       cleanup.
 - [ ] `ARCHITECTURE.md` §2.5's table has a row for it: where it lives,
       and its state. The state matches the repo at the close
@@ -187,7 +187,7 @@ Gate:
 - [ ] Each dead end and each rejected option of the exploring is
       written, with its why, on main, before main was made.
 - [ ] Main was made once, from a clean branch, on the reviewer's
-      word. `briefing` is local, and has never been pushed.
+      word. `exploring` is local, and has never been pushed.
 - [ ] The Exploration Repo is born on top of the brief. Its birth
       entry names one Delivery Pin, ours. What the delivery left out
       of the Backend Kit is written, with its reason (decision 8).
