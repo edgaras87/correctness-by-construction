@@ -3,7 +3,7 @@
 <!--
 What it is: one of the Backend Kit's files, its Defined Terms: an Instruction Text with no Adapted Understanding Text. Every Defined Term a Kit Copy uses is defined here.
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/defined-terms-in-cbc-backend-design.md, kept in the Maintainer Repo (ADR-0088, decision 9).
-How each entry is written: adapted from its Defined Term's one home in the Maintainer Repo, named at its end, and narrowed to what this repo reads: what only the Maintainer Repo does is left out. In the Maintainer Repo, an entry changes only when its home does.
+How each entry is written: adapted from its Defined Term's one home in the Maintainer Repo, or, for a Defined Term no text under knowledge/ defines, written here; its home named at its end, and narrowed to what this repo reads: what only the Maintainer Repo does is left out. In the Maintainer Repo, an entry changes only when its home does.
 Its Change Records: in a footer of this text, since it has no Adapted Understanding Text.
 -->
 

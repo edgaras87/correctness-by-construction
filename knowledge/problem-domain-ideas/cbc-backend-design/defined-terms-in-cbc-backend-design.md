@@ -33,10 +33,13 @@ A Backend Repo works by its Kit Copies, and cannot see the Maintainer Repo (`kno
 
 Defined Terms says a Defined Term is defined in one text, and every other text points there (`knowledge/backbone-ideas/defined-terms.md` §4, *Where it is defined*). Here that rule is narrowed, and marked: a Backend Repo cannot follow a pointer to the Maintainer Repo, so its Kit Copies read each definition in the Backend Kit's terms text, adapted from its one home and checked whenever that home changes (`knowledge/backbone-ideas/change.md` §4, *The arrows*, its **Rules**).
 
+Some Defined Terms are defined by no text under `knowledge/`: the names the Backend Kit gives its own steps and outputs. They belong to the Backend Kit's work, not to an idea, so the terms text is their home.
+
 **Rules:**
 
 - Every Defined Term a Kit Copy uses is defined in the Backend Kit's terms text. A Kit Copy points there, never at the Maintainer Repo.
 - Each entry is adapted from its Defined Term's one home, and is never changed on its own. The terms text names that home for each entry, so a change there finds it.
+- A Defined Term no text under `knowledge/` defines has the terms text as its home, and its entry says so: "Its home: this text."
 - The terms text holds only the Defined Terms the Backend Kit's texts use. An entry is added with the first Adapted Case that uses it.
 
 ## 3. The mark
@@ -61,4 +64,3 @@ An agent opens a whole file unless told otherwise, and the terms text grows with
 A question joins this list when work meets one, and leaves it once its answer is in the text above.
 
 1. **A Defined Term a Backend Repo coins:** where its own texts define it, and whether it goes up as a lesson. Its trigger: the first Defined Term a Backend Repo coins.
-2. **A Defined Term the Backend Kit alone defines:** §2's rules have each entry adapted from its one home in the Maintainer Repo. Of the entries added with the cbc-framing Agent Skill, 44 name the terms text itself as home, since no text under `knowledge/` defines them. Whether each gets a home in a Problem Domain Idea, or the terms text is a home of its own, is open. Its trigger: the cbc-slice Agent Skill's move into layer 3, the next to bring Names no text under `knowledge/` defines.
