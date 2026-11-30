@@ -711,6 +711,24 @@
       See: devlog 2026-11-29, the conventions manual's Plan Step;
       `TODO-CONVERSATION-MEMORY.md` §37, *The Backend Kit's old words*.
 
+- [ ] Consider adding "Knowledge" to the Names of the layers' Ideas,
+      and making "project idea" a Name (2026-11-30, the reviewer).
+      Context: "Idea" in a Name means a knowledge text: Backbone Idea,
+      205 uses in 65 files; Problem Domain Idea, 225 in 63, by
+      `git grep` on 2026-11-30. The explore-project-idea Agent Skill
+      brings "project idea", lowercase, for what someone wants to
+      build, as the cbc-framing Agent Skill already says it. The two
+      are told apart by case alone. Made a Name, "project idea" would
+      be Project Idea, and case would no longer tell them apart.
+      Ideas:
+      - Backbone Knowledge Idea, Problem Domain Knowledge Idea; a Name
+        built on them grows past writing rule 9's 4 words;
+      - Project Idea, defined where explore-project-idea's
+        understanding text defines its Defined Terms.
+      Trigger: a reader, agent or human, takes a project idea for a
+      knowledge Idea, or the reverse; or a text gives "project idea" a
+      meaning plain English does not, which makes it a Name.
+
 - [ ] Decide whether the concept, the conventions and the
       Approaches on Trial keep examples (2026-10-21, the reviewer).
       Context: CBC Run 4 read CBC Run 3's real Enemy Collision Kills in the Output Shapes' examples
