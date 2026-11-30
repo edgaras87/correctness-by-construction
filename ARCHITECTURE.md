@@ -122,9 +122,8 @@ and the Idea-to-Output Model. The Agent Model's ideas moved to
 
 What ships, by group. How each group lands in a CBC Run is the
 delivery's Local Map, `delivery/README.md`. What stands on the
-concept is the method, derived from it, and the Stack Group and the
-playbook, checked against it (§2.1, *The Method Group*, §2.2, *The
-Stack Group* and §2.4, *What does not ship*). This list is kept here: the chapters carry none
+concept is the method, derived from it, and the playbook, checked
+against it (§2.1, *The Method Group* and §2.4, *What does not ship*). This list is kept here: the chapters carry none
 (`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*).
 
 ### 2.1 The Method Group
@@ -140,14 +139,15 @@ CBC backend design, as its understanding text says.
 
 ### 2.2 The Stack Group
 
-`delivery/spring-postgres/`: what one real Spring and Postgres
-project taught: the infra-establish, infra-serve and cbc-bootstrap
-Agent Skills. Not derived from the concept but
-checked against it, as their Foundation Lines say
-(`docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0`). Beside
-them, the stack's Glossary Names, `docs/glossary/stack.md`. A CBC Run on
-another stack takes no `spring-postgres/` (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`); another stack's Agent
-Skills would be a group beside this one.
+`delivery/spring-postgres/`: the stack's Glossary Names,
+`docs/glossary/stack.md`. The stack's three Agent Skills,
+infra-establish, infra-serve and cbc-bootstrap, what one real Spring
+and Postgres project taught, are kept in the layers beside the
+method's two. The birth copies them only for a CBC Run on Spring and
+PostgreSQL (`delivery/README.md` §1, *The groups and the tree*). Each
+is written from CBC design, in CBC backend design, as its
+understanding text says. A CBC Run on another stack takes no
+`spring-postgres/` (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).
 
 ### 2.3 The Container Group
 
@@ -245,7 +245,7 @@ docs/
 delivery/
 ├── container/       what a CBC Run is born into (§2.3)
 ├── method/          the method's Output Shapes and Glossary Names (§2.1)
-├── spring-postgres/ the Stack Group (§2.2)
+├── spring-postgres/ the stack's Glossary Names (§2.2)
 ├── fills/           text written into a Newborn CBC Run's own files (§2.4)
 ├── installs/        how a CBC Run is seeded (§2.4)
 └── README.md        the delivery's Local Map (§2.4)

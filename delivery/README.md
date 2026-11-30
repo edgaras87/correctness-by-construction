@@ -17,11 +17,13 @@ every path is the path it lands at. So
 another *are* the CBC Run's tree. No mapping, and nothing to forget. A
 group is left out by not naming its directory (ADR-0029, ADR-0036).
 
-The method's two Agent Skills, cbc-framing and cbc-slice, are kept in
-the layers instead, at
+The method's two Agent Skills, cbc-framing and cbc-slice, and the
+stack's three, cbc-bootstrap, infra-establish and infra-serve, are kept
+in the layers instead, at
 `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/<name>/`.
 The birth copies each to `.claude/skills/<name>/`, and its
-understanding text to `.claude/understanding/<name>.md`
+understanding text to `.claude/understanding/<name>.md`; the stack's
+three only for a CBC Run on Spring and PostgreSQL
 (`delivery/installs/pure-seed.md`).
 
 An Output Shape travels with the group of the thing it shapes, as a copy
@@ -48,8 +50,8 @@ They are never delivered again
 
 - the Container Group's convention Agent Skills, Agent Rules and
   Approach on Trial;
-- the Method Group's and the Stack Group's Agent Skills, Agent
-  Rules and Output Shapes;
+- the five Agent Skills of the Backend Kit's CBC system design, and
+  the Method Group's Output Shapes;
 - each group's delivered Glossary Names, in `docs/glossary/`;
 - the concept (§3, *The one exception*).
 
@@ -103,7 +105,7 @@ also takes no `spring-postgres/` (`docs/conventions/exchange/` §3.4, *One group
 ## 6. When it lands
 
 Everything copies at birth, including the Agent Skills for phases
-that run much later. The Stage 0 of the cbc-slice Agent Skill and of the Stack Group's three Agent Skills refuses to start
+that run much later. The Stage 0 of the cbc-slice Agent Skill and of the stack's three Agent Skills refuses to start
 before its inputs exist, so an early copy is inert. And one moment
 keeps the whole set at one Delivery Pin. The CBC Run's Plan Steps,
 and which Agent Skill each opens, come from the playbook,
