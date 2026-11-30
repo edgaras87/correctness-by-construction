@@ -390,9 +390,11 @@
       system design, losing nothing, and decide what a Backend Repo's
       reader gets in place of `concept/` (2026-11-08, the reviewer).
       Context: the concept itself is split, into CBC design and its
-      backend case. Left: the five Agent Skills of the method and the
-      stack that stand on `concept/`, 4,876 lines, labelled general or
-      backend first. `concept/` stays shipped, unchanged, following the
+      backend case. The cbc-framing Agent Skill is moved, into layer 3
+      (2026-11-30, the cbc-framing Plan Step). Left: four Agent Skills
+      of the method and the stack that stand on `concept/`, cbc-slice,
+      cbc-bootstrap, infra-establish and infra-serve, 3,522 lines,
+      labelled general or backend first. `concept/` stays shipped, unchanged, following the
       two texts. Whether it is retired is decided here
       (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
       §3, *The layers*, the Backend Kit's item 5). No fact or step of

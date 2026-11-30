@@ -231,7 +231,7 @@ Gate:
       question 6 is now 5; no Living Text pointed at it by number.)
 - [x] `delivery/README.md` and `ARCHITECTURE.md` name where the
       cbc-framing Agent Skill is kept and copied from.
-- [ ] TODO's "Split the concept's Agent Skills into the Backend Kit's
+- [x] TODO's "Split the concept's Agent Skills into the Backend Kit's
       CBC system design" names the four Agent Skills left; the map's
       rows for cbc-framing's 5 files say where each went.
 - [ ] `concept/` is unchanged, and so is the Foundation Check Agent
