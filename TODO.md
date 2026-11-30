@@ -433,6 +433,10 @@
         reviewer's word, and the 4 Output Shapes take illustrations
         from real outputs (2026-11-30, the cbc-framing Plan Step's
         opening).
+      - the order: the worked example's fate first; then each Defined
+        Term the five use, checked against the Backend Kit's terms
+        text; then the plain rewrite, so each line changes once
+        (2026-11-30, the reviewer).
       Trigger: the last of the five moved into layer 3, so each line
       changes once.
       See: the item "Try a readability pass", for marks by the
@@ -602,8 +606,9 @@
       made a Backend Repo.
       See: devlog 2026-11-29, the exchange manual's Plan Step.
 
-- [ ] Consider renaming five noun-named Agent Skills
-      (2026-11-29, the reviewer; widened 2026-11-30).
+- [ ] Consider renaming five noun-named Agent Skills, and the
+      Backend Kit's old words (2026-11-29, the reviewer; widened
+      2026-11-30).
       Context: a new Agent Skill is named by its act, a verb, and never
       shares a name with the idea it applies
       (`knowledge/backbone-ideas/agent-files.md` §7, *Agent Skills and
@@ -615,7 +620,13 @@
       cbc-framing and cbc-slice are nouns too, and each shares its
       words with a concept Name, CBC Framing and Invariant Slice, so a
       search for one finds both (2026-11-30, the cbc-framing Plan
-      Step's opening: renamed here, not at its move).
+      Step's opening: renamed here, not at its move). The old words go
+      in the same pass: the Backend Kit's texts still say CBC Run, CBC
+      Run Briefing and Glossary Name, "CBC Run" on 10 lines in 6 files
+      besides cbc-framing's. Each is retired, renamed, or kept with an
+      entry in the Backend Kit's terms text, across the whole Backend
+      Kit at once, so it never disagrees with itself (2026-11-30, the
+      cbc-framing Plan Step's stage 1).
       Trigger: the first time the Backend Kit's files leave the
       Maintainer Repo, before they go: after that, a rename reaches
       every Backend Repo's copy too.
