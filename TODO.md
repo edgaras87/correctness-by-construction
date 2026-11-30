@@ -422,6 +422,17 @@
       (`.claude/rules/writing.md`, *Where it applies*). Five: the
       cbc-framing, cbc-slice, cbc-bootstrap, infra-establish and
       infra-serve Agent Skills, with their references.
+      Ideas:
+      - first, before any line of it is restyled, decide whether the
+        worked example stays: `SKILL.md` sends the agent to it for
+        what a stage's output looks like, and the method's 4 Output
+        Shapes take their illustrations from it, near what
+        `knowledge/backbone-ideas/output-shapes.md` §5, *Read only
+        after the work*, forbids. If it goes, each fact it carries
+        lands in an Agent Skill or reference, or goes on the
+        reviewer's word, and the 4 Output Shapes take illustrations
+        from real outputs (2026-11-30, the cbc-framing Plan Step's
+        opening).
       Trigger: the last of the five moved into layer 3, so each line
       changes once.
       See: the item "Try a readability pass", for marks by the
