@@ -463,6 +463,13 @@
         Invariant Slice opens only on a running system with its real
         store, as READINESS-2 and 3 ask: neither idea names System
         Readiness (2026-11-30, the cbc-slice Plan Step's close).
+      - with the worked example's fate, the two Agent Skill Templates
+        that are README skeletons, `readme-prerequisites.md` in
+        infra-establish and `readme-run-test.md` in cbc-bootstrap:
+        forms the agent fills with its own words, which cbc-framing's
+        understanding text §2 argues against. The other 7 are stack
+        files a Backend Repo copies (2026-11-30, the stack Plan Step's
+        stage 2).
       - the order: the rename item's sweep, if it has not run; then
         the worked example's fate; then each Defined
         Term the five use, checked against the Backend Kit's terms
