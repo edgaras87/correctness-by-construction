@@ -400,10 +400,10 @@
       system design, losing nothing, and decide what a Backend Repo's
       reader gets in place of `concept/` (2026-11-08, the reviewer).
       Context: the concept itself is split, into CBC design and its
-      backend case. The cbc-framing Agent Skill is moved, into layer 3
-      (2026-11-30, the cbc-framing Plan Step). Left: four Agent Skills
-      of the method and the stack that stand on `concept/`, cbc-slice,
-      cbc-bootstrap, infra-establish and infra-serve, 3,522 lines,
+      backend case. The cbc-framing and cbc-slice Agent Skills are
+      moved, into layer 3 (2026-11-30, their Plan Steps). Left: three
+      Agent Skills of the stack that stand on `concept/`,
+      cbc-bootstrap, infra-establish and infra-serve, 2,554 lines,
       labelled general or backend first. `concept/` stays shipped, unchanged, following the
       two texts. Whether it is retired is decided here
       (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
@@ -614,9 +614,9 @@
       - decided with deliver-the-kit-update's open point on where each
         kind of file lands, whose input is today's staging
         (`.claude/understanding/deliver-the-kit-update.md` §6, *Open*).
-      - the Foundation Line leaves the 6 shipped files that carry it:
-        the delivered-copies Agent Rule goes, and the method's and the
-        stack's 5 lose it when they take their place (the conventions
+      - the Foundation Line leaves the 4 shipped files that carry it:
+        the delivered-copies Agent Rule goes, and the stack's 3 lose
+        it when they take their place (the conventions
         manual's Plan Step, decision B).
       - the method's and the stack's files take their place by the
         item that splits the concept; a birth before it copies them
