@@ -1567,3 +1567,40 @@ Then: "but why its this text is their home?"
 #### What the reviewer took
 
 The terms text is home to the Backend Kit's own Names, question 2 answered in the terms idea's §2, and the header note says so (`39f1b32b`). The sweep this item plans gives every Defined Term the Backend Kit's texts use an entry, a header line's too (`34b4236a`).
+
+### 2026-11-30, evening
+
+#### What the reviewer said
+
+At the sweep's Plan Step draft, after decisions 1, 2 and 3a were taken: "explain me what we here are doing?"
+
+Then: "i not sure about this idea anymore. i thinking maybe we should somehow check how much we are ready to start new project. we could choose small one to run and during the run do this refinement. now i choosing whole big document pile which i not remmeber where is what. i not even sure if i want it that way anymore. tell what must still be done before we can do a project or we can drop this session start new where we could define small cbc project and use what we have to see in practice what not adds up"
+
+Then, quoting the agent's list of the two items TODO set before the first birth, and the birth Agent Skill's item: "so i dont get it should i finish with: [the list] or should i start project?"
+
+#### What the reviewer said, edited
+
+"Explain to me what we are doing here."
+
+"I'm not sure about this idea any more. Maybe we should check how ready we are to start a new project. We could choose a small one to run, and do this refinement during the run. Now I'm choosing a whole big pile of documents, and I don't remember where anything is. I'm not even sure I want it that way any more. Tell me what must still be done before we can do a project, or we can drop this session and start a new one, where we define a small CBC project and use what we have, to see in practice what doesn't add up."
+
+"So I don't get it: should I finish with [the list], or should I start the project?"
+
+#### What the reviewer asked, as the agent would ask it
+
+1. In plain words, what is the sweep's Plan Step for, and where are we in drafting it?
+2. What must still be done before a Backend Repo can be born?
+3. Should the sweep, and the Backend Kit's tidying, wait for what a small Backend Repo's run shows, instead of running first over the whole Backend Kit?
+4. Should the two items TODO sets before the first birth be finished first, or should the project start now?
+
+#### What the agent added
+
+- **Nothing technical waits:** the Pure Seed, run into a scratch folder at `aa72bcfa`, gave a repo of 5 commits with all 10 Agent Skills, the 4 Output Shapes, the concept and the records. Run under `bash -e`, step 2 stops at the footer strip, since `.claude/shapes` does not exist yet; pasted by hand, as written, it runs through.
+- **What TODO set before the first birth:** this item's sweep, and "Bring the Backend Kit's waiting files to Change's way". "Write the birth Agent Skill while the first Backend Repo is born" runs during the birth, not before.
+- **Skipping both costs wording, not function:** the new repo reads "CBC Run" for itself and exchanges changes the old way, as CBC Runs 4 to 6 did.
+- **It fits 2026-11-26:** the reviewer stopped growing the Maintainer Repo to get back to the projects.
+- **11 lines in 10 understanding texts** say a file moves "the first time the Backend Kit's files leave"; none holds once the first Backend Repo is born.
+
+#### What the reviewer took
+
+Start a small Backend Repo now, from the files as they stand, and fix what its run shows. The two items' triggers became what that run shows; the 11 lines change with the waiting files' item (`428258c0`). The sweep's draft Plan Step was dropped, never placed. Its three decisions stand for when the sweep runs: cbc-framing renamed `frame-the-system` and cbc-slice `build-the-next-slice`, the other three noun-named Agent Skills kept; one Plan Step for the renames, the old words and the missing terms entries; the plain "CBC Run" in layer 3 changed to "this Backend Repo" where it means the reader's own repo, kept where it names a real past CBC Run, and the terms text's entry narrowed to the repos born before 2026-11-29. Decision 3b, the compound Names, was left open.
