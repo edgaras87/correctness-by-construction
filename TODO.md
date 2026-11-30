@@ -433,7 +433,8 @@
         reviewer's word, and the 4 Output Shapes take illustrations
         from real outputs (2026-11-30, the cbc-framing Plan Step's
         opening).
-      - the order: the worked example's fate first; then each Defined
+      - the order: the rename item's sweep, if it has not run; then
+        the worked example's fate; then each Defined
         Term the five use, checked against the Backend Kit's terms
         text; then the plain rewrite, so each line changes once
         (2026-11-30, the reviewer).
@@ -626,10 +627,16 @@
       besides cbc-framing's. Each is retired, renamed, or kept with an
       entry in the Backend Kit's terms text, across the whole Backend
       Kit at once, so it never disagrees with itself (2026-11-30, the
-      cbc-framing Plan Step's stage 1).
+      cbc-framing Plan Step's stage 1). The same pass settles one form
+      for the Backend Repo in every Backend Kit text: "this repo", on
+      52 lines in 22 files besides cbc-framing's, reads as the
+      Maintainer Repo when read here; "this Backend Repo" reads right
+      from both sides (2026-11-30, the reviewer).
       Trigger: the first time the Backend Kit's files leave the
-      Maintainer Repo, before they go: after that, a rename reaches
-      every Backend Repo's copy too.
+      Maintainer Repo, before they go, or the five CBC Agent Skills'
+      restyle, whichever comes first: after the files leave, a rename
+      reaches every Backend Repo's copy too, and the restyle changes
+      the same lines.
       See: devlog 2026-11-29, the conventions manual's Plan Step.
 
 - [ ] Decide whether the concept, the conventions and the
