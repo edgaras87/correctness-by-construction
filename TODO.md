@@ -654,7 +654,12 @@
       for the Backend Repo in every Backend Kit text: "this repo", on
       52 lines in 22 files besides cbc-framing's, reads as the
       Maintainer Repo when read here; "this Backend Repo" reads right
-      from both sides (2026-11-30, the reviewer).
+      from both sides (2026-11-30, the reviewer). The same pass gives
+      every Defined Term the Backend Kit's texts use an entry, a
+      header line's too: by one search, Backend Repo, Backbone Idea,
+      Problem Domain and Records Table have none, most in the
+      understanding texts' headers (2026-11-30, the cbc-slice Plan
+      Step's close).
       Trigger: the first time the Backend Kit's files leave the
       Maintainer Repo, before they go, or the five CBC Agent Skills'
       restyle, whichever comes first: after the files leave, a rename
