@@ -175,6 +175,17 @@ for s in cbc-framing cbc-slice; do
   cp -r "$design_dir"/$s/SKILL.md "$design_dir"/$s/references .claude/skills/$s/
   cp "$design_dir"/$s/understanding.md .claude/understanding/$s.md
 done
+# The stack's three Agent Skills, cbc-bootstrap, infra-establish and
+# infra-serve, are kept beside them, two with their Agent Skill Templates.
+# This CBC Run is Spring and PostgreSQL; a CBC Run on another stack
+# leaves this loop out.
+for s in cbc-bootstrap infra-establish infra-serve; do
+  mkdir -p .claude/skills/$s
+  for part in SKILL.md references templates; do
+    if [ -e "$design_dir"/$s/$part ]; then cp -r "$design_dir"/$s/$part .claude/skills/$s/; fi
+  done
+  cp "$design_dir"/$s/understanding.md .claude/understanding/$s.md
+done
 # Their footers are stripped, as the container's were in step 2.
 find .claude/skills .claude/rules .claude/shapes .claude/approaches-on-trial \
   -name '*.md' -exec python3 -c '
