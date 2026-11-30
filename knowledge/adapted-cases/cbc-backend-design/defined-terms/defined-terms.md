@@ -14,6 +14,7 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **Adversity Class:** a kind of adversity an Invariant Slice needs created, such as contention, duplicate delivery or partial failure. Its home: this text.
 - **Adversity Flag:** a note on an Invariant Slice Entry that its adversity cannot be created the normal way, and what the evidence does instead. Its home: this text.
 - **Adversity Harness:** the test machinery that can create an Adversity Class, and fail when it does. Its home: this text.
+- **Adversity Model:** the part of the Correctness Specification that says what attacks and how the evidence creates it. Its home: this text.
 - **Agent Language:** words that name an Agent Skill, an Agent Skill Stage or this repo's arrangement; a CBC Framing Export never holds them. Its home: this text.
 - **Agent Rule:** a file under `.claude/rules/`, loaded by the tool itself, not by the agent's choice: in every session, or, as a Paths Rule, when a file it names is touched. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
 - **Agent Skill:** a file under `.claude/skills/<name>/`, its `SKILL.md`, read when its moment comes. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
@@ -42,6 +43,7 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **Commit Plan:** the list of a Commit Set's commits, agreed before the first lands: one file at this repo's root, `COMMIT-PLAN.md`, deleted at the close. Its home: `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms*.
 - **Commit Set:** a body of work that needs more than one commit, planned as commits before it starts, reviewed as they land, and closed. Its home: `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms*.
 - **Correctness Specification:** the cbc-slice Agent Skill's Stage 1 output: the invariant, its Invariant Slice Guarantees, their Evidence Criteria, and the adversity they face. Its home: this text.
+- **Decision Test:** a test that pins a decided option, not the Falsifiable Promise, and cannot fail for the invariant; it is not evidence. Its home: this text.
 - **Decisions Log:** this repo's `.claude/decisions.md`: how its agent files changed, each entry dated, with what changed, why, and what was rejected. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
 - **Defined Term:** a word, or words, given an exact meaning plain English does not give them, and written so it is told apart from plain words at every use. Its home: `knowledge/backbone-ideas/defined-terms.md` §1, *Its Defined Terms*.
 - **Delegated-Verdict Mode:** CBC Framing with the reviewer's verdicts handed to the agent, by a decision recorded in this repo's Decisions Log. Its home: this text.
@@ -54,6 +56,7 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **Enemy Census Saturation:** the Enemy Census's end: two Enemy Census Probes in a row find no new Enemy Fact. Its home: this text.
 - **Enemy Collision:** one Enemy Fact set against one System Possession, to see what dies. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Enemy Collision Kill:** what dies in an Enemy Collision, named without its cure. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Enemy Collision Kill Shape:** the Output Shape for an Enemy Collision Kill. Its home: this text.
 - **Enemy Fact:** one attackable fact about something beyond the system's control: it can vanish, duplicate or lie. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Enforcement Gate:** a check outside the text that turns "should" into "cannot": a hook, CI, a human review. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Entry File:** the file the tool loads at session start, before the first task: this repo's `.claude/CLAUDE.md`. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
@@ -61,6 +64,8 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **Escape Hatch Hunt:** the search, at the cbc-slice Agent Skill's Stage 2, for any path around the Structural Wall. Its home: this text.
 - **Evidence Criterion:** what test would create an Invariant Slice Guarantee's adversity and show the invariant surviving, named before the test is built; EVIDENCE-n. Its home: this text.
 - **Evidence Precondition:** a structural condition checked but never put under attack, whose silent breaking voids the evidence. Its home: this text.
+- **Evidence Test:** a test that creates the adversity and reads the State Witness. Its home: this text.
+- **Evidence Test Shape:** the Output Shape for an Evidence Test. Its home: this text.
 - **Falsifiable Promise:** one commitment about the facts the system is the single authority on, made to a named audience, whose breaking can be imagined concretely. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Falsifiable Promise Audience:** who the Falsifiable Promise is made to; never someone who only uses the running system. Its home: this text.
 - **Glossary Name:** the name of a thing this repo defines, or one delivered to it: two or more words, each capitalized, written exactly. This repo's own are listed in `docs/glossary.md`, the delivered ones in `docs/glossary/`. Its home: `.claude/understanding/writing.md` §1, *Its Defined Terms*.
@@ -85,10 +90,12 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **Output Shape:** a presumed output, written from outputs that exist, and read only at a Plan Step's gate to check what was made. Its home: `knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms*.
 - **Paths Rule:** a rule file with a `paths:` list, loaded when a file it names is touched. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
 - **Plan Step:** one piece of this repo's plan, closed at its gate. Its home: `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms*.
+- **Plan Step Gate:** a Plan Step's exit criteria: facts that can be checked. The Plan Step is done only when every one is true. Its home: `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms*.
 - **Pulled Channel:** a file the agent reads because it decided to. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Pushed Channel:** text put in the agent's context at a moment it did not choose: a task type matches, an event occurs. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Record Stub:** a record as this repo was born with it: the Backend Kit's file, its form in its header, its content still to be filled. Its home: `knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §1, *Its Defined Terms*.
-- **Red Run:** a run of an Invariant Slice's evidence test with its Structural Wall absent, failing on the State Witness; it never lands in history. Its home: this text.
+- **Red Run:** a run of an Invariant Slice's Evidence Test with its Structural Wall absent, failing on the State Witness; it never lands in history. Its home: this text.
+- **Red Run Tree:** the working tree of a Red Run, with the Structural Wall absent. Its home: this text.
 - **Responsibility Area:** one of the system's internal divisions by ownership, LAYER-3-AREAS; made only when the Enemy Collisions force it. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Responsibility Area Seam:** the line between two Responsibility Areas, drawn, or noted as not drawn. Its home: this text.
 - **Runtime Ground:** where the system runs: the machine, the instances, the store, the clock, the size. The System Definition names it, and the work after CBC Framing sets it up. Its home: this text.
@@ -96,7 +103,9 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **Scope Verdict:** a boundary question answered by a named verdict: in, out, or censused and excluded; SYSTEM-BOUNDARY-n. Its home: this text.
 - **Stack Overlay:** the lines this repo's stack adds to each file of the Hygiene Base, appended below its marked line. Its home: `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms*.
 - **State Witness:** the state read from outside, where the truth is stored, that shows whether the invariant held. Its home: this text.
+- **State Witness Reading:** one read of the State Witness. Its home: this text.
 - **Structural Wall:** what makes one System Guarantee impossible to break, not merely detected. Each System Guarantee gets the strongest one available, ranked by who can violate it. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Structural Wall Backstop:** what stands behind a Structural Wall, seen catching at the Red Run or left unproven. Its home: this text.
 - **Structural Wall Check:** a test that sends a Structural Wall its refusal directly, or reads it where it is defined; not evidence. Its home: this text.
 - **System Definition:** the second CBC Framing Export: the system's authority, boundary, adversary and owners. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **System Guarantee:** a System Never-Event stated against a named source of adversity, and held by structure. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
