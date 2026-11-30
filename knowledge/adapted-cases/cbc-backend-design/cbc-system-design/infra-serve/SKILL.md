@@ -1,8 +1,9 @@
 ---
 name: infra-serve
 description: Add, change, or remove an Infrastructure Service or capability on an ALREADY-ESTABLISHED Runtime Ground. A new dependency found during the project's build (a cache, a queue, a second datastore, a broker, an extension, a new port or capability on an existing service) re-enters the original evaluation from need, as one logged decision, with the manuals grown from the setup as done. Use whenever the user wants to add infrastructure to a project whose Runtime Ground already stands, such as "we need Redis now", "add a message queue", "the new slice needs X", "open another port", "bump the postgres version", even if it sounds like a small compose edit. An Infrastructure Service Re-entry is the normal case, never a failure of the first pass. Do NOT use for the first Infrastructure Establishment (the infra-establish Agent Skill), or for application or schema work: that is building, not the Runtime Ground.
-foundation: practice, checked against concept v1
 ---
+
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for the Infrastructure Service Re-entry, an Agent Skill. Why it is as it is: .claude/understanding/infra-serve.md. -->
 
 # Infrastructure Service Re-entry — keeping an established Runtime Ground
 
@@ -11,6 +12,8 @@ dependency re-enters the evaluation.** It is the same question from
 need that Infrastructure Establishment asked, one logged decision, and
 the manuals grown. Nothing joins the Runtime Ground because it was
 easy to add.
+
+Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 ## Stage 0 — the Runtime Ground stands?
 

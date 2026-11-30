@@ -1,8 +1,9 @@
 ---
 name: cbc-bootstrap
 description: Run the CBC Bootstrap of a framed project on an established Runtime Ground. Decide the stack and what the CBC Bootstrap builds, as capabilities and constraints. Write the CBC Bootstrap Requirements. Build an empty but running skeleton wired to the real services, and prove the Adversity Harness creates one named adversity end to end. Use whenever the user asks to bootstrap the system, stand up the skeleton, "bring the system to life", or continue a project that has a completed framing and a running Runtime Ground but no application code yet, even if they just say "let's start building". It requires a completed CBC Framing AND an established, verified Runtime Ground. Stage 0 checks both, and refuses to go on if either is missing. Do NOT use for framing (the cbc-framing Agent Skill), for implementing Invariant Slices (the cbc-slice Agent Skill), or for setting up databases or infrastructure: that is Infrastructure Establishment, done before this.
-foundation: practice, checked against concept v1
 ---
+
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for the CBC Bootstrap, an Agent Skill. Why it is as it is: .claude/understanding/cbc-bootstrap.md. -->
 
 # CBC Bootstrap — make a framed system run
 
@@ -15,6 +16,8 @@ One pass, one exit, the CBC Bootstrap's end:
   end to end.
 
 After this, the cbc-slice Agent Skill has somewhere to land.
+
+Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 ## The boundary you must keep — WHAT before HOW
 
@@ -282,14 +285,3 @@ the CBC Bootstrap Adversity Class through the real door. Then hand
 over: growth belongs to the cbc-slice Agent Skill, once the reviewer
 signs off System Readiness (`PLAN.md`, the CBC Bootstrap Plan Step's
 goal).
-
----
-
-## Decisions
-
-- ADR-0008 — `delivery/spring-postgres/.claude/skills/cbc-bootstrap/references/app-structure.md`,
-  `delivery/spring-postgres/.claude/skills/cbc-bootstrap/references/spring-boot-walkthrough.md` and
-  `delivery/spring-postgres/.claude/skills/cbc-bootstrap/references/spring-harness-reference.md`: a reference is read and
-  imitated, an Agent Skill Template copied and filled
-- ADR-0013 — Stage 5: the README's Run and Test sections arrive when
-  the CBC Bootstrap makes them true
