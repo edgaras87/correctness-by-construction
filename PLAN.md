@@ -264,9 +264,10 @@ Decisions, each on the reviewer's word, before the opening:
    at stage 5. A part breaks the Pure Seed's one idea, "delivers
    everything and decides nothing", and changes its copy steps.
 Open, each with its trigger:
-- which texts the Exploration Repo gets, so a session there knows
-  what a brief holds: decided at stage 3, when it shows where the
-  exploring sessions run;
+- what context an Exploration Repo gets delivered, so it can be
+  explored in isolation: the first exploring runs from this repo, on
+  the reviewer's word (`c6e91163`); weighed at the close, against
+  what the first brief took from here;
 - where the Repo Register lives: Change, in keeping knowledge
   defines it, and no file holds it yet
   (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*).
