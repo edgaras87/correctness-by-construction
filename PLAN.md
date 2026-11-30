@@ -142,3 +142,128 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: The first Exploration Repo, from project idea to birth  (the commit-messages Agent Skill; the explore-project-idea Agent Skill, drafted here)    [~]
+
+Goal: the first Exploration Repo stands beside this repo, its brief
+worked on a `briefing` branch and made main by a cleanup, and it is
+born as the first Backend Repo with the Backend Kit copies the
+reviewer chose; how it was explored is kept as this repo's own
+Adapted Case, on trial.
+Now: stage 1, the Adapted Case drafted.
+Gate:
+
+**At the opening.**
+
+- [x] The Plan Step's branch `exploration-2026-11-30`, if it has one,
+      is cut from main, and nothing of the Plan Step was done on main
+      (2026-11-30, cut at `a18da4f8`, before the opening commit).
+- [x] This Plan Step Gate was written before the work started
+      (2026-11-30, in the Plan Step's opening commit).
+- [ ] The Plan Step's Work Approach is known: none covers exploring a
+      project idea, so the Plan Step writes this repo's own Adapted
+      Case for it, on trial (decision 4); the birth uses
+      `delivery/installs/pure-seed.md`, or what stage 5 makes of it.
+
+**The Plan Step's own items.**
+
+- [ ] `.claude/skills/explore-project-idea/SKILL.md` and
+      `.claude/understanding/explore-project-idea.md` stand. The
+      understanding text defines Exploration Repo in its §1, says
+      what it stands on, and how its trial ends. The Agent Skill's
+      stages say what was done, each changed in a commit of its own
+      when the work showed it wrong. `docs/glossary.md` does not list
+      Exploration Repo (decisions 4 and 5).
+- [ ] The Exploration Repo exists at `~/IdeaProjects/<name>`. Its first
+      commit sits on `briefing`, and main did not exist before the
+      cleanup.
+- [ ] `ARCHITECTURE.md` §2.5's table has a row for it: where it lives,
+      and its state. The state matches the repo at the close
+      (decision 7).
+- [ ] The brief on the Exploration Repo's main states the project
+      idea: the situation, what is hostile in it, whether it is worth
+      building, and what it needs; no promise set. Each include and
+      exclude carries its why (decision 2).
+- [ ] Each dead end and each rejected option of the exploring is
+      written, with its why, on main, before main was made.
+- [ ] Main was made once, from a clean branch, on the reviewer's
+      word. `briefing` is local, and has never been pushed.
+- [ ] The Exploration Repo is born on top of the brief. Its birth
+      entry names one Delivery Pin, ours. What the delivery left out
+      of the Backend Kit is written, with its reason (decision 8).
+- [ ] TODO's "Write the birth Agent Skill while the first Backend
+      Repo is born" says what stage 5 did: the Pure Seed used as it
+      is, or the birth Agent Skill written from it, and what is left.
+- [ ] TODO's "Sort the simulation of what passes between the repos,
+      and drop it" says §5.0 has landed, and where.
+
+**Known already.** The commit-messages Agent Skill has no *Gates*
+section.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `exploration-2026-11-30` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+- [-] Each Approach on Trial the Plan Step drafted or used has this
+      use's dated note, and was handed over for evaluation
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*):
+      none is used; the Adapted Case's trial note is the first own
+      item's, written at stage 6.
+
+Notes: opened 2026-11-30. From the 2026-11-30 night entry's Next:
+a small Backend Repo first, the Backend Kit as it stands. The
+Exploration Repo is §5.0 of
+`temp/common-ground/between-repos-simulation.md`, taken on the
+reviewer's word: brief first, birth after. The birth is its §5.1.
+Decisions, each on the reviewer's word, before the opening:
+1. the Exploration Repo for any kind of project; only the birth is
+   for backends, the Backend Kit being the only kit;
+2. the brief widened from the draft's: whether the project idea is
+   worth building, and what it needs;
+3. a Plan Step, not a small TODO item;
+4. the layers way: this repo's own Adapted Case at layer 4, on trial,
+   not an Approach on Trial, since approach-drafting is not yet
+   rewritten into the layers
+   (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3.4, *The layer of a repo's work*);
+5. its Instruction Text an Agent Skill, explore-project-idea, started
+   by the human; Exploration Repo its Defined Term, in its
+   understanding text;
+6. the birth kept out of it: stage 5 uses the Pure Seed, or writes
+   the birth Agent Skill from it;
+7. the register a row in `ARCHITECTURE.md` §2.5's table; its title
+   left for TODO's rename item;
+8. what the birth delivers, the whole Backend Kit or a part, decided
+   at stage 5. A part breaks the Pure Seed's one idea, "delivers
+   everything and decides nothing", and changes its copy steps.
+Open, each with its trigger:
+- which texts the Exploration Repo gets, so a session there knows
+  what a brief holds: decided at stage 3, when it shows where the
+  exploring sessions run.
+Stages:
+1. the Adapted Case drafted: the understanding text and the Agent
+   Skill, in an agent commit;
+2. the Exploration Repo made, and its register row;
+3. the brief worked, at the reviewer's pace;
+4. the cleanup, and main made;
+5. the birth, its delivery decided first;
+6. the close: the trial's note in the understanding text.
+Noticed for other ideas:
