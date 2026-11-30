@@ -439,7 +439,13 @@
         description of CBC system design for a Backend Repo's readers
         (the stack Plan Step, decision 6);
       - concept v2's release may carry it, since every CBC Run pins a
-        concept version.
+        concept version;
+      - the same description may be the context an Exploration Repo
+        gets delivered, when its project idea is to be built by CBC
+        design, so exploring can run there in isolation (2026-11-30,
+        the reviewer;
+        `.claude/understanding/explore-project-idea.md` §7, *Open*,
+        its first point).
       Trigger: the layers' question 2, what the Backend Kit holds,
       answered
       (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
