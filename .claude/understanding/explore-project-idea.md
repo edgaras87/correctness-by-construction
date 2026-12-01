@@ -50,6 +50,7 @@ The repo's first commit, the Hygiene Base, sits on main, and main holds nothing 
 - **The untidy work never reaches main.** The Backend Repo starts from a clean brief.
 - **The lessons do.** Before the cleanup, each dead end and each rejected option is written, with its why, in what main keeps. The cleanup drops commits, never lessons (Failure Case 9).
 - **`exploring` is never rewritten,** and stays local. The clean branch is built beside it.
+- **Main takes the finished brief in one commit.** The human approves the brief as a whole, so main holds only that. A commit for each part would show versions nobody read as a whole. The steps that led to it stay on `exploring`.
 - **The Hygiene Base comes first.** Every repo carries it from its first commit (`knowledge/backbone-ideas/repo-hygiene.md` §2, *The three files*). It is the same in every repo and no part of the exploring, so it sits on main from the start. `exploring` and the clean branch are both cut from it.
 
 ## 4. What the brief holds

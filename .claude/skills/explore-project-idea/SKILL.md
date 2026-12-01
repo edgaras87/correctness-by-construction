@@ -58,7 +58,7 @@ Borrowed:
 On the human's word that the brief is finished:
 
 1. **Write the lessons first:** each dead end and each rejected option, with its why, in what main will keep.
-2. **Build a clean branch** from main, beside `exploring`, holding the brief in clean commits. Never rewrite `exploring`.
+2. **Build a clean branch** from main, beside `exploring`, holding the finished brief in one commit. Never rewrite `exploring`.
 3. **Move main once,** by fast-forward to the clean branch's tip, after the human approves it.
 4. **Delete the clean branch.** Keep `exploring` local, never pushed.
 5. **Set the register row's state** to *brief done*.
