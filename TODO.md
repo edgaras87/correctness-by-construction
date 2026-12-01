@@ -173,6 +173,17 @@
         §3.5, *Where each layer is kept*): the Output Shapes' folder
         broke it, found only at stage 4 (2026-12-01, the same Plan
         Step).
+      - at a Plan Step's opening, each decision that changes what a
+        text says asks where its reason will live once PLAN's Notes
+        leave at the close: decision 2's reason, why a lesson for a
+        Kit Copy becomes a Copy Change, stood only in the Notes until
+        stage 3 (2026-12-01, the retrospective pair's Plan Step,
+        decision 6).
+      - at a move's followers, when a file moves to a different seed
+        commit, the birth's step 7 prompt, which lists what each holds,
+        is read too: it had not named the shapes-lifecycle Agent Rule
+        since the Output Shapes moved (2026-12-01, the same Plan Step,
+        decision 7).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 

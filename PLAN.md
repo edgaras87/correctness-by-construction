@@ -152,7 +152,7 @@ each beside its Adapted Understanding Text, under
 their lessons reach the Maintainer Repo in Change's way; the old
 words in them decided for the whole Backend Kit; a birth installs
 each at the path a Backend Repo reads it from today.
-Now: stage 3, the followers.
+Now: stage 4, the close.
 Gate:
 
 **At the opening.**
@@ -168,106 +168,135 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/retrospective/`
+- [x] `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/retrospective/`
       and `.../apply-retrospective/` each hold `understanding.md` and
       `SKILL.md`, and nothing else.
       `delivery/container/.claude/skills/retrospective/` and
       `delivery/container/.claude/skills/apply-retrospective/` are
-      gone (decision 1).
-- [ ] Each `SKILL.md` differs from the Agent Skill at this Plan Step's
+      gone (decision 1)
+      (2026-12-01, `47d14f90`: by `ls`, 2 files in each folder; both old folders gone).
+- [x] Each `SKILL.md` differs from the Agent Skill at this Plan Step's
       opening commit only by: its header names
       `.claude/understanding/<name>.md`; its Decisions footer is gone;
       the old words of decision 3; the lines of decision 2; the one
       line of decision 4. No line of either says CBC Run, CBC Run Ask,
       Concept Deliverer, delivered-copies, "To the deliverer" or "the
-      project", by `grep`.
-- [ ] The retrospective Agent Skill's Stage 4 item 3 keeps only the
+      project", by `grep`
+      (2026-12-01, `47d14f90`: 0 lines with the six words, by `grep -c`; 58 lines in, 74 out across the four files from the opening, by `git diff --stat`).
+- [x] The retrospective Agent Skill's Stage 4 item 3 keeps only the
       Decisions Log's "rules in force now" list; item 4 names the
       Maintainer Repo as the one who writes a Plan Step Gate item into
       the playbook; item 5, the TODO line asking for the lessons to be
       applied, is gone; its decision rule names no exception
-      (decision 2).
-- [ ] The apply-retrospective Agent Skill makes each lesson that lands
+      (decision 2)
+      (2026-12-01, `47d14f90`).
+- [x] The apply-retrospective Agent Skill makes each lesson that lands
       in a Kit Copy a Copy Change under the change-a-kit-copy Agent
       Rule, decided at that Plan Step's gate; a Copy Change never run
       in the Backend Repo says so in its Change Record's "what
       happened". Its Stage 0 item reads "each Copy Change has its
       Change Record"; its Stage 4 item 5 keeps only its triage of
-      TODO's own items (decision 2).
-- [ ] The two Agent Skills say a lesson only the Maintainer Repo can
+      TODO's own items (decision 2)
+      (2026-12-01, `47d14f90`).
+- [x] The two Agent Skills say a lesson only the Maintainer Repo can
       land stays in `RETRO.md`, and the Maintainer Repo reads it back
-      from main. Neither uses Look for Lessons (decisions 2 and 4).
-- [ ] "the next CBC Run" reads "the next Backend Repo", and the row
+      from main. Neither uses Look for Lessons (decisions 2 and 4)
+      (2026-12-01, `47d14f90`: the retrospective Agent Skill's Stage 4 item 4, the apply-retrospective Agent Skill's Stage 1; 0 lines with Look for Lessons, by `grep -c`).
+- [x] "the next CBC Run" reads "the next Backend Repo", and the row
       status "next CBC Run only" reads "next Backend Repo only"
-      (decision 3).
-- [ ] The apply-retrospective Agent Skill's Stage 3 records check
+      (decision 3)
+      (2026-12-01, `47d14f90`: on 8 and 3 lines, by `grep -c`).
+- [x] The apply-retrospective Agent Skill's Stage 3 records check
       points at `PLAN.md`, *The Plan Step Form*, *At the close*, and
-      no line uses Plan Step Form as a Name (decision 4).
-- [ ] Each understanding text's header names its `SKILL.md` beside
+      no line uses Plan Step Form as a Name (decision 4)
+      (2026-12-01, `47d14f90`: its 2 lines both titles inside a pointer).
+- [x] Each understanding text's header names its `SKILL.md` beside
       it, and where it lands; neither says it moves "the first time
       the Backend Kit's files leave"; neither says anything decision 2
-      makes untrue.
-- [ ] Every Defined Term the two `SKILL.md` files and their
+      makes untrue
+      (2026-12-01, `1f241e88`: 0 lines with "first time", by `grep -c`; both bodies read against decision 2).
+- [x] Every Defined Term the two `SKILL.md` files and their
       understanding texts use has an entry in the Backend Kit's terms
       text, `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`,
-      by script. The terms text is unchanged (decision 4).
-- [ ] `delivery/installs/pure-seed.md` copies each `SKILL.md` to
+      by script. The terms text is unchanged (decision 4)
+      (2026-12-01, by script: 18 Names matched, the rest plurals, sentence starts and labels; all but Problem Domain, on a header line from before this Plan Step, which TODO's rename item already lists, on the reviewer's word; the terms text unchanged).
+- [x] `delivery/installs/pure-seed.md` copies each `SKILL.md` to
       `.claude/skills/<name>/SKILL.md` and each `understanding.md` to
       `.claude/understanding/<name>.md`. Its copy lines, run into a
-      scratch folder, land each file there (decision 1).
-- [ ] Looking back, in CBC backend design, names the two Instruction
-      Texts where they are kept, in its header's "What stands on it".
-- [ ] Looking back, in CBC backend design, §5 holds the rule that a
+      scratch folder, land each file there (decision 1)
+      (2026-12-01, `08f04bde`: run into a scratch folder, all 4 files landed, each identical by `cmp`).
+- [x] Looking back, in CBC backend design, names the two Instruction
+      Texts where they are kept, in its header's "What stands on it"
+      (2026-12-01, `68731f39`).
+- [x] Looking back, in CBC backend design, §5 holds the rule that a
       lesson that lands in a Kit Copy is made there as a Copy Change,
       and one only the Maintainer Repo can land stays in `RETRO.md`,
       read back from main, with a Fact Reference to Change for why;
       its Borrow Table lists every Defined Term the rule uses
-      (decision 6; added at stage 3, after the gate was written).
-- [ ] TODO's "Bring the Backend Kit's waiting files to Change's way"
+      (decision 6; added at stage 3, after the gate was written)
+      (2026-12-01, `68731f39`: Copy Change borrowed; the rule's other Defined Terms already in the table).
+- [x] TODO's "Bring the Backend Kit's waiting files to Change's way"
       lists 5 Instruction Texts, without the pair, and each count in
       it is re-measured by `git grep`, saying how. The map's rows for
-      the 2 files say where each went.
-- [ ] `delivery/README.md` names where the pair is kept and copied
-      from. `ARCHITECTURE.md` says nothing this move makes untrue.
-- [ ] No Living Text points at
+      the 2 files say where each went
+      (2026-12-01, `2476818f`: 32 lines in 20 files and 6 lines in 6 texts; the same searches give 35 in 21 and 8 in 8 at `d836817b`).
+- [x] `delivery/README.md` names where the pair is kept and copied
+      from. `ARCHITECTURE.md` says nothing this move makes untrue
+      (2026-12-01, `08f04bde`: §1 and §2.2; `ARCHITECTURE.md` §2.3 read, true of the 5 left, the pair never named there).
+- [x] No Living Text points at
       `delivery/container/.claude/skills/retrospective/` or
       `delivery/container/.claude/skills/apply-retrospective/` but by
-      a path in git, by `git grep`.
-- [ ] The layers of knowledge, in keeping knowledge, says nothing
-      this move makes untrue.
-- [ ] TODO's rename item lists each old word this Plan Step decided.
-- [ ] `CHANGELOG.md`'s Unreleased section names the move, or the
-      reviewer said it needs no entry.
+      a path in git, by `git grep`
+      (2026-12-01, by `git grep`: only this gate's items and the map's row keys).
+- [x] The layers of knowledge, in keeping knowledge, says nothing
+      this move makes untrue
+      (2026-12-01: its two lines on looking back read, in §3.3's tables; nothing changed).
+- [x] TODO's rename item lists each old word this Plan Step decided
+      (2026-12-01, `d836817b`).
+- [x] `CHANGELOG.md`'s Unreleased section names the move, or the
+      reviewer said it needs no entry
+      (2026-12-01: the reviewer said it needs no entry, decision 8).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves
+      (2026-12-01, by script over the Plan Step's added lines: each resolves, but the old paths named on purpose and the map's deleted sources).
+- [x] Every ADR a record cites exists
+      (2026-12-01: ADR-0054, the one cited, exists).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill
+      (2026-12-01: the worked example's two copies identical by `cmp`, untouched).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `retrospective-pair-2026-12-01` follows the commit-messages Agent Skill.
+      about something the Plan Step changed
+      (2026-12-01, by `grep` of the added lines: 7 hits, none about what this Plan Step changed).
+- [x] New and changed text meets `.claude/rules/writing.md`
+      (2026-12-01: each staged change read against it before it was shown).
+- [x] Every commit on `retrospective-pair-2026-12-01` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-12-01, by script: 6 subjects, longest 67, none past 70; this commit adds one).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-12-01, by script: no commit touches `.claude/` or `CLAUDE.md`).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-12-01: none noticed).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept
+      (2026-12-01, this commit: two Ideas on TODO's rewrite item).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-12-01: read top to bottom; no line touches what this Plan Step changed, and each still passes).
+- [x] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*)
+      (2026-12-01: none drafted or used).
 
 Notes: opened 2026-12-01, the twenty-first Plan Step of TODO's
 "Rewrite today's Maintainer Repo into the layers model, by the map",
