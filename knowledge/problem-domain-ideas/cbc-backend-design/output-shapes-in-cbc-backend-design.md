@@ -7,7 +7,7 @@ What stands on it: the Backend Kit's Adapted Case for Output Shapes, the shapes-
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
 Its first sources, input and not rules:
 - the shapes manual, docs/conventions/shapes/README.md, deleted on 2026-11-29, its last state in git at d53123af: The seats, both; §2.4, where trial evidence is kept; §3, its folder and its example; §4, but §4.1 and §4.3; §4.2's second paragraph (PLAN.md, the shapes manual's Plan Step, its part check);
-- the Backend Kit's shapes-lifecycle Agent Rule, delivery/container/.claude/rules/shapes-lifecycle.md: §3, a delivered Output Shape changed; §4, an Output Shape naming work; §5, offering one back.
+- the Backend Kit's shapes-lifecycle Agent Rule, delivery/container/.claude/rules/shapes-lifecycle.md, in git at bf20032e: §3, a delivered Output Shape changed; §4, an Output Shape naming work; §5, offering one back.
 The reason for §4: an Output Shape the Backend Kit held was written from CBC Run 3's records, a Backend Repo when Backend Repos were called CBC Runs, and the next Backend Repo may build the same problem (the shapes manual, What this is made usable as, its second item, and §4.2; ADR-0052).
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
@@ -44,7 +44,7 @@ A Backend Repo keeps its Output Shapes in one folder, which nothing loads (`know
 
 ## 3. Output Shapes from the Backend Kit
 
-An Output Shape the Backend Kit holds reaches a Backend Repo as a Backend Kit Copy, at birth and with every Backend Kit Update. It travels with what it shapes: a Backend Repo that receives no part of the Backend Kit for a kind of work never receives its Output Shape. A Backend Repo on another stack receives the Output Shapes of CBC design's records, and never one for a stack it does not use. How the Backend Kit is split into what a Backend Repo receives waits with its files (`TODO.md`, the item "Bring the Backend Kit's waiting files to Change's way"); today's split was the exchange manual's (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).
+An Output Shape the Backend Kit holds reaches a Backend Repo as a Backend Kit Copy, at birth and with every Backend Kit Update. It travels with what it shapes: a Backend Repo that receives no part of the Backend Kit for a kind of work never receives its Output Shape. A Backend Repo on another stack receives the Output Shapes of CBC design's records, and never one for a stack it does not use. So they are grouped with the Backend Kit's CBC system design, the part every Backend Repo receives.
 
 When a difference at the Plan Step Gate ends with the Output Shape wrong, or with both moving, a Backend Kit Copy changes. It is a Backend Kit Copy Change like any other (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*).
 
@@ -78,9 +78,3 @@ The Maintainer Repo keeps trial evidence of its own: outputs of earlier Backend 
 **Rules:**
 
 - No Backend Repo is shown the Maintainer Repo's trial evidence.
-
-## 7. Open questions
-
-None is answered by the text above. Each is answered when work reaches it: its answer goes into the text above, and the question leaves this list.
-
-1. **The Backend Kit's split:** how the Backend Kit's Output Shapes are grouped once today's exchange manual is rewritten into the layers. Its trigger: that rewrite.
