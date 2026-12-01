@@ -142,3 +142,148 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: Move the Backend Kit's visual-comparison Agent Skill into layer 3  (the commit-messages Agent Skill)    [~]
+
+Goal: the Backend Kit's Adapted Case for visual comparison stands
+whole in layer 3: the visual-comparison Agent Skill beside its
+Adapted Understanding Text, under
+`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/`; the
+old words in it gone; a birth installs it at the path a Backend Repo
+reads it from today.
+Now: stage 1, the move.
+Gate:
+
+**At the opening.**
+
+- [x] The Plan Step's branch `visual-comparison-2026-12-01`, if it
+      has one, is cut from main, and nothing of the Plan Step was done
+      on main (2026-12-01, cut at `3d812d8c`, before the opening
+      commit).
+- [x] This Plan Step Gate was written before the work started
+      (2026-12-01, in the Plan Step's opening commit).
+- [x] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the retrospective pair's Plan Step.
+
+**The Plan Step's own items.**
+
+- [ ] `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/visual-comparison/`
+      holds `understanding.md` and `SKILL.md`, and nothing else.
+      `delivery/container/.claude/skills/visual-comparison/` is gone
+      (decision 1).
+- [ ] `SKILL.md` differs from the Agent Skill at this Plan Step's
+      opening commit only by: its header names
+      `.claude/understanding/visual-comparison.md`; its Decisions
+      footer is gone; the lines of decision 2. No line of it says CBC
+      Run, Idea Model or "this project", by `grep -i`.
+- [ ] §4's sequenceDiagram case speaks of the Maintainer Repo's
+      read-only reading of a Backend Repo, in our own copy's words; its
+      next-to-last case begins "A model written in prose"; §5 says
+      "this Backend Repo" (decision 2).
+- [ ] The understanding text's header names its `SKILL.md` beside it,
+      and where it lands; names ADR-0027, ADR-0028 and ADR-0030 as the
+      decisions behind it; and no longer says it moves "the first time
+      the Backend Kit's files leave" (decision 1).
+- [ ] Every Defined Term `SKILL.md` and its understanding text use has
+      an entry in the Backend Kit's terms text,
+      `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`,
+      by script, but those TODO's rename item names as having none.
+      The terms text is unchanged.
+- [ ] `delivery/installs/pure-seed.md` copies `SKILL.md` to
+      `.claude/skills/visual-comparison/SKILL.md` and `understanding.md`
+      to `.claude/understanding/visual-comparison.md`, in the second
+      seed commit. Its copy lines, run into a scratch folder, land each
+      file identical to its source. Its step 7 prompt names eight Agent
+      Skills (decision 1).
+- [ ] `delivery/README.md` names where the Agent Skill is kept and
+      copied from, and its list of pinned copies places it.
+      `ARCHITECTURE.md` says nothing this move makes untrue.
+- [ ] No Living Text points at
+      `delivery/container/.claude/skills/visual-comparison/` but by a
+      path in git, by `git grep`.
+- [ ] TODO's "Bring the Backend Kit's waiting files to Change's way"
+      lists 4 Instruction Texts, without this one, and each count in
+      it is re-measured by `git grep`, saying how. The map's row for
+      the file says where it went.
+- [ ] The layers of knowledge, in keeping knowledge, says nothing
+      this move makes untrue.
+- [ ] Our own copy, `.claude/skills/visual-comparison/SKILL.md` and
+      `.claude/understanding/visual-comparison.md`, is unchanged.
+- [ ] `CHANGELOG.md` is unchanged: no entry, on the reviewer's word
+      (decision 3).
+
+**Known already.** The commit-messages Agent Skill has no *Gates*
+section.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `visual-comparison-2026-12-01` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      use's dated note, and was handed over for evaluation
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+
+Notes: opened 2026-12-01, the twenty-second Plan Step of TODO's
+"Rewrite today's Maintainer Repo into the layers model, by the map",
+and the first of the shared five. The Agent Skill: 163 lines, by
+`wc`; its understanding text was already in layer 3. In a Backend
+Repo it lands at the path it lands at today.
+Decisions, each on the reviewer's word, before the opening:
+1. `SKILL.md` moves beside its `understanding.md`; a birth copies
+   `SKILL.md` to `.claude/skills/visual-comparison/SKILL.md` and
+   `understanding.md` to `.claude/understanding/visual-comparison.md`,
+   in the second seed commit, as the retrospective pair; the header
+   points at its understanding text where it lands; the Decisions
+   footer goes, and its ADRs, ADR-0027, ADR-0028 and ADR-0030, join the
+   understanding text's header as the decisions behind it; the step 7
+   prompt names eight Agent Skills;
+2. §4's sequenceDiagram case takes our own copy's words: the
+   Maintainer Repo's read-only reading of a Backend Repo, which writes
+   nothing in it, since CBC Run Reading is retired for the whole
+   Backend Kit; "An Idea Model written in prose" becomes "A model
+   written in prose", the case needing no Name; §5's "this project"
+   becomes "this Backend Repo", already decided. Left as they are:
+   step 4's "a project", plain English; §4's "the rule the exchange
+   existed to keep", a past case. No new word is decided;
+3. no `CHANGELOG.md` entry: the Agent Skill comes from a convention,
+   not the concept, and a change of the delivery is none
+   (`CHANGELOG.md`, its header comment; ADR-0039).
+Found at the opening:
+- old words, by `grep -c`: CBC Run on 2 lines; Idea Model on 1;
+  "this project", by `grep -ci`, on 2; Concept Deliverer and
+  delivered-copies on 0;
+- 3 lines of Living Text outside history point at the old path, by
+  `git grep`: the understanding text's header, the first sources of
+  Visual comparison, in CBC backend design, and the map's row;
+- the Fact References "visual comparison, kept in the Maintainer
+  Repo" stay, as the visual-comparison manual's Plan Step decided
+  (its decision C);
+- none of the map's §8 rows lands with the Agent Skill;
+- our own copy already stands in layer 4, in `.claude/`.
+Stages:
+1. the move, with decisions 1 and 2 in the moved file;
+2. the understanding text's header;
+3. the followers: the birth and its prompt, `delivery/README.md`,
+   `ARCHITECTURE.md`, the Problem Domain Idea's first sources, TODO
+   and the map, the layers text;
+4. the close.
+Noticed for other ideas:
