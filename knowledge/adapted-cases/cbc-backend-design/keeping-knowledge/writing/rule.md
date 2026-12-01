@@ -1,4 +1,4 @@
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for plain writing, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: its Adapted Understanding Text, kept in the Maintainer Repo. -->
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for plain writing, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: .claude/understanding/writing.md. -->
 
 # Writing
 
@@ -101,23 +101,3 @@ Same meaning, same references. It can be read once.
 Plain is the default for every kind of text. A kind of text gets
 another style only when plain has shown it falls short there, and
 this rule then names that kind and its style.
-
----
-
-## Decisions
-
-- ADR-0053 — how a text reads is a convention of its own, and
-  its rule loads in every session
-- ADR-0074 — rule 9's first form: a word with more than one
-  meaning carried its subject
-- ADR-0075 — rule 10: a numbered section's title names its
-  subject, 30 characters at most, standing alone
-- ADR-0076 — rule 9: every defined thing has a Glossary Name of
-  two or more words, capitalized; the glossary is the list of Names
-- ADR-0077 — rule 11: an edit changes only the lines its change
-  needs; Markdown has no line width
-- ADR-0078 — rule 9: a Name built on another Name carries it
-  whole; past 4 words, a trigger to look for a shorter one
-- ADR-0079 — rule 9: bold once at a Name's home, a list item's
-  bold lead, a Foundation Line's value; rule 10: a comma or a
-  parenthesis is a gloss

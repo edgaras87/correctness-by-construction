@@ -766,7 +766,7 @@
         decision B; the stack Plan Step). With it go the 3 lines that
         give `concept v1` as an example of a Foundation Line's value:
         writing rule 9, in `.claude/rules/writing.md` and in
-        `delivery/container/.claude/rules/writing.md`, and the
+        `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/writing/rule.md`, and the
         Backend Kit's writing understanding text, its four things
         written otherwise (the stack Plan Step, decision 7).
       - the five CBC Agent Skills took their place in layer 3

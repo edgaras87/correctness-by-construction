@@ -7,7 +7,7 @@ What stands on it: the Backend Kit's Adapted Case for plain writing.
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
 Its first sources, input and not rules:
 - the writing manual, docs/conventions/writing/README.md, deleted on 2026-11-28, its last state in git at d8b465fe: §2, rule 6, a number local to one record;
-- the Backend Kit's writing Agent Rule, delivery/container/.claude/rules/writing.md: its rule 6, "SLICE-1 GUARANTEE-3".
+- the Backend Kit's writing Agent Rule, delivery/container/.claude/rules/writing.md, its last state there in git at 5c600746: its rule 6, "SLICE-1 GUARANTEE-3".
 The decisions behind them: ADR-0053.
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
