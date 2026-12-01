@@ -1,4 +1,4 @@
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for one home, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: its Adapted Understanding Text, kept in the Maintainer Repo. -->
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for one home, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: .claude/understanding/one-home.md. -->
 
 # One home per fact
 
@@ -27,27 +27,15 @@ config. Where it lives, never how it reads.
    version lives in the build file; the CHANGELOG follows it.
 6. **Cite a decision where its reader needs it.** A record cites it
    inside the sentence; an Agent Skill, Agent Rule, Approach on Trial
-   or Output Shape this project writes cites it once, in its
-   *Decisions* footer, never in a sentence, as `ADR-nnnn`. A delivered
-   copy has none: its decisions are the Concept Deliverer's.
+   or Output Shape this Backend Repo writes cites it once, in its
+   *Decisions* footer, never in a sentence, as `ADR-nnnn`. A Kit Copy
+   has none: its decisions are the Maintainer Repo's.
 
 ## Not a second home
 
 History: the devlog, closed ADRs, commit bodies, the entries of
 `.claude/decisions.md` and `CHANGELOG.md`'s released entries. They record what was true then. They are
-never updated, so they cannot drift. **Living Text** is every text
+never updated, so they cannot drift. Living Text is every text
 but history. Each file's header comment is Living Text, the history
 files' included. A fact stated only in history gets a home in
 Living Text before anything retells it.
-
----
-
-## Decisions
-
-- ADR-0053 — the one-home Agent Rule loads in every session
-- ADR-0065 — one home gathered in one convention, since rewritten into the layers
-- ADR-0070 — a retelling may stand beside its id, re-read when
-  its home changes
-- ADR-0078 — rule 6: a decision is cited where its reader needs it
-- ADR-0079 — *Not a second home*: a released CHANGELOG entry is
-  history
