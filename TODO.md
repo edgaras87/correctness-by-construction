@@ -722,10 +722,10 @@
         Shapes and their Glossary Names": the shapes-lifecycle Agent
         Rule, the retrospective pair and the visual-comparison Agent
         Skill are left out (2026-12-01, the visual-comparison Agent
-        Skill's Plan Step), and the one-home Agent Rule and the
-        commit-plan and commit-messages Agent Skills, which left the
-        first seed commit for the second (2026-12-01, their Plan
-        Steps).
+        Skill's Plan Step), and the one-home and writing Agent Rules
+        and the commit-plan and commit-messages Agent Skills, which
+        left the first seed commit for the second (2026-12-01, their
+        Plan Steps).
       Trigger: TODO's "Rewrite today's Maintainer Repo into the layers
       model, by the map" closed, the waiting files' item with it, and
       TODO's "Consider renaming five noun-named Agent Skills, and the
@@ -742,18 +742,18 @@
       Context: the Backend Kit's files that hold today's way, or wait
       to move, stay as they are until they first leave the Maintainer
       Repo, since nothing reads them in their new form before (ADR-0091;
-      the exchange manual's Plan Step, decisions B and I). The 1
-      Instruction Text in `delivery/container/` moves beside its
-      Adapted Understanding Text; the delivered-copies Agent Rule goes;
+      the exchange manual's Plan Step, decisions B and I). The
+      delivered-copies Agent Rule goes;
       the Pure Seed delivers Change's two Adapted Cases for a Backend Repo, change-a-kit-copy and take-the-kit-update, which it does not copy today, and writes `.claude/kit-version.md` (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.6, *Take the Kit Update*, item 4);
       the Record Stubs, the Entry File and the scratch space README drop
       today's way; 32 lines in 20 shipped files name the
       delivered-copies Agent Rule and follow, by `git grep -c
       delivered-copies -- delivery knowledge/adapted-cases` on
-      2026-12-01. The 2 lines in 2 understanding texts that say a
-      file moves "the first time the Backend Kit's files leave", by
+      2026-12-01. The 1 line in 1 understanding text that names "the
+      first time the Backend Kit's files leave" as a trigger,
+      change-a-kit-copy's open point on where the Defined Terms sit, by
       `git grep -c` of that phrase in `knowledge/adapted-cases` on
-      2026-12-01, change with this item, as does this Context's "until they first leave":
+      2026-12-01, changes with this item, as does this Context's "until they first leave":
       none holds once the first Backend Repo is born (2026-11-30, the
       reviewer).
       Ideas:
@@ -775,10 +775,17 @@
         the retrospective pair (2026-12-01, its Plan Step), the
         visual-comparison Agent Skill (2026-12-01, its Plan Step), the
         one-home Agent Rule (2026-12-01, its Plan Step), the
-        commit-plan Agent Skill (2026-12-01, its Plan Step), and the
-        commit-messages Agent Skill (2026-12-01, its Plan Step); the
+        commit-plan Agent Skill (2026-12-01, its Plan Step), the
+        commit-messages Agent Skill (2026-12-01, its Plan Step), and the
+        writing Agent Rule (2026-12-01, its Plan Step); the
         method's and the stack's glossaries are still copied from
         `delivery/` as they are.
+      - when the delivered-copies Agent Rule goes, the container holds
+        no Agent Rule: `delivery/README.md` §2.2, "the Container
+        Group's convention Agent Rules", and `ARCHITECTURE.md` §2.3,
+        "the convention Agent Rules", change with it. Left plural
+        while delivered-copies is the one left, so each line changes
+        once (2026-12-01, the writing Agent Rule's Plan Step).
       Trigger: due now, worked within TODO's "Rewrite today's
       Maintainer Repo into the layers model, by the map", which runs
       whole before the first Backend Repo's birth (2026-12-01, the
@@ -821,8 +828,10 @@
       header line's too: by one search, Backend Repo, Backbone Idea,
       Problem Domain and Records Table have none, most in the
       understanding texts' headers (2026-11-30, the cbc-slice Plan
-      Step's close). Approach on Trial has none either: no text under
-      `knowledge/` defines it before the approach-drafting Approach
+      Step's close). Approach on Trial, and Approach on Trial Stage
+      built on it (2026-12-01, the writing Agent Rule's Plan Step,
+      decision 3), have none either: no text under
+      `knowledge/` defines them before the approach-drafting Approach
       on Trial is rewritten (2026-12-01, the one-home Agent Rule's
       Plan Step, decision 3).
       Decided so far, each for the whole Backend Kit:

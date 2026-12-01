@@ -152,7 +152,7 @@ Text, under
 old words due now gone; a birth installs it at the path a Backend
 Repo reads it from today. Rule 9's glossary and the glossary files
 wait for QUESTION-2.
-Now: stage 1, the move.
+Now: stage 3, the followers.
 Gate:
 
 **At the opening.**
