@@ -186,7 +186,16 @@ Gate:
 - [ ] `ARCHITECTURE.md` §2.5's table has a row for it: where it lives,
       and its state. The state matches the repo at the close
       (decision 7).
-- [ ] The brief on the Exploration Repo's main states the project
+- [-] ~~The brief on the Exploration Repo's main states the project
+      idea: what it would do; who it is for, and their problem;
+      whether it is worth building; what it needs; what can go wrong;
+      what is in and out; what kind of project it is; no promise set.
+      Each include and exclude carries its why (decision 2).~~ (struck
+      at stage 3: the brief starts with the business behind it,
+      `22763608`; the next item replaces it)
+- [ ] The brief on the Exploration Repo's main states, first, the
+      business behind the project idea: who wants it built, what that
+      business does, what it needs, and its goal. Then the project
       idea: what it would do; who it is for, and their problem;
       whether it is worth building; what it needs; what can go wrong;
       what is in and out; what kind of project it is; no promise set.
