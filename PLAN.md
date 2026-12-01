@@ -169,23 +169,23 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] `.claude/skills/explore-project-idea/SKILL.md` and
+- [x] `.claude/skills/explore-project-idea/SKILL.md` and
       `.claude/understanding/explore-project-idea.md` stand. The
       understanding text defines Exploration Repo in its §1, says
       what it stands on, and how its trial ends. The Agent Skill's
       stages say what was done, each changed in a commit of its own
       when the work showed it wrong. `docs/glossary.md` does not list
-      Exploration Repo (decisions 4 and 5).
+      Exploration Repo (decisions 4 and 5) (2026-12-01: the Agent Skill's stages changed in 14 agent commits of their own; the trial's close at `2931d000`).
 - [-] ~~The Exploration Repo exists at `~/IdeaProjects/<name>`. Its first
       commit sits on `exploring`, and main did not exist before the
       cleanup.~~ (struck at stage 2: main starts at the Hygiene Base,
       `8b21e240`; the next item replaces it)
-- [ ] The Exploration Repo exists at `~/IdeaProjects/<name>`. Its first
+- [x] The Exploration Repo exists at `~/IdeaProjects/<name>`. Its first
       commit holds the Hygiene Base alone, on main, and main held
-      nothing more before the cleanup.
-- [ ] `ARCHITECTURE.md` §2.5's table has a row for it: where it lives,
+      nothing more before the cleanup (2026-12-01: `~/IdeaProjects/prepaid-balance`, its first commit `bf7afe4`).
+- [x] `ARCHITECTURE.md` §2.5's table has a row for it: where it lives,
       and its state. The state matches the repo at the close
-      (decision 7).
+      (decision 7) (2026-12-01: *brief done*, as the repo stands).
 - [-] ~~The brief on the Exploration Repo's main states the project
       idea: what it would do; who it is for, and their problem;
       whether it is worth building; what it needs; what can go wrong;
@@ -193,15 +193,15 @@ Gate:
       Each include and exclude carries its why (decision 2).~~ (struck
       at stage 3: the brief starts with the business behind it,
       `22763608`; the next item replaces it)
-- [ ] The brief on the Exploration Repo's main states, first, the
+- [x] The brief on the Exploration Repo's main states, first, the
       business behind the project idea: who wants it built, what that
       business does, what it needs, and its goal. Then the project
       idea: what it would do; who it is for, and their problem;
       whether it is worth building; what it needs; what can go wrong;
       what is in and out; what kind of project it is; no promise set.
-      Each include and exclude carries its why (decision 2).
-- [ ] Each dead end and each rejected option of the exploring is
-      written, with its why, on main, before main moved.
+      Each include and exclude carries its why (decision 2) (2026-12-01: `BRIEF.md` at `2063709` there).
+- [x] Each dead end and each rejected option of the exploring is
+      written, with its why, on main, before main moved (2026-12-01: its *Rejected options*, in `2063709` there).
 - [-] ~~Main was made once, from a clean branch, on the reviewer's
       word. `exploring` is local, and has never been pushed.~~ (struck
       at stage 2: main exists from the first commit, `8b21e240`; the
@@ -210,9 +210,9 @@ Gate:
       reviewer's word. `exploring` is local, and has never been pushed.~~
       (struck at stage 4: main takes the brief without a clean branch,
       `bdeac287`; the next item replaces it)
-- [ ] Main moved once: the finished brief, in one commit on main, on
+- [x] Main moved once: the finished brief, in one commit on main, on
       the reviewer's word, its `BRIEF.md` as it stands at `exploring`'s
-      tip. `exploring` is local, and has never been pushed.
+      tip. `exploring` is local, and has never been pushed (2026-12-01: `2063709` there; no remote).
 - [-] ~~The Exploration Repo is born on top of the brief. Its birth
       entry names one Delivery Pin, ours. What the delivery left out
       of the Backend Kit is written, with its reason (decision 8).~~
@@ -224,35 +224,35 @@ Gate:
       is, or the birth Agent Skill written from it, and what is left.~~
       (struck at stage 5, by the same re-cut; moved to the same TODO
       item, which takes what stage 5 found)
-- [ ] TODO's "Sort the simulation of what passes between the repos,
-      and drop it" says §5.0 has landed, and where.
+- [x] TODO's "Sort the simulation of what passes between the repos,
+      and drop it" says §5.0 has landed, and where (2026-12-01, `f8df712d`).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves (2026-12-01: each path not found here is another repo's, relative to a group under `delivery/`, a command or a git ref).
+- [x] Every ADR a record cites exists (2026-12-01, by script).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill (2026-12-01: the worked example's two copies byte-identical).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `exploration-2026-11-30` follows the commit-messages Agent Skill.
+      about something the Plan Step changed (2026-12-01).
+- [x] New and changed text meets `.claude/rules/writing.md` (2026-12-01).
+- [x] Every commit on `exploration-2026-11-30` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*) (2026-12-01: 42 subjects to `c3343926`, the longest 61, none past 70).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*) (2026-12-01, by script; each agent-only commit scoped `docs(agent)`).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*) (2026-12-01: both to TODO's rename item, `f8df712d`).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept (2026-12-01: into the Adapted Case itself, and its trial note; none for the concept or the playbook).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*) (2026-12-01: no line changes).
 - [-] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
       (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*):
