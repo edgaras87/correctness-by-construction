@@ -58,10 +58,9 @@ Borrowed:
 On the human's word that the brief is finished:
 
 1. **Write the lessons first:** each dead end and each rejected option, with its why, in what main will keep.
-2. **Build a clean branch** from main, beside `exploring`, holding the finished brief in one commit. Never rewrite `exploring`.
-3. **Move main once,** by fast-forward to the clean branch's tip, after the human approves it.
-4. **Delete the clean branch.** Keep `exploring` local, never pushed.
-5. **Set the register row's state** to *brief done*.
+2. **Take the finished brief onto main** in one commit: `BRIEF.md` as it stands at `exploring`'s tip, staged on main, and committed on the human's word. Never rewrite `exploring`.
+3. **Keep `exploring` local,** never pushed.
+4. **Set the register row's state** to *brief done*.
 
 ## Stage 4 — hand over to the birth
 
@@ -72,6 +71,7 @@ Stop. The Exploration Repo waits, its brief on main, for the birth. A project id
 - The Exploration Repo's first commit holds the Hygiene Base alone, on main, and main held nothing more before Stage 3.
 - Each include and exclude in the brief carries its why.
 - Each dead end and rejected option is on main, with its why.
+- Main's `BRIEF.md` is `exploring`'s at its tip.
 - `exploring` was never rewritten, and was never pushed.
 - The register row's state matches the Exploration Repo.
 
