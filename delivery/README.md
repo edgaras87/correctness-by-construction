@@ -36,11 +36,11 @@ text at `.claude/understanding/shapes-lifecycle.md`. An Output Shape
 travels with the part of the Backend Kit whose output it shapes; the
 rest is in Output Shapes, in CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/output-shapes-in-cbc-backend-design.md` §3, *Output Shapes from the Backend Kit*).
 
-The Backend Kit's one-home Agent Rule is kept with its understanding
-text at
-`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/one-home/`,
-and lands at `.claude/rules/one-home.md`, its understanding text at
-`.claude/understanding/one-home.md`.
+The Backend Kit's one-home and writing Agent Rules are kept in the
+layers too, each with its understanding text, at
+`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/<name>/`.
+The birth copies each `rule.md` to `.claude/rules/<name>.md`, and its
+understanding text to `.claude/understanding/<name>.md`.
 
 The Backend Kit's two Agent Skills for looking back, retrospective and
 apply-retrospective, and its visual-comparison, commit-plan and commit-messages Agent Skills are kept in the layers too, each with its
@@ -73,7 +73,7 @@ They are never delivered again
   its 4 Output Shapes, with the shapes-lifecycle Agent Rule;
 - the Backend Kit's two Agent Skills for looking back, and its
   visual-comparison, commit-plan and commit-messages Agent Skills;
-- the Backend Kit's one-home Agent Rule;
+- the Backend Kit's one-home and writing Agent Rules;
 - each group's delivered Glossary Names, in `docs/glossary/`;
 - the concept (§3, *The one exception*).
 
