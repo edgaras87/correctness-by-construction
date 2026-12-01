@@ -32,11 +32,12 @@ Borrowed:
 
 ## Stage 2 — explore
 
-1. **Work the brief** in `BRIEF.md`, on `exploring`, at the human's pace. It holds the business behind it: who wants it built, what that business does, what it needs, and its goal; the project idea; who it is for, and their problem; whether it is worth building, and why; what it needs; what can go wrong; what is in and out; and what kind of project it is. It sets no Falsifiable Promise.
-2. **The human decides each include and exclude.** Draft on the human's word; the human's version is what stays. Write each with its why.
-3. **Bring in nothing from the Maintainer Repo** unless the human says so: no understanding text, no other Backend Repo's findings.
-4. **Commit on `exploring`** as the work needs. Never rewrite it.
-5. **On a pause or a drop,** set the register row's state to *paused* or *dropped*, on the human's word. A dropped Exploration Repo stays on disk.
+1. **Settle the business first** in `BRIEF.md`, on `exploring`, at the human's pace: who wants it built, what that business does, what it needs, and its goal.
+2. **Then work the rest of the brief** on top of it: the project idea; who it is for, and their problem; whether it is worth building, and why; what it needs; what can go wrong; what is in and out; and what kind of project it is. When the business changes, read the rest again. The brief sets no Falsifiable Promise.
+3. **The human decides each include and exclude.** Draft on the human's word; the human's version is what stays. Write each with its why.
+4. **Bring in nothing from the Maintainer Repo** unless the human says so: no understanding text, no other Backend Repo's findings.
+5. **Commit on `exploring`** as the work needs. Never rewrite it.
+6. **On a pause or a drop,** set the register row's state to *paused* or *dropped*, on the human's word. A dropped Exploration Repo stays on disk.
 
 ## Stage 3 — clean up and move main
 
