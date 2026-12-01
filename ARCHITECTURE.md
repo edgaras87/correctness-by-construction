@@ -185,7 +185,7 @@ then has only ours:
 | CBC Run 4 | `safe-reservation-2` | `~/IdeaProjects/cbc-pure-run-4` | through Release, judged (ADR-0089) |
 | CBC Run 5 | `event-tickets` | `~/IdeaProjects/cbc-pure-run-5` | through Release, judged (ADR-0089) |
 | CBC Run 6 | `checkout` | `~/IdeaProjects/cbc-pure-run-6` | through Release, judged (ADR-0089) |
-| — | `prepaid-balance` | `~/IdeaProjects/prepaid-balance` | exploring |
+| — | `prepaid-balance` | `~/IdeaProjects/prepaid-balance` | brief done |
 
 The last row is not a CBC Run. It is an Exploration Repo: a repo where one project idea is explored before anything is built (`.claude/understanding/explore-project-idea.md` §1, *Its Defined Terms*).
 
