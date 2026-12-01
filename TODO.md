@@ -810,6 +810,10 @@
         the same Plan Step);
       - "Backend Repo" gets an entry in the terms text (2026-12-01,
         the reviewer; first written in the same Plan Step).
+      - "the next CBC Run" becomes "the next Backend Repo", and
+        `RETRO.md`'s row status "next CBC Run only" becomes "next
+        Backend Repo only" (2026-12-01, the reviewer; first met in the
+        retrospective pair's Plan Step).
       Open: the compound Names, §37's decision 3b.
       Ideas:
       - the brief replaces the CBC Run Briefing as cbc-framing's input:
