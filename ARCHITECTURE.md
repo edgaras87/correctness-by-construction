@@ -129,11 +129,10 @@ against it (§2.1, *The Method Group* and §2.4, *What does not ship*). This lis
 
 ### 2.1 The Method Group
 
-`delivery/method/`: the concept made usable. The Output Shapes the
-method's Plan Step Gates read, under `.claude/shapes/`, and the
-concept's and the method's Glossary Names, `docs/glossary/method.md`.
-The method's two Agent Skills, cbc-framing and cbc-slice, are kept in
-the layers, at
+`delivery/method/`: the concept made usable. The concept's and the
+method's Glossary Names, `docs/glossary/method.md`. The method's two
+Agent Skills, cbc-framing and cbc-slice, and the 4 Output Shapes
+their Plan Step Gates read, are kept in the layers, at
 `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/`,
 and the birth copies them beside these (`delivery/README.md` §1, *The groups and the tree*). Each is written from CBC design, in
 CBC backend design, as its understanding text says.
@@ -248,7 +247,7 @@ docs/
 └── baselines/       trial evidence withheld from CBC Runs (ADR-0035)
 delivery/
 ├── container/       what a CBC Run is born into (§2.3)
-├── method/          the method's Output Shapes and Glossary Names (§2.1)
+├── method/          the method's Glossary Names (§2.1)
 ├── spring-postgres/ the stack's Glossary Names (§2.2)
 ├── fills/           text written into a Newborn CBC Run's own files (§2.4)
 ├── installs/        how a CBC Run is seeded (§2.4)

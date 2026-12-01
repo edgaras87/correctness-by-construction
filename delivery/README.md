@@ -12,8 +12,8 @@ Convention, `docs/conventions/exchange/`, in git at `cd521300`.
 `container/`, `method/` and `spring-postgres/` are each laid out as
 the part of the CBC Run's tree they land as: inside `delivery/<group>/`,
 every path is the path it lands at. So
-`delivery/method/.claude/shapes/evidence-test.md` lands at
-`.claude/shapes/evidence-test.md`, and the three copied on top of one
+`delivery/method/docs/glossary/method.md` lands at
+`docs/glossary/method.md`, and the three copied on top of one
 another *are* the CBC Run's tree. No mapping, and nothing to forget. A
 group is left out by not naming its directory (ADR-0029, ADR-0036).
 
@@ -26,9 +26,15 @@ understanding text to `.claude/understanding/<name>.md`; the stack's
 three only for a CBC Run on Spring and PostgreSQL
 (`delivery/installs/pure-seed.md`).
 
-An Output Shape travels with the group of the thing it shapes, as a copy
-into the CBC Run's `.claude/shapes/`; the rest is in Output Shapes, in
-CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/output-shapes-in-cbc-backend-design.md` §3, *Output Shapes from the Backend Kit*).
+The Backend Kit's 4 Output Shapes are kept in the layers too, at
+`knowledge/adapted-cases/cbc-backend-design/cbc-system-design/output-shapes/`,
+and the birth copies them to `.claude/shapes/`. The Agent Rule for
+them, shapes-lifecycle, is kept with its understanding text at
+`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/shapes-lifecycle/`,
+and lands at `.claude/rules/shapes-lifecycle.md`, its understanding
+text at `.claude/understanding/shapes-lifecycle.md`. An Output Shape
+travels with the part of the Backend Kit whose output it shapes; the
+rest is in Output Shapes, in CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/output-shapes-in-cbc-backend-design.md` §3, *Output Shapes from the Backend Kit*).
 
 The method's own files, such as `docs/system/`, which the
 cbc-framing Agent Skill writes, sit beside the records in the CBC Run,
@@ -51,7 +57,7 @@ They are never delivered again
 - the Container Group's convention Agent Skills, Agent Rules and
   Approach on Trial;
 - the five Agent Skills of the Backend Kit's CBC system design, and
-  the Method Group's Output Shapes;
+  its 4 Output Shapes, with the shapes-lifecycle Agent Rule;
 - each group's delivered Glossary Names, in `docs/glossary/`;
 - the concept (§3, *The one exception*).
 

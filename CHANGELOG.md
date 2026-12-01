@@ -40,10 +40,12 @@ concept versions — whole numbers, not SemVer (ADR-0003).
   and the Invariant Slice Entry Shape checks it after the work. Both
   Agent Skills are kept in the Backend Kit's layer 3 and carry no Foundation Line:
   each stands on the concept's canonical text, CBC design and its
-  backend case. Beside them, the Output Shapes
+  backend case. Beside them in layer 3, the Output Shapes
   their Plan Step Gates read: the Invariant Slice Record Shape, the
   Evidence Test Shape, the Enemy Collision Kill Shape and the
   Invariant Slice Entry Shape, from CBC Run 3's records (ADR-0052).
+  The shapes-lifecycle Agent Rule says how each lives, and a Kit Copy
+  of one changes as any other Copy Change does.
 - **The stack's Agent Skills:** the infra-establish, infra-serve and
   cbc-bootstrap Agent Skills, for a Spring and PostgreSQL CBC Run,
   with the Agent Skill Templates a CBC Run fills and then owns

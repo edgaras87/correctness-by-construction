@@ -697,13 +697,15 @@
       Context: the Backend Kit's files that hold today's way, or wait
       to move, stay as they are until they first leave the Maintainer
       Repo, since nothing reads them in their new form before (ADR-0091;
-      the exchange manual's Plan Step, decisions B and I). The 8
+      the exchange manual's Plan Step, decisions B and I). The 7
       Instruction Texts in `delivery/container/` move beside their
       Adapted Understanding Texts; the delivered-copies Agent Rule goes;
       the Pure Seed delivers Change's two Adapted Cases for a Backend Repo, change-a-kit-copy and take-the-kit-update, which it does not copy today, and writes `.claude/kit-version.md` (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.6, *Take the Kit Update*, item 4);
       the Record Stubs, the Entry File and the scratch space README drop
-      today's way; 42 lines in 23 shipped files follow, by `git grep` on
-      2026-11-30. The 11 lines in 10 understanding texts that say a
+      today's way; 35 lines in 21 shipped files name the
+      delivered-copies Agent Rule and follow, by `git grep -c
+      delivered-copies -- delivery knowledge/adapted-cases` on
+      2026-12-01. The 9 lines in 9 understanding texts that say a
       file moves "the first time the Backend Kit's files leave" change
       with this item, as does this Context's "until they first leave":
       none holds once the first Backend Repo is born (2026-11-30, the
@@ -722,8 +724,9 @@
         Backend Kit's writing understanding text, its four things
         written otherwise (the stack Plan Step, decision 7).
       - the five CBC Agent Skills took their place in layer 3
-        (2026-11-30, their Plan Steps); the method's Output Shapes and
-        the method's and the stack's glossaries are still copied from
+        (2026-11-30, their Plan Steps), and the Output Shapes with
+        their Agent Rule (2026-12-01, the Output Shapes Plan Step); the
+        method's and the stack's glossaries are still copied from
         `delivery/` as they are.
       Trigger: due now, worked within TODO's "Rewrite today's
       Maintainer Repo into the layers model, by the map", which runs
