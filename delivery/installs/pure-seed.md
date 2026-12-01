@@ -200,9 +200,10 @@ cp "$keeping_dir"/shapes-lifecycle/understanding.md .claude/understanding/shapes
 cp "$keeping_dir"/one-home/rule.md .claude/rules/one-home.md
 cp "$keeping_dir"/one-home/understanding.md .claude/understanding/one-home.md
 # The two Agent Skills for looking back, retrospective and
-# apply-retrospective, and the visual-comparison Agent Skill are kept among
-# the same Adapted Cases, each with its understanding text.
-for s in retrospective apply-retrospective visual-comparison; do
+# apply-retrospective, and the visual-comparison and commit-plan Agent
+# Skills are kept among the same Adapted Cases, each with its
+# understanding text.
+for s in retrospective apply-retrospective visual-comparison commit-plan; do
   mkdir -p .claude/skills/$s
   cp "$keeping_dir"/$s/SKILL.md .claude/skills/$s/
   cp "$keeping_dir"/$s/understanding.md .claude/understanding/$s.md
@@ -302,8 +303,8 @@ shows it. It holds one delivery from correctness-by-construction,
 in two halves:
 - first, the records, the container's Work Approaches and the two composed files,
   the Entry File and README.md;
-- then docs/concept/, eight Agent Skills: the method's, the
-  stack's, the two for looking back and visual-comparison; the four Output Shapes and
+- then docs/concept/, nine Agent Skills: the method's, the
+  stack's, the two for looking back, visual-comparison and commit-plan; the four Output Shapes and
   their Agent Rule; the one-home Agent Rule; their Glossary Names, and the Plan Steps in PLAN.
 Every seed commit names that one Delivery Pin. Main holds the
 same files, untracked, on top of the hygiene commit. The branch
