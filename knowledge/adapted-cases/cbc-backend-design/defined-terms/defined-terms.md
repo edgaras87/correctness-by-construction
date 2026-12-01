@@ -108,6 +108,7 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **Invariant Slice Split Test:** the check that two Enemy Collision Kills are two Invariant Slices only if their evidence must create different adversity. Its home: this text.
 - **Knowledge on Trial:** new knowledge used before it is judged: a way of working, or a text's form, such as an Output Shape this repo wrote. Its home: `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms*.
 - **Layered System:** the world model of CBC design: five nested layers, from the environment the system lives in to what emerges between its Responsibility Areas. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Living Text:** every text but history: text kept true as things change. Its home: `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms*.
 - **Maintainer Repo:** the repo that keeps the Backend Kit, and reads back what this repo learns. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*.
 - **Master Copy:** a Backend Kit file as the Maintainer Repo keeps it, the one a copy here came from. An Agent Skill Template's header names where it is. Its home: this text.
 - **Migration Path Test:** the test that proves the migration path runs, and that it applied none at the CBC Bootstrap. Its home: this text.

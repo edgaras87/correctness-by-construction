@@ -5,10 +5,11 @@ What it is: one of the Backend Kit's files, the Adapted Understanding Text of it
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/one-home-in-cbc-backend-design.md, kept in the Maintainer Repo. The rules this Adapted Case shares with every repo, and why each is so, are there and in the Backbone Idea it adapts.
 What stands on it: .claude/rules/one-home.md, its Instruction Text, an Agent Rule.
 Its first source, input and not rules: the facts-in-sync manual, docs/conventions/facts-in-sync/README.md, deleted on 2026-11-27, its last state in git at 0f525a7d: Why it arrives this way, its half for the one-home Agent Rule; The CBC Run's seat.
+The decisions behind it: ADR-0053, ADR-0065, ADR-0070, ADR-0078 and ADR-0079.
 It never loads; it is read when its Instruction Text changes.
 -->
 
-This text says why one home reaches this repo's agent as an Agent Rule loaded in every session. Each Defined Term here is defined in the Backend Kit's Defined Terms.
+This text says why one home reaches this Backend Repo's agent as an Agent Rule loaded in every session. Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 ## 1. Why every session
 
