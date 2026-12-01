@@ -772,6 +772,12 @@
         commit-plan Agent Skill (2026-12-01, its Plan Step); the
         method's and the stack's glossaries are still copied from
         `delivery/` as they are.
+      - when the commit-messages Agent Skill moves, the container holds
+        no Agent Skill: `delivery/README.md` §2.2, "the Container
+        Group's convention Agent Skills", and `ARCHITECTURE.md` §2.3,
+        "the convention Agent Skills", change with it. Left plural
+        while commit-messages is the one left, so each line changes
+        once (2026-12-01, the commit-plan Agent Skill's Plan Step).
       Trigger: due now, worked within TODO's "Rewrite today's
       Maintainer Repo into the layers model, by the map", which runs
       whole before the first Backend Repo's birth (2026-12-01, the

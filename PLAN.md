@@ -151,7 +151,7 @@ Text, under
 `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/`; the
 old words in it gone; a birth installs it at the path a Backend Repo
 reads it from today.
-Now: stage 3, the followers.
+Now: stage 4, the close.
 Gate:
 
 **At the opening.**
@@ -166,79 +166,101 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/commit-plan/`
+- [x] `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/commit-plan/`
       holds `understanding.md` and `SKILL.md`, and nothing else.
       `delivery/container/.claude/skills/commit-plan/` is gone
-      (decision 1).
-- [ ] `SKILL.md` differs from the Agent Skill at this Plan Step's
+      (decision 1)
+      (2026-12-01, `010c88c7`: by `ls`, 2 files in the folder; the old folder gone).
+- [x] `SKILL.md` differs from the Agent Skill at this Plan Step's
       opening commit only by: its header names
       `.claude/understanding/commit-plan.md`; its Decisions footer is
       gone. No line of it says CBC Run, Concept Deliverer, "this
-      project", "this repo" or "delivered", by `grep -i`.
-- [ ] The understanding text's header names where its `SKILL.md`
+      project", "this repo" or "delivered", by `grep -i`
+      (2026-12-01, `010c88c7`: 0 lines with the five, by `grep -ci`; 1 line in, 21 out from the opening, by `git diff --stat`).
+- [x] The understanding text's header names where its `SKILL.md`
       lands; names ADR-0038, ADR-0049 and ADR-0050 as the decisions
       behind it; and no longer says it moves "the first time the
       Backend Kit's files leave". Its opening line reads "this Backend
-      Repo's agent" (decisions 1 and 2).
-- [ ] Every Defined Term `SKILL.md` and its understanding text use has
+      Repo's agent" (decisions 1 and 2)
+      (2026-12-01, `010c88c7` and `863b662e`).
+- [x] Every Defined Term `SKILL.md` and its understanding text use has
       an entry in the Backend Kit's terms text,
       `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`,
       by script, but those TODO's rename item names as having none.
-      The terms text is unchanged (decision 3).
-- [ ] `delivery/installs/pure-seed.md` copies `SKILL.md` to
+      The terms text is unchanged (decision 3)
+      (2026-12-01, by script: every Name matched but Backbone Idea, which TODO's rename item lists; the rest sentence starts; the terms text unchanged by `git diff` from `669f0865`).
+- [x] `delivery/installs/pure-seed.md` copies `SKILL.md` to
       `.claude/skills/commit-plan/SKILL.md` and `understanding.md` to
       `.claude/understanding/commit-plan.md`, in the second seed
       commit. Its copy lines, run into a scratch folder, land each
       file identical to its source. Its step 7 prompt names nine Agent
-      Skills, commit-plan among them (decision 1).
-- [ ] `delivery/README.md` names where the Agent Skill is kept and
+      Skills, commit-plan among them (decision 1)
+      (2026-12-01, `5d1370bc`: the loop run into a scratch folder after the container's copy, all 8 files of its 4 Agent Skills landed, each identical by `cmp`).
+- [x] `delivery/README.md` names where the Agent Skill is kept and
       copied from, and its list of pinned copies places it.
-      `ARCHITECTURE.md` says nothing this move makes untrue.
-- [ ] No Living Text points at
+      `ARCHITECTURE.md` says nothing this move makes untrue
+      (2026-12-01, `5d1370bc`: §1 and §2.2; `ARCHITECTURE.md` §2.3 read, its plural "convention Agent Skills" left for the commit-messages Agent Skill's move: decision 5).
+- [x] No Living Text points at
       `delivery/container/.claude/skills/commit-plan/` but by a path in
       git, by `git grep`; each pointer followed in the move's commit
-      (decision 1).
-- [ ] TODO's "Bring the Backend Kit's waiting files to Change's way"
+      (decision 1)
+      (2026-12-01, `010c88c7`, by `git grep`: only this gate's items, the map's row key, and the first source, now in git at `5faf34c6`).
+- [x] TODO's "Bring the Backend Kit's waiting files to Change's way"
       lists 2 Instruction Texts, without this one, and each count in
       it is re-measured by `git grep`, saying how. TODO's birth item's
       Idea on the step 6 check names the commit-plan Agent Skill. The
-      map's row for the file says where it went.
-- [ ] The layers of knowledge, in keeping knowledge, says nothing
-      this move makes untrue.
-- [ ] Our own copy, `.claude/skills/commit-plan/SKILL.md`, is
-      unchanged.
-- [ ] `CHANGELOG.md` is unchanged: no entry, on the reviewer's word
-      (decision 4).
+      map's row for the file says where it went
+      (2026-12-01, `61f68cf0` and `010c88c7`: 3 lines in 3 texts, against 4 in 4 at `669f0865`; 32 lines in 20 files naming the delivered-copies Agent Rule, unchanged).
+- [x] The layers of knowledge, in keeping knowledge, says nothing
+      this move makes untrue
+      (2026-12-01: its three rows on commit sets read, in §3's tables; nothing changed).
+- [x] Our own copy, `.claude/skills/commit-plan/SKILL.md`, is
+      unchanged
+      (2026-12-01, by `git diff` from `669f0865`: no change).
+- [x] `CHANGELOG.md` is unchanged: no entry, on the reviewer's word
+      (decision 4)
+      (2026-12-01, by `git diff` from `669f0865`: no change).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves
+      (2026-12-01, by script over the lines added since `669f0865`: all resolve but the map row's `docs/conventions/commit-plan/`, a deleted manual, its cell older than this Plan Step, and the Notes' bare folder names `references/` and `templates/`).
+- [x] Every ADR a record cites exists
+      (2026-12-01, by `ls docs/adr/`: ADR-0038, ADR-0039, ADR-0049 and ADR-0050).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill
+      (2026-12-01, by `cmp`: the two worked examples identical).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `commit-plan-2026-12-01` follows the commit-messages Agent Skill.
+      about something the Plan Step changed
+      (2026-12-01, by `grep -iw` over the lines added since `669f0865`: none).
+- [x] New and changed text meets `.claude/rules/writing.md`
+      (2026-12-01, each change read at its staging).
+- [x] Every commit on `commit-plan-2026-12-01` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-12-01, by script: 5 subjects to `61f68cf0`, longest 64; this commit adds one).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-12-01, by `git show --name-only` of each commit: none touches `.claude/` or `CLAUDE.md` at the root).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-12-01: the one fact noticed placed in TODO's waiting-files item, in this commit).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept
+      (2026-12-01: none written, on the reviewer's word: decision 6).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-12-01: read; no line names the commit-plan Agent Skill or the container, nothing changed).
+- [x] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*)
+      (2026-12-01: none used).
 
 Notes: opened 2026-12-01, the twenty-fourth Plan Step of TODO's
 "Rewrite today's Maintainer Repo into the layers model, by the map",
@@ -289,6 +311,13 @@ Found at the opening:
   Container Group's convention Agent Skills, never by name;
 - none of the map's §8 rows lands with the Agent Skill;
 - our own copy already stands in layer 4, in `.claude/`.
+Decisions during the work, each on the reviewer's word:
+5. the plural "convention Agent Skills" in `delivery/README.md` §2.2
+   and `ARCHITECTURE.md` §2.3 is left while the commit-messages Agent
+   Skill is the one left, so each line changes once, at its move; an
+   Idea on TODO's waiting-files item;
+6. no lesson written: nothing diverged, and the header item, worded
+   from the start as it would be ticked, held.
 Stages:
 1. the move, with decision 1 in the moved file, and the old path's
    pointers;
@@ -297,3 +326,5 @@ Stages:
    `ARCHITECTURE.md`, TODO and the map, the layers text;
 4. the close.
 Noticed for other ideas:
+- the container's convention Agent Skills are down to one,
+  commit-messages: for TODO's waiting-files item (decision 5).
