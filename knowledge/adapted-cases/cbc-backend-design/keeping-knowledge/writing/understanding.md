@@ -5,10 +5,11 @@ What it is: one of the Backend Kit's files, the Adapted Understanding Text of it
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/plain-writing-in-cbc-backend-design.md, kept in the Maintainer Repo. The rules this Adapted Case shares with every repo, and why each is so, are there and in the Backbone Idea it adapts.
 What stands on it: .claude/rules/writing.md, its Instruction Text, an Agent Rule; and the glossary files its rule 9 points at, the Record Stub delivery/container/docs/glossary.md and the three delivered glossaries, delivery/container/docs/glossary/container.md, delivery/method/docs/glossary/method.md and delivery/spring-postgres/docs/glossary/stack.md. Rule 9 and the glossary files go when the Maintainer Repo's last text outside the layers model is rewritten, and the Backend Kit's Defined Terms take the delivered names (temp/rewrite-map.md §10, Shared questions, QUESTION-2).
 Its first source, input and not rules: the writing manual, docs/conventions/writing/README.md, deleted on 2026-11-28, its last state in git at d8b465fe: Why it arrives this way; What this is made usable as, the shipped files; §2, rule 9, its hyphen count, the four things written otherwise and the glossary (PLAN.md, the writing manual's Plan Step, decision A).
+The decisions behind it: ADR-0053, ADR-0074, ADR-0075, ADR-0076, ADR-0077, ADR-0078 and ADR-0079.
 It never loads; it is read when its Instruction Text changes.
 -->
 
-This text says why plain writing reaches this repo's agent as an Agent Rule loaded in every session, and why its rule 9 is as it is. Each Defined Term here is defined in the Backend Kit's Defined Terms.
+This text says why plain writing reaches this Backend Repo's agent as an Agent Rule loaded in every session, and why its rule 9 is as it is. Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 ## 1. Why every session
 
