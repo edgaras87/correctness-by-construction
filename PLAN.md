@@ -176,9 +176,13 @@ Gate:
       stages say what was done, each changed in a commit of its own
       when the work showed it wrong. `docs/glossary.md` does not list
       Exploration Repo (decisions 4 and 5).
-- [ ] The Exploration Repo exists at `~/IdeaProjects/<name>`. Its first
+- [-] ~~The Exploration Repo exists at `~/IdeaProjects/<name>`. Its first
       commit sits on `exploring`, and main did not exist before the
-      cleanup.
+      cleanup.~~ (struck at stage 2: main starts at the Hygiene Base,
+      `8b21e240`; the next item replaces it)
+- [ ] The Exploration Repo exists at `~/IdeaProjects/<name>`. Its first
+      commit holds the Hygiene Base alone, on main, and main held
+      nothing more before the cleanup.
 - [ ] `ARCHITECTURE.md` §2.5's table has a row for it: where it lives,
       and its state. The state matches the repo at the close
       (decision 7).
@@ -188,9 +192,13 @@ Gate:
       what is in and out; what kind of project it is; no promise set.
       Each include and exclude carries its why (decision 2).
 - [ ] Each dead end and each rejected option of the exploring is
-      written, with its why, on main, before main was made.
-- [ ] Main was made once, from a clean branch, on the reviewer's
-      word. `exploring` is local, and has never been pushed.
+      written, with its why, on main, before main moved.
+- [-] ~~Main was made once, from a clean branch, on the reviewer's
+      word. `exploring` is local, and has never been pushed.~~ (struck
+      at stage 2: main exists from the first commit, `8b21e240`; the
+      next item replaces it)
+- [ ] Main moved once, by fast-forward to a clean branch, on the
+      reviewer's word. `exploring` is local, and has never been pushed.
 - [ ] The Exploration Repo is born on top of the brief. Its birth
       entry names one Delivery Pin, ours. What the delivery left out
       of the Backend Kit is written, with its reason (decision 8).
@@ -277,14 +285,16 @@ Open, each with its trigger:
   *settled snapshot*;
 - how the birth meets a repo that already exists: the Pure Seed makes
   a new repo and its hygiene commit, `.gitignore`, `.gitattributes`
-  and `.editorconfig`, and the Exploration Repo has none, its main
-  holding the brief. Decided at stage 5.
+  and `.editorconfig`. The Exploration Repo now starts the same way,
+  main at the Hygiene Base (`8b21e240`). What stays open: its main
+  also holds the brief above that commit, where the Pure Seed's main
+  holds nothing more. Decided at stage 5.
 Stages:
 1. the Adapted Case drafted: the understanding text and the Agent
    Skill, in an agent commit;
 2. the Exploration Repo made, and its register row;
 3. the brief worked, at the reviewer's pace;
-4. the cleanup, and main made;
+4. the cleanup, and main moved;
 5. the birth, its delivery decided first;
 6. the close: the trial's note in the understanding text.
 Noticed for other ideas:
