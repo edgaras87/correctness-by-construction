@@ -633,15 +633,53 @@
       until this item (the exchange manual's Plan Step, 2026-11-29,
       decision B). The Agent Skill keeps the Pure Seed's intent: it
       delivers everything and decides nothing. Then `pure-seed.md`
-      goes, and ADR-0016's procedure of record moves.
-      Ideas: first-time work on our side, so an Approach on Trial
-             drafted by the approach-drafting Approach on Trial (ADR-0058).
-             The birth starts by choosing the kit from the brief's kind
-             of project; with one kit, it checks the kit fits. No text
-             says how yet (2026-12-01, the reviewer).
-      Trigger: the first Backend Repo's birth.
+      goes, and ADR-0016's procedure of record moves. The first Backend Repo to be born is `prepaid-balance`, at `~/IdeaProjects/prepaid-balance`, its brief on main (`ARCHITECTURE.md` §2.5).
+      Ideas:
+      - first-time work on our side, so an Approach on Trial
+        drafted by the approach-drafting Approach on Trial (ADR-0058).
+      - the birth starts by choosing the kit from the brief's kind
+        of project; with one kit, it checks the kit fits. No text
+        says how yet (2026-12-01, the reviewer).
+      - the whole Backend Kit goes to `prepaid-balance`, the stack
+        included. The brief names no stack, and framing still chooses
+        it; a stack Agent Skill not used gets the line "we do not use
+        this" (2026-12-01, the reviewer).
+      - a birth branch, cut from main, which holds the brief. The
+        Backend Kit Copies are committed there as they arrived: the
+        start. The Backend Repo's Step 0 works above it, fills the
+        Record Stubs, and main moves to the branch's tip by
+        fast-forward at Step 0's close, with no cleanup. So main moves
+        only at a gate's close, and the start's commit, the first
+        *settled snapshot*, stays on main unchanged (Change, in
+        keeping knowledge,
+        `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+        §3.2, *Read Copy Changes*). Weighed against the start straight
+        on main, which moves main at no gate. Not decided (2026-12-01,
+        the agent).
+      - where the Repo Register lives: Change, in keeping knowledge
+        defines it, and no file holds it yet (§1 there). The birth
+        writes the Backend Repo's row in it (§3.2 there). The first
+        choice weighed: the same table, `ARCHITECTURE.md` §2.5, the
+        Exploration Repo's row taking the *settled snapshot*. Another,
+        the reviewer's: a column naming each row's kind, CBC Run,
+        Exploration Repo or Backend Repo, in place of the note under
+        the table (`4b35e3c4`). The kind changes at the birth, from
+        Exploration Repo to Backend Repo, and the name stays.
+      - how the birth meets a repo that already exists: the Pure Seed
+        makes a new repo and its hygiene commit. An Exploration Repo's
+        main starts at the Hygiene Base too (`8b21e240`), and holds the
+        brief above it, where the Pure Seed's main holds nothing more.
+        So the Pure Seed's step 3 is skipped.
+      - the Pure Seed's prompt speaks of a Receipt Branch never merged,
+        and says the problem arrives later; at this birth the brief is
+        already on main.
+      Trigger: TODO's "Bring the Backend Kit's waiting files to
+      Change's way" closed: the birth delivers the Backend Kit in
+      Change's way (2026-12-01, the reviewer).
       See: devlog 2026-09-26, evening; and 2026-09-30, night,
-      later, where `pure-seed.md` was brought up to date for it.
+      later, where `pure-seed.md` was brought up to date for it;
+      devlog 2026-12-01, the close of "The first Exploration Repo,
+      from project idea to birth", where stage 5 was re-cut.
 
 - [ ] Bring the Backend Kit's waiting files to Change's way
       (2026-11-29, the reviewer).

@@ -290,6 +290,9 @@ Decisions, each on the reviewer's word, before the opening:
 8. what the birth delivers, the whole Backend Kit or a part, decided
    at stage 5. A part breaks the Pure Seed's one idea, "delivers
    everything and decides nothing", and changes its copy steps.
+   Decided at stage 5: the whole Backend Kit, the stack included;
+   moved to TODO's "Write the birth Agent Skill while the first
+   Backend Repo is born" at the re-cut.
 Open, each with its trigger:
 - what context an Exploration Repo gets delivered, so it can be
   explored in isolation: the first exploring runs from this repo, on
@@ -299,7 +302,7 @@ Open, each with its trigger:
   defines it, and no file holds it yet
   (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*).
   The birth writes the Backend Repo's row in it (§3.2 there).
-  Decided at stage 5. The first choice weighed: the same table,
+  Moved to TODO's birth item at the re-cut. The first choice weighed: the same table,
   `ARCHITECTURE.md` §2.5, the Exploration Repo's row taking the
   *settled snapshot*. Another, the reviewer's: a column naming each
   row's kind, CBC Run, Exploration Repo or Backend Repo, in place of
@@ -310,7 +313,7 @@ Open, each with its trigger:
   and `.editorconfig`. The Exploration Repo now starts the same way,
   main at the Hygiene Base (`8b21e240`). What stays open: its main
   also holds the brief above that commit, where the Pure Seed's main
-  holds nothing more. Decided at stage 5.
+  holds nothing more. Moved to TODO's birth item at the re-cut.
 Stages:
 1. the Adapted Case drafted: the understanding text and the Agent
    Skill, in an agent commit;
