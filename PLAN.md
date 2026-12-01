@@ -206,8 +206,13 @@ Gate:
       word. `exploring` is local, and has never been pushed.~~ (struck
       at stage 2: main exists from the first commit, `8b21e240`; the
       next item replaces it)
-- [ ] Main moved once, by fast-forward to a clean branch, on the
-      reviewer's word. `exploring` is local, and has never been pushed.
+- [-] ~~Main moved once, by fast-forward to a clean branch, on the
+      reviewer's word. `exploring` is local, and has never been pushed.~~
+      (struck at stage 4: main takes the brief without a clean branch,
+      `bdeac287`; the next item replaces it)
+- [ ] Main moved once: the finished brief, in one commit on main, on
+      the reviewer's word, its `BRIEF.md` as it stands at `exploring`'s
+      tip. `exploring` is local, and has never been pushed.
 - [ ] The Exploration Repo is born on top of the brief. Its birth
       entry names one Delivery Pin, ours. What the delivery left out
       of the Backend Kit is written, with its reason (decision 8).
@@ -293,7 +298,8 @@ Open, each with its trigger:
   `ARCHITECTURE.md` §2.5, the Exploration Repo's row taking the
   *settled snapshot*. Another, the reviewer's: a column naming each
   row's kind, CBC Run, Exploration Repo or Backend Repo, in place of
-  the note under the table (`4b35e3c4`);
+  the note under the table (`4b35e3c4`). The kind changes at the
+  birth, from Exploration Repo to Backend Repo, and the name stays;
 - how the birth meets a repo that already exists: the Pure Seed makes
   a new repo and its hygiene commit, `.gitignore`, `.gitattributes`
   and `.editorconfig`. The Exploration Repo now starts the same way,

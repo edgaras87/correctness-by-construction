@@ -636,6 +636,9 @@
       goes, and ADR-0016's procedure of record moves.
       Ideas: first-time work on our side, so an Approach on Trial
              drafted by the approach-drafting Approach on Trial (ADR-0058).
+             The birth starts by choosing the kit from the brief's kind
+             of project; with one kit, it checks the kit fits. No text
+             says how yet (2026-12-01, the reviewer).
       Trigger: the first Backend Repo's birth.
       See: devlog 2026-09-26, evening; and 2026-09-30, night,
       later, where `pure-seed.md` was brought up to date for it.
