@@ -1,16 +1,16 @@
 ---
 name: apply-retrospective
-description: Apply a finished retrospective to the CBC Run it looked back on, before Release. Use when RETRO.md is closed and the reviewer asks to apply it to this CBC Run, or to "fix the records before Release". Do NOT use to decide what the next CBC Run does differently (that is the retrospective Agent Skill), or to add new proof.
+description: Apply a finished retrospective to this Backend Repo, which it looked back on, before Release. Use when RETRO.md is closed and the reviewer asks to apply it to this Backend Repo, or to "fix the records before Release". Do NOT use to decide what the next Backend Repo does differently (that is the retrospective Agent Skill), or to add new proof.
 ---
 
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for applying the lessons of a look back, an Agent Skill. Why it is as it is: its Adapted Understanding Text, kept in the Maintainer Repo. -->
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for applying the lessons of a look back, an Agent Skill. Why it is as it is: .claude/understanding/apply-retrospective.md. -->
 
 # Apply the retrospective
 
-This Plan Step applies the finished retrospective to the CBC Run
-itself, before Release, so the CBC Run is not released while its
+This Plan Step applies the finished retrospective to this Backend Repo
+itself, before Release, so this Backend Repo is not released while its
 records read worse than they have to. The retrospective decided and
-changed nothing. What the CBC Run proved does
+changed nothing. What this Backend Repo proved does
 not change.
 
 The reviewer decides everything. The agent reads, proposes, builds
@@ -24,33 +24,32 @@ and checks.
    Its own items come from the goal:
    - every decision has a row;
    - every applied row names its commits;
-   - the CBC Run's proof is unchanged (where the project has tests:
+   - this Backend Repo's proof is unchanged (where it has tests:
      green, as many as at the last close);
    - history is untouched;
    - the records later Plan Steps were built on changed only by
      dated revision entries;
-   - each delivered copy edited has its Decisions Log entry and its
-     CBC Run Ask;
+   - each Copy Change has its Change Record;
    - what trying taught is written back.
 
 ## Stage 1 — triage
 
 1. **One decision at a time.** For each, propose: **applied**,
-   **partly** (and which part), or **next CBC Run only**, with a reason
+   **partly** (and which part), or **next Backend Repo only**, with a reason
    and a size (words, lines, counts of links).
 2. **Read before claiming.** A suspected gap is checked in the files
    before it is shown.
-3. **Rows go into RETRO.md,** under "Applied to <run>", one row each,
+3. **Rows go into RETRO.md,** under "Applied to <repo>", one row each,
    committed as the reviewer agrees.
 4. **A question can become a new decision,** written in RETRO.md's
    decision form, with its own row. **A row can change an earlier decision**
    (the decision gets a dated line) **or an earlier row.**
 
 **How a row is decided:**
-- **Applied:** what improves what the CBC Run hands over without
+- **Applied:** what improves what this Backend Repo hands over without
   changing what it proved: a plainer sentence, a fact kept once and
   linked.
-- **Next CBC Run only:** what changes how a Plan Step runs: the CBC Run's Plan Steps are
+- **Next Backend Repo only:** what changes how a Plan Step runs: this Backend Repo's Plan Steps are
   closed.
 - **Never** history (`.claude/rules/one-home.md`, *Not a second home*),
   and with it closed Plan Step Gates and migrations.
@@ -61,9 +60,14 @@ and checks.
   text is.
 - **New proof is not this Plan Step's.** A gap found here is listed, and
   the reviewer decides whether it earns a Plan Step of its own.
-- **Delivered copies** may be edited under the delivered-copies Agent Rule
-  (`.claude/rules/delivered-copies.md`, rule 2, *A copy may be edited in place…*);
-  a copy this CBC Run has finished with is marked untried.
+- **A lesson that lands in a Kit Copy** is made as a Copy Change,
+  under the change-a-kit-copy Agent Rule (`.claude/rules/change-a-kit-copy.md`),
+  whatever its row, even when only the next Backend Repo uses it. A Copy
+  Change never run in this Backend Repo says so in its Change
+  Record's "what happened". This Plan Step's gate decides each.
+- **A lesson only the Maintainer Repo can land,** such as a Plan Step
+  Gate item for the playbook, stays in RETRO.md. The Maintainer Repo
+  reads it back from main.
 
 ## Stage 2 — Commit Plan
 
@@ -89,9 +93,9 @@ own small commits.
   before and after. A move commit changes no words.
 - **Links carry a label,** and where there is one, its section
   number and title: "SLICE-4 GUARANTEE-2", never a bare "§8".
-- **The records check,** the Plan Step Form's closing item on
-  links, paths and pairs of copies, runs before the build, after
-  anything that moves files, and at the close.
+- **The records check,** the closing item on links, paths and pairs
+  of copies (`PLAN.md`, *The Plan Step Form*, *At the close*), runs
+  before the build, after anything that moves files, and at the close.
 
 **The plain pass,** where the triage applies one:
 1. **Pass 1, one commit per record, owners first.** Rewrite only the
@@ -105,7 +109,7 @@ own small commits.
    readers read each record against the revised records it links
    or summarizes, and report only mismatches. It takes in the
    cross-record checks: the records check, stale "now / today / not
-   yet" lines, Glossary Names missing from the project's glossary. One
+   yet" lines, Glossary Names missing from this Backend Repo's glossary. One
    commit per record that changes.
 3. **The stop rule.** If pass 2 changed only wording, the pass
    ends. If it changed a fact, pass 3 runs over those
@@ -121,22 +125,20 @@ history lines.
    - the records check;
    - history untouched on the branch;
    - `temp/` checked;
-   - where the project has tests, the full suite, with as many tests
-     as at the last close, counted from this CBC Run's reports only.
+   - where this Backend Repo has tests, the full suite, with as many tests
+     as at the last close, counted from its own reports only.
 2. **The Output Shape reading.** What the Plan Step produced is read against
    every Output Shape that governs it. Each difference is shown with its
    two lines and a recommended ending from the shapes-lifecycle Agent Rule
    (`.claude/rules/shapes-lifecycle.md` §3, *A difference at the close*), grouped
    into a few decisions for the reviewer. Records closed before an
    Output Shape changed are named, not reopened.
-3. **The Agent Skills this Plan Step taught,** each edited under the
-   delivered-copies Agent Rule (`.claude/rules/delivered-copies.md`, rule 2, *A copy may be edited in place…*) with its Decisions Log entry: the commit-plan Agent Skill from how
+3. **The Agent Skills this Plan Step taught,** each changed as a Copy
+   Change under the change-a-kit-copy Agent Rule (`.claude/rules/change-a-kit-copy.md`), with its Change Record: the commit-plan Agent Skill from how
    the plan ran, and this Agent Skill from how the Plan Step ran.
 4. **RETRO.md:** each row names its commits; what trying a decision
    taught is written back, dated, on the decision.
-5. **TODO's CBC Run Asks:** one line per delivered copy edited, untried
-   where the copy was finished; the Plan Step's triage of TODO's own
-   items.
+5. **The Plan Step's triage of TODO's own items.**
 6. **The devlog entry and PLAN's close,** the Plan Step Gate ticked.
 7. **Land it.** The closing look at the landed commits, and the
    `-detail` branch that keeps what was tried, are the commit-plan Agent Skill's
@@ -148,10 +150,3 @@ history lines.
 
 PLAN's "Now:" line and the Commit Plan say where the Plan Step stands.
 The branch's log against the Commit Plan says which commits landed.
-
----
-
-## Decisions
-
-- ADR-0054 — the retrospective is a convention, its look and
-  its apply step two Agent Skills, taken from CBC Run 3's
