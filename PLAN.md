@@ -152,7 +152,7 @@ Output Shapes under
 `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/output-shapes/`;
 the old words in them decided for the whole Backend Kit; a birth
 installs each at the path a Backend Repo reads it from today.
-Now: stage 1, the move.
+Now: stage 5, the close.
 Gate:
 
 **At the opening.**
@@ -167,13 +167,14 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/shapes-lifecycle/`
+- [x] `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/shapes-lifecycle/`
       holds `understanding.md` and `rule.md`, and nothing else.
       `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/output-shapes/`
       holds the 4 Output Shapes, and nothing else.
       `delivery/container/.claude/rules/shapes-lifecycle.md` and
-      `delivery/method/.claude/shapes/` are gone (decision 1).
-- [ ] `rule.md` differs from the Agent Rule at this Plan Step's
+      `delivery/method/.claude/shapes/` are gone (decision 1)
+      (2026-12-01, `d846df19`: by `find`, 2 files and 4; both old places gone).
+- [x] `rule.md` differs from the Agent Rule at this Plan Step's
       opening commit only by: §3 and §4 name a Copy Change under the
       change-a-kit-copy Agent Rule, in place of the delivered-copies
       Agent Rule; §5 says an Output Shape this Backend Repo wrote is
@@ -183,85 +184,109 @@ Gate:
       `.claude/understanding/shapes-lifecycle.md`; its Decisions
       footer is gone. No line of it says Concept Deliverer, CBC Run
       Ask, CBC Run Reading, CBC Run or delivered-copies (decisions
-      2a and 2d).
-- [ ] Each of the 4 Output Shapes differs from its state at the
+      2a and 2d)
+      (2026-12-01, `d846df19`: 12 lines in, 28 out from the opening; 0 lines with the five words, by `grep -c`).
+- [x] Each of the 4 Output Shapes differs from its state at the
       opening commit only in its header comment: it names itself one
       of the Backend Kit's files, and its why as
-      `.claude/understanding/shapes-lifecycle.md` (decision 2b).
-- [ ] The change-a-kit-copy Agent Rule's `paths:` holds
+      `.claude/understanding/shapes-lifecycle.md` (decision 2b)
+      (2026-12-01, `d846df19`: 2 lines in, 2 out each, all in the header comment).
+- [x] The change-a-kit-copy Agent Rule's `paths:` holds
       `.claude/shapes/**`, and its Adapted Understanding Text says
-      nothing this makes untrue (decision 2c).
-- [ ] The shapes-lifecycle `understanding.md` names `rule.md` and
+      nothing this makes untrue (decision 2c)
+      (2026-12-01, `c85b2515`: its understanding text read, §2 already true of `.claude/shapes/`; no other text lists its paths, by `git grep`).
+- [x] The shapes-lifecycle `understanding.md` names `rule.md` and
       the 4 Output Shapes where they are kept and where they land;
       its first sources name ADR-0035, ADR-0037 and ADR-0052, the
       ADRs the Agent Rule's footer cited; its open point on how a Kit
       Copy of an Output Shape changes is gone, since the Agent Rule
-      now says it (decision 2a).
-- [ ] The Backend Kit's terms text,
+      now says it (decision 2a)
+      (2026-12-01, `c85b2515`).
+- [x] The Backend Kit's terms text,
       `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`,
       holds entries for Invariant Slice Record Shape, Knowledge on
       Trial and Backend Repo, each searched for a collision before it
       was written. Every Defined Term the five files use has an
       entry, by script. The method glossary is unchanged
-      (decision 3).
-- [ ] `delivery/installs/pure-seed.md` copies `rule.md` to
+      (decision 3)
+      (2026-12-01, `ba85532a`: the bold hits are the two homes and a numbered bold lead; 80 Names matched, the 30 left without an entry bold leads, plurals and labels; 140 entries, sorted).
+- [x] `delivery/installs/pure-seed.md` copies `rule.md` to
       `.claude/rules/shapes-lifecycle.md`, `understanding.md` to
       `.claude/understanding/shapes-lifecycle.md`, and the 4 Output
       Shapes to `.claude/shapes/`. Its copy lines, run into a scratch
-      folder, land each file there (decision 4).
-- [ ] Output Shapes, in CBC backend design, answers its open
+      folder, land each file there (decision 4)
+      (2026-12-01, `7a5b56da`: run under `bash -e` into a scratch folder, all 6 files landed, each identical by `cmp`).
+- [x] Output Shapes, in CBC backend design, answers its open
       question 1 in §3, and the question leaves: the Backend Kit's 4
       Output Shapes are CBC system design's, and reach every Backend
       Repo whatever its stack. §3 no longer points at the waiting
       files' item or the exchange manual for the split. Its header's
-      first source names the Agent Rule in git (decision 5).
-- [ ] TODO's "Bring the Backend Kit's waiting files to Change's way"
+      first source names the Agent Rule in git (decision 5)
+      (2026-12-01, `e52e2876`: its §7 gone, its question the only one; the answer names no layer 3 folder).
+- [x] TODO's "Bring the Backend Kit's waiting files to Change's way"
       lists 7 Instruction Texts, without shapes-lifecycle, and each
       count in it is re-measured by `git grep`, saying how. The
-      map's rows for the 5 files say where each went.
-- [ ] `delivery/README.md` and `ARCHITECTURE.md` name where the
+      map's rows for the 5 files say where each went
+      (2026-12-01, `f220ded3`: 35 lines in 21 files and 9 lines in 9 texts; the same search gives 42 in 23 and 11 in 10 at `bf20032e`).
+- [x] `delivery/README.md` and `ARCHITECTURE.md` name where the
       Agent Rule and the 4 Output Shapes are kept and copied from.
-      Neither says `delivery/method/` holds Output Shapes.
-- [ ] No Living Text points at
+      Neither says `delivery/method/` holds Output Shapes
+      (2026-12-01, `f220ded3`).
+- [x] No Living Text points at
       `delivery/container/.claude/rules/shapes-lifecycle.md` or
       `delivery/method/.claude/shapes/` but by a path in git, by
-      `git grep`.
-- [ ] The layers of knowledge, in keeping knowledge, says nothing
-      this move makes untrue.
-- [ ] TODO's rename item lists each old word this Plan Step decided,
-      as it does at the opening.
-- [ ] `CHANGELOG.md`'s Unreleased section names the move, or the
-      reviewer said it needs no entry.
+      `git grep`
+      (2026-12-01, by `git grep`: only this gate's items, the map's row keys and pinned paths).
+- [x] The layers of knowledge, in keeping knowledge, says nothing
+      this move makes untrue
+      (2026-12-01, `f220ded3`: §3.5 names the Output Shapes' folder as an exception, on the reviewer's word; §3 and §3.3 read, nothing else changed).
+- [x] TODO's rename item lists each old word this Plan Step decided,
+      as it does at the opening
+      (2026-12-01: "this project", Concept Deliverer, CBC Run Ask, CBC Run Reading and the Backend Repo entry, all in `1781871b`'s list).
+- [x] `CHANGELOG.md`'s Unreleased section names the move, or the
+      reviewer said it needs no entry
+      (2026-12-01, `f220ded3`: the method's Added entry edited).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves
+      (2026-12-01: each path in the branch's new lines, by script; 11 name an old place, a pinned path or a shell fragment, on purpose).
+- [x] Every ADR a record cites exists
+      (2026-12-01: ADR-0035, ADR-0037, ADR-0052 and ADR-0091).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill
+      (2026-12-01, by `diff`).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `output-shapes-2026-12-01` follows the commit-messages Agent Skill.
+      about something the Plan Step changed
+      (2026-12-01, by script: 2 hits, neither about this change).
+- [x] New and changed text meets `.claude/rules/writing.md`
+      (2026-12-01: no new title; the changed sentences read once).
+- [x] Every commit on `output-shapes-2026-12-01` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-12-01: 8 before this one, the longest 62).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-12-01, by script).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-12-01: the one fact to TODO's birth item, `76b81f86`).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept
+      (2026-12-01: two Ideas of TODO's rewrite item, `76b81f86`).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-12-01: nothing in it touched by this Plan Step).
+- [-] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*):
+      none is used.
 
 Notes: opened 2026-12-01, the twentieth Plan Step of TODO's "Rewrite
 today's Maintainer Repo into the layers model, by the map", and the
@@ -321,3 +346,6 @@ Stages:
    `CHANGELOG.md`;
 5. the close.
 Noticed for other ideas:
+- the Pure Seed's step 2 strips footers in `.claude/shapes`, which no
+  step has made by then; under `bash -e` it stops there. For TODO's
+  birth item (stage 5). Placed: the birth item's Ideas (`76b81f86`).
