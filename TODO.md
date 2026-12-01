@@ -180,10 +180,12 @@
         stage 3 (2026-12-01, the retrospective pair's Plan Step,
         decision 6).
       - at a move's followers, when a file moves to a different seed
-        commit, the birth's step 7 prompt, which lists what each holds,
-        is read too: it had not named the shapes-lifecycle Agent Rule
-        since the Output Shapes moved (2026-12-01, the same Plan Step,
-        decision 7).
+        commit, the birth's step 7 prompt and its step 6 check, which
+        list what each holds, are read too: the prompt had not named the
+        shapes-lifecycle Agent Rule since the Output Shapes moved
+        (2026-12-01, the same Plan Step, decision 7), and the check has
+        left out what moved since, found only at the visual-comparison
+        Agent Skill's Plan Step (2026-12-01).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
@@ -710,6 +712,12 @@
         4. Under `bash -e` step 2 stops there; pasted by hand it runs
         through (devlog 2026-11-30, night; noticed again 2026-12-01,
         the Output Shapes Plan Step).
+      - the Pure Seed's step 6 check says the second seed commit holds
+        "the method and stack Agent Skills with the method's Output
+        Shapes and their Glossary Names": the shapes-lifecycle Agent
+        Rule, the retrospective pair and the visual-comparison Agent
+        Skill are left out (2026-12-01, the visual-comparison Agent
+        Skill's Plan Step).
       Trigger: TODO's "Rewrite today's Maintainer Repo into the layers
       model, by the map" closed, the waiting files' item with it, and
       TODO's "Consider renaming five noun-named Agent Skills, and the
