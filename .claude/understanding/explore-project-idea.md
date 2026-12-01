@@ -56,6 +56,7 @@ The repo's first commit, the Hygiene Base, sits on main, and main holds nothing 
 
 The brief is what the exploring produces: the text main holds once the exploring is done. It holds:
 
+- the business behind it: who wants it built, what that business does, what it needs, and its goal;
 - the project idea: what it would do;
 - who it is for, and the problem they have;
 - whether it is worth building, and why;
@@ -63,6 +64,8 @@ The brief is what the exploring produces: the text main holds once the exploring
 - what can go wrong, as risks;
 - what is in and what is out, each with its why, so a later reader can tell what can change;
 - what kind of project it is, so the birth can tell which kit fits, or that none does.
+
+The business comes first, because the rest stands on it. Without it, the brief mixes the business that wants the system with the people who use it, and "worth building" has no goal to be weighed against. A project with no business behind it, such as a tool for one person, names whoever wants it built, and why.
 
 Each part is true of any kind of project. The brief came from the text a CBC Run was given before it started (`docs/glossary.md`, *CBC Run Briefing*), and the frozen draft kept its CBC words: "the situation, and what is hostile in it". What is hostile is the world a system defends against (`knowledge/backbone-ideas/cbc-design.md` §4.1, *Environment*), and only a system built by CBC design needs it. So the brief leaves it out. In a Backend Repo, the cbc-framing Agent Skill takes the brief in as the problem as brought, and works out what is hostile from it.
 
