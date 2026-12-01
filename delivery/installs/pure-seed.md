@@ -195,6 +195,10 @@ cp "$design_dir"/output-shapes/*.md .claude/shapes/
 keeping_dir="$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/keeping-knowledge
 cp "$keeping_dir"/shapes-lifecycle/rule.md .claude/rules/shapes-lifecycle.md
 cp "$keeping_dir"/shapes-lifecycle/understanding.md .claude/understanding/shapes-lifecycle.md
+# The one-home Agent Rule is kept among the same Adapted Cases, with its
+# understanding text.
+cp "$keeping_dir"/one-home/rule.md .claude/rules/one-home.md
+cp "$keeping_dir"/one-home/understanding.md .claude/understanding/one-home.md
 # The two Agent Skills for looking back, retrospective and
 # apply-retrospective, and the visual-comparison Agent Skill are kept among
 # the same Adapted Cases, each with its understanding text.
@@ -300,7 +304,7 @@ in two halves:
   the Entry File and README.md;
 - then docs/concept/, eight Agent Skills: the method's, the
   stack's, the two for looking back and visual-comparison; the four Output Shapes and
-  their Agent Rule; their Glossary Names, and the Plan Steps in PLAN.
+  their Agent Rule; the one-home Agent Rule; their Glossary Names, and the Plan Steps in PLAN.
 Every seed commit names that one Delivery Pin. Main holds the
 same files, untracked, on top of the hygiene commit. The branch
 is a receipt, never merged.
