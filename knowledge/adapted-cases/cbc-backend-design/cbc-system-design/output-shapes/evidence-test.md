@@ -5,12 +5,12 @@ comment, the order of its assertions, and the labels on them. Its
 form only. Which adversity a test creates, and which Invariant Slice
 Guarantee it answers, come from the Invariant Slice Record.
 
-<!-- An Output Shape: what a kind of output looks like, its form and never
+<!-- One of the Backend Kit's files, an Output Shape: what a kind of output looks like, its form and never
      its content. Read at an Invariant Slice's Plan Step Gate, never
      while a test is written. How Output Shapes live is
      .claude/rules/shapes-lifecycle.md, and not repeated here. When a
      Red Run counts is the cbc-slice Agent Skill's Stage 3
-     (.claude/skills/cbc-slice/SKILL.md), not this Output Shape's. Why it is as it is: the Adapted Understanding Text of the Backend Kit's Adapted Case for Output Shapes, kept in the Maintainer Repo. -->
+     (.claude/skills/cbc-slice/SKILL.md), not this Output Shape's. Why it is as it is: .claude/understanding/shapes-lifecycle.md. -->
 
 ## What this document controls
 

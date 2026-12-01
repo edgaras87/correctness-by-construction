@@ -3,11 +3,11 @@ paths:
   - ".claude/shapes/**"
 ---
 
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for Output Shapes, a Paths Rule. Why it is as it is: its Adapted Understanding Text, kept in the Maintainer Repo. -->
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for Output Shapes, a Paths Rule. Why it is as it is: .claude/understanding/shapes-lifecycle.md. -->
 
 # Output Shapes
 
-An **Output Shape** says what a kind of output looks like in this project:
+An **Output Shape** says what a kind of output looks like in this Backend Repo:
 its form, never its content. It opens with one line naming what it
 covers:
 
@@ -66,8 +66,8 @@ the Output Shape, is shown before it is made, never applied silently:
 - **The output drifted.** The Output Shape stands; the output is brought
   to it.
 - **The Output Shape was wrong here.** The output stands; the Output Shape
-  changes: a project's own in place, a delivered one under
-  the delivered-copies Agent Rule (`.claude/rules/delivered-copies.md`, rule 2, *A copy may be edited in place…*).
+  changes: this Backend Repo's own in place, a Kit Copy as a Copy
+  Change, under the change-a-kit-copy Agent Rule (`.claude/rules/change-a-kit-copy.md`).
 - **Each had something.** The Output Shape takes what the output found,
   and the output is brought to the changed Output Shape.
 - **The output is a different kind.** Both stand, and a new Output Shape
@@ -85,36 +85,20 @@ the Red Run.
 
 When an Output Shape is written or changed so that it names such a part,
 the Agent Skill that runs the work is checked. If the Agent Skill does not ask
-for that part, it is changed too, under the delivered-copies Agent Rule
-(`.claude/rules/delivered-copies.md`, rule 2, *A copy may be edited in place…*).
+for that part, it is changed too: a Kit Copy as a Copy Change, under
+the change-a-kit-copy Agent Rule (`.claude/rules/change-a-kit-copy.md`).
 Otherwise the Plan Step Gate finds the part missing when it is too late to
 produce, and the work must be redone.
 
 ## 5. Offering an Output Shape back
 
-An Output Shape this project wrote reaches the Concept Deliverer when a CBC Run Ask under
-TODO's *To the deliverer* offers it. The Concept Deliverer reads it at its
-next CBC Run Reading. An Output Shape marks what any project would want (its
-skeleton) apart from this project's example (its illustration), so
-the Concept Deliverer can take one and leave the other. How an edit reaches
-the Concept Deliverer is the delivered-copies Agent Rule's
-(`.claude/rules/delivered-copies.md`, rule 4, *At every Plan Step's close…*).
+An Output Shape this Backend Repo wrote is Knowledge on Trial: a
+text's form, used before it is judged. It reaches the Maintainer Repo
+when it is handed over at this Backend Repo's close. An Output Shape
+marks what any project would want (its skeleton) apart from this
+Backend Repo's example (its illustration), so the Maintainer Repo can
+take one and leave the other.
 
 ## 6. What this does not govern
 
 The Plan Step Gate items themselves, and how a Plan Step carries them.
-
----
-
-## Decisions
-
-- ADR-0035 — written in CBC Run 3 from its own lived work
-  and taken here reshaped: the holder is named as the Concept Deliverer,
-  which the CBC Run's `delivered-copies.md` names, and the role-name it
-  arrived under is not adopted
-- ADR-0037 — shapes are a convention; this Agent Rule derives from its
-  manual, keeps the definition because a CBC Run cannot open the manual,
-  and says that an Output Shape states form and never its lifecycle
-- ADR-0052 — one place, read at the Plan Step Gate; Output Shapes travel as
-  copies; the look before an Output Shape is written; four endings; an Output Shape
-  that names work is asked for by its Agent Skill

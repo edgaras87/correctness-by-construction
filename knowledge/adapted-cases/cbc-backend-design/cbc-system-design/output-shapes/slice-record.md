@@ -5,10 +5,10 @@ Invariant Slice Guarantee Block is written. Their form, never their
 content: what an Invariant Slice Guarantee says comes from the
 attack, and what holds it comes from the plan.
 
-<!-- An Output Shape: what a kind of output looks like, its form and never
+<!-- One of the Backend Kit's files, an Output Shape: what a kind of output looks like, its form and never
      its content. Read at an Invariant Slice's Plan Step Gate, never
      while the Invariant Slice Record is written. How Output Shapes live is
-     .claude/rules/shapes-lifecycle.md, and not repeated here. Why it is as it is: the Adapted Understanding Text of the Backend Kit's Adapted Case for Output Shapes, kept in the Maintainer Repo. -->
+     .claude/rules/shapes-lifecycle.md, and not repeated here. Why it is as it is: .claude/understanding/shapes-lifecycle.md. -->
 
 ## What this document controls
 
