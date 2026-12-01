@@ -19,14 +19,16 @@ Borrowed:
 | CBC Framing | `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms* |
 | Exploration Repo | `.claude/understanding/explore-project-idea.md` §1, *Its Defined Terms* |
 | Falsifiable Promise | `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms* |
+| Hygiene Base | `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 
 ## Stage 1 — make the repo
 
 1. **Hear the project idea** as the human tells it. The human decides it is worth a repo, and names it.
 2. **Make the repo** at `~/IdeaProjects/<name>`, with `git init -b exploring`. Main does not exist until Stage 3.
-3. **Make the first commit** on `exploring`: `BRIEF.md`, holding the project idea in the human's words, and nothing else.
-4. **Write its register row** in `ARCHITECTURE.md` §2.5's table, in the Maintainer Repo: its name, where it lives, and the state *exploring*. Commit it there.
+3. **Make the first commit** on `exploring`: the Hygiene Base's three files, copied from `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/repo-hygiene/`, and nothing else.
+4. **Commit the brief** on top: `BRIEF.md`, holding the project idea in the human's words.
+5. **Write its register row** in `ARCHITECTURE.md` §2.5's table, in the Maintainer Repo: its name, where it lives, and the state *exploring*. Commit it there.
 
 ## Stage 2 — explore
 
@@ -41,7 +43,7 @@ Borrowed:
 On the human's word that the brief is finished:
 
 1. **Write the lessons first:** each dead end and each rejected option, with its why, in what main will keep.
-2. **Build a clean branch** beside `exploring`, holding the brief in clean commits. Never rewrite `exploring`.
+2. **Build a clean branch** from the first commit, beside `exploring`, holding the brief in clean commits. Never rewrite `exploring`.
 3. **Make main once,** at the clean branch's tip, after the human approves it.
 4. **Delete the clean branch.** Keep `exploring` local, never pushed.
 5. **Set the register row's state** to *brief done*.

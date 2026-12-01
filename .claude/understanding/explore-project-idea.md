@@ -27,6 +27,7 @@ Borrowed:
 | CBC Framing | `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms* |
 | Failure Case | `temp/common-ground/common-ground-problem.md`, *Defined Terms* |
 | Falsifiable Promise | `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms* |
+| Hygiene Base | `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Knowledge on Trial | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
@@ -49,6 +50,7 @@ The repo's first commit sits on `exploring`, and main does not exist yet. The ex
 - **The untidy work never reaches main.** The Backend Repo starts from a clean brief.
 - **The lessons do.** Before the cleanup, each dead end and each rejected option is written, with its why, in what main keeps. The cleanup drops commits, never lessons (Failure Case 9).
 - **`exploring` is never rewritten,** and stays local. The clean branch is built beside it.
+- **The Hygiene Base comes first.** Every repo carries it from its first commit (`knowledge/backbone-ideas/repo-hygiene.md` §2, *The three files*). So the first commit holds it alone, and the clean branch starts from it.
 
 ## 4. What the brief holds
 
