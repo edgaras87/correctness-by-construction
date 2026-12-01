@@ -3,7 +3,7 @@
 <!--
 What it is: a Problem Domain Idea of CBC backend design, the Backend Repos' Problem Domain, and its one home (knowledge/backbone-ideas/layers-of-knowledge.md §3.2, The Problem Domain layer). Still a draft and a trial: practice changes it.
 What it stands on: no Backbone Idea. Only CBC backend design works by it; the Maintainer Repo has never looked back (temp/rewrite-map.md §10, Shared questions, QUESTION-7). It goes up to layer 1 when a second Problem Domain works by it.
-What stands on it: the Backend Kit's two Adapted Cases for looking back, whose Instruction Texts are the retrospective and apply-retrospective Agent Skills, delivery/container/.claude/skills/retrospective/SKILL.md and delivery/container/.claude/skills/apply-retrospective/SKILL.md.
+What stands on it: the Backend Kit's two Adapted Cases for looking back, whose Instruction Texts are the retrospective and apply-retrospective Agent Skills, each beside its Adapted Understanding Text: knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/retrospective/ and knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/apply-retrospective/.
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
 Its first sources, input and not rules: the retrospective manual, docs/conventions/retrospective/README.md, deleted on 2026-11-28, its last state in git at d53123af: its opening; What it is for; §1 to §4, with their stories, devlog 2026-10-15 and devlog 2026-10-29.
 The decision behind them: ADR-0054.
@@ -28,6 +28,7 @@ Borrowed:
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Commit Plan | `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms* |
+| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Entry File | `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
@@ -84,6 +85,7 @@ Applying improves what the Backend Repo hands over, without changing what it pro
 
 - Apply what improves what the Backend Repo hands over: a plainer sentence, a fact kept once and linked.
 - What changes how a Plan Step runs waits for the next Backend Repo. This one's Plan Steps are closed.
+- A lesson that lands in a Kit Copy is made there as a Copy Change, even one only the next Backend Repo uses: a Kit Copy left as it is keeps saying the old thing (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*). A lesson only the Maintainer Repo can land stays in `RETRO.md`, read back from main.
 - History is never touched (`knowledge/backbone-ideas/one-home.md` §3, *A fact and its home*). A record that later Plan Steps were built on changes only by a dated revision entry.
 - New proof is not this Plan Step's. A test written now was never seen to fail, so it proves nothing yet. A gap found here is listed, and the human decides whether it earns a Plan Step of its own.
 - The order of the commits follows influence. Removing repeats goes before rewriting, so no text is polished and then deleted. Owners go before the records that summarize them, the README last of these. The plain-words rewrite comes after all of them.
