@@ -43,7 +43,7 @@ and lands at `.claude/rules/one-home.md`, its understanding text at
 `.claude/understanding/one-home.md`.
 
 The Backend Kit's two Agent Skills for looking back, retrospective and
-apply-retrospective, and its visual-comparison and commit-plan Agent Skills are kept in the layers too, each with its
+apply-retrospective, and its visual-comparison, commit-plan and commit-messages Agent Skills are kept in the layers too, each with its
 understanding text, at
 `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/<name>/`.
 The birth copies each to `.claude/skills/<name>/`, and its
@@ -67,12 +67,12 @@ They are never delivered again
 
 ### 2.2 Pinned copies
 
-- the Container Group's convention Agent Skills, Agent Rules and
-  Approach on Trial;
+- the Container Group's convention Agent Rules and Approach on
+  Trial;
 - the five Agent Skills of the Backend Kit's CBC system design, and
   its 4 Output Shapes, with the shapes-lifecycle Agent Rule;
 - the Backend Kit's two Agent Skills for looking back, and its
-  visual-comparison and commit-plan Agent Skills;
+  visual-comparison, commit-plan and commit-messages Agent Skills;
 - the Backend Kit's one-home Agent Rule;
 - each group's delivered Glossary Names, in `docs/glossary/`;
 - the concept (§3, *The one exception*).
