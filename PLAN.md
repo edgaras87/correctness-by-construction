@@ -151,7 +151,7 @@ Adapted Understanding Text, under
 `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/`; the
 old words in it gone; a birth installs it at the path a Backend Repo
 reads it from today.
-Now: stage 1, the move.
+Now: stage 3, the followers.
 Gate:
 
 **At the opening.**
@@ -287,3 +287,7 @@ Stages:
    and the map, the layers text;
 4. the close.
 Noticed for other ideas:
+- the birth's step 6 still says the second seed commit holds "the
+  method and stack Agent Skills with the method's Output Shapes and
+  their Glossary Names", untrue since the retrospective pair moved:
+  for TODO's birth item, beside the Pure Seed's other misses.

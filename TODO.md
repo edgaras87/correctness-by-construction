@@ -726,7 +726,7 @@
       Context: the Backend Kit's files that hold today's way, or wait
       to move, stay as they are until they first leave the Maintainer
       Repo, since nothing reads them in their new form before (ADR-0091;
-      the exchange manual's Plan Step, decisions B and I). The 5
+      the exchange manual's Plan Step, decisions B and I). The 4
       Instruction Texts in `delivery/container/` move beside their
       Adapted Understanding Texts; the delivered-copies Agent Rule goes;
       the Pure Seed delivers Change's two Adapted Cases for a Backend Repo, change-a-kit-copy and take-the-kit-update, which it does not copy today, and writes `.claude/kit-version.md` (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.6, *Take the Kit Update*, item 4);
@@ -734,7 +734,7 @@
       today's way; 32 lines in 20 shipped files name the
       delivered-copies Agent Rule and follow, by `git grep -c
       delivered-copies -- delivery knowledge/adapted-cases` on
-      2026-12-01. The 6 lines in 6 understanding texts that say a
+      2026-12-01. The 5 lines in 5 understanding texts that say a
       file moves "the first time the Backend Kit's files leave", by
       `git grep -c` of that phrase in `knowledge/adapted-cases` on
       2026-12-01, change with this item, as does this Context's "until they first leave":
@@ -756,7 +756,8 @@
       - the five CBC Agent Skills took their place in layer 3
         (2026-11-30, their Plan Steps), the Output Shapes with
         their Agent Rule (2026-12-01, the Output Shapes Plan Step), and
-        the retrospective pair (2026-12-01, its Plan Step); the
+        the retrospective pair (2026-12-01, its Plan Step), and the
+        visual-comparison Agent Skill (2026-12-01, its Plan Step); the
         method's and the stack's glossaries are still copied from
         `delivery/` as they are.
       Trigger: due now, worked within TODO's "Rewrite today's
