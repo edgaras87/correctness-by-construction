@@ -5,10 +5,11 @@ What it is: one of the Backend Kit's files, the Adapted Understanding Text of it
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/commit-messages-in-cbc-backend-design.md, kept in the Maintainer Repo. The rules this Adapted Case shares with every repo, and why each is so, are there and in the Backbone Idea it adapts.
 What stands on it: .claude/skills/commit-messages/SKILL.md, its Instruction Text, an Agent Skill.
 Its first source, input and not rules: the commit-messages manual, docs/conventions/commit-messages/README.md, deleted on 2026-11-27, its last state in git at 47007e1b: Why it arrives this way; from What it is for, why the rule is opened at the commit.
+The decisions behind it: ADR-0038, ADR-0049 and ADR-0083.
 It never loads; it is read when its Instruction Text changes.
 -->
 
-This text says why commit messages reach this repo's agent as an Agent Skill, and why two other rules sit in it. Each Defined Term here is defined in the Backend Kit's Defined Terms.
+This text says why commit messages reach this Backend Repo's agent as an Agent Skill, and why two other rules sit in it. Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 ## 1. Why an Agent Skill
 
