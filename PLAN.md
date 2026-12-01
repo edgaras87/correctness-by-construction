@@ -151,7 +151,7 @@ Text, under
 `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/`; the
 old words in it gone; a birth installs it at the path a Backend Repo
 reads it from today.
-Now: stage 3, the followers.
+Now: stage 4, the close.
 Gate:
 
 **At the opening.**
@@ -166,86 +166,110 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/one-home/`
+- [x] `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/one-home/`
       holds `understanding.md` and `rule.md`, and nothing else.
       `delivery/container/.claude/rules/one-home.md` is gone
-      (decision 1).
-- [ ] `rule.md` differs from the Agent Rule at this Plan Step's
+      (decision 1)
+      (2026-12-01, `b0933dba`: by `ls`, 2 files in the folder; the old file gone).
+- [x] `rule.md` differs from the Agent Rule at this Plan Step's
       opening commit only by: its header names
       `.claude/understanding/one-home.md`; its Decisions footer is
       gone; the lines of decisions 2 and 3. No line of it says Concept
       Deliverer, "this project" or "delivered", by `grep -i`, and
-      Living Text is bold nowhere in it.
-- [ ] Rule 6 reads "this Backend Repo writes" and "A Kit Copy has
-      none: its decisions are the Maintainer Repo's" (decision 2).
-- [ ] The understanding text's header names its `rule.md` beside it,
+      Living Text is bold nowhere in it
+      (2026-12-01, `b0933dba`: 0 lines with the three and 0 bold Living Text, by `grep -ci`; 5 lines in, 17 out from the opening, by `git diff --stat`).
+- [x] Rule 6 reads "this Backend Repo writes" and "A Kit Copy has
+      none: its decisions are the Maintainer Repo's" (decision 2)
+      (2026-12-01, `b0933dba`).
+- [x] The understanding text's header names its `rule.md` beside it,
       and where it lands; names ADR-0053, ADR-0065, ADR-0070, ADR-0078
       and ADR-0079 as the decisions behind it; and no longer says it
       moves "the first time the Backend Kit's files leave". Its
       opening line reads "this Backend Repo's agent"
-      (decisions 1 and 2).
-- [ ] The Backend Kit's terms text,
+      (decisions 1 and 2)
+      (2026-12-01, `b0933dba` and `a728109e`; where it lands only, as its precedent was ticked: decision 5).
+- [x] The Backend Kit's terms text,
       `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`,
       has one entry added, Living Text, its home
       `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms*,
       and nothing else changed. Every other Defined Term `rule.md` and
       its understanding text use has an entry, by script, but those
-      TODO's rename item names as having none (decision 3).
-- [ ] TODO's rename item names Approach on Trial among the Defined
-      Terms with no entry (decision 3).
-- [ ] `delivery/installs/pure-seed.md` copies `rule.md` to
+      TODO's rename item names as having none (decision 3)
+      (2026-12-01, `a728109e`: 1 line in, by `git diff --stat` from `9a3f109b`; by script, every Name matched but Approach on Trial and Backbone Idea, the rest titles, plurals and sentence starts).
+- [x] TODO's rename item names Approach on Trial among the Defined
+      Terms with no entry (decision 3)
+      (2026-12-01, `ae098587`).
+- [x] `delivery/installs/pure-seed.md` copies `rule.md` to
       `.claude/rules/one-home.md` and `understanding.md` to
       `.claude/understanding/one-home.md`, in the second seed commit.
       Its copy lines, run into a scratch folder, land each file
       identical to its source. Its step 7 prompt names the one-home
-      Agent Rule in the second half (decision 1).
-- [ ] `delivery/README.md` names where the Agent Rule is kept and
+      Agent Rule in the second half (decision 1)
+      (2026-12-01, `368eca66`: run into a scratch folder after the container's copy, both files landed, each identical by `cmp`).
+- [x] `delivery/README.md` names where the Agent Rule is kept and
       copied from, and its list of pinned copies places it.
-      `ARCHITECTURE.md` says nothing this move makes untrue.
-- [ ] No Living Text points at
+      `ARCHITECTURE.md` says nothing this move makes untrue
+      (2026-12-01, `368eca66`: §1 and §2.2; `ARCHITECTURE.md` §2.3 read, true of the writing and delivered-copies Agent Rules, the one-home Agent Rule never named there).
+- [x] No Living Text points at
       `delivery/container/.claude/rules/one-home.md` but by a path in
       git, by `git grep`; each pointer followed in the move's commit
-      (decision 1).
-- [ ] TODO's "Bring the Backend Kit's waiting files to Change's way"
+      (decision 1)
+      (2026-12-01, `b0933dba`, by `git grep`: only this gate's items, the map's row key, and the first source, now in git at `f6dbb82e`).
+- [x] TODO's "Bring the Backend Kit's waiting files to Change's way"
       lists 3 Instruction Texts, without this one, and each count in
       it is re-measured by `git grep`, saying how. TODO's birth item's
       Idea on the step 6 check names the one-home Agent Rule. The
-      map's row for the file says where it went.
-- [ ] The layers of knowledge, in keeping knowledge, says nothing
-      this move makes untrue.
-- [ ] Our own copy, `.claude/rules/one-home.md`, is unchanged.
-- [ ] `CHANGELOG.md` is unchanged: no entry, on the reviewer's word
-      (decision 4).
+      map's row for the file says where it went
+      (2026-12-01, `ae098587` and `b0933dba`: 4 lines in 4 texts, against 5 in 5 at `9a3f109b`; 32 lines in 20 files naming the delivered-copies Agent Rule, unchanged).
+- [x] The layers of knowledge, in keeping knowledge, says nothing
+      this move makes untrue
+      (2026-12-01: its three rows on one home read, in §3's tables; nothing changed).
+- [x] Our own copy, `.claude/rules/one-home.md`, is unchanged
+      (2026-12-01, by `git diff` from `9a3f109b`: no change).
+- [x] `CHANGELOG.md` is unchanged: no entry, on the reviewer's word
+      (decision 4)
+      (2026-12-01, by `git diff` from `9a3f109b`: no change).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves
+      (2026-12-01, by script over the lines added since `9a3f109b`: all resolve but the map row's `docs/conventions/facts-in-sync/`, a deleted manual, its cell older than this Plan Step).
+- [x] Every ADR a record cites exists
+      (2026-12-01, by `ls docs/adr/`: ADR-0039, ADR-0053, ADR-0065, ADR-0070, ADR-0078 and ADR-0079).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill
+      (2026-12-01, by `cmp`: the two worked examples identical).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `one-home-2026-12-01` follows the commit-messages Agent Skill.
+      about something the Plan Step changed
+      (2026-12-01, by `grep -iw` over the lines added since `9a3f109b`: none).
+- [x] New and changed text meets `.claude/rules/writing.md`
+      (2026-12-01, each change read at its staging).
+- [x] Every commit on `one-home-2026-12-01` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-12-01, by script: 5 subjects to `ae098587`, longest 60; this commit adds one).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-12-01, by `git show --name-only` of each commit: none touches `.claude/` or `CLAUDE.md` at the root).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-12-01: none noticed).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept
+      (2026-12-01: none written, on the reviewer's word: decision 6).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-12-01: read; no line names the one-home Agent Rule or the container, nothing changed).
+- [x] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*)
+      (2026-12-01: none used).
 
 Notes: opened 2026-12-01, the twenty-third Plan Step of TODO's
 "Rewrite today's Maintainer Repo into the layers model, by the map",
@@ -298,6 +322,14 @@ Found at the opening:
   already in the rename item's list; Concept Deliverer, which goes;
 - none of the map's §8 rows lands with the Agent Rule;
 - our own copy already stands in layer 4, in `.claude/`.
+Decisions during the work, each on the reviewer's word:
+5. the gate's item on the understanding text's header is ticked as
+   its precedent, the visual-comparison Agent Skill's, was: the
+   header names where the rule lands, never `rule.md` beside it,
+   which is untrue in a Backend Repo;
+6. no lesson written: the divergence was small, raised before
+   staging, and the last Plan Step's lesson held, every pointer
+   followed in the move's commit with no conflict.
 Stages:
 1. the move, with decisions 1 to 3 in the moved file, and the old
    path's pointers;
