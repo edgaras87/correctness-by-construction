@@ -45,12 +45,12 @@ Any kind of project can be explored: a backend, a frontend, a data tool. Only th
 
 ## 3. The exploring branch
 
-The repo's first commit sits on `exploring`, and main does not exist yet. The exploring is untidy: options tried, dropped, taken up again. Main is made once, from a clean branch, when the human says the brief is finished. So:
+The repo's first commit, the Hygiene Base, sits on main, and main holds nothing more yet. The brief is worked on `exploring`. The exploring is untidy: options tried, dropped, taken up again. Main moves once, to a clean branch, when the human says the brief is finished. So:
 
 - **The untidy work never reaches main.** The Backend Repo starts from a clean brief.
 - **The lessons do.** Before the cleanup, each dead end and each rejected option is written, with its why, in what main keeps. The cleanup drops commits, never lessons (Failure Case 9).
 - **`exploring` is never rewritten,** and stays local. The clean branch is built beside it.
-- **The Hygiene Base comes first.** Every repo carries it from its first commit (`knowledge/backbone-ideas/repo-hygiene.md` §2, *The three files*). So the first commit holds it alone, and the clean branch starts from it.
+- **The Hygiene Base comes first.** Every repo carries it from its first commit (`knowledge/backbone-ideas/repo-hygiene.md` §2, *The three files*). It is the same in every repo and no part of the exploring, so it sits on main from the start. `exploring` and the clean branch are both cut from it.
 
 ## 4. What the brief holds
 
