@@ -682,9 +682,11 @@
         and says the problem arrives later; at this birth the brief is
         already on main.
       Trigger: TODO's "Rewrite today's Maintainer Repo into the layers
-      model, by the map" closed, the waiting files' item with it: the
-      birth delivers the Backend Kit as the layers model has it
-      (2026-12-01, the reviewer).
+      model, by the map" closed, the waiting files' item with it, and
+      TODO's "Consider renaming five noun-named Agent Skills, and the
+      Backend Kit's old words" closed: the birth delivers the Backend
+      Kit as the layers model has it, its words decided (2026-12-01,
+      the reviewer).
       See: devlog 2026-09-26, evening; and 2026-09-30, night,
       later, where `pure-seed.md` was brought up to date for it;
       devlog 2026-12-01, the close of "The first Exploration Repo,
@@ -750,9 +752,13 @@
       Run Briefing and Glossary Name, "CBC Run" on 73 lines in 24
       layer-3 files besides cbc-framing's, 58 of them in the stack's
       three, by `git grep` on 2026-11-30. Each is retired, renamed, or kept with an
-      entry in the Backend Kit's terms text, across the whole Backend
-      Kit at once, so it never disagrees with itself (2026-11-30, the
-      cbc-framing Plan Step's stage 1). The same pass settles one form
+      entry in the Backend Kit's terms text. A word is decided for the
+      whole Backend Kit when a Plan Step first meets it, and applied
+      in that Plan Step's files; this pass applies each decided word
+      to the files not yet touched, and decides the words none has
+      met. Nothing ships before the rewrite closes, so a half-changed
+      Backend Kit never reaches a Backend Repo (2026-12-01, the
+      reviewer). The same pass settles one form
       for the Backend Repo in every Backend Kit text: "this repo", on
       58 lines in 26 layer-3 files besides cbc-framing's, reads as the
       Maintainer Repo when read here; "this Backend Repo" reads right
@@ -762,6 +768,28 @@
       Problem Domain and Records Table have none, most in the
       understanding texts' headers (2026-11-30, the cbc-slice Plan
       Step's close).
+      Decided so far, each for the whole Backend Kit:
+      - cbc-framing becomes `frame-the-system`, and cbc-slice
+        `build-the-next-slice`; commit-messages, commit-plan and
+        visual-comparison keep their names (2026-11-30, the reviewer;
+        `TODO-CONVERSATION-MEMORY.md` §37);
+      - "CBC Run", where it means the reader's own repo, becomes
+        "this Backend Repo"; it stays where it names a real past CBC
+        Run, and the terms text's entry is narrowed to the repos born
+        before 2026-11-29 (2026-11-30, the reviewer; §37);
+      - "this project", and "this repo" where it means the reader's
+        own repo, become "this Backend Repo" (2026-12-01, the
+        reviewer; first met in the Output Shapes Plan Step);
+      - "Concept Deliverer" becomes "Maintainer Repo" (2026-12-01,
+        the reviewer; the same Plan Step);
+      - "CBC Run Ask" and "CBC Run Reading" are retired with today's
+        exchange (ADR-0091): what a Backend Repo hands back is a Copy
+        Change, or Knowledge on Trial handed over at its close, and
+        the Maintainer Repo reads it back (2026-12-01, the reviewer;
+        the same Plan Step);
+      - "Backend Repo" gets an entry in the terms text (2026-12-01,
+        the reviewer; first written in the same Plan Step).
+      Open: the compound Names, §37's decision 3b.
       Ideas:
       - the brief replaces the CBC Run Briefing as cbc-framing's input:
         an Exploration Repo hands framing its `BRIEF.md` (2026-11-30,
@@ -771,11 +799,9 @@
         main, that is a second copy. A frozen record, or a pointer to
         `BRIEF.md`: decided in the same pass, or when cbc-framing first
         runs in a born Exploration Repo (the same Plan Step).
-      Trigger: the first Backend Repo's run shows a name that misleads
-      it, or the five CBC Agent Skills' restyle, whichever comes
-      first: the restyle changes the same lines. That repo is born
-      before this sweep, from the files as they stand; a rename then
-      reaches its copies too (2026-11-30, the reviewer).
+      Trigger: due before the first Backend Repo's birth, which waits
+      for it (2026-12-01, the reviewer); or the five CBC Agent Skills'
+      restyle, if it comes first: the restyle changes the same lines.
       See: devlog 2026-11-29, the conventions manual's Plan Step;
       `TODO-CONVERSATION-MEMORY.md` §37, *The Backend Kit's old words*.
 
