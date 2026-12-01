@@ -195,6 +195,14 @@ cp "$design_dir"/output-shapes/*.md .claude/shapes/
 keeping_dir="$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/keeping-knowledge
 cp "$keeping_dir"/shapes-lifecycle/rule.md .claude/rules/shapes-lifecycle.md
 cp "$keeping_dir"/shapes-lifecycle/understanding.md .claude/understanding/shapes-lifecycle.md
+# The two Agent Skills for looking back, retrospective and
+# apply-retrospective, are kept among the same Adapted Cases, each with its
+# understanding text.
+for s in retrospective apply-retrospective; do
+  mkdir -p .claude/skills/$s
+  cp "$keeping_dir"/$s/SKILL.md .claude/skills/$s/
+  cp "$keeping_dir"/$s/understanding.md .claude/understanding/$s.md
+done
 # Their footers are stripped, as the container's were in step 2.
 find .claude/skills .claude/rules .claude/shapes .claude/approaches-on-trial \
   -name '*.md' -exec python3 -c '
@@ -290,9 +298,9 @@ shows it. It holds one delivery from correctness-by-construction,
 in two halves:
 - first, the records, the container's Work Approaches and the two composed files,
   the Entry File and README.md;
-- then docs/concept/, five method and stack Agent Skills, the
-  method's four Output Shapes, their Glossary Names, and the Plan
-  Steps in PLAN.
+- then docs/concept/, seven Agent Skills: the method's, the
+  stack's and the two for looking back; the four Output Shapes and
+  their Agent Rule; their Glossary Names, and the Plan Steps in PLAN.
 Every seed commit names that one Delivery Pin. Main holds the
 same files, untracked, on top of the hygiene commit. The branch
 is a receipt, never merged.
