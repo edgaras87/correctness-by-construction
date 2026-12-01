@@ -3,7 +3,7 @@ name: visual-comparison
 description: Settle how a structure is shown: a picture, a table or a plain list. Write down what the reader must get, and render every candidate against it. Use when a diagram might be the answer, including deciding it should not be.
 ---
 
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for visual comparison, an Agent Skill. Why it is as it is: its Adapted Understanding Text, kept in the Maintainer Repo. -->
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for visual comparison, an Agent Skill. Why it is as it is: .claude/understanding/visual-comparison.md. -->
 
 # Visual Comparison
 
@@ -103,9 +103,10 @@ name the case, it is not an entry yet.
 - **The dialect built for the job can be the one that fails.**
   Mermaid `block-beta` is meant for stacked blocks and lost both
   the arrow labels and the vertical order. `sequenceDiagram` is
-  meant for handoffs between actors and had to draw a read-only
-  CBC Run Reading as an arrow into the other repo. That asserted the opposite
-  of the rule the exchange existed to keep: a CBC Run Reading writes nothing in the CBC Run. A picture that states
+  meant for handoffs between actors and had to draw the Maintainer
+  Repo's read-only reading of a Backend Repo as an arrow into the other
+  repo. That asserted the opposite of the rule the exchange existed to
+  keep: the reading writes nothing in the Backend Repo. A picture that states
   the opposite of the truth is worse than no picture.
 
 - **A requirement no candidate can hold is evidence about the
@@ -118,7 +119,7 @@ name the case, it is not an entry yet.
   carries text between them, not as a place.
 
 - **Asked for a picture, the comparison is not always what is wanted.**
-  An Idea Model written in prose was asked for a diagram of it. The comparison
+  A model written in prose was asked for a diagram of it. The comparison
   was reached for, and most of it was not run:
   - no non-picture candidate;
   - requirements written after the first candidate was built;
@@ -140,24 +141,8 @@ name the case, it is not an entry yet.
 
 ## 5. What this does not do
 
-- It does not choose a notation for this project. The Mermaid in
+- It does not choose a notation for this Backend Repo. The Mermaid in
   its cases is the Maintainer Repo's provisional trial. It is
-  not delivered. This project decides its own forms.
+  not delivered. This Backend Repo decides its own forms.
 - It does not run on a schedule, and it is not a review of forms
   already settled.
-
----
-
-## Decisions
-
-- ADR-0027 — the comparison is a method that worked once;
-  recorded, not adopted, with the second format question as the
-  trigger for asking whether it becomes a rule
-- ADR-0027, decision 2 — §4's "using a dialect is not fighting
-  it": a candidate that needs the layout fought has lost
-- ADR-0027, decision 3 — §5's Mermaid trial, provisional and not
-  delivered
-- ADR-0028 — the trigger fired; this Agent Skill is its answer, and §4
-  growing or not is the test of the objection it records
-- ADR-0030 — the general method separated out; §4's discipline
-  line and §1's rule that the set holds a non-picture are from it
