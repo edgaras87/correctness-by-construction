@@ -83,13 +83,14 @@ and CBC design, in CBC backend design,
 what a backend adds.
 
 - **Canonical here.** The two texts are the concept's canonical text.
-  `concept/`, five chapters, `concept/00-cbc.md` first, follows them
-  and is what ships: a CBC Run's `docs/concept/` holds a copy. Whether
+  `concept/`, five chapters, `concept/00-cbc.md` first, is the text
+  they were written from, kept as it stood then, and is what ships: a
+  CBC Run's `docs/concept/` holds a copy. Whether
   it is retired, and what a Backend Repo's reader gets in its place,
   is open
   (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3, *The layers*, the Backend Kit's item 5).
   What a project repo may do to its copy is Change's
-  (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*). The concept changes only here: in the two texts first, then in `concept/`.
+  (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*). The concept changes only here, in the two texts. `concept/` changes only when a term it uses changes in them.
 - **Imported once.** The chapters came from the archive repo,
   `system-design-method`, at its commit `fe0075d`. The copy there is
   a frozen snapshot, never a source.

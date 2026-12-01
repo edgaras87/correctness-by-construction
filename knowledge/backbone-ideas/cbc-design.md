@@ -4,10 +4,10 @@
 What it is: a Backbone Idea, bound to no Problem Domain, and its one home (knowledge/backbone-ideas/layers-of-knowledge.md §3.1, The Backbone Idea layer).
 Its place in the repo: knowledge/backbone-ideas/ (ADR-0084).
 Its first sources, input and not rules:
-- the concept, concept/, its five chapters, in git at 71c1fcdc (PLAN.md, the concept split's Plan Step, decisions A and B);
+- the concept, concept/, its five chapters, in git at 71c1fcdc (PLAN.md, the concept split's Plan Step, decisions A and B). concept/ stays shipped, kept as it stood then, and changes only when a term it uses changes here (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md §3, The layers, the Backend Kit's item 5);
 - the concept's Names, delivery/method/docs/glossary/method.md, The concept's, in git at 71c1fcdc, for its Defined Terms;
 - the three Agent Skills of the stack, cbc-bootstrap, infra-establish and infra-serve, and the cbc-slice Agent Skill's System Readiness, in git at a9042901, for §7.
-What stands on it: knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md, its Problem Domain Idea of CBC backend design, which points here and never retells it. concept/, still shipped, follows the two (PLAN.md, the concept split's Plan Step, decision A).
+What stands on it: knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md, its Problem Domain Idea of CBC backend design, which points here and never retells it.
 How it is edited:
 - It gives no example from one Problem Domain's work. Its examples are its Problem Domain Ideas'.
 - Its sections keep the concept's words, but for a word bound to one kind of system.

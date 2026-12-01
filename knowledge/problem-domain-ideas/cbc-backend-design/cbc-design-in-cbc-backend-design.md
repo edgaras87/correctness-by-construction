@@ -3,10 +3,10 @@
 <!--
 What it is: a Problem Domain Idea of CBC backend design, the Backend Repos' Problem Domain, and its one home (knowledge/backbone-ideas/layers-of-knowledge.md §3.2, The Problem Domain layer).
 What it stands on: knowledge/backbone-ideas/cbc-design.md, the Backbone Idea it is adapted from. It adapts that document, and never retells it.
-What stands on it: concept/, still shipped to each Backend Repo, follows the two (PLAN.md, the concept split's Plan Step, decision A). The Backend Kit's Adapted Cases for CBC system design are written from it once they are rewritten into the layers.
+What stands on it: the Backend Kit's Adapted Cases for CBC system design, in knowledge/adapted-cases/cbc-backend-design/cbc-system-design/.
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
 Its first sources, input and not rules:
-- the concept, concept/, its five chapters, in git at 71c1fcdc: its examples and its claims bound to software (PLAN.md, the concept split's Plan Step, decision B);
+- the concept, concept/, its five chapters, in git at 71c1fcdc: its examples and its claims bound to software (PLAN.md, the concept split's Plan Step, decision B). concept/ stays shipped to each Backend Repo, kept as it stood then, and changes only when a term it uses changes here (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md §3, The layers, the Backend Kit's item 5);
 - the three Agent Skills of the stack, cbc-bootstrap, infra-establish and infra-serve, and the cbc-slice Agent Skill's System Readiness, in git at a9042901, for §7.
 How it is edited: its sections follow CBC design's, and hold only what a backend adds to each. No Rules paragraphs, as in CBC design: the concept states its rules in its sentences.
 -->

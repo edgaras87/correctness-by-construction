@@ -427,10 +427,13 @@
       Context: the concept itself is split, into CBC design and its
       backend case, and the five CBC Agent Skills are moved into
       layer 3, each standing on the backend case (2026-11-29 and
-      2026-11-30, their Plan Steps). `concept/` stays shipped,
-      unchanged, following the two texts: the birth copies it to
-      `docs/concept/`, and 43 lines in 13 shipped files name it, by
-      `git grep` on 2026-11-30. Whether it is retired is decided here
+      2026-11-30, their Plan Steps). `concept/` stays shipped, kept as
+      the two texts were written from it, and changes only when a term
+      it uses changes in them (2026-12-01, the reviewer): the birth
+      copies it to `docs/concept/`, and 43 lines in 13 shipped files
+      name it, by `git grep` on 2026-11-30. A Backend Repo meets it
+      first, and its run judges how CBC design is told to its
+      readers. Whether it is retired is decided here
       (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
       §3, *The layers*, the Backend Kit's item 5). No fact or step of
       the methods may be lost.
@@ -439,6 +442,9 @@
         an understanding text with no Instruction Text, such as the
         description of CBC system design for a Backend Repo's readers
         (the stack Plan Step, decision 6);
+      - it may be the same text as CBC design, in CBC backend design,
+        the layer 2 Problem Domain Idea, shipped to the reader
+        (2026-12-01, the reviewer);
       - concept v2's release may carry it, since every CBC Run pins a
         concept version;
       - the same description may be the context an Exploration Repo
@@ -447,10 +453,11 @@
         the reviewer;
         `.claude/understanding/explore-project-idea.md` §7, *Open*,
         its first point).
-      Trigger: the layers' question 2, what the Backend Kit holds,
-      answered
+      Trigger: the first Backend Repo's run shows how its readers take
+      `docs/concept/`. The layers' question 2, what the Backend Kit
+      holds, is answered from it
       (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
-      §5, *Open questions*).
+      §5, *Open questions*) (2026-12-01, the reviewer).
       See: devlog 2026-11-08, CBC design beyond backends; devlog
       2026-11-29, the concept split; `TODO-CONVERSATION-MEMORY.md`
       §33, *CBC design beyond backends*.

@@ -1,9 +1,11 @@
 # System Guarantees and Structural Walls
 
-<!-- Follows CBC design and its backend case, kept in the Concept Deliverer:
+<!-- CBC design and its backend case were written from this text, in git
+     at 71c1fcdc, and are now the concept's homes, kept in the Concept Deliverer:
      knowledge/backbone-ideas/cbc-design.md and
      knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md.
-     A change is made there first, then here. -->
+     This text is kept as it stood then. It changes only when a term it
+     uses changes there. -->
 
 What the discipline actually produces: not documents, which only
 carry them, but *objects*, whatever their recorded form. Five of them, in

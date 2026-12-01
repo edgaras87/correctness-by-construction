@@ -101,7 +101,7 @@ The Backend Kit is layer 3's set for the Backend Repos' Problem Domain, the pict
 2. their Adapted Cases for designing a backend: agent work, and CBC system design (§3.3.2);
 3. the Defined Terms the Adapted Cases use;
 4. the forms a Backend Repo's records start from. They go once, at birth, and are the Backend Repo's own after it;
-5. a description of CBC system design for the Backend Repo's readers, as adapted to its kind of system. Today it is `concept/`, shipped as `docs/concept/`, following CBC design and CBC design, in CBC backend design (§3.1, §3.2.2). Whether it is retired, its form, and whether a Backend Repo may change it, are decided with what the Backend Kit holds (§5, question 2).
+5. a description of CBC system design for the Backend Repo's readers, as adapted to its kind of system. Today it is `concept/`, shipped as `docs/concept/`: the text CBC design and CBC design, in CBC backend design were written from (§3.1, §3.2.2). It is kept as it stood then, and changes only when a term it uses changes in them. Whether it is retired, its form, and whether a Backend Repo may change it, are decided with what the Backend Kit holds (§5, question 2).
 
 ### 3.1 The Backbone Idea layer
 
