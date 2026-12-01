@@ -390,13 +390,14 @@
       8 not. The Common Ground Problem took one case instead: a
       Backend Repo changes a Backend Kit Copy. That case grew into the
       Change simulation and Change, in keeping knowledge, §3, which hold the
-      draft's §5.2, steps 2 and 3, and §5.3. Three parts live only in
-      the draft:
+      draft's §5.2, steps 2 and 3, and §5.3. Its §5.0, an idea's repo,
+      landed as the explore-project-idea Adapted Case, and its first
+      use changed it (`.claude/understanding/explore-project-idea.md`;
+      the first Exploration Repo's Plan Step, 2026-12-01). Two parts
+      live only in the draft:
       - birth, §5.1: choosing the kit, the delivery and its separate
         check, the start, the first session's prompt, the cleanup.
         Change, in keeping knowledge, §3.2, points at it for the start;
-      - an idea's repo, §5.0: the brief worked in a repo of its own,
-        on a branch, main made from its cleaned history;
       - 18 *Changed from today* findings, which the sorting of where
         common ground was lost needs, and two Failure Cases it noted
         that the problem file's §4 lacks: context from the Maintainer
@@ -753,6 +754,15 @@
       Problem Domain and Records Table have none, most in the
       understanding texts' headers (2026-11-30, the cbc-slice Plan
       Step's close).
+      Ideas:
+      - the brief replaces the CBC Run Briefing as cbc-framing's input:
+        an Exploration Repo hands framing its `BRIEF.md` (2026-11-30,
+        the first Exploration Repo's Plan Step).
+      - cbc-framing commits its input, unchanged, at
+        `docs/system/framing/briefing.md`; with `BRIEF.md` already on
+        main, that is a second copy. A frozen record, or a pointer to
+        `BRIEF.md`: decided in the same pass, or when cbc-framing first
+        runs in a born Exploration Repo (the same Plan Step).
       Trigger: the first Backend Repo's run shows a name that misleads
       it, or the five CBC Agent Skills' restyle, whichever comes
       first: the restyle changes the same lines. That repo is born
