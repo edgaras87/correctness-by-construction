@@ -26,7 +26,7 @@
      changed the work. It goes in the commit that works its item;
      the file stays, empty or not.
 
-     Last touched: 2026-11-30.
+     Last touched: 2026-12-01.
      Why the form is as it is: (.claude/understanding/conversation-memory.md). -->
 
 # TODO's Conversation Memory
@@ -1631,6 +1631,36 @@ Then, quoting the agent's list of the two items TODO set before the first birth,
 #### What the reviewer took
 
 Start a small Backend Repo now, from the files as they stand, and fix what its run shows. The two items' triggers became what that run shows; the 11 lines change with the waiting files' item (`428258c0`). The sweep's draft Plan Step was dropped, never placed. Its three decisions stand for when the sweep runs: cbc-framing renamed `frame-the-system` and cbc-slice `build-the-next-slice`, the other three noun-named Agent Skills kept; one Plan Step for the renames, the old words and the missing terms entries; the plain "CBC Run" in layer 3 changed to "this Backend Repo" where it means the reader's own repo, kept where it names a real past CBC Run, and the terms text's entry narrowed to the repos born before 2026-11-29. Decision 3b, the compound Names, was left open.
+
+### 2026-12-01
+
+#### What the reviewer said
+
+At the Output Shapes Plan Step's opening, on decision 3, the Defined Terms, after the agent kept "this project" and said the old words needed no entry: "yes, take the 2 entries, but why we not changing if we see this "the Backend Repo's close" and "Backend Repo"?  i think we should chnage also, i think we should decide what to do with "(Concept Deliverer, CBC Run Ask) ". i think when we face old words, we should deal with them, and somewhere mark that, that when sweep comes, we have already decide what we do with what words. then we will left only to deal with what we not faced. that way we can decide better what to do with old words, because we face them. what u think on this?"
+
+Then, on the item's trigger, which still said the first Backend Repo is born before the sweep: "we will do sweep first before new repo birth."
+
+#### What the reviewer said, edited
+
+"Yes, take the 2 entries. But why aren't we changing it, when we see "the Backend Repo's close" and "Backend Repo"? I think we should change those too, and decide what to do with Concept Deliverer and CBC Run Ask. When we face old words, we should deal with them, and mark somewhere that we did, so that when the sweep comes, we have already decided what to do with those words. Then only the words we haven't faced are left. That way we decide better, because we face each word. What do you think?"
+
+"We will do the sweep first, before the new repo's birth."
+
+#### What the reviewer asked, as the agent would ask it
+
+1. Why does the Output Shapes Plan Step keep "this project" and leave Backend Repo out, when it rewrites those very lines?
+2. Should an old word be decided when a Plan Step meets it, for the whole Backend Kit, with the decision recorded so the sweep only handles the words not yet met?
+
+#### What the agent added
+
+- **Part of it was already decided:** this section's 2026-11-30 evening part changed plain "CBC Run" to "this Backend Repo" and planned a Backend Repo entry; the agent's decision 2d, keeping "this project", went against it.
+- **The old worry is gone:** the sweep ran across the whole Backend Kit at once so that a Backend Repo never met a half-changed kit; with the whole rewrite before the birth, nothing ships until the rewrite closes.
+- **A home for the decisions:** the 2026-11-30 decisions lived only here, in history; the rename item's list gives them Living Text.
+- **This Plan Step's words:** "this project" to "this Backend Repo"; Concept Deliverer to Maintainer Repo; CBC Run Ask and CBC Run Reading retired with today's exchange (ADR-0091).
+
+#### What the reviewer took
+
+Each old word is decided when a Plan Step first meets it, for the whole Backend Kit, applied in that Plan Step's files, and listed under the rename item's "Decided so far", the 2026-11-30 decisions its first rows; the sweep does the files not yet touched and the words none has met. The sweep runs before the first Backend Repo's birth, and the birth item waits for it (`1781871b`). The terms text took three entries, Backend Repo among them (`ba85532a`).
 
 ## 38. Knowledge in the Ideas' Names
 
