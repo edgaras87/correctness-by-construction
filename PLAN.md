@@ -314,6 +314,21 @@ Stages:
 4. the cleanup, and main moved;
 5. the birth, its delivery decided first;
 6. the close: the trial's note in the understanding text.
+For the close, from stages 3 and 4:
+- three open points of the understanding text's §7, *Open*, had
+  their triggers fire, and are weighed at stage 6:
+  - *The Maintainer Repo's context in the brief*: the brief took two
+    sections of the agent's suggestion, and three mistakes drawn
+    from its likely invariants, on the reviewer's word;
+  - *Where the exploring runs*: fired by the same brief;
+  - *Where exploring ends and framing begins*: the three risks in
+    the system, retries, races and timeouts, kept as what the
+    business fears;
+- for the trial's note: the first draft carried three assumptions
+  from the frozen draft, and practice overturned each: only the
+  brief in the first commit (`c8f0b3a1`), no main until the cleanup
+  (`8b21e240`), a clean branch (`bdeac287`). The Agent Skill and its
+  understanding text changed in 10 agent commits in one use.
 Noticed for other ideas:
 - the cbc-framing Agent Skill still calls its input the CBC Run
   Briefing, an old word; the brief is its natural replacement. For
