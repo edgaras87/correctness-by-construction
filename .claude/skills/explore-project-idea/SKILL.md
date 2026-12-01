@@ -48,16 +48,17 @@ Borrowed:
    - what kind of project it is.
 
    When the business changes, read the rest again. The brief sets no Falsifiable Promise.
-3. **The human decides each include and exclude.** Draft on the human's word; the human's version is what stays. Write each with its why.
+3. **The human decides each include and exclude.** Draft on the human's word; the human's version is what stays. Write each with its why. In a draft, flag what comes from the Maintainer Repo, and mark a number nobody knows as a guess.
 4. **Bring in nothing from the Maintainer Repo** unless the human says so: no understanding text, no other Backend Repo's findings.
-5. **Commit on `exploring`** as the work needs. Never rewrite it.
-6. **On a pause or a drop,** set the register row's state to *paused* or *dropped*, on the human's word. A dropped Exploration Repo stays on disk.
+5. **Commit on `exploring`** as the work needs. Never rewrite it. Nothing written on `exploring` cites one of its commits.
+6. **Read the whole brief once** with the human, before the human says it is finished. Work what the read finds first.
+7. **On a pause or a drop,** set the register row's state to *paused* or *dropped*, on the human's word. A dropped Exploration Repo stays on disk.
 
 ## Stage 3 — clean up and move main
 
 On the human's word that the brief is finished:
 
-1. **Write the lessons first:** each dead end and each rejected option, with its why, in what main will keep.
+1. **Write the lessons first:** each dead end and each rejected option, with its why, under `## Rejected options` in the brief.
 2. **Take the finished brief onto main** in one commit: `BRIEF.md` as it stands at `exploring`'s tip, staged on main, and committed on the human's word. Never rewrite `exploring`.
 3. **Keep `exploring` local,** never pushed.
 4. **Set the register row's state** to *brief done*.

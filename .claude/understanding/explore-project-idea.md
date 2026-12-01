@@ -48,8 +48,9 @@ Any kind of project can be explored: a backend, a frontend, a data tool. Only th
 The repo's first commit, the Hygiene Base, sits on main, and main holds nothing more yet. The brief is worked on `exploring`. The exploring is untidy: options tried, dropped, taken up again. Main takes the finished brief once, in one commit, when the human says the brief is finished. So:
 
 - **The untidy work never reaches main.** The Backend Repo starts from a clean brief.
-- **The lessons do.** Before the cleanup, each dead end and each rejected option is written, with its why, in what main keeps. The cleanup drops commits, never lessons (Failure Case 9).
+- **The lessons do.** Before the cleanup, each dead end and each rejected option is written, with its why, in the brief's *Rejected options*, which main keeps. The cleanup drops commits, never lessons (Failure Case 9).
 - **`exploring` is never rewritten,** and stays local.
+- **Nothing on `exploring` cites its commits.** They never reach main, so a citation would point at nothing. The first cleanup found none to fix.
 - **Main takes the finished brief in one commit.** The human approves the brief as a whole, so main holds only that. A commit for each part would show versions nobody read as a whole. The steps that led to it stay on `exploring`. No branch is built for it: the commit is staged on main, and the human's word to commit it is the approval.
 - **The Hygiene Base comes first.** Every repo carries it from its first commit (`knowledge/backbone-ideas/repo-hygiene.md` §2, *The three files*). It is the same in every repo and no part of the exploring, so it sits on main from the start. `exploring` is cut from it, and main takes the brief on top of it.
 
@@ -74,7 +75,9 @@ The brief sets no Falsifiable Promise. Setting one is CBC Framing's work, after 
 
 The brief says what is wanted and why, never how it is built. A technical choice, such as how other systems call it or which database keeps its data, is made after the birth, once framing knows what the system needs. A reader from the business can check "other systems call it over the network". "A REST API" is already a choice. A technical fact the business already has, such as a server it rents, is no choice. It enters as what building it needs, or as an out with its why.
 
-The human decides what the brief holds. The agent drafts on the human's word, and the human's version is what stays: a brief the agent wrote holds the agent's understanding, not the human's (Failure Case 4).
+The human decides what the brief holds. The agent drafts on the human's word, and the human's version is what stays: a brief the agent wrote holds the agent's understanding, not the human's (Failure Case 4). So a draft flags what it takes from the Maintainer Repo, and marks a number nobody knows as a guess. The mark shows what to check before a decision rests on it, and whose words it is. A fact, such as who builds it, carries no mark.
+
+Before the human says the brief is finished, it is read once, whole. Parts written one by one can miss what shows only across them: in the first brief, refunds were out, to be made by hand, and nothing could correct a balance.
 
 ## 5. The register row
 
@@ -90,7 +93,6 @@ This Adapted Case is on trial from 2026-11-30. Its first use is the Plan Step "T
 
 - **Where the exploring runs.** The first exploring runs from the Maintainer Repo, on the reviewer's word. Later it is to run in the Exploration Repo itself, isolated, with the context it needs delivered there. What that context is stays open. Its trigger: the first use's close, or a brief that took context from the Maintainer Repo. Its talk: `TODO-CONVERSATION-MEMORY.md` §39, *Where the exploring runs*.
 - **The Maintainer Repo's context in the brief.** A session run from here can carry this repo's understanding, or what other Backend Repos found, into a brief a Backend Repo is meant to start without. No Failure Case covers it yet. Until then, it comes in only on the human's word. Its trigger: the first brief that took such context.
-- **A citation of an `exploring` commit** points at nothing on main. Either the cleanup fixes each, or nothing written on `exploring` cites a commit. Its trigger: the first cleanup.
 - **"Never pushed" is only told:** a push of every branch takes `exploring` too. Its trigger: the Exploration Repo's first remote.
 - **One brief, or the business in a file of its own.** The brief holds the business as its first part, in one file: one human decides both, and one project stands on the business. In the world, a business case and a project's scope are often two documents, with two owners. Its trigger: a second project idea for the same business, or a business part grown past a page. Then the business moves to a file of its own, and each brief points at it.
 - **Where exploring ends and framing begins.** Exploring works out what is wanted, and whether it is worth building. Framing states it precisely enough to build from, in whatever way a kit frames. In the Backend Kit, framing is CBC Framing. There, exploring's risks are the project's, while what is hostile belongs to the running system; what the brief says it needs is rough, and CBC Framing defines the system. A brief can drift into framing. Its trigger: a brief that holds framing's work, such as a promise, invariants or attackable facts about the world; or a framing run that finds the brief missing what it needs.
