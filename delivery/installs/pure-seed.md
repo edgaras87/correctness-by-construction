@@ -186,6 +186,15 @@ for s in cbc-bootstrap infra-establish infra-serve; do
   done
   cp "$design_dir"/$s/understanding.md .claude/understanding/$s.md
 done
+# The 4 Output Shapes are kept beside them, and land in .claude/shapes/.
+# The Agent Rule for Output Shapes, shapes-lifecycle, is kept with its
+# understanding text among the Backend Kit's Adapted Cases for keeping
+# knowledge.
+mkdir -p .claude/shapes
+cp "$design_dir"/output-shapes/*.md .claude/shapes/
+keeping_dir="$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/keeping-knowledge
+cp "$keeping_dir"/shapes-lifecycle/rule.md .claude/rules/shapes-lifecycle.md
+cp "$keeping_dir"/shapes-lifecycle/understanding.md .claude/understanding/shapes-lifecycle.md
 # Their footers are stripped, as the container's were in step 2.
 find .claude/skills .claude/rules .claude/shapes .claude/approaches-on-trial \
   -name '*.md' -exec python3 -c '
