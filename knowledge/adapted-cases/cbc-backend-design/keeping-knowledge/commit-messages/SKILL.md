@@ -3,7 +3,7 @@ name: commit-messages
 description: Conventional Commits format and the 50/72 rules. Use before writing any commit message.
 ---
 
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for commit messages, an Agent Skill. Why it is as it is: its Adapted Understanding Text, kept in the Maintainer Repo. -->
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for commit messages, an Agent Skill. Why it is as it is: .claude/understanding/commit-messages.md. -->
 
 # Commit Messages
 
@@ -127,15 +127,3 @@ Why they are so: (commit messages, kept in the Maintainer Repo, §2, *What a com
   locally first. Fine on a private branch.
 - **Too small for an ADR but the reasoning matters:** the commit
   body is the record. Spend the two sentences.
-
----
-
-## Decisions
-
-- ADR-0038, 1a — Conventional Commits over plain 50/72
-- ADR-0038, 1c — *The agent's own files*: the agent's files and
-  the project's records never share a commit
-- ADR-0038, 1f — *Rules*: the stop is this file's sentence,
-  gated nowhere
-- ADR-0049, 5 — *Format*: either mood, present tense
-- ADR-0083 — *Format*: the writer's number is 50, and no other

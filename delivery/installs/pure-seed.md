@@ -363,7 +363,7 @@ What the prompt deliberately never says:
 The sequence the agent chooses and justifies is the CBC Run's
 central data. The commit-scope rule is not restated. It is the
 commit-messages Agent Skill's
-(`delivery/container/.claude/skills/commit-messages/SKILL.md`, *The agent's own files*),
+(`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/commit-messages/SKILL.md`, *The agent's own files*),
 and the prompt only points at it.
 
 The line that keeps the agent inside the repo keeps it from seeing
