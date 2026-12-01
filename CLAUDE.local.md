@@ -12,7 +12,10 @@
   When I say "auto" for a Commit Set, commit its planned commits
   without stopping, for that Commit Set only.
 - Consult before you edit: your assessment and a recommendation,
-  then wait. One decision at a time.
+  then wait. One decision at a time. Once decided, or when I ask for
+  a draft, make the change and stage it; never draft it in chat
+  first. Then a short summary, and a comment only on what matters:
+  I read the staged change in my IDE.
 - Explain the simple version first: plain words, short sentences,
   one idea each. When an answer holds more than two findings or asks
   me to decide, start plain without waiting for me to ask.
