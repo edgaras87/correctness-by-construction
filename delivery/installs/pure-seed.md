@@ -196,9 +196,9 @@ keeping_dir="$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/keeping-
 cp "$keeping_dir"/shapes-lifecycle/rule.md .claude/rules/shapes-lifecycle.md
 cp "$keeping_dir"/shapes-lifecycle/understanding.md .claude/understanding/shapes-lifecycle.md
 # The two Agent Skills for looking back, retrospective and
-# apply-retrospective, are kept among the same Adapted Cases, each with its
-# understanding text.
-for s in retrospective apply-retrospective; do
+# apply-retrospective, and the visual-comparison Agent Skill are kept among
+# the same Adapted Cases, each with its understanding text.
+for s in retrospective apply-retrospective visual-comparison; do
   mkdir -p .claude/skills/$s
   cp "$keeping_dir"/$s/SKILL.md .claude/skills/$s/
   cp "$keeping_dir"/$s/understanding.md .claude/understanding/$s.md
@@ -298,8 +298,8 @@ shows it. It holds one delivery from correctness-by-construction,
 in two halves:
 - first, the records, the container's Work Approaches and the two composed files,
   the Entry File and README.md;
-- then docs/concept/, seven Agent Skills: the method's, the
-  stack's and the two for looking back; the four Output Shapes and
+- then docs/concept/, eight Agent Skills: the method's, the
+  stack's, the two for looking back and visual-comparison; the four Output Shapes and
   their Agent Rule; their Glossary Names, and the Plan Steps in PLAN.
 Every seed commit names that one Delivery Pin. Main holds the
 same files, untracked, on top of the hygiene commit. The branch

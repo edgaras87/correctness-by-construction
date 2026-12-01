@@ -37,7 +37,7 @@ travels with the part of the Backend Kit whose output it shapes; the
 rest is in Output Shapes, in CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/output-shapes-in-cbc-backend-design.md` §3, *Output Shapes from the Backend Kit*).
 
 The Backend Kit's two Agent Skills for looking back, retrospective and
-apply-retrospective, are kept in the layers too, each with its
+apply-retrospective, and its visual-comparison Agent Skill are kept in the layers too, each with its
 understanding text, at
 `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/<name>/`.
 The birth copies each to `.claude/skills/<name>/`, and its
@@ -65,7 +65,8 @@ They are never delivered again
   Approach on Trial;
 - the five Agent Skills of the Backend Kit's CBC system design, and
   its 4 Output Shapes, with the shapes-lifecycle Agent Rule;
-- the Backend Kit's two Agent Skills for looking back;
+- the Backend Kit's two Agent Skills for looking back, and its
+  visual-comparison Agent Skill;
 - each group's delivered Glossary Names, in `docs/glossary/`;
 - the concept (§3, *The one exception*).
 
