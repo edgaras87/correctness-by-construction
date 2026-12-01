@@ -5,10 +5,11 @@ What it is: one of the Backend Kit's files, the Adapted Understanding Text of it
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/commit-sets-in-cbc-backend-design.md, kept in the Maintainer Repo. The rules this Adapted Case shares with every repo, and why each is so, are there and in the Backbone Idea it adapts.
 What stands on it: .claude/skills/commit-plan/SKILL.md, its Instruction Text, an Agent Skill.
 Its first source, input and not rules: the commit-plan manual, docs/conventions/commit-plan/README.md, deleted on 2026-11-28, its last state in git at ee749870: Why it arrives this way.
+The decisions behind it: ADR-0038, ADR-0049 and ADR-0050.
 It never loads; it is read when its Instruction Text changes.
 -->
 
-This text says why commit sets reach this repo's agent as an Agent Skill, and why the stop at each commit is not in it. Each Defined Term here is defined in the Backend Kit's Defined Terms.
+This text says why commit sets reach this Backend Repo's agent as an Agent Skill, and why the stop at each commit is not in it. Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 ## 1. Why an Agent Skill
 
