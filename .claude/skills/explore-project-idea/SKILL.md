@@ -47,7 +47,7 @@ Borrowed:
    - what is in and out;
    - what kind of project it is.
 
-   When the business changes, read the rest again. The brief sets no Falsifiable Promise.
+   When the business changes, read the rest again. The brief does none of framing's work: in the Backend Kit, it sets no Falsifiable Promise.
 3. **The human decides each include and exclude.** Draft on the human's word; the human's version is what stays. Write each with its why. In a draft, flag what comes from the Maintainer Repo, and mark a number nobody knows as a guess.
 4. **Bring in nothing from the Maintainer Repo** unless the human says so: no understanding text, no other Backend Repo's findings.
 5. **Commit on `exploring`** as the work needs. Never rewrite it. Nothing written on `exploring` cites one of its commits.
@@ -79,7 +79,7 @@ Stop. The Exploration Repo waits, its brief on main, for the birth. A project id
 ## What this does not do
 
 - It births nothing: the Backend Repo is born after Stage 4, by its own way.
-- It sets no Falsifiable Promise. CBC Framing does, after the birth.
+- It does none of framing's work. Framing comes after the birth: in the Backend Kit, CBC Framing, which sets the Falsifiable Promise.
 - It chooses no kit.
 
 ---
