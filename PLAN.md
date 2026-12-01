@@ -151,7 +151,7 @@ Text, under
 `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/`; the
 old words in it gone; a birth installs it at the path a Backend Repo
 reads it from today.
-Now: stage 1, the move.
+Now: stage 3, the followers.
 Gate:
 
 **At the opening.**
