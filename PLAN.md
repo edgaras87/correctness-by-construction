@@ -150,7 +150,7 @@ worked on an `exploring` branch and made main by a cleanup, and it is
 born as the first Backend Repo with the Backend Kit copies the
 reviewer chose; how it was explored is kept as this repo's own
 Adapted Case, on trial.
-Now: stage 4, the cleanup, and main moved.
+Now: stage 6, the close; stage 5 re-cut to TODO.
 Gate:
 
 **At the opening.**
@@ -213,12 +213,17 @@ Gate:
 - [ ] Main moved once: the finished brief, in one commit on main, on
       the reviewer's word, its `BRIEF.md` as it stands at `exploring`'s
       tip. `exploring` is local, and has never been pushed.
-- [ ] The Exploration Repo is born on top of the brief. Its birth
+- [-] ~~The Exploration Repo is born on top of the brief. Its birth
       entry names one Delivery Pin, ours. What the delivery left out
-      of the Backend Kit is written, with its reason (decision 8).
-- [ ] TODO's "Write the birth Agent Skill while the first Backend
+      of the Backend Kit is written, with its reason (decision 8).~~
+      (struck at stage 5, by a re-cut: the Backend Kit's waiting files
+      come first; moved to TODO's "Write the birth Agent Skill while
+      the first Backend Repo is born")
+- [-] ~~TODO's "Write the birth Agent Skill while the first Backend
       Repo is born" says what stage 5 did: the Pure Seed used as it
-      is, or the birth Agent Skill written from it, and what is left.
+      is, or the birth Agent Skill written from it, and what is left.~~
+      (struck at stage 5, by the same re-cut; moved to the same TODO
+      item, which takes what stage 5 found)
 - [ ] TODO's "Sort the simulation of what passes between the repos,
       and drop it" says §5.0 has landed, and where.
 
@@ -312,7 +317,10 @@ Stages:
 2. the Exploration Repo made, and its register row;
 3. the brief worked, at the reviewer's pace;
 4. the cleanup, and main moved;
-5. the birth, its delivery decided first;
+5. ~~the birth, its delivery decided first;~~ re-cut on 2026-12-01:
+   the Backend Kit's waiting files come first, and the birth opens a
+   Plan Step of its own later, from TODO's "Write the birth Agent
+   Skill while the first Backend Repo is born";
 6. the close: the trial's note in the understanding text.
 For the close, from stages 3 and 4:
 - three open points of the understanding text's §7, *Open*, had
