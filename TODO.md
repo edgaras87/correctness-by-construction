@@ -160,6 +160,19 @@
         against `git grep`'s 42 before the stack Plan Step, and no one
         could say which search gave 45 (2026-11-30, the stack Plan
         Step, stage 4).
+      - before a Plan Step is chosen, the layer 3 folders of its texts
+        are read: an Adapted Case may be half moved, its understanding
+        text in layer 3 and its Instruction Text waiting in
+        `delivery/`. The Output Shapes were called self-contained, and
+        their Agent Rule was one of the waiting files' 8 (2026-12-01,
+        the Output Shapes Plan Step's opening).
+      - at a Plan Step's opening, a part placed by its subject away
+        from its Adapted Case is checked against the layers' rule that
+        an Adapted Case's texts sit together
+        (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
+        §3.5, *Where each layer is kept*): the Output Shapes' folder
+        broke it, found only at stage 4 (2026-12-01, the same Plan
+        Step).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
@@ -681,6 +694,11 @@
       - the Pure Seed's prompt speaks of a Receipt Branch never merged,
         and says the problem arrives later; at this birth the brief is
         already on main.
+      - the Pure Seed's step 2 strips footers under `.claude/shapes`,
+        which no step has made by then: the Output Shapes land in step
+        4. Under `bash -e` step 2 stops there; pasted by hand it runs
+        through (devlog 2026-11-30, night; noticed again 2026-12-01,
+        the Output Shapes Plan Step).
       Trigger: TODO's "Rewrite today's Maintainer Repo into the layers
       model, by the map" closed, the waiting files' item with it, and
       TODO's "Consider renaming five noun-named Agent Skills, and the
