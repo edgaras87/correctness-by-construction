@@ -152,7 +152,7 @@ each beside its Adapted Understanding Text, under
 their lessons reach the Maintainer Repo in Change's way; the old
 words in them decided for the whole Backend Kit; a birth installs
 each at the path a Backend Repo reads it from today.
-Now: stage 1, the move.
+Now: stage 3, the followers.
 Gate:
 
 **At the opening.**
@@ -217,6 +217,12 @@ Gate:
       scratch folder, land each file there (decision 1).
 - [ ] Looking back, in CBC backend design, names the two Instruction
       Texts where they are kept, in its header's "What stands on it".
+- [ ] Looking back, in CBC backend design, §5 holds the rule that a
+      lesson that lands in a Kit Copy is made there as a Copy Change,
+      and one only the Maintainer Repo can land stays in `RETRO.md`,
+      read back from main, with a Fact Reference to Change for why;
+      its Borrow Table lists every Defined Term the rule uses
+      (decision 6; added at stage 3, after the gate was written).
 - [ ] TODO's "Bring the Backend Kit's waiting files to Change's way"
       lists 5 Instruction Texts, without the pair, and each count in
       it is re-measured by `git grep`, saying how. The map's rows for
@@ -296,6 +302,21 @@ Decisions, each on the reviewer's word, before the opening:
    Form, is pointed at as a title, its Name left to the records'
    forms Plan Step; decision 2's new lines say "reads it back from
    main", not Look for Lessons.
+Decisions during the work, each on the reviewer's word:
+5. RETRO.md's heading "Applied to <run>" reads "Applied to <repo>":
+   "<run>" came from CBC Run (stage 1, `47d14f90`);
+6. decision 2's reason gets a home in Living Text: a rule in Looking
+   back, in CBC backend design, §5, the subject of how lessons are
+   applied, over a section in the apply-retrospective understanding
+   text, which holds only reasons that one Adapted Case relies on
+   (stage 3, `68731f39`);
+7. the birth's step 7 prompt names what the second seed commit holds:
+   seven Agent Skills, the Output Shapes and their Agent Rule; it had
+   not named the Agent Rule since the Output Shapes moved (stage 3,
+   `08f04bde`).
+8. `CHANGELOG.md` takes no entry: it is for those who pin a concept
+   version, and the pair is neither derived from the concept nor
+   checked against it (stage 3).
 Found at the opening:
 - old words, by `grep -c`, retrospective then apply-retrospective:
   CBC Run on 19 and 13 lines; CBC Run Ask on 2 and 2; Concept
