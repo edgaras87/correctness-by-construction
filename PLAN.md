@@ -150,7 +150,7 @@ worked on an `exploring` branch and made main by a cleanup, and it is
 born as the first Backend Repo with the Backend Kit copies the
 reviewer chose; how it was explored is kept as this repo's own
 Adapted Case, on trial.
-Now: stage 3, the brief worked.
+Now: stage 4, the cleanup, and main moved.
 Gate:
 
 **At the opening.**
