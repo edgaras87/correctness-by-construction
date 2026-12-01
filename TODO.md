@@ -689,6 +689,7 @@
       the exchange manual's Plan Step, decisions B and I). The 8
       Instruction Texts in `delivery/container/` move beside their
       Adapted Understanding Texts; the delivered-copies Agent Rule goes;
+      the Pure Seed delivers Change's two Adapted Cases for a Backend Repo, change-a-kit-copy and take-the-kit-update, which it does not copy today, and writes `.claude/kit-version.md` (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.6, *Take the Kit Update*, item 4);
       the Record Stubs, the Entry File and the scratch space README drop
       today's way; 42 lines in 23 shipped files follow, by `git grep` on
       2026-11-30. The 11 lines in 10 understanding texts that say a
@@ -713,11 +714,13 @@
         (2026-11-30, their Plan Steps); the method's Output Shapes and
         the method's and the stack's glossaries are still copied from
         `delivery/` as they are.
-      Trigger: the first Backend Repo's run shows where today's way
-      gets in its way. That repo is born from the files as they
-      stand, and does not wait for this item (2026-11-30, the
-      reviewer).
-      See: devlog 2026-11-29, the exchange manual's Plan Step.
+      Trigger: the first Exploration Repo's Plan Step closed. This item
+      is the next Plan Step, and the first Backend Repo's birth waits
+      for it, so the birth delivers the Backend Kit in Change's way
+      (2026-12-01, the reviewer).
+      See: devlog 2026-11-29, the exchange manual's Plan Step; devlog
+      2026-12-01, the close of "The first Exploration Repo, from
+      project idea to birth", where the birth was put after this item.
 
 - [ ] Consider renaming five noun-named Agent Skills, and the
       Backend Kit's old words (2026-11-29, the reviewer; widened
