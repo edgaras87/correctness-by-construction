@@ -71,6 +71,8 @@ Each part is true of any kind of project. The brief came from the text a CBC Run
 
 The brief sets no Falsifiable Promise. Setting one is CBC Framing's work, after the birth, inside the Backend Repo.
 
+The brief says what is wanted and why, never how it is built. A technical choice, such as how other systems call it or which database keeps its data, is made after the birth, once framing knows what the system needs. A reader from the business can check "other systems call it over the network". "A REST API" is already a choice. A technical fact the business already has, such as a server it rents, is no choice. It enters as what building it needs, or as an out with its why.
+
 The human decides what the brief holds. The agent drafts on the human's word, and the human's version is what stays: a brief the agent wrote holds the agent's understanding, not the human's (Failure Case 4).
 
 ## 5. The register row
