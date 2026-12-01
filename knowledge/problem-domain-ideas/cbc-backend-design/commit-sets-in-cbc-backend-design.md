@@ -5,7 +5,7 @@ What it is: a Problem Domain Idea of CBC backend design, the Backend Repos' Prob
 What it stands on: knowledge/backbone-ideas/commit-sets.md, the Backbone Idea it is adapted from. It adapts that document, and never retells it.
 What stands on it: the Backend Kit's Adapted Case for commit sets.
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
-Its first source, input and not rules (PLAN.md, the commit-plan manual's Plan Step, decision C): the Backend Kit's commit-plan Agent Skill, delivery/container/.claude/skills/commit-plan/SKILL.md, its §3: a module and the architecture paragraph that maps it.
+Its first source, input and not rules (PLAN.md, the commit-plan manual's Plan Step, decision C): the Backend Kit's commit-plan Agent Skill, delivery/container/.claude/skills/commit-plan/SKILL.md, its last state there in git at 5faf34c6: its §3: a module and the architecture paragraph that maps it.
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
 

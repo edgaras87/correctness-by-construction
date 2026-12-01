@@ -3,7 +3,7 @@ name: commit-plan
 description: How work larger than one commit is sequenced into commits, reviewed at each boundary, and closed. Use before starting a Commit Set that needs more than one commit.
 ---
 
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for commit sets, an Agent Skill. Why it is as it is: its Adapted Understanding Text, kept in the Maintainer Repo. -->
+<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for commit sets, an Agent Skill. Why it is as it is: .claude/understanding/commit-plan.md. -->
 
 # Commit Plan
 
@@ -192,23 +192,3 @@ At a boundary, when another way looks worth trying, name it beside the diff. Try
 - **The file kept after the close.** History keeps it.
 - **Silent divergence.** Doing something other than the Commit Plan and
   fixing the Commit Plan afterwards, or not at all.
-
----
-
-## Decisions
-
-- ADR-0038, 1b — a separate convention; the Commit Plan is temporary,
-  not a record
-- ADR-0038, 1d — §3: a Commit Set that closes a Plan Step Gate item
-  names the commit
-- ADR-0038, 1e — §3: order follows where the decision lives;
-  §2: provisional commits; §4: ADRs open Proposed
-- ADR-0038, 1f — §6: the stop at every boundary is
-  the commit-messages Agent Skill's
-- ADR-0049, 1 — a Commit Plan counts commits; "step" is
-  `PLAN.md`'s
-- ADR-0049, 3 — §4: the sweep greps the text unwrapped
-- ADR-0050, 1–3 — §6: small commits on the reviewer's grant, each
-  counted when written; §4: a look back before the close
-- ADR-0050, 4–5 — §2: an inserted commit takes a letter; a
-  planned commit may repeat over a series
