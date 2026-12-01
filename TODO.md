@@ -674,9 +674,10 @@
       - the Pure Seed's prompt speaks of a Receipt Branch never merged,
         and says the problem arrives later; at this birth the brief is
         already on main.
-      Trigger: TODO's "Bring the Backend Kit's waiting files to
-      Change's way" closed: the birth delivers the Backend Kit in
-      Change's way (2026-12-01, the reviewer).
+      Trigger: TODO's "Rewrite today's Maintainer Repo into the layers
+      model, by the map" closed, the waiting files' item with it: the
+      birth delivers the Backend Kit as the layers model has it
+      (2026-12-01, the reviewer).
       See: devlog 2026-09-26, evening; and 2026-09-30, night,
       later, where `pure-seed.md` was brought up to date for it;
       devlog 2026-12-01, the close of "The first Exploration Repo,
@@ -715,10 +716,10 @@
         (2026-11-30, their Plan Steps); the method's Output Shapes and
         the method's and the stack's glossaries are still copied from
         `delivery/` as they are.
-      Trigger: the first Exploration Repo's Plan Step closed. This item
-      is the next Plan Step, and the first Backend Repo's birth waits
-      for it, so the birth delivers the Backend Kit in Change's way
-      (2026-12-01, the reviewer).
+      Trigger: due now, worked within TODO's "Rewrite today's
+      Maintainer Repo into the layers model, by the map", which runs
+      whole before the first Backend Repo's birth (2026-12-01, the
+      reviewer).
       See: devlog 2026-11-29, the exchange manual's Plan Step; devlog
       2026-12-01, the close of "The first Exploration Repo, from
       project idea to birth", where the birth was put after this item.
