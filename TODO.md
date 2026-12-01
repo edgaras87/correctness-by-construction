@@ -186,6 +186,11 @@
         (2026-12-01, the same Plan Step, decision 7), and the check has
         left out what moved since, found only at the visual-comparison
         Agent Skill's Plan Step (2026-12-01).
+      - a move's pointer check greps the old folder too, not only the
+        old file: TODO's rename item said the three noun-named Agent
+        Skills ship in `delivery/container/.claude/skills/`, untrue
+        since the visual-comparison Agent Skill's move, and found only
+        at the commit-messages Agent Skill's opening (2026-12-01).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
@@ -718,8 +723,9 @@
         Rule, the retrospective pair and the visual-comparison Agent
         Skill are left out (2026-12-01, the visual-comparison Agent
         Skill's Plan Step), and the one-home Agent Rule and the
-        commit-plan Agent Skill, which left the first seed commit for
-        the second (2026-12-01, their Plan Steps).
+        commit-plan and commit-messages Agent Skills, which left the
+        first seed commit for the second (2026-12-01, their Plan
+        Steps).
       Trigger: TODO's "Rewrite today's Maintainer Repo into the layers
       model, by the map" closed, the waiting files' item with it, and
       TODO's "Consider renaming five noun-named Agent Skills, and the
@@ -736,15 +742,15 @@
       Context: the Backend Kit's files that hold today's way, or wait
       to move, stay as they are until they first leave the Maintainer
       Repo, since nothing reads them in their new form before (ADR-0091;
-      the exchange manual's Plan Step, decisions B and I). The 2
-      Instruction Texts in `delivery/container/` move beside their
-      Adapted Understanding Texts; the delivered-copies Agent Rule goes;
+      the exchange manual's Plan Step, decisions B and I). The 1
+      Instruction Text in `delivery/container/` moves beside its
+      Adapted Understanding Text; the delivered-copies Agent Rule goes;
       the Pure Seed delivers Change's two Adapted Cases for a Backend Repo, change-a-kit-copy and take-the-kit-update, which it does not copy today, and writes `.claude/kit-version.md` (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.6, *Take the Kit Update*, item 4);
       the Record Stubs, the Entry File and the scratch space README drop
       today's way; 32 lines in 20 shipped files name the
       delivered-copies Agent Rule and follow, by `git grep -c
       delivered-copies -- delivery knowledge/adapted-cases` on
-      2026-12-01. The 3 lines in 3 understanding texts that say a
+      2026-12-01. The 2 lines in 2 understanding texts that say a
       file moves "the first time the Backend Kit's files leave", by
       `git grep -c` of that phrase in `knowledge/adapted-cases` on
       2026-12-01, change with this item, as does this Context's "until they first leave":
@@ -768,16 +774,11 @@
         their Agent Rule (2026-12-01, the Output Shapes Plan Step), and
         the retrospective pair (2026-12-01, its Plan Step), the
         visual-comparison Agent Skill (2026-12-01, its Plan Step), the
-        one-home Agent Rule (2026-12-01, its Plan Step), and the
-        commit-plan Agent Skill (2026-12-01, its Plan Step); the
+        one-home Agent Rule (2026-12-01, its Plan Step), the
+        commit-plan Agent Skill (2026-12-01, its Plan Step), and the
+        commit-messages Agent Skill (2026-12-01, its Plan Step); the
         method's and the stack's glossaries are still copied from
         `delivery/` as they are.
-      - when the commit-messages Agent Skill moves, the container holds
-        no Agent Skill: `delivery/README.md` §2.2, "the Container
-        Group's convention Agent Skills", and `ARCHITECTURE.md` §2.3,
-        "the convention Agent Skills", change with it. Left plural
-        while commit-messages is the one left, so each line changes
-        once (2026-12-01, the commit-plan Agent Skill's Plan Step).
       Trigger: due now, worked within TODO's "Rewrite today's
       Maintainer Repo into the layers model, by the map", which runs
       whole before the first Backend Repo's birth (2026-12-01, the
@@ -794,9 +795,9 @@
       (`knowledge/backbone-ideas/agent-files.md` §7, *Agent Skills and
       Agent Rules*). Ours from before that rule are nouns:
       commit-messages, commit-plan and visual-comparison. Nothing has
-      gone wrong with them. Each is also shipped, in
-      `delivery/container/.claude/skills/`, so a rename reaches the
-      Backend Kit, and every pointer to it moves. The Backend Kit's
+      gone wrong with them. Each is also shipped, kept in
+      `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/`,
+      so a rename reaches the Backend Kit, and every pointer to it moves. The Backend Kit's
       cbc-framing and cbc-slice are nouns too, and each shares its
       words with a concept Name, CBC Framing and Invariant Slice, so a
       search for one finds both (2026-11-30, the cbc-framing Plan

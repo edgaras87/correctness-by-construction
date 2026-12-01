@@ -152,8 +152,8 @@ understanding text says. A CBC Run on another stack takes no
 ### 2.3 The Container Group
 
 `delivery/container/`: the conventions made usable. The plan's and
-the glossary's Record Stubs, the convention Agent Skills
-and Agent Rules, an Approach on Trial, and the shared
+the glossary's Record Stubs, the convention Agent Rules, an
+Approach on Trial, and the shared
 Glossary Names, `docs/glossary/container.md`. Which convention a
 file belongs to is its Foundation Line. A project with no
 correctness-by-construction in it would still want most of this,
