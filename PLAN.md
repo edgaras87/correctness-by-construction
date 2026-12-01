@@ -282,7 +282,9 @@ Open, each with its trigger:
   The birth writes the Backend Repo's row in it (§3.2 there).
   Decided at stage 5. The first choice weighed: the same table,
   `ARCHITECTURE.md` §2.5, the Exploration Repo's row taking the
-  *settled snapshot*;
+  *settled snapshot*. Another, the reviewer's: a column naming each
+  row's kind, CBC Run, Exploration Repo or Backend Repo, in place of
+  the note under the table (`4b35e3c4`);
 - how the birth meets a repo that already exists: the Pure Seed makes
   a new repo and its hygiene commit, `.gitignore`, `.gitattributes`
   and `.editorconfig`. The Exploration Repo now starts the same way,
