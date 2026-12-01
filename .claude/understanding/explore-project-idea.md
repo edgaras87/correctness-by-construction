@@ -60,7 +60,7 @@ The brief is what the exploring produces: the text main holds once the exploring
 - the project idea: what it would do;
 - who it is for, and the problem they have;
 - whether it is worth building, and why;
-- what it needs: skills, data, tools, time;
+- what building it needs: skills, data, tools, time;
 - what can go wrong, as risks;
 - what is in and what is out, each with its why, so a later reader can tell what can change;
 - what kind of project it is, so the birth can tell which kit fits, or that none does.
