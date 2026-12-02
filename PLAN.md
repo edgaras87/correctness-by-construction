@@ -148,7 +148,7 @@ Adapted Case at layer 4: an Adapted Understanding Text in
 Backbone Idea or Problem Domain Idea of refinement is written. The
 Approach on Trial file is gone, and no line of Living Text points at
 it.
-Now: stage 4, the file gone, and its pointers.
+Now: stage 5, the followers.
 Gate:
 
 **At the opening.**

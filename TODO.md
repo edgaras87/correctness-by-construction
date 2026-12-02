@@ -233,6 +233,12 @@
       - at the rewrite's close, its Ideas on writing a new idea into
         the layers are weighed for New knowledge, in keeping knowledge
         (2026-12-02, the New knowledge Plan Step, decision 10).
+      - before a Plan Step is chosen, each open row of the map is read
+        against its file's header, not only checked for the file:
+        11 record rows still read "open (QUESTION-1)" though their
+        forms had landed at the project-recording Plan Step, and the
+        next Plan Step was nearly opened on them (2026-12-02,
+        `35424300`).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
@@ -1380,9 +1386,10 @@
       the map's test, both Problem Domains working by it today
       (`temp/rewrite-map.md` §10, QUESTION-7). Looking back, in CBC
       backend design, and refinement, planned for keeping knowledge,
-      were placed by the map's test.
-      Trigger: for looking back, its next change; for refinement,
-      the writing of its idea.
+      were placed by the map's test. Refinement's half is answered:
+      no Backbone Idea, and no Problem Domain Idea, until a lesson
+      raises one (ADR-0094). Looking back's half stays open.
+      Trigger: for looking back, its next change.
       See: devlog 2026-11-29, the shapes manual's Plan Step.
 
 ## Later / someday

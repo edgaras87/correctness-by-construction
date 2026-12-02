@@ -107,6 +107,7 @@ only inside the Work Approach itself.
 | making a CBC Run Birth | the Pure Seed, `delivery/installs/pure-seed.md` | ours | 338 | 7 ADRs |
 
 Making a birth has its home since: Change's two §4s, *A birth* (the Pure Seed Plan Step, 2026-12-02).
+Bringing old text up to a new rule has its home since: our own Adapted Case, refine-old-text, with no idea above it (the refinement Plan Step, 2026-12-02, ADR-0094).
 
 Some ideas have a home, and no Work Approach stands on them:
 
@@ -269,7 +270,7 @@ it for, and nothing goes before the rewrite decides.
 | `.claude/approaches-on-trial/approach-evaluation.md` | trying a new way of working: judging an Approach on Trial and placing its pieces | 4; gone: two parts into New knowledge §3, the rest Change's or not needed (the New knowledge Plan Step, 2026-12-02) | `.claude/approaches-on-trial/approach-drafting.md` |
 | `.claude/approaches-on-trial/auto-run.md` | a CBC Run on full auto: preparing it and its birth | 4, on trial; TODO's "Give auto-run its shape as our own Adapted Case" waits | `delivery/installs/pure-seed.md` |
 | `.claude/approaches-on-trial/model-placing.md` | an Idea Model taking what it borrows from a text below it | goes (QUESTION-5): Change's arrow *lesson* does its job | none |
-| `.claude/approaches-on-trial/refinement.md` | bringing old text up to a new rule: Refinement Rounds, Finding Kinds, the last read | idea: 1 or 2; the stages: 4 | none |
+| `.claude/approaches-on-trial/refinement.md` | bringing old text up to a new rule: Refinement Rounds, Finding Kinds, the last read | idea: 1 or 2; the stages: 4; landed: our own Adapted Case, `.claude/skills/refine-old-text/` and `.claude/understanding/refine-old-text.md`, with no idea above it until a lesson raises one (the refinement Plan Step, 2026-12-02, ADR-0094) | none |
 | `.claude/decisions.md` and `delivery/container/.claude/decisions.md`, its form | the Decisions Log's form; the entries are history | form: 4, open (QUESTION-1); the Backend Kit's copy landed at `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/decisions-log/decisions.md` (the agent-arrangement manual's Plan Step, 2026-11-27); ours: the form landed, its header pointing at agent files, in keeping knowledge, §4 (the agent-arrangement manual's Plan Step, 2026-11-27) | `docs/conventions/agent-arrangement/` |
 | `.claude/rules/convention-manual.md` | the manual's form, as an Agent Rule | QUESTION-4; goes with the conventions manual, in the agent commit that follows it (the conventions manual's Plan Step, 2026-11-29); gone at `82649259` (the conventions manual's Plan Step, 2026-11-29) | `docs/conventions/conventions/` |
 | `.claude/rules/defined-terms.md` | our Defined Terms: the Instruction Text, a Paths Rule | 4, in place | none |
