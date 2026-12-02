@@ -1,7 +1,7 @@
 # System Readiness — the contract between CBC Framing and the Invariant Slices
 
 *What must exist before an Invariant Slice can be worked. CBC Framing
-hands off TO this checklist. The cbc-slice Agent Skill's Stage 0
+hands off TO this checklist. The build-the-next-slice Agent Skill's Stage 0
 checks AGAINST it, at every Invariant Slice. How each item is
 satisfied, which store, which language, which test tooling, is
 deliberately left open. Standing the system up is project work, not
@@ -9,13 +9,13 @@ method work.*
 
 ## READINESS-1 — The CBC Framing Exports are in the repo
 
-The three CBC Framing Exports of `.claude/skills/cbc-framing/SKILL.md`
+The three CBC Framing Exports of `.claude/skills/frame-the-system/SKILL.md`
 (*The CBC Framing Exports*): `docs/system/intent.md`,
 `docs/system/definition.md` and `docs/system/registry.md`, the
 Invariant Slice Registry with a **`chosen-next` Invariant Slice** and
 its CBC Framing Reconciliation.
 
-Why: the cbc-slice Agent Skill's Stage 1 takes the Invariant Slice
+Why: the build-the-next-slice Agent Skill's Stage 1 takes the Invariant Slice
 Entry *as written*. Without the CBC Framing Exports, there is nothing
 to take.
 
@@ -92,5 +92,5 @@ and each order decided again, lands there.
 System Readiness is the reviewer's verdict, not a script's. Walk
 READINESS-1 to READINESS-6, check each, and record the sign-off: one
 line in the Invariant Slice Registry or the project's records, the
-date and "ready for SLICE-n". The cbc-slice Agent Skill's Stage 0
+date and "ready for SLICE-n". The build-the-next-slice Agent Skill's Stage 0
 asks for this before Stage 1 opens.

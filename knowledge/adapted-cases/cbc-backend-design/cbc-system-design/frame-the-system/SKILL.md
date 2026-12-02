@@ -1,6 +1,6 @@
 ---
-name: cbc-framing
-description: Frame a new backend system with correctness-driven design. Turn a standing project idea into one Falsifiable Promise, a System Definition of five layers, and an Invariant Slice Registry, BEFORE any code or tech choices. Use this whenever the user wants to start, design, or plan a backend or service where being wrong is expensive, such as orders, payments, inventory, bookings, anything owning facts or money. Use it too when they mention framing, a promise, invariants, idempotency, "what must never happen", CbC, or correctness-driven design, even if they just say "I have an idea for a service" or "help me design a backend". Do NOT use for throwaway prototypes, experiments, or low-stakes tools. Do NOT use for implementing code: that is the cbc-slice Agent Skill, which runs only after CBC Framing AND the system's bootstrap.
+name: frame-the-system
+description: Frame a new backend system with correctness-driven design. Turn a standing project idea into one Falsifiable Promise, a System Definition of five layers, and an Invariant Slice Registry, BEFORE any code or tech choices. Use this whenever the user wants to start, design, or plan a backend or service where being wrong is expensive, such as orders, payments, inventory, bookings, anything owning facts or money. Use it too when they mention framing, a promise, invariants, idempotency, "what must never happen", CbC, or correctness-driven design, even if they just say "I have an idea for a service" or "help me design a backend". Do NOT use for throwaway prototypes, experiments, or low-stakes tools. Do NOT use for implementing code: that is the build-the-next-slice Agent Skill, which runs only after CBC Framing AND the system's bootstrap.
 ---
 
 # CBC Framing — one Falsifiable Promise worked into an Invariant Slice Registry
@@ -17,13 +17,13 @@ project". That is a valid exit.
 
 Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
-The full procedure is `.claude/skills/cbc-framing/references/cbc-framing-workflow.md`.
+The full procedure is `.claude/skills/frame-the-system/references/frame-the-system-workflow.md`.
 Read it before Stage 0 and keep it open. This file is the operating
 rules, not a substitute.
-`.claude/skills/cbc-framing/references/worked-example.md` shows a
+`.claude/skills/frame-the-system/references/worked-example.md` shows a
 complete CBC Framing of a tiny order service. Consult it whenever
 unsure what an Agent Skill Stage's output looks like.
-`.claude/skills/cbc-framing/references/the-whole-system-in-plain.md`
+`.claude/skills/frame-the-system/references/the-whole-system-in-plain.md`
 is the one-page orientation, if the reviewer or you need the whole
 method reloaded first.
 
@@ -106,7 +106,7 @@ Check these before asking the reviewer to close an Agent Skill Stage.
 - **Stage 3:** each Enemy Collision Kill states **what dies, never
   how it is saved.** Set any mechanism aside the moment it comes up.
   Write each Enemy Collision Kill shaped as an invariant, its
-  adversity named, so the cbc-slice Agent Skill can take it with no
+  adversity named, so the build-the-next-slice Agent Skill can take it with no
   translation. A CBC Framing Concern with no enemy, shaped as a
   contract, becomes an Invariant Slice Fold Candidate, not an
   Invariant Slice.
@@ -297,6 +297,6 @@ CBC Framing and the first Invariant Slice sits real project work:
 - then the skeleton and its Adversity Harness.
 
 System Readiness defines what must stand
-(`.claude/skills/cbc-slice/references/system-readiness.md`). Invariant
+(`.claude/skills/build-the-next-slice/references/system-readiness.md`). Invariant
 Slice work begins only when the reviewer signs off System Readiness.
-The cbc-slice Agent Skill will check.
+The build-the-next-slice Agent Skill will check.

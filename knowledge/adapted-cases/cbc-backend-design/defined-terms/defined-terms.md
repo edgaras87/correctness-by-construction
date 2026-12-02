@@ -40,7 +40,7 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **CBC Bootstrap Requirements:** `bootstrap-requirements.md`, the cbc-bootstrap Agent Skill's Stage 2 contract: the Build Coordinates, the capabilities, the constraints, the Runtime Ground's facts, the evidence owed and the CBC Bootstrap Exclusions. Its home: this text.
 - **CBC Bootstrap Step Plan:** the cbc-bootstrap Agent Skill's Stage 3 plan: five steps in order, each one change with its check and its commit. Its home: this text.
 - **CBC Framing:** the first part of the work: an idea turned into a defined system on paper, before anything is built and before any technology choice. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
-- **CBC Framing Concern:** one item the cbc-framing Agent Skill's Stage 6 sorts: Enemy Collision Kills that share a proof, or a gap in wording with no enemy. Its home: this text.
+- **CBC Framing Concern:** one item the frame-the-system Agent Skill's Stage 6 sorts: Enemy Collision Kills that share a proof, or a gap in wording with no enemy. Its home: this text.
 - **CBC Framing Derivation:** `docs/system/framing/derivation.md`: how each Agent Skill Stage of CBC Framing ran, kept for good. Its home: this text.
 - **CBC Framing Derivation Appendix:** a file beside the CBC Framing Derivation, only for bulky sweep output. Its home: this text.
 - **CBC Framing Export:** one of the three things CBC Framing produces, whatever their recorded form: the CBC Framing Intent, the System Definition and the Invariant Slice Registry. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
@@ -54,7 +54,7 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **CBC Run Reading:** the Maintainer Repo reading a CBC Run back, and the text that records what it found. Its home: `docs/conventions/exchange/` §6.3, *The CBC Run Reading*, in git at `cd521300`.
 - **Commit Plan:** the list of a Commit Set's commits, agreed before the first lands: one file at this repo's root, `COMMIT-PLAN.md`, deleted at the close. Its home: `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms*.
 - **Commit Set:** a body of work that needs more than one commit, planned as commits before it starts, reviewed as they land, and closed. Its home: `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms*.
-- **Correctness Specification:** the cbc-slice Agent Skill's Stage 1 output: the invariant, its Invariant Slice Guarantees, their Evidence Criteria, and the adversity they face. Its home: this text.
+- **Correctness Specification:** the build-the-next-slice Agent Skill's Stage 1 output: the invariant, its Invariant Slice Guarantees, their Evidence Criteria, and the adversity they face. Its home: this text.
 - **Database Role Split:** database authority enforced by grants: the `migrator` role owns structure, the `runtime` role writes data. Its home: this text.
 - **Database Setup Identity:** the admin login that runs the database setup once and owns the database. It is never wired into the application. Its home: this text.
 - **Decision Test:** a test that pins a decided option, not the Falsifiable Promise, and cannot fail for the invariant; it is not evidence. Its home: this text.
@@ -66,7 +66,7 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **Enemy Census Audit Checklist:** the reviewer's four questions for checking the agent's Enemy Census. Its home: this text.
 - **Enemy Census Gap:** a place the Enemy Census did not examine, named so a later reader knows where the Enemy Census ends. Its home: this text.
 - **Enemy Census Probe:** one fresh scan of the Enemy Census through an Enemy Census Probe Lens. Its home: this text.
-- **Enemy Census Probe Lens:** the angle an Enemy Census Probe scans by; the cbc-framing Agent Skill's workflow names three, each worked by fixed moves. Its home: this text.
+- **Enemy Census Probe Lens:** the angle an Enemy Census Probe scans by; the frame-the-system Agent Skill's workflow names three, each worked by fixed moves. Its home: this text.
 - **Enemy Census Probe Log:** each Enemy Census Probe's lens, stamps and findings, written into LAYER-1-ENVIRONMENT. Its home: this text.
 - **Enemy Census Probe Stamp:** one of three marks every Enemy Census Probe result gets, said out loud: new fact, nothing new, or out of scope. Its home: this text.
 - **Enemy Census Saturation:** the Enemy Census's end: two Enemy Census Probes in a row find no new Enemy Fact. Its home: this text.
@@ -74,11 +74,11 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **Enemy Collision Kill:** what dies in an Enemy Collision, named without its cure. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Enemy Collision Kill Shape:** the Output Shape for an Enemy Collision Kill. Its home: this text.
 - **Enemy Fact:** one attackable fact about something beyond the system's control: it can vanish, duplicate or lie. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
-- **Enemy Sketch:** a rough enemy the cbc-framing Agent Skill's Stage 1 works with; Stage 2 replaces it with Enemy Facts. Its home: this text.
+- **Enemy Sketch:** a rough enemy the frame-the-system Agent Skill's Stage 1 works with; Stage 2 replaces it with Enemy Facts. Its home: this text.
 - **Enforcement Gate:** a check outside the text that turns "should" into "cannot": a hook, CI, a human review. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Entry File:** the file the tool loads at session start, before the first task: this repo's `.claude/CLAUDE.md`. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Escape Hatch:** the second way CBC design fails: a side path goes around the single enforced path, and a System Guarantee stops being true, unseen. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
-- **Escape Hatch Hunt:** the search, at the cbc-slice Agent Skill's Stage 2, for any path around the Structural Wall. Its home: this text.
+- **Escape Hatch Hunt:** the search, at the build-the-next-slice Agent Skill's Stage 2, for any path around the Structural Wall. Its home: this text.
 - **Evidence Criterion:** what test would create an Invariant Slice Guarantee's adversity and show the invariant surviving, named before the test is built; EVIDENCE-n. Its home: this text.
 - **Evidence Precondition:** a structural condition checked but never put under attack, whose silent breaking voids the evidence. Its home: this text.
 - **Evidence Test:** a test that creates the adversity and reads the State Witness. Its home: this text.
@@ -101,7 +101,7 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **Invariant Slice Entry:** one Invariant Slice's entry in the Invariant Slice Registry. Its home: this text.
 - **Invariant Slice Entry Shape:** the Output Shape for an Invariant Slice Entry. Its home: this text.
 - **Invariant Slice Fold:** a CBC Framing Concern with no enemy, folded into the first Invariant Slice that uses it, its checks carried with it; FOLD-n. Its home: this text.
-- **Invariant Slice Fold Candidate:** a CBC Framing Concern marked at the cbc-framing Agent Skill's Stage 3 as one that may become an Invariant Slice Fold. Its home: this text.
+- **Invariant Slice Fold Candidate:** a CBC Framing Concern marked at the frame-the-system Agent Skill's Stage 3 as one that may become an Invariant Slice Fold. Its home: this text.
 - **Invariant Slice Guarantee:** one property the Invariant Slice's invariant needs, found by attacking it, stated without a mechanism; GUARANTEE-n. Its home: this text.
 - **Invariant Slice Guarantee Block:** one Invariant Slice Guarantee's section of the Invariant Slice Record. Its home: this text.
 - **Invariant Slice Guarantee Challenge:** the attack on the invariant that yields its Invariant Slice Guarantees, kept up until no new answer comes. Its home: this text.
@@ -128,7 +128,7 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **Responsibility Area:** one of the system's internal divisions by ownership, LAYER-3-AREAS; made only when the Enemy Collisions force it. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Responsibility Area Seam:** the line between two Responsibility Areas, drawn, or noted as not drawn. Its home: this text.
 - **Runtime Ground:** where the system runs: the machine, the instances, the store, the clock, the size. The System Definition names it, and the work after CBC Framing sets it up. Its home: this text.
-- **Scope Exclusion:** a written decision that some facts are outside the system, so they visibly stop at the cbc-framing Agent Skill's Stage 3; NOT-OURS-n. Its home: this text.
+- **Scope Exclusion:** a written decision that some facts are outside the system, so they visibly stop at the frame-the-system Agent Skill's Stage 3; NOT-OURS-n. Its home: this text.
 - **Scope Verdict:** a boundary question answered by a named verdict: in, out, or censused and excluded; SYSTEM-BOUNDARY-n. Its home: this text.
 - **Stack Default:** the choice a stack's references make by default: local containers under podman, run by compose, departed from only when a demand or a fact about the environment defeats it; packages by feature, departed from by this repo's own deciding inputs. Its home: this text.
 - **Stack Overlay:** the lines this repo's stack adds to each file of the Hygiene Base, appended below its marked line. Its home: `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms*.

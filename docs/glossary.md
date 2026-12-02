@@ -260,8 +260,8 @@ of its own, beside the Backend Kit's
   What makes work a Plan Step here is the Plan Step Form in our
   `PLAN.md` (ADR-0057). Named by its number in its plan: Step 0.
 - **Agent Skill Stage** — one phase of an Agent Skill, numbered, and
-  named by its Agent Skill outside it: the cbc-slice Agent Skill's
-  Stage 3, the cbc-framing Agent Skill's Stage 2. A Plan Step's Now line names the Agent Skill
+  named by its Agent Skill outside it: the build-the-next-slice Agent Skill's
+  Stage 3, the frame-the-system Agent Skill's Stage 2. A Plan Step's Now line names the Agent Skill
   Stage it is in
   (`knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*).
 - **Refinement Layer** — a set of files the refinement lists together

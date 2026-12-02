@@ -2,8 +2,8 @@
 
 *One page. Each Name is written beside its plain words at its first
 use. A summary of the concept, `docs/concept/`, and of the two
-workflows, `.claude/skills/cbc-framing/references/cbc-framing-workflow.md`
-and `.claude/skills/cbc-slice/references/cbc-slice-workflow.md`. If
+workflows, `.claude/skills/frame-the-system/references/frame-the-system-workflow.md`
+and `.claude/skills/build-the-next-slice/references/build-the-next-slice-workflow.md`. If
 this page and they ever disagree, one of them is wrong: find out
 which.*
 

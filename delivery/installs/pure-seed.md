@@ -132,13 +132,13 @@ cp "$deliverer_dir"/concept/*.md docs/concept/
 git add docs/concept
 git commit -m "chore: seed — the concept, pin @ $deliverer_pin"
 
-# The method's two Agent Skills, cbc-framing and cbc-slice, are kept in the
+# The method's two Agent Skills, frame-the-system and build-the-next-slice, are kept in the
 # layers, each with its understanding text
 # (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md
 # §3.5, Where each layer is kept); each lands where the tool reads it.
 design_dir="$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/cbc-system-design
 mkdir -p .claude/understanding
-for s in cbc-framing cbc-slice; do
+for s in frame-the-system build-the-next-slice; do
   mkdir -p .claude/skills/$s
   cp -r "$design_dir"/$s/SKILL.md "$design_dir"/$s/references .claude/skills/$s/
   cp "$design_dir"/$s/understanding.md .claude/understanding/$s.md

@@ -1,6 +1,6 @@
 ---
 name: infra-establish
-description: Run the Infrastructure Establishment of a framed backend project, its Runtime Ground. Decide the Execution Environment against the Stack Default (podman local containers, compose-driven). Choose the Infrastructure Services strictly from the adversity needs of the Invariant Slice Registry, and state each Infrastructure Service Exclusion with its why. Name each Infrastructure Service Constraint with database-level enforcement. Stand the services up, verify both ways (a Catalog Check and a Behavioral Check), and write the two manuals: the Infrastructure Contract for the builder, the Operator Manual for the operator. Use whenever a framed project needs its infrastructure stood up: containers, PostgreSQL, compose files, Flyway or migrations tooling, "set up the database", "stand up the ground", "infrastructure establishment", even if the user just says "the framing is done, let's get it running". It requires the completed CBC Framing Exports (the CBC Framing Intent, the System Definition and the Invariant Slice Registry). Stage 0 checks them, and refuses to go on without them. Do NOT use for CBC Framing (the cbc-framing Agent Skill), for implementing Invariant Slices (the cbc-slice Agent Skill), or for adding a service to an already-established Runtime Ground (the infra-serve Agent Skill).
+description: Run the Infrastructure Establishment of a framed backend project, its Runtime Ground. Decide the Execution Environment against the Stack Default (podman local containers, compose-driven). Choose the Infrastructure Services strictly from the adversity needs of the Invariant Slice Registry, and state each Infrastructure Service Exclusion with its why. Name each Infrastructure Service Constraint with database-level enforcement. Stand the services up, verify both ways (a Catalog Check and a Behavioral Check), and write the two manuals: the Infrastructure Contract for the builder, the Operator Manual for the operator. Use whenever a framed project needs its infrastructure stood up: containers, PostgreSQL, compose files, Flyway or migrations tooling, "set up the database", "stand up the ground", "infrastructure establishment", even if the user just says "the framing is done, let's get it running". It requires the completed CBC Framing Exports (the CBC Framing Intent, the System Definition and the Invariant Slice Registry). Stage 0 checks them, and refuses to go on without them. Do NOT use for CBC Framing (the frame-the-system Agent Skill), for implementing Invariant Slices (the build-the-next-slice Agent Skill), or for adding a service to an already-established Runtime Ground (the infra-serve Agent Skill).
 ---
 
 # Infrastructure Establishment — from no infrastructure to a governed, verified Runtime Ground
@@ -40,12 +40,12 @@ in. Check against the actual repo:
    - the Invariant Slice Registry: its Invariant Slices' adversity
      requirements are the deciding constraints.
 
-   With the cbc-framing Agent Skill, these live under `docs/system/`:
+   With the frame-the-system Agent Skill, these live under `docs/system/`:
    `intent.md`, `definition.md`, `registry.md`.
 2. **The environment facts are readable.** The System Definition
    states what Runtime Ground the system assumes: the lines of "The
    Runtime Ground" in
-   `.claude/skills/cbc-framing/references/cbc-framing-workflow.md`.
+   `.claude/skills/frame-the-system/references/frame-the-system-workflow.md`.
 
    If the System Definition has no Runtime Ground facts, this is not
    "stop". It is the later trigger the System Definition's own

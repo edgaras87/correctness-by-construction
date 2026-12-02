@@ -26,7 +26,7 @@ writes its own illustration.
 
 ## The Invariant Slice Record's order
 
-The order is the cbc-slice workflow's (`.claude/skills/cbc-slice/references/cbc-slice-workflow.md`, *The Invariant Slice Record's outline*).
+The order is the build-the-next-slice workflow's (`.claude/skills/build-the-next-slice/references/build-the-next-slice-workflow.md`, *The Invariant Slice Record's outline*).
 
 1. **Invariant.** What the Invariant Slice protects, in one statement.
 2. **Adversity.** What attacks it, and how the evidence creates it,
@@ -53,7 +53,7 @@ belongs to one is in its Invariant Slice Guarantee Block, and nowhere else.
 
 ## An Invariant Slice Guarantee Block
 
-The Invariant Slice Guarantee Block grows by the cbc-slice Agent Skill's Agent Skill Stages (`.claude/skills/cbc-slice/references/cbc-slice-workflow.md`, *The Invariant Slice Record's outline*).
+The Invariant Slice Guarantee Block grows by the build-the-next-slice Agent Skill's Agent Skill Stages (`.claude/skills/build-the-next-slice/references/build-the-next-slice-workflow.md`, *The Invariant Slice Record's outline*).
 Stage 1 writes the claim, the attack and the Evidence Criterion.
 Stage 2 adds what holds it and the options weighed. Stage 4 adds the
 tests, at the Invariant Slice Close. The reviewer signs an Agent

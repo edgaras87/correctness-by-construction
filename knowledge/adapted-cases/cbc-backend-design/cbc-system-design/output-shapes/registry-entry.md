@@ -56,7 +56,7 @@ method's worked example, a tiny order service.
   "nothing", for what an Invariant Slice presumes), so a reader can tell
   empty from forgotten.
 - **The status sits in the heading,** one of the Invariant Slice
-  Registry's status values (`.claude/skills/cbc-framing/SKILL.md`, *The Invariant Slice Registry's outcomes*), and a closed Invariant Slice gives its
+  Registry's status values (`.claude/skills/frame-the-system/SKILL.md`, *The Invariant Slice Registry's outcomes*), and a closed Invariant Slice gives its
   date.
 - **The Invariant Slice Record is linked** from the Invariant Slice Entry, so a
   reader of the Invariant Slice Registry reaches it in one step.

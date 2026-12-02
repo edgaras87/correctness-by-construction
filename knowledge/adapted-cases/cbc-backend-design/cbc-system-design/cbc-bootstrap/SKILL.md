@@ -1,6 +1,6 @@
 ---
 name: cbc-bootstrap
-description: Run the CBC Bootstrap of a framed project on an established Runtime Ground. Decide the stack and what the CBC Bootstrap builds, as capabilities and constraints. Write the CBC Bootstrap Requirements. Build an empty but running skeleton wired to the real services, and prove the Adversity Harness creates one named adversity end to end. Use whenever the user asks to bootstrap the system, stand up the skeleton, "bring the system to life", or continue a project that has a completed framing and a running Runtime Ground but no application code yet, even if they just say "let's start building". It requires a completed CBC Framing AND an established, verified Runtime Ground. Stage 0 checks both, and refuses to go on if either is missing. Do NOT use for framing (the cbc-framing Agent Skill), for implementing Invariant Slices (the cbc-slice Agent Skill), or for setting up databases or infrastructure: that is Infrastructure Establishment, done before this.
+description: Run the CBC Bootstrap of a framed project on an established Runtime Ground. Decide the stack and what the CBC Bootstrap builds, as capabilities and constraints. Write the CBC Bootstrap Requirements. Build an empty but running skeleton wired to the real services, and prove the Adversity Harness creates one named adversity end to end. Use whenever the user asks to bootstrap the system, stand up the skeleton, "bring the system to life", or continue a project that has a completed framing and a running Runtime Ground but no application code yet, even if they just say "let's start building". It requires a completed CBC Framing AND an established, verified Runtime Ground. Stage 0 checks both, and refuses to go on if either is missing. Do NOT use for framing (the frame-the-system Agent Skill), for implementing Invariant Slices (the build-the-next-slice Agent Skill), or for setting up databases or infrastructure: that is Infrastructure Establishment, done before this.
 ---
 
 # CBC Bootstrap — make a framed system run
@@ -13,7 +13,7 @@ One pass, one exit, the CBC Bootstrap's end:
 - the Adversity Harness proven able to **create** one named adversity
   end to end.
 
-After this, the cbc-slice Agent Skill has somewhere to land.
+After this, the build-the-next-slice Agent Skill has somewhere to land.
 
 Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
@@ -50,14 +50,14 @@ Check, in the repo as it stands:
 
 1. **The CBC Framing Exports committed:** the CBC Framing Intent, the
    System Definition, the Invariant Slice Registry. Missing: stop.
-   That is the cbc-framing Agent Skill's work.
+   That is the frame-the-system Agent Skill's work.
 2. **The Runtime Ground established, running and verified:** the
    Infrastructure Contract and the Operator Manual exist
    (`.claude/skills/infra-establish/SKILL.md`, *Records and outputs*),
    and its Catalog Check and Behavioral Check are recorded. Missing: stop.
    That is Infrastructure Establishment, done before this Agent Skill.
 3. **No skeleton yet:** if application code already exists, this
-   Agent Skill does not apply. Go to the cbc-slice Agent Skill.
+   Agent Skill does not apply. Go to the build-the-next-slice Agent Skill.
 
 Then **check the Runtime Ground live,** by the Operator Manual,
 before any wiring. The records say it was verified. The wiring needs
@@ -280,6 +280,6 @@ Adversity Harness is real.
 **Exit test:** the skeleton runs on the real Runtime Ground as the
 `runtime` role alone, and the Adversity Harness demonstrably creates
 the CBC Bootstrap Adversity Class through the real door. Then hand
-over: growth belongs to the cbc-slice Agent Skill, once the reviewer
+over: growth belongs to the build-the-next-slice Agent Skill, once the reviewer
 signs off System Readiness (`PLAN.md`, the CBC Bootstrap Plan Step's
 goal).

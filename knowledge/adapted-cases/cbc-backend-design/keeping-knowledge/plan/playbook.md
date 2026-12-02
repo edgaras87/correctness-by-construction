@@ -38,7 +38,7 @@ neither splits its work into a few stages when it opens, and lists
 them in its Notes.
 Two examples:
 
-- the order service's first Invariant Slice, which runs the cbc-slice Agent Skill: "Now:
+- the order service's first Invariant Slice, which runs the build-the-next-slice Agent Skill: "Now:
   Stage 2, the plan. Specification signed 2026-11-01."
 - Step 2, which runs no Agent Skill, its Notes listing name, description
   and remote: "Now: the description. Name chosen 2026-11-03."
@@ -155,12 +155,12 @@ Now:
 Gate:
 Notes:
 
-## Step 1: CBC Framing  (cbc-framing)               [ ]
+## Step 1: CBC Framing  (frame-the-system)               [ ]
 
 <!-- This Plan Step opens on the CBC Run Briefing. It is the
      Plan Step's starting input, the first prompt of project work,
      committed unchanged at docs/system/framing/briefing.md
-     (.claude/skills/cbc-framing/SKILL.md, The record — the CBC Framing…). The README purpose paragraph and the devlog's
+     (.claude/skills/frame-the-system/SKILL.md, The record — the CBC Framing…). The README purpose paragraph and the devlog's
      CBC Run Briefing line land here. Names given before it are
      working names. -->
 
@@ -197,7 +197,7 @@ Now:
 Gate:
 Notes:
 
-## Steps 5..N-3: Invariant Slices  (cbc-slice, one Plan Step per Invariant Slice)    [ ]
+## Steps 5..N-3: Invariant Slices  (build-the-next-slice, one Plan Step per Invariant Slice)    [ ]
 
 Goal: two things are true at each close:
 - the Invariant Slice is closed by an Evidence Test that creates

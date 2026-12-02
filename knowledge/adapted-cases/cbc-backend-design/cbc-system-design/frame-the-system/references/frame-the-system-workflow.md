@@ -2,15 +2,15 @@
 
 *The first part of the method: how a standing idea becomes a System
 Definition in layers and an Invariant Slice Registry. It ends exactly
-where `.claude/skills/cbc-slice/references/cbc-slice-workflow.md`
+where `.claude/skills/build-the-next-slice/references/build-the-next-slice-workflow.md`
 begins: its output is that workflow's input.*
 
 *When an Agent Skill Stage's required output changes here,
-`.claude/skills/cbc-framing/references/worked-example.md` beside this
+`.claude/skills/frame-the-system/references/worked-example.md` beside this
 file changes in the same commit. The agent running a CBC Framing is
 sent to it to see what an Agent Skill Stage's output looks like. This
 file owns the worked example. The copy,
-`.claude/skills/cbc-slice/references/worked-example.md`, follows it.*
+`.claude/skills/build-the-next-slice/references/worked-example.md`, follows it.*
 
 ---
 
@@ -81,7 +81,7 @@ Four rules govern every handoff:
    Every recorded statement sits in exactly one System Layer.
 4. **Every "outside" is written:** a System Refusal, a deferral, a
    rejected candidate Falsifiable Promise
-   (`.claude/skills/cbc-framing/SKILL.md`, *The mode — non-negotiable*).
+   (`.claude/skills/frame-the-system/SKILL.md`, *The mode — non-negotiable*).
 
 ---
 
@@ -237,7 +237,7 @@ rather than habit. It has six lines:
 Beyond that size nothing is promised about speed, unless the
 Falsifiable Promise says so. Six lines, not a design. System
 Readiness, the check before Invariant Slice work begins
-(`.claude/skills/cbc-slice/references/system-readiness.md`), reads
+(`.claude/skills/build-the-next-slice/references/system-readiness.md`), reads
 this block first. A CBC Framing that leaves it out writes it later,
 by a CBC Framing Export Revision. Two CBC Runs left it out and wrote it later.
 
@@ -319,7 +319,7 @@ written refusal or deferral line, never silence.
     holds.
 
   Who decides each is the mode's rule
-  (`.claude/skills/cbc-framing/SKILL.md`, *The mode — non-negotiable*).
+  (`.claude/skills/frame-the-system/SKILL.md`, *The mode — non-negotiable*).
 
 **Hands down:** the list of Enemy Facts and the three lists.
 **Hands up (conditional, logged):** a missed System Possession or
@@ -349,7 +349,7 @@ Exclusion that stops it.
 **Exit:** a full pass across all Enemy Facts × System Possessions
 yields nothing new.
 **Hands down:** Enemy Collision Kills stated as invariants, adversity
-named. The cbc-slice Agent Skill's Stage 1, specify-correctness, takes
+named. The build-the-next-slice Agent Skill's Stage 1, specify-correctness, takes
 them with no translation.
 
 ## Stage 4 — Sort into owners (LAYER-3-AREAS)
@@ -431,7 +431,7 @@ Stage 6's deliverable is the cut, not a sequence.
 **Exit:** the Invariant Slice Registry stands, its first Invariant
 Slice `chosen-next`.
 **Hands off to:** the Runtime Ground and the skeleton, then
-`.claude/skills/cbc-slice/references/cbc-slice-workflow.md`, one
+`.claude/skills/build-the-next-slice/references/build-the-next-slice-workflow.md`, one
 Invariant Slice at a time.
 
 ---

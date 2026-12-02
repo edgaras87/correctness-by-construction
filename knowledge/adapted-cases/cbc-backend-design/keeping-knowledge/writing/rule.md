@@ -43,7 +43,7 @@ commit messages, comments. How it reads, never what it says.
    once, where a terms text defines it. A bold lead, of a list item or a
    paragraph, may begin with a Defined Term. Written otherwise:
    - a numbered thing carries its owner and number,
-     "one-home rule 2", "the cbc-slice Agent Skill's Stage 3";
+     "one-home rule 2", "the build-the-next-slice Agent Skill's Stage 3";
    - a label inside its owner keeps its case, "Stage 3", "KILL-2";
    - a path is written as it is.
 

@@ -1,13 +1,13 @@
 # Invariant Slice workflow — the outline, the why, the examples
 
-*`.claude/skills/cbc-slice/SKILL.md` says what to do at each Agent
+*`.claude/skills/build-the-next-slice/SKILL.md` says what to do at each Agent
 Skill Stage, and each one's Gate. This file holds only what it does
 not: the Invariant Slice Record's
 outline, why each Agent Skill Stage runs as it does, and worked
 examples. Each section names the Agent Skill Stage it serves.*
 
-*`.claude/skills/cbc-slice/references/worked-example.md` beside this
-file follows `.claude/skills/cbc-framing/references/worked-example.md`,
+*`.claude/skills/build-the-next-slice/references/worked-example.md` beside this
+file follows `.claude/skills/frame-the-system/references/worked-example.md`,
 which owns it. An edit lands there first, then here, word for word.*
 
 ---
@@ -81,7 +81,7 @@ own.
 like?*
 
 **Taken as written, from CBC Framing.** The Enemy Collision Kill
-arrived shaped as an invariant from the cbc-framing Agent Skill's
+arrived shaped as an invariant from the frame-the-system Agent Skill's
 Stage 3. Using it is the handoff. The worked example's invariant:
 "N arrivals of one submission → exactly one recorded order." The
 adversity is taken from the Enemy Census in LAYER-1-ENVIRONMENT, not
@@ -131,7 +131,7 @@ option chosen at one size can lose at another.
 around the Structural Wall makes the Invariant Slice Guarantee
 false, so every write path goes through the Structural Wall. Why a
 writer who can remove the Structural Wall is trusted instead:
-(`.claude/skills/cbc-framing/references/cbc-framing-workflow.md`, *Stage 2 — Name the enemies…*).
+(`.claude/skills/frame-the-system/references/frame-the-system-workflow.md`, *Stage 2 — Name the enemies…*).
 
 **Why the surface is minimal.** The door exists because the
 invariant needs one, and an Invariant Slice is not a feature.

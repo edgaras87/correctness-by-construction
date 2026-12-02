@@ -2,7 +2,7 @@
 
 *A demonstration run, invented for teaching, not a CBC Framing a CBC Run did.
 It shows Part 1 (CBC Framing, Stages 0 to 6), the three CBC Framing
-Exports it leaves behind, and how Part 2 (the cbc-slice Agent Skill)
+Exports it leaves behind, and how Part 2 (the build-the-next-slice Agent Skill)
 consumes them. Kept deliberately small: one Falsifiable Promise, one
 Responsibility Area.*
 
@@ -268,7 +268,7 @@ decided again at the Invariant Slice Close.
 
 ---
 
-# Part 2 — SLICE-1 enters the cbc-slice Agent Skill
+# Part 2 — SLICE-1 enters the build-the-next-slice Agent Skill
 
 ## Stage 1 — specify-correctness
 

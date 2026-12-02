@@ -18,9 +18,9 @@ The other chapters deepen it. It is not restated here: the order of
 questions lives there, and the method's reading of each record
 lives in that record's own comments.
 
-Until the CBC Framing Exports exist (the cbc-framing Agent Skill
+Until the CBC Framing Exports exist (the frame-the-system Agent Skill
 creates them, under `docs/system/`), the project is before CBC
-Framing. The only method work then is running the cbc-framing Agent
+Framing. The only method work then is running the frame-the-system Agent
 Skill jointly with the reviewer. Never invent the CBC Framing
 Exports to fill the gap.
 

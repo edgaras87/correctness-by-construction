@@ -548,7 +548,7 @@
       word, changing only what its Plan Step's decisions need. Older
       text a Backend Repo reads is rewritten in work of its own
       (`.claude/rules/writing.md`, *Where it applies*). Five: the
-      cbc-framing, cbc-slice, cbc-bootstrap, infra-establish and
+      frame-the-system, build-the-next-slice, cbc-bootstrap, infra-establish and
       infra-serve Agent Skills, with their references.
       Ideas:
       - first, before any line of it is restyled, decide whether the
@@ -564,7 +564,7 @@
       - whether System Readiness, the checklist that must pass before
         each Invariant Slice, becomes an Adapted Case of its own: it
         stands between CBC Framing and the Invariant Slices, and four
-        of the five Agent Skills use it. It sits inside the cbc-slice
+        of the five Agent Skills use it. It sits inside the build-the-next-slice
         Agent Skill, as one of its references, unchanged (2026-11-30,
         the cbc-slice Plan Step's opening, decision 3). With it,
         whether CBC design, in CBC backend design, §7 says an
@@ -574,7 +574,7 @@
       - with the worked example's fate, the two Agent Skill Templates
         that are README skeletons, `readme-prerequisites.md` in
         infra-establish and `readme-run-test.md` in cbc-bootstrap:
-        forms the agent fills with its own words, which cbc-framing's
+        forms the agent fills with its own words, which frame-the-system's
         understanding text §2 argues against. The other 7 are stack
         files a Backend Repo copies (2026-11-30, the stack Plan Step's
         stage 2).
@@ -898,7 +898,7 @@
       205 uses in 65 files; Problem Domain Idea, 225 in 63, by
       `git grep` on 2026-11-30. The explore-project-idea Agent Skill
       brings "project idea", lowercase, for what someone wants to
-      build, as the cbc-framing Agent Skill already says it. The two
+      build, as the frame-the-system Agent Skill already says it. The two
       are told apart by case alone. Made a Name, "project idea" would
       be Project Idea, and case would no longer tell them apart.
       Ideas:
@@ -916,10 +916,10 @@
       ways of working keep examples (2026-10-21, the reviewer).
       Context: CBC Run 4 read CBC Run 3's real Enemy Collision Kills in the Output Shapes' examples
       at birth, and its CBC Framing copied them in places (ADR-0061).
-      The method's worked example, 328 lines in both the cbc-framing
-      and the cbc-slice Agent Skills, is an order service that weighs "Orders are
+      The method's worked example, 328 lines in both the frame-the-system
+      and the build-the-next-slice Agent Skills, is an order service that weighs "Orders are
       never lost AND payment always completes"; the concept's
-      chapters, the cbc-slice workflow, the playbook, `writing.md` and
+      chapters, the build-the-next-slice workflow, the playbook, `writing.md` and
       the stack's references hold smaller ones. CBC Run 5,
       `event-tickets`, was born with all of them.
       Ideas:
@@ -934,7 +934,7 @@
         CBC Run 6 framed one claim for both halves of its briefing,
         which the example rejects as overloaded, and it held through
         seven slices (its CBC Run Reading of 2026-11-26, TAUGHT-4).
-      Trigger: the cbc-framing Agent Skill is rewritten.
+      Trigger: the frame-the-system Agent Skill is rewritten.
       See: devlog 2026-10-21, evening; `TODO-CONVERSATION-MEMORY.md`
       §10, *Examples in the concept, the conventions and the approaches*.
 
@@ -1443,13 +1443,13 @@
 - [ ] Decide how the worked example's two copies are kept: checked
       by a diff, or made one (2026-09-17, and 2026-10-15 for the
       check).
-      Context: one document, byte-identical in the cbc-framing Agent Skill's and
-      the cbc-slice Agent Skill's `references/`; the cbc-framing Agent
+      Context: one document, byte-identical in the frame-the-system Agent Skill's and
+      the build-the-next-slice Agent Skill's `references/`; the frame-the-system Agent
       Skill's is the owner. `.claude/rules/one-home.md` rule 5
       asks a check where two copies cannot be avoided (ADR-0053);
       today they are compared by hand at each edit, and were
-      identical on 2026-10-15. Made one, the cbc-slice Agent Skill could not be
-      installed without the cbc-framing Agent Skill.
+      identical on 2026-10-15. Made one, the build-the-next-slice Agent Skill could not be
+      installed without the frame-the-system Agent Skill.
       Ideas:
       - a diff of the two in the deliver-the-kit-update Agent Skill's
         gates, since a Kit Update is when the copies leave.
@@ -1474,8 +1474,8 @@
 - [ ] Move the Agent Skills' `foundation` to concept v2 at the release
       (2026-10-08, ADR-0048).
       Context: the Method Group's Agent Skills say `foundation: concept v1`.
-      ADR-0048 makes the next release v2, and the cbc-slice and
-      cbc-framing Agent Skills already state its ranking.
+      ADR-0048 makes the next release v2, and the build-the-next-slice and
+      frame-the-system Agent Skills already state its ranking.
       Trigger: the release that names v2.
 
 - [ ] Decide whether an Agent Rule can be delivered on trial, as an Output Shape
@@ -1588,7 +1588,7 @@
       path" and "code review". It met it again in SL-2 and SL-4, and
       CBC Run 4 rebuilt the same problem from CBC Run 3's copies, so neither
       is a second CBC Run, and CBC Run 5's CBC Run Reading of 2026-10-22 has nothing on it. The hierarchy lives in
-      `concept/02-guarantees-and-walls.md` and both of the cbc-slice Agent Skill's files: a
+      `concept/02-guarantees-and-walls.md` and both of the build-the-next-slice Agent Skill's files: a
       concept change, with an ADR and the version question (ADR-0003).
       Trigger: a Backend Repo's work shows another System Guarantee
                held by absence.
@@ -1604,7 +1604,7 @@
       Trigger: a second CBC Run whose Invariant Slice inherits its Structural Wall.
       See: devlog 2026-10-10.
 
-- [ ] Decide whether the cbc-slice Agent Skill says a Red Run removes the Structural Wall Backstop too
+- [ ] Decide whether the build-the-next-slice Agent Skill says a Red Run removes the Structural Wall Backstop too
       (2026-10-10, the CBC Run Reading of CBC Run 3).
       Context: the Agent Skill says a Structural Wall that already stands is removed on
       the working tree for its Red Run. SL-4's Red Run as signed stayed green:

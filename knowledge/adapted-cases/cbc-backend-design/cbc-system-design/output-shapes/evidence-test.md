@@ -9,8 +9,8 @@ Guarantee it answers, come from the Invariant Slice Record.
      its content. Read at an Invariant Slice's Plan Step Gate, never
      while a test is written. How Output Shapes live is
      .claude/rules/shapes-lifecycle.md, and not repeated here. When a
-     Red Run counts is the cbc-slice Agent Skill's Stage 3
-     (.claude/skills/cbc-slice/SKILL.md), not this Output Shape's. Why it is as it is: .claude/understanding/shapes-lifecycle.md. -->
+     Red Run counts is the build-the-next-slice Agent Skill's Stage 3
+     (.claude/skills/build-the-next-slice/SKILL.md), not this Output Shape's. Why it is as it is: .claude/understanding/shapes-lifecycle.md. -->
 
 ## What this document controls
 
@@ -20,7 +20,7 @@ evidence:
   the State Witness;
 - a Structural Wall Check, which sends a Structural Wall its refusal
   directly or reads it where it is defined, and is not evidence
-  (`.claude/skills/cbc-slice/SKILL.md`, *Stage 3 — build*);
+  (`.claude/skills/build-the-next-slice/SKILL.md`, *Stage 3 — build*);
 - a Decision Test, which pins a decision and is not evidence.
 
 A test this Output Shape accepts can still create the wrong adversity.
@@ -143,14 +143,14 @@ assertThat(Body.of(retry.getBody()).stringAt("$.orderId")).isEqualTo(first.order
   `Body.names("orderId")` for a missing one.
 - **The example numbers:** fifty identical submissions released at
   one instant, one order recorded
-  (`.claude/skills/cbc-framing/references/worked-example.md`, *Stage 2 — Name the enemies…*).
+  (`.claude/skills/frame-the-system/references/worked-example.md`, *Stage 2 — Name the enemies…*).
 - **A helper:** `trySubmit` beside `submit`.
 
 ### Why each rule is there
 
 - **The State Witness before the answer.** A test that fails on a status
   code proves it reads status codes. A Red Run that stops at "expected
-  409 but was 200" has never read the store (`.claude/skills/cbc-slice/SKILL.md`, *Stage 3 — build*).
+  409 but was 200" has never read the store (`.claude/skills/build-the-next-slice/SKILL.md`, *Stage 3 — build*).
 - **The Falsifiable Promise before the exact numbers.** The numbers can be
   right for the story while the state is wrong somewhere else.
 - **The Invariant Slice's invariant beside the Falsifiable
@@ -171,7 +171,7 @@ assertThat(Body.of(retry.getBody()).stringAt("$.orderId")).isEqualTo(first.order
 ## What is exempt, and why
 
 - **Structural Wall Checks:** a test that sends a Structural Wall its
-  refusal directly, or reads it where it is defined (`.claude/skills/cbc-slice/SKILL.md`, *Stage 3 — build*). They say *not evidence* at their class. They answer
+  refusal directly, or reads it where it is defined (`.claude/skills/build-the-next-slice/SKILL.md`, *Stage 3 — build*). They say *not evidence* at their class. They answer
   no Enemy Collision Kill and need no State Witness.
 - **Infrastructure tests:** health, the migration path, the
   Adversity Harness's own checks.

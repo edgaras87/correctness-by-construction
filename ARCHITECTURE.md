@@ -130,7 +130,7 @@ against it (§2.1, *The Method Group* and §2.4, *What does not ship*). This lis
 ### 2.1 The Method Group
 
 The concept made usable. The method's two
-Agent Skills, cbc-framing and cbc-slice, and the 4 Output Shapes
+Agent Skills, frame-the-system and build-the-next-slice, and the 4 Output Shapes
 their Plan Step Gates read, are kept in the layers, at
 `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/`,
 and the birth copies them (`knowledge/adapted-cases/cbc-backend-design/kit-files.md`). Each is written from CBC design, in

@@ -197,7 +197,7 @@ The Backend Repos' Adapted Cases for keeping a Backend Repo's own knowledge, suc
 The Backend Repos' Adapted Cases for designing a backend, in two groups so far, one for each Problem Domain Idea of §3.2.2 they are written from:
 
 - **Agent work,** from how an agent works, designing a backend.
-- **CBC system design,** from CBC design for backends. Each of its Adapted Cases is written from CBC design, in CBC backend design, alone, and says why its work is an Agent Skill in its own Adapted Understanding Text, as the cbc-framing Agent Skill's does.
+- **CBC system design,** from CBC design for backends. Each of its Adapted Cases is written from CBC design, in CBC backend design, alone, and says why its work is an Agent Skill in its own Adapted Understanding Text, as the frame-the-system Agent Skill's does.
 
 With the Backend Repos' group of §3.3.1, they are part of the Backend Kit (§3). Each Backend Repo works from Kit Copies of them (§3.4).
 

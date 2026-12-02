@@ -86,10 +86,10 @@ Borrowed:
 
 A Backend Repo starts at its birth, from the Backend Kit. What any birth delivers, writes and leaves out is Change, in keeping knowledge's (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*). This section holds what the Backend Kit adds.
 
-**An Agent Skill for later arrives too.** The cbc-slice Agent Skill and the stack's three, cbc-bootstrap, infra-establish and infra-serve, run in Plan Steps long after birth. The first Agent Skill Stage of each refuses to start before its inputs exist. So a copy that arrives early does nothing until its Plan Step.
+**An Agent Skill for later arrives too.** The build-the-next-slice Agent Skill and the stack's three, cbc-bootstrap, infra-establish and infra-serve, run in Plan Steps long after birth. The first Agent Skill Stage of each refuses to start before its inputs exist. So a copy that arrives early does nothing until its Plan Step.
 
 **Two files arrive written.** The Entry File and `README.md` hold what a Backend Repo can only receive:
-- until CBC Framing is done, the only method work is running the cbc-framing Agent Skill;
+- until CBC Framing is done, the only method work is running the frame-the-system Agent Skill;
 - the concept, in `docs/concept/`, is a Kit Copy, not the Backend Repo's own work.
 
 Both are the Backend Repo's own from birth. The birth fills in only the working name.

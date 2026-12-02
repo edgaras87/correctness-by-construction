@@ -1,6 +1,6 @@
 ---
-name: cbc-slice
-description: Work one Invariant Slice of a correctness-driven backend. Take one invariant from the project's Invariant Slice Registry through specify-correctness, plan, build, and document, until a test that CREATES the adversity (concurrent hammering, injected duplicates, kill mid-transaction) proves the invariant survives. Use this whenever the user asks to work, implement, or close a slice, to implement an invariant or an idempotency, contention or recovery guarantee, or to continue a project that has a slice registry (docs/system/registry.md), even if they just say "let's build the next piece". It requires a completed CBC Framing AND a system already stood up: this Agent Skill's Stage 0 checks System Readiness first, and refuses to go on if the system is not ready. Do NOT use for framing a new project (that is the cbc-framing Agent Skill), or for ordinary feature work outside the Invariant Slice Registry.
+name: build-the-next-slice
+description: Work one Invariant Slice of a correctness-driven backend. Take one invariant from the project's Invariant Slice Registry through specify-correctness, plan, build, and document, until a test that CREATES the adversity (concurrent hammering, injected duplicates, kill mid-transaction) proves the invariant survives. Use this whenever the user asks to work, implement, or close a slice, to implement an invariant or an idempotency, contention or recovery guarantee, or to continue a project that has a slice registry (docs/system/registry.md), even if they just say "let's build the next piece". It requires a completed CBC Framing AND a system already stood up: this Agent Skill's Stage 0 checks System Readiness first, and refuses to go on if the system is not ready. Do NOT use for framing a new project (that is the frame-the-system Agent Skill), or for ordinary feature work outside the Invariant Slice Registry.
 ---
 
 # Invariant Slice — one invariant made real
@@ -13,10 +13,10 @@ adversity had its Red Run and passes.** No evidence, no closed Invariant Slice.
 Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 This file says what to do at each Agent Skill Stage, and each one's
-Gate. `.claude/skills/cbc-slice/references/cbc-slice-workflow.md`
+Gate. `.claude/skills/build-the-next-slice/references/build-the-next-slice-workflow.md`
 holds what this file does not: the Invariant Slice Record's outline, why each Agent
 Skill Stage runs as it does, and examples. Read it before Stage 1.
-`.claude/skills/cbc-slice/references/worked-example.md` Part 2 shows
+`.claude/skills/build-the-next-slice/references/worked-example.md` Part 2 shows
 one Invariant Slice worked end to end.
 
 ## The Agent Skill Stages and their Gates
@@ -29,12 +29,12 @@ Stage 0: ready?  →  1: specify-correctness  →  2: plan  →  3: build  →  
 The Invariant Slice Record is written as the Agent Skill Stages go,
 in one outline, one Invariant Slice Guarantee Block per Invariant
 Slice Guarantee. Which Agent Skill Stage writes which part:
-`.claude/skills/cbc-slice/references/cbc-slice-workflow.md`, *The
+`.claude/skills/build-the-next-slice/references/build-the-next-slice-workflow.md`, *The
 Invariant Slice Record's outline*.
 
 ## Stage 0 — System Readiness (before anything else)
 
-Read `.claude/skills/cbc-slice/references/system-readiness.md`, and
+Read `.claude/skills/build-the-next-slice/references/system-readiness.md`, and
 check it against the actual repo:
 
 1. **READINESS-1:** the three CBC Framing Exports exist under
@@ -271,4 +271,4 @@ instead, and why.
 At the Invariant Slice Close, remind the reviewer of the three
 Standing Guards, each named by the failure it watches for: System
 Guarantee Erosion, Testing Theater and Escape Hatch
-(`.claude/skills/cbc-slice/references/cbc-slice-workflow.md`, *Standing Guards*).
+(`.claude/skills/build-the-next-slice/references/build-the-next-slice-workflow.md`, *Standing Guards*).
