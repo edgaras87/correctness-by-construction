@@ -18,7 +18,6 @@ Borrowed:
 | Approach on Trial Stage | `.claude/approaches-on-trial/approach-drafting.md`, *Stages* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Delivery Staging | `docs/conventions/exchange/` §3.1, *Delivery Staging*, in git at `cd521300` |
-| Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0` |
 | Glossary Name | `.claude/understanding/writing.md` §1, *Its Defined Terms* |
 | Master Copy | `docs/conventions/exchange/` §1, *What cannot change*, fact 3, in git at `cd521300` |
 | Output Shape | `knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms* |
@@ -67,9 +66,7 @@ Why each rule is so: (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each
    - a numbered thing carries its owner and number,
      "one-home rule 2", "the walk's step 3";
    - a label inside its owner keeps its case, "Step 0";
-   - a path is written as it is;
-   - a Foundation Line's value is written as the file carries it,
-     `concept v1`.
+   - a path is written as it is.
 
    A thing is defined when a text gives
    a word a meaning English does not: its Name goes into the glossary

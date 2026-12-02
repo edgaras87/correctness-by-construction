@@ -21,12 +21,11 @@ Borrowed:
 | Agent Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Ambient Channel | `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms* |
 | Change Walk | `knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0` |
 | Paths Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 
 ## 2. Why at the commit
 
-The Change Walk and the settling of a disagreement were once only written down, and had to be remembered. The commit is where a change to a text others stand on is whole and not yet kept: a disagreement found there is settled in the same commit, or in the next. The searches can be checked by their tokens, a path or a Foundation Line's value. The re-reads and the decisions cannot. So the check makes the agent do them before every such commit.
+The Change Walk and the settling of a disagreement were once only written down, and had to be remembered. The commit is where a change to a text others stand on is whole and not yet kept: a disagreement found there is settled in the same commit, or in the next. The searches can be checked by their tokens, a path. The re-reads and the decisions cannot. So the check makes the agent do them before every such commit.
 
 ## 3. Why every session
 
@@ -34,9 +33,9 @@ Its moment is every commit that touches a text others stand on, and any task may
 
 ## 4. What it stands for
 
-The check finds the texts others stand on by today's marks: the folders it lists, and the Foundation Line. A text of the layers carries no Foundation Line, and lists what stands on it in its header instead (`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §4, *The Change Walk*).
+The check finds the texts others stand on by today's marks: the folders it lists. A text of the layers lists what stands on it in its header instead (`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §4, *The Change Walk*).
 
-Its step 3 is, for this repo's own change, what Change asks before an idea above changes: that every text built on it is asked whether it still fits (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.4, *Act on the verdicts*). That change, depth c, has never been walked through. So the check stands as it works, its steps unchanged but for their pointers (PLAN.md, the facts-in-sync manual's Plan Step, decision B).
+Its step 2 is, for this repo's own change, what Change asks before an idea above changes: that every text built on it is asked whether it still fits (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.4, *Act on the verdicts*). That change, depth c, has never been walked through. So the check stands as it works, its steps unchanged but for their pointers (PLAN.md, the facts-in-sync manual's Plan Step, decision B), and for its step on Foundation Lines, gone with the last file that carried one (PLAN.md, the waiting files' Plan Step, decision 9).
 
 ## 5. Open questions
 

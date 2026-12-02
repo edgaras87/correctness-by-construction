@@ -3,8 +3,7 @@
 # The Foundation Check
 
 **Governs:** the moment before a commit is staged, when the commit
-changes a file that stands on a foundation, or a foundation itself,
-or moves a section. Which side is right, never how either reads.
+changes a foundation, or moves a section. Which side is right, never how either reads.
 
 Borrowed:
 
@@ -18,31 +17,22 @@ Borrowed:
 | Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Fact Reference | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
 | Foundation Check | `.claude/understanding/foundation-check.md` §1, *Its Defined Terms* |
-| Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0` |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Living Text | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
 
 ## The check
 
-1. **Look at the staged paths first.** Only these are checked:
-   - files with a Foundation Line: `.claude/` under `delivery/`, the
-     shipped files that still carry one;
-   - Canonical Descriptions: `docs/models/` and `concept/`
-     (`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*).
-
-   If none is staged, the check is done.
-2. **A file with a Foundation Line changed:** open what the line
-   names beside the change: a convention's manual, in git at its
-   last state. Read the parts the change touches. A file names one
-   `foundation`; a second is a Fact Reference to a part
+1. **Look at the staged paths first.** Only Canonical Descriptions
+   are checked: `docs/models/` and `concept/`
    (`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*).
-3. **A Canonical Description changed:** run the Change Walk on what derives from it
+   If none is staged, the check is done.
+2. **A Canonical Description changed:** run the Change Walk on what derives from it
    (`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §4, *The Change Walk*).
-4. **List every disagreement before deciding any.** For each, show
+3. **List every disagreement before deciding any.** For each, show
    the reviewer what the foundation says, what the change says, and
    which side the agent thinks is wrong, and why. The reviewer
    decides each (`knowledge/backbone-ideas/one-home.md` §8, *A disagreement*).
-5. **The commit body names each ending,** one of four:
+4. **The commit body names each ending,** one of four:
    - **the change is wrong:** it is brought back to the foundation;
    - **the foundation is wrong:** it changes;
    - **both change;**
@@ -51,8 +41,8 @@ Borrowed:
    A change on the other side goes in the same commit, or in the
    next when one side is an agent file and the other is not
    (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-6. **A foundation that changes is a Canonical Description changed.** Step 3
-   runs on it again, and what it finds goes through steps 4 and 5.
+5. **A foundation that changes is a Canonical Description changed.** Step 2
+   runs on it again, and what it finds goes through steps 3 and 4.
    The check ends when a Change Walk finds nothing new. When the changes
    need more than one commit, they are a Commit Set.
 
