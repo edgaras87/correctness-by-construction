@@ -150,7 +150,7 @@ names every Backend Kit file, where it lands in a Backend Repo, and
 whether it is a Kit Copy; a Backend Repo's `.claude/kit-version.md`
 lists its Kit Copies, written at birth and at each Update Take; no
 Backend Kit file names itself one.
-Now: stage 5, the Pure Seed.
+Now: stage 7, the followers.
 Gate:
 
 **At the opening.**
@@ -380,3 +380,6 @@ Noticed for other ideas:
   understanding text in a line of their body, as the Backend Kit's
   15 did in a comment (decision 8). Whether ours need it is our
   layer 4's question; placed at the close.
+- 5 understanding texts' headers still say "Why it carries no
+  Foundation Line", by `git grep -l`, though the Foundation Line
+  went with the waiting files' Plan Step. Placed at the close.

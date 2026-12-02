@@ -9,6 +9,8 @@ knowledge, `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-k
 
 ## 1. The groups and the tree
 
+Which file lands where, and its kind, is `knowledge/adapted-cases/cbc-backend-design/kit-files.md`'s, file by file. This map is a summary of it: why the tree lands as it does, group by group.
+
 `container/`, `method/` and `spring-postgres/` are each laid out as
 the part of the CBC Run's tree they land as: inside `delivery/<group>/`,
 every path is the path it lands at. So
@@ -126,7 +128,7 @@ CBC Run it is a pinned reference beside the CBC Run's own work
 |---|---|
 | `CLAUDE.md` is at `.claude/CLAUDE.md`, not at the root | a CBC Run builds an app, and the root is the app's |
 | `.claude/CLAUDE.md` and `README.md` carry bodies composed here, not Record Stubs | they hold two stances a CBC Run can only receive: the paragraph that forbids method work before CBC Framing, and the line that says the concept is a pinned copy. Nothing before the CBC Run Briefing produces them (ADR-0019). Each is a whole file, copied, never merged (ADR-0015). |
-| `.claude/kit-version.md` is written, not copied | it names the Kit Version every Kit Copy stands at: the birth writes it, and each Update Take rewrites it (take-the-kit-update's item 4) |
+| `.claude/kit-version.md` is written, not copied | it names the Kit Version every Kit Copy stands at, and lists the path of each Kit Copy: the birth writes it, and each Update Take rewrites it (take-the-kit-update's item 4) |
 
 In the two composed files, the title line, the records table
 and the header comments are the Record Stubs' own form.

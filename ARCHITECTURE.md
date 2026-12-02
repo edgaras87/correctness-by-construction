@@ -121,8 +121,9 @@ and the Idea-to-Output Model. The Agent Model's ideas moved to
 
 ## 2. The delivery and the CBC Runs
 
-What ships, by group. How each group lands in a CBC Run is the
-delivery's Local Map, `delivery/README.md`. What stands on the
+What ships, by group. Which file ships, where it lands and its kind
+is `knowledge/adapted-cases/cbc-backend-design/kit-files.md`'s; this section is a summary of it. How each group lands in a
+CBC Run is the delivery's Local Map, `delivery/README.md`. What stands on the
 concept is the method, derived from it, and the playbook, checked
 against it (§2.1, *The Method Group* and §2.4, *What does not ship*). This list is kept here: the chapters carry none
 (`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*).

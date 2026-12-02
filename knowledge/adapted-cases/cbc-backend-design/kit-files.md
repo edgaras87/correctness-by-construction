@@ -3,7 +3,7 @@
 <!--
 What it is: the Maintainer Repo's list of the Backend Kit's files, and the one home of which files those are. Each row names a file, where it lands in a Backend Repo, and its kind. It is never shipped: a Backend Repo's own list is the paths of its Kit Copies, in its .claude/kit-version.md.
 What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md §3, The layers, for what the Backend Kit holds.
-What follows it: the copy lines of delivery/installs/pure-seed.md, checked against it.
+What stands on it: delivery/installs/pure-seed.md, which writes a Backend Repo's list of Kit Copies from it, its copy lines checked against it; and the deliver-the-kit-update Agent Skill, .claude/skills/deliver-the-kit-update/SKILL.md, which compares two Kit Versions by it and takes each Kit Copy to its path.
 How it is edited: a row changes in the commit that adds, moves or removes its file, or changes where it lands. Its rows are checked against git ls-files of the folders it lists.
 -->
 
