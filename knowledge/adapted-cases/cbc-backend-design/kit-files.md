@@ -91,6 +91,8 @@ The Backend Kit's Adapted Cases, its Defined Terms and its Output Shapes, kept b
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/entry-file/CLAUDE.md` | `.claude/CLAUDE.md` | the Backend Repo's own |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/one-home/rule.md` | `.claude/rules/one-home.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/one-home/understanding.md` | `.claude/understanding/one-home.md` | Kit Copy |
+| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/PLAN.md` | `PLAN.md` | the Backend Repo's own |
+| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md` | its Plan Steps, filled into `PLAN.md` | the Backend Repo's own |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/readme/README.md` | `README.md` | the Backend Repo's own |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/repo-hygiene/.editorconfig` | `.editorconfig` | the Backend Repo's own |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/repo-hygiene/.gitattributes` | `.gitattributes` | the Backend Repo's own |
@@ -123,9 +125,7 @@ Files that still wait for their move into layer 3. Each move changes its row in 
 | `concept/03-cbc-framing.md` | `docs/concept/03-cbc-framing.md` | Kit Copy |
 | `concept/04-cbc-slice.md` | `docs/concept/04-cbc-slice.md` | Kit Copy |
 | `delivery/container/.claude/approaches-on-trial/approach-drafting.md` | `.claude/approaches-on-trial/approach-drafting.md` | Kit Copy |
-| `delivery/container/PLAN.md` | `PLAN.md` | the Backend Repo's own |
 | `delivery/container/docs/glossary.md` | `docs/glossary.md` | the Backend Repo's own |
 | `delivery/container/docs/glossary/container.md` | `docs/glossary/container.md` | Kit Copy |
 | `delivery/method/docs/glossary/method.md` | `docs/glossary/method.md` | Kit Copy |
 | `delivery/spring-postgres/docs/glossary/stack.md` | `docs/glossary/stack.md` | Kit Copy |
-| `delivery/fills/cbc-run-pure-playbook.md` | its Plan Steps, filled into `PLAN.md` | the Backend Repo's own |

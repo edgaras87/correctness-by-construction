@@ -16,7 +16,7 @@
 ## The Plan Step Form
 
 <!-- Copied into a Plan Step when it opens, and filled in. The CBC Run's
-     form, delivery/fills/cbc-run-pure-playbook.md, adapted to this
+     form, knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md, adapted to this
      Convention Seat (ADR-0057).
      Why the form is as it is: (records, knowledge/backbone-ideas/records.md
      §4, The plan; and records, in keeping knowledge,
@@ -150,26 +150,26 @@ Backend Kit's `plan/` folder in layer 3. A Backend Repo is born with
 its Plan Steps as before, its plan naming the playbook at the Kit
 Version. Each of its Plan Steps' closes decides the Copy Changes
 made in it.
-Now: stage 1, the opening.
+Now: stage 2, the move.
 Gate:
 
 **At the opening.**
 
-- [ ] The Plan Step's branch `plan-playbook-2026-12-02`, if it has
+- [x] The Plan Step's branch `plan-playbook-2026-12-02`, if it has
       one, is cut from main, and nothing of the Plan Step was done on
       main.
-- [ ] This Plan Step Gate was written before the work started.
-- [ ] The Plan Step's Work Approach is known: the stages its Notes
+- [x] This Plan Step Gate was written before the work started.
+- [x] The Plan Step's Work Approach is known: the stages its Notes
       list, from the Record Stubs' move in records' Plan Step and
       the Kit Copy list's Plan Step.
 
 **The Plan Step's own items.**
 
-- [ ] `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/`
+- [x] `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/`
       holds `PLAN.md` and `playbook.md`, moved by `git mv`.
       `delivery/container/PLAN.md` and `delivery/fills/` are gone
       (decision 1).
-- [ ] `kit-files.md` lists both under §1, *In layer 3*, at their new
+- [x] `kit-files.md` lists both under §1, *In layer 3*, at their new
       paths, each the Backend Repo's own, and §2 no longer lists
       them. None missed and none extra, by script against
       `git ls-files`.
@@ -298,15 +298,15 @@ Found at the opening, by `git grep` but history:
   Kit Copy.
 Stages:
 1. the opening;
-2. the move: `git mv`, `kit-files.md`, the Pure Seed's paths, run
-   whole (decision 1);
+2. the move: `git mv`, `kit-files.md`, the Pure Seed's paths, and
+   every other pointer at the old paths, as the Foundation Check's
+   *A moved section* asks; run whole (decision 1);
 3. the headers and the version: the two headers, the version line,
    the Pure Seed's "Steps from:" and its check, run whole again
    (decisions 2 and 3);
 4. *At the gate*: the playbook's item and note; Change, in CBC
    backend design §4 and §5 (decision 4);
 5. records in CBC backend design §6 (decision 5);
-6. the followers: `delivery/README.md`, `ARCHITECTURE.md`, our
-   `PLAN.md`'s form comment, the map's two rows;
+6. the followers of stages 3 to 5, found by grep;
 7. the close.
 Noticed for other ideas:

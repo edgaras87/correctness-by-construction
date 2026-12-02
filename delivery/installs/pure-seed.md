@@ -69,7 +69,8 @@ cp "$hygiene_dir"/.gitignore "$hygiene_dir"/.gitattributes \
 records_dir="$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/keeping-knowledge
 mkdir -p "$new_project_dir"/devlog "$new_project_dir"/docs/adr "$new_project_dir"/temp
 cp "$records_dir"/readme/README.md "$records_dir"/architecture/ARCHITECTURE.md \
-   "$records_dir"/changelog/CHANGELOG.md "$records_dir"/backlog/TODO.md "$new_project_dir"/
+   "$records_dir"/changelog/CHANGELOG.md "$records_dir"/backlog/TODO.md \
+   "$records_dir"/plan/PLAN.md "$new_project_dir"/
 cp "$records_dir"/devlog/devlog.md "$new_project_dir"/devlog/
 cp "$records_dir"/decisions/0001-record-architecture-decisions.md "$new_project_dir"/docs/adr/
 cp "$records_dir"/scratch-space/README.md "$new_project_dir"/temp/
@@ -96,10 +97,10 @@ The trailing `/.` matters. `delivery/container/*` silently skips the
 whole `.claude/` directory. The three hygiene files, `.gitignore`,
 `.gitattributes` and `.editorconfig`, are copied from
 `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/repo-hygiene/`.
-Six Record Stubs and the scratch space's README are copied from their
+Seven Record Stubs and the scratch space's README are copied from their
 folders beside it, each to the path it lands at, and so are the Entry
-File and the Decisions Log's Record Stub, to `.claude/`. The plan's Record
-Stub and the glossary's still come with the container.
+File and the Decisions Log's Record Stub, to `.claude/`. The glossary's
+Record Stub still comes with the container.
 
 The first two `sed`s fill the birth dates the Record Stubs carry:
 the first ADR's, and the devlog's first heading. Two records, one
@@ -241,11 +242,11 @@ git add .claude/skills .claude/rules .claude/shapes .claude/understanding \
 git commit -m "chore: seed — method and stack Agent Skills, Output Shapes, pin @ $deliverer_pin"
 
 sed -i -e "/<!-- STEPS-BEGIN/r "<(echo; sed -n '/^## The Plan Step Form/,$p' \
-    "$deliverer_dir"/delivery/fills/cbc-run-pure-playbook.md; echo) \
+    "$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md; echo) \
     -e '/<!-- STEPS-BEGIN/,/<!-- STEPS-END/{/STEPS-BEGIN/b;/STEPS-END/b;d}' \
     PLAN.md
 playbook_version=$(sed -n 's/^Playbook version: \(v[0-9]*\).*/\1/p' \
-    "$deliverer_dir"/delivery/fills/cbc-run-pure-playbook.md)
+    "$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md)
 sed -i "s|<playbook> v<N> at <concept commit>|cbc-run-pure $playbook_version at $deliverer_pin|" \
     PLAN.md
 git add PLAN.md
@@ -261,7 +262,7 @@ Plan Steps land between the STEPS markers, and the markers stay. The
 second fills the "Steps from:" comment's placeholder in place, as
 the comment's own text allows. Both can be run again.
 
-The source is `delivery/fills/cbc-run-pure-playbook.md`, read as it
+The source is `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md`, read as it
 stands. No filter changes the insert. The Pure Seed delivers what the
 Master Copy holds, like every other seed step. The comment under the playbook's Step 1, CBC Framing,
 goes in with the Plan Steps. It says where the CBC Run Briefing
@@ -299,7 +300,7 @@ way. Then:
   byte-identical to its Master Copy at the subject's Delivery Pin, and as many
   method and stack Agent Skills and Output Shapes as step 7's prompt counts.
 - PLAN's STEPS region holds the pure playbook's sequence,
-  identical to `delivery/fills/cbc-run-pure-playbook.md` from the Plan Step Form down
+  identical to `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md` from the Plan Step Form down
   at the subject's Delivery Pin. Both markers are in place, and the "Steps
   from:" comment names cbc-run-pure at the version the playbook's
   version line gives, at the Delivery Pin. No

@@ -110,7 +110,7 @@ there, which is the CBC Run's own from that moment. One exists:
 
 | From here | Into the CBC Run |
 |---|---|
-| `delivery/fills/cbc-run-pure-playbook.md` | its Plan Steps replace everything between the PLAN Record Stub's STEPS markers. The "Steps from:" line names it at the Delivery Pin (`delivery/installs/pure-seed.md` step 4). The CBC Run holds no copy of the playbook. |
+| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md` | its Plan Steps replace everything between the PLAN Record Stub's STEPS markers. The "Steps from:" line names it at the Delivery Pin (`delivery/installs/pure-seed.md` step 4). The CBC Run holds no copy of the playbook. |
 
 ## 3. The one exception
 
@@ -148,5 +148,5 @@ that run much later. The Stage 0 of the cbc-slice Agent Skill and of the stack's
 before its inputs exist, so an early copy is inert. And one moment
 keeps the whole set at one Kit Version. The CBC Run's Plan Steps,
 and which Agent Skill each opens, come from the playbook,
-`delivery/fills/cbc-run-pure-playbook.md`. Only the infra-serve Agent Skill, for an Infrastructure Service Re-entry,
+`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md`. Only the infra-serve Agent Skill, for an Infrastructure Service Re-entry,
 arrives unplanned, and its own trigger covers that.

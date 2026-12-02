@@ -152,8 +152,8 @@ understanding text says. A CBC Run on another stack takes no
 
 ### 2.3 The Container Group
 
-`delivery/container/`: the conventions made usable. The plan's and
-the glossary's Record Stubs, an
+`delivery/container/`: the conventions made usable. The glossary's
+Record Stub, an
 Approach on Trial, and the shared
 Glossary Names, `docs/glossary/container.md`. A project with no
 correctness-by-construction in it would still want most of this,
@@ -161,14 +161,10 @@ which is why it is a group of its own.
 
 ### 2.4 What does not ship
 
-`installs/`, `fills/` and `README.md`:
+`installs/` and `README.md`:
 
 - **`installs/`** — how a CBC Run is seeded,
   `delivery/installs/pure-seed.md`. A CBC Run never sees it.
-- **`fills/`** — the Delivery Fills, text written into a Newborn CBC Run's own files: the
-  playbook's Plan Steps, into its `PLAN.md`. The playbook,
-  `delivery/fills/cbc-run-pure-playbook.md`, is checked against
-  concept v1.
 - **`README.md`** — the delivery's Local Map.
 
 ### 2.5 The CBC Runs
@@ -248,7 +244,6 @@ delivery/
 ├── container/       what a CBC Run is born into (§2.3)
 ├── method/          the method's Glossary Names (§2.1)
 ├── spring-postgres/ the stack's Glossary Names (§2.2)
-├── fills/           text written into a Newborn CBC Run's own files (§2.4)
 ├── installs/        how a CBC Run is seeded (§2.4)
 └── README.md        the delivery's Local Map (§2.4)
 temp/                drafts and kept files, tracked, deleted once the work that needed them is done
