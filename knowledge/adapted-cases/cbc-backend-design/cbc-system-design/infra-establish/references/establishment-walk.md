@@ -192,13 +192,9 @@ because the exit test made it true.
 If the project keeps public docs, derive the setup guide from the
 Operator Manual now. It is never a second home.
 
-## The Names defined here
+## Where its words are defined
 
 The words this Backend Repo's Infrastructure Contract coins are
-defined in its `docs/defined-terms.md`. These three are the stack's, defined in `.claude/defined-terms.md`:
-
-- **Execution Environment** — the local runtime host for
-  infrastructure.
-- **Infrastructure Service** — a capability provided to the system.
-- **Infrastructure Service Constraint** — a requirement or limit put
-  on an Infrastructure Service.
+defined in its `docs/defined-terms.md`. The stack's three, Execution
+Environment, Infrastructure Service and Infrastructure Service
+Constraint, are defined in `.claude/defined-terms.md`.

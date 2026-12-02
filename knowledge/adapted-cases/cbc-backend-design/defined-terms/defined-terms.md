@@ -3,7 +3,7 @@
 <!--
 What it is: the Backend Kit's Defined Terms: an Instruction Text with no Adapted Understanding Text. Every Defined Term a Kit Copy uses is defined here.
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/defined-terms-in-cbc-backend-design.md, kept in the Maintainer Repo (ADR-0088, decision 9).
-How each entry is written: adapted from its Defined Term's one home in the Maintainer Repo, or, for a Defined Term no text under knowledge/ defines, written here; its home named at its end, and narrowed to what this repo reads: what only the Maintainer Repo does is left out. In the Maintainer Repo, an entry changes only when its home does.
+How each entry is written: adapted from its Defined Term's one home in the Maintainer Repo, or, for a Defined Term no text under knowledge/ defines, written here; its home named at its end, and narrowed to what this Backend Repo reads: what only the Maintainer Repo does is left out. In the Maintainer Repo, an entry changes only when its home does.
 Its Change Records: in a footer of this text, since it has no Adapted Understanding Text.
 -->
 
@@ -15,21 +15,22 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **Adversity Flag:** a note on an Invariant Slice Entry that its adversity cannot be created the normal way, and what the evidence does instead. Its home: this text.
 - **Adversity Harness:** the test machinery that can create an Adversity Class, and fail when it does. Its home: this text.
 - **Adversity Model:** the part of the Correctness Specification that says what attacks and how the evidence creates it. Its home: this text.
-- **Agent Language:** words that name an Agent Skill, an Agent Skill Stage or this repo's arrangement; a CBC Framing Export never holds them. Its home: this text.
+- **Agent Language:** words that name an Agent Skill, an Agent Skill Stage or this Backend Repo's arrangement; a CBC Framing Export never holds them. Its home: this text.
 - **Agent Rule:** a file under `.claude/rules/`, loaded by the tool itself, not by the agent's choice: in every session, or, as a Paths Rule, when a file it names is touched. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
 - **Agent Skill:** a file under `.claude/skills/<name>/`, its `SKILL.md`, read when its moment comes. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
 - **Agent Skill Stage:** one phase of an Agent Skill, numbered, under its own heading. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
-- **Agent Skill Template:** a file under an Agent Skill's `templates/`, which this repo copies and fills, never editing it in place. The filled file is this repo's own. Its home: this text.
+- **Agent Skill Template:** a file under an Agent Skill's `templates/`, which this Backend Repo copies and fills, never editing it in place. The filled file is this Backend Repo's own. Its home: this text.
 - **Ambient Channel:** text that reaches the agent at session start, before the first task: the Entry File and what it loads. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
-- **Backend Kit:** the set of Adapted Cases this repo was born with copies of. It is kept in the Maintainer Repo, and its changes reach this repo by a Backend Kit Update. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*.
-- **Backend Kit Copy:** a copy of a Backend Kit file, as it lives in this repo. Short form: **Kit Copy**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*.
-- **Backend Kit Copy Change:** this repo's change to a Backend Kit Copy. Short form: **Copy Change**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
-- **Backend Kit Copy Change Record:** what this repo writes with each Backend Kit Copy Change, saying what changed and why. Short form: **Change Record**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
-- **Backend Kit Update:** what the Maintainer Repo sends this repo: a copy of every Backend Kit file at a newer Backend Kit Version, with its Backend Kit Update Note. Short form: **Kit Update**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
-- **Backend Kit Update Note:** what the Maintainer Repo writes with a Backend Kit Update, for this repo to take it by. It names the *settled snapshot*: this repo's commit up to which the Maintainer Repo has read and judged its work. Short form: **Update Note**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
-- **Backend Kit Update Take:** this repo taking a Backend Kit Update into its Backend Kit Copies. Its *version snapshot* is this repo's commit where the Backend Kit Update Take put every Backend Kit Copy at the new Backend Kit Version. Short form: **Update Take**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
+- **Backbone Idea:** an idea bound to no Problem Domain, kept in the Maintainer Repo. An Adapted Understanding Text's header names the one it is adapted from. Its home: `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms*.
+- **Backend Kit:** the set of Adapted Cases this Backend Repo was born with copies of. It is kept in the Maintainer Repo, and its changes reach this Backend Repo by a Backend Kit Update. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*.
+- **Backend Kit Copy:** a copy of a Backend Kit file, as it lives in this Backend Repo. Short form: **Kit Copy**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*.
+- **Backend Kit Copy Change:** this Backend Repo's change to a Backend Kit Copy. Short form: **Copy Change**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
+- **Backend Kit Copy Change Record:** what this Backend Repo writes with each Backend Kit Copy Change, saying what changed and why. Short form: **Change Record**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
+- **Backend Kit Update:** what the Maintainer Repo sends this Backend Repo: a copy of every Backend Kit file at a newer Backend Kit Version, with its Backend Kit Update Note. Short form: **Kit Update**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
+- **Backend Kit Update Note:** what the Maintainer Repo writes with a Backend Kit Update, for this Backend Repo to take it by. It names the *settled snapshot*: this Backend Repo's commit up to which the Maintainer Repo has read and judged its work. Short form: **Update Note**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
+- **Backend Kit Update Take:** this Backend Repo taking a Backend Kit Update into its Backend Kit Copies. Its *version snapshot* is this Backend Repo's commit where the Backend Kit Update Take put every Backend Kit Copy at the new Backend Kit Version. Short form: **Update Take**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
 - **Backend Kit Version:** the Backend Kit as it stood at one Maintainer Repo commit. This repo records the one its Backend Kit Copies came from. Short form: **Kit Version**. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*.
-- **Backend Repo:** a repo where a real system is built by the concept, working from copies of the Backend Kit, as this repo does. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*.
+- **Backend Repo:** a repo where a real system is built by the concept, working from copies of the Backend Kit, as this Backend Repo does. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*.
 - **Behavioral Check:** an Infrastructure Service Constraint attempted live and seen refused. With the Catalog Check, it is the infra-establish Agent Skill's Stage 5 Gate. Its home: this text.
 - **Build Coordinates:** the Maven project's group, artifact, base package, packaging and language version. Its home: this text.
 - **Catalog Check:** the real database state queried against what the Database Role Split claims, each query with its expected result beside it. Its home: this text.
@@ -49,17 +50,16 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **CBC Framing Intent:** the first CBC Framing Export: the Falsifiable Promise, and the purposes refused. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **CBC Framing Reconciliation:** the Invariant Slice Registry's account of every Enemy Collision Kill as Invariant Slices, Invariant Slice Folds, deferrals or Scope Exclusions, a count of zero included. Its home: this text.
 - **CBC Inversion:** asking what must never happen before asking what a system should do: the System Guarantees come first, the structure is derived from them, and the features come last. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
-- **CBC Run:** a repo born from the Maintainer Repo to build one real system by correctness by construction; one born before 2026-11-29 is named by its number, such as CBC Run 6. Its home: `docs/models/tiers.md` §2.3, *Run Repos*.
-- **CBC Run Reading:** the Maintainer Repo reading a CBC Run back, and the text that records what it found. Its home: `docs/conventions/exchange/` §6.3, *The CBC Run Reading*, in git at `cd521300`.
-- **Commit Plan:** the list of a Commit Set's commits, agreed before the first lands: one file at this repo's root, `COMMIT-PLAN.md`, deleted at the close. Its home: `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms*.
+- **CBC Run:** a repo born from the Maintainer Repo before 2026-11-29 to build one real system by correctness by construction, named by its number, such as CBC Run 6. A repo born since is a Backend Repo. Its home: this text.
+- **Commit Plan:** the list of a Commit Set's commits, agreed before the first lands: one file at this Backend Repo's root, `COMMIT-PLAN.md`, deleted at the close. Its home: `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms*.
 - **Commit Set:** a body of work that needs more than one commit, planned as commits before it starts, reviewed as they land, and closed. Its home: `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms*.
 - **Correctness Specification:** the build-the-next-slice Agent Skill's Stage 1 output: the invariant, its Invariant Slice Guarantees, their Evidence Criteria, and the adversity they face. Its home: this text.
 - **Database Role Split:** database authority enforced by grants: the `migrator` role owns structure, the `runtime` role writes data. Its home: this text.
 - **Database Setup Identity:** the admin login that runs the database setup once and owns the database. It is never wired into the application. Its home: this text.
 - **Decision Test:** a test that pins a decided option, not the Falsifiable Promise, and cannot fail for the invariant; it is not evidence. Its home: this text.
-- **Decisions Log:** this repo's `.claude/decisions.md`: how its agent files changed, each entry dated, with what changed, why, and what was rejected. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
+- **Decisions Log:** this Backend Repo's `.claude/decisions.md`: how its agent files changed, each entry dated, with what changed, why, and what was rejected. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
 - **Defined Term:** a word, or words, given an exact meaning plain English does not give them, and written so it is told apart from plain words at every use. Its home: `knowledge/backbone-ideas/defined-terms.md` §1, *Its Defined Terms*.
-- **Delegated-Verdict Mode:** CBC Framing with the reviewer's verdicts handed to the agent, by a decision recorded in this repo's Decisions Log. Its home: this text.
+- **Delegated-Verdict Mode:** CBC Framing with the reviewer's verdicts handed to the agent, by a decision recorded in this Backend Repo's Decisions Log. Its home: this text.
 - **Demonstration Mode:** CBC Framing with its reasoning fully shown, to teach the moves; every verdict stays the reviewer's. Its home: this text.
 - **Enemy Census:** the list of Enemy Facts, done when fresh attempts to attack it stop finding anything new. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Enemy Census Audit Checklist:** the reviewer's four questions for checking the agent's Enemy Census. Its home: this text.
@@ -75,7 +75,7 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **Enemy Fact:** one attackable fact about something beyond the system's control: it can vanish, duplicate or lie. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Enemy Sketch:** a rough enemy the frame-the-system Agent Skill's Stage 1 works with; Stage 2 replaces it with Enemy Facts. Its home: this text.
 - **Enforcement Gate:** a check outside the text that turns "should" into "cannot": a hook, CI, a human review. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
-- **Entry File:** the file the tool loads at session start, before the first task: this repo's `.claude/CLAUDE.md`. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
+- **Entry File:** the file the tool loads at session start, before the first task: this Backend Repo's `.claude/CLAUDE.md`. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Escape Hatch:** the second way CBC design fails: a side path goes around the single enforced path, and a System Guarantee stops being true, unseen. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Escape Hatch Hunt:** the search, at the build-the-next-slice Agent Skill's Stage 2, for any path around the Structural Wall. Its home: this text.
 - **Evidence Criterion:** what test would create an Invariant Slice Guarantee's adversity and show the invariant surviving, named before the test is built; EVIDENCE-n. Its home: this text.
@@ -85,7 +85,7 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **Execution Environment:** the local runtime host for infrastructure. Its home: this text.
 - **Falsifiable Promise:** one commitment about the facts the system is the single authority on, made to a named audience, whose breaking can be imagined concretely. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Falsifiable Promise Audience:** who the Falsifiable Promise is made to; never someone who only uses the running system. Its home: this text.
-- **Hygiene Base:** the three files `.gitignore`, `.gitattributes` and `.editorconfig` as this repo was born with them, true for any repo. Each ends at a marked line, for its Stack Overlay. Its home: `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms*.
+- **Hygiene Base:** the three files `.gitignore`, `.gitattributes` and `.editorconfig` as this Backend Repo was born with them, true for any repo. Each ends at a marked line, for its Stack Overlay. Its home: `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms*.
 - **Infrastructure Contract:** the manual for whoever builds on the Runtime Ground: its identities, how it is reached, what it refuses, and how schema changes are made. Its home: this text.
 - **Infrastructure Establishment:** the infra-establish Agent Skill's work, Stage 0 to Stage 7: the Runtime Ground stood up and verified. Its home: this text.
 - **Infrastructure Establishment Log:** `docs/infrastructure/establishment-log.md`, kept only by a repo without records. One with records writes ADRs. Its home: this text.
@@ -110,19 +110,21 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **Invariant Slice Split Test:** the check that two Enemy Collision Kills are two Invariant Slices only if their evidence must create different adversity. Its home: this text.
 - **Layered System:** the world model of CBC design: five nested layers, from the environment the system lives in to what emerges between its Responsibility Areas. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Living Text:** every text but history: text kept true as things change. Its home: `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms*.
-- **Maintainer Repo:** the repo that keeps the Backend Kit, and reads back what this repo learns. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*.
+- **Maintainer Repo:** the repo that keeps the Backend Kit, and reads back what this Backend Repo learns. Its home: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*.
 - **Master Copy:** a Backend Kit file as the Maintainer Repo keeps it, the one a copy here came from. An Agent Skill Template's header names where it is. Its home: this text.
 - **Migration Path Test:** the test that proves the migration path runs, and that it applied none at the CBC Bootstrap. Its home: this text.
 - **Observed Channel:** the results of commands the agent runs: file contents, search hits, test output, diffs. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Operator Manual:** the human's manual for standing up and using the Runtime Ground, written from the setup as it was done. Its home: this text.
 - **Output Shape:** a presumed output, written from outputs that exist, and read only at a Plan Step's gate to check what was made. Its home: `knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms*.
 - **Paths Rule:** a rule file with a `paths:` list, loaded when a file it names is touched. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
-- **Plan Step:** one piece of this repo's plan, closed at its gate. Its home: `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms*.
+- **Plan Step:** one piece of this Backend Repo's plan, closed at its gate. Its home: `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms*.
+- **Plan Step Form:** the form every Plan Step in this Backend Repo's `PLAN.md` is written in, kept in its section *The Plan Step Form*. Its home: this text.
 - **Plan Step Gate:** a Plan Step's exit criteria: facts that can be checked. The Plan Step is done only when every one is true. Its home: `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms*.
+- **Problem Domain:** a kind of project, set by the problem its projects share. This Backend Repo's is CBC backend design. Its home: `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms*.
 - **Project Brief:** the text that names the problem this Backend Repo builds: `BRIEF.md`, on main from before its birth. CBC Framing opens on it, and never copies it. Its home: this text.
 - **Pulled Channel:** a file the agent reads because it decided to. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Pushed Channel:** text put in the agent's context at a moment it did not choose: a task type matches, an event occurs. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
-- **Record Stub:** a record as this repo was born with it: the Backend Kit's file, its form in its header, its content still to be filled. Its home: `knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §1, *Its Defined Terms*.
+- **Record Stub:** a record as this Backend Repo was born with it: the Backend Kit's file, its form in its header, its content still to be filled. Its home: `knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §1, *Its Defined Terms*.
 - **Red Run:** a run of an Invariant Slice's Evidence Test with its Structural Wall absent, failing on the State Witness; it never lands in history. Its home: this text.
 - **Red Run Tree:** the working tree of a Red Run, with the Structural Wall absent. Its home: this text.
 - **Responsibility Area:** one of the system's internal divisions by ownership, LAYER-3-AREAS; made only when the Enemy Collisions force it. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
@@ -130,8 +132,8 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **Runtime Ground:** where the system runs: the machine, the instances, the store, the clock, the size. The System Definition names it, and the work after CBC Framing sets it up. Its home: this text.
 - **Scope Exclusion:** a written decision that some facts are outside the system, so they visibly stop at the frame-the-system Agent Skill's Stage 3; NOT-OURS-n. Its home: this text.
 - **Scope Verdict:** a boundary question answered by a named verdict: in, out, or censused and excluded; SYSTEM-BOUNDARY-n. Its home: this text.
-- **Stack Default:** the choice a stack's references make by default: local containers under podman, run by compose, departed from only when a demand or a fact about the environment defeats it; packages by feature, departed from by this repo's own deciding inputs. Its home: this text.
-- **Stack Overlay:** the lines this repo's stack adds to each file of the Hygiene Base, appended below its marked line. Its home: `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms*.
+- **Stack Default:** the choice a stack's references make by default: local containers under podman, run by compose, departed from only when a demand or a fact about the environment defeats it; packages by feature, departed from by this Backend Repo's own deciding inputs. Its home: this text.
+- **Stack Overlay:** the lines this Backend Repo's stack adds to each file of the Hygiene Base, appended below its marked line. Its home: `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms*.
 - **Standing Guard:** one of three watches named at the Invariant Slice Close, each named by the failure it watches for: System Guarantee Erosion, Testing Theater and the Escape Hatch. Its home: this text.
 - **State Witness:** the state read from outside, where the truth is stored, that shows whether the invariant held. Its home: this text.
 - **State Witness Reading:** one read of the State Witness. Its home: this text.
@@ -152,5 +154,5 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **Testing Theater:** the third way CBC design fails: System Guarantees drift out of structure and back into tests, which sample where structure forbids. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Theory Swamp:** the fourth way CBC design fails: deep rigor tried before the layers have made the problem small. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Told Channel:** what a human says in the session. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
-- **Tool Binding:** the mechanisms one tool gives the channels and the Enforcement Gate. For this repo it is Claude Code's, which the Backend Kit holds. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
+- **Tool Binding:** the mechanisms one tool gives the channels and the Enforcement Gate. For this Backend Repo it is Claude Code's, which the Backend Kit holds. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Trust Assumption:** something deliberately accepted as true and not defended against, written beside the Enemy Facts; ASSUMPTION-n. Its home: this text.
