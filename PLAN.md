@@ -142,3 +142,243 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: Bring the Backend Kit's waiting files to Change's way  (the commit-messages Agent Skill)    [~]
+
+Goal: the Backend Kit holds Change's way and no other. The
+delivered-copies Agent Rule and the Foundation Line are gone, and
+every file that rested on them follows. A birth installs Change's two
+Adapted Cases, the Backend Kit's Defined Terms and
+`.claude/kit-version.md`.
+Now: stage 1, the opening.
+Gate:
+
+**At the opening.**
+
+- [x] The Plan Step's branch `waiting-files-2026-12-02`, if it has one,
+      is cut from main, and nothing of the Plan Step was done on main
+      (2026-12-02, cut at `5c5af1f7`, before the opening commit).
+- [x] This Plan Step Gate was written before the work started
+      (2026-12-02, in the Plan Step's opening commit).
+- [x] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the moves of the rewrite's earlier Plan Steps.
+
+**The Plan Step's own items.**
+
+- [ ] `delivery/container/.claude/rules/delivered-copies.md` is gone.
+      No Living Text names it, or the delivered-copies Agent Rule, but
+      history and this Plan Step, by `git grep`. The approach-drafting
+      Approach on Trial points at change-a-kit-copy (decision 6).
+- [ ] No file in the repo carries a `foundation:` line, by `git grep`.
+      The lines of decision 9's table follow, each as decided there.
+- [ ] The 9 Agent Skill Templates' headers say: copy and fill; the
+      filled file drops this header and is this repo's own. The
+      spring-boot and postgres-setup walkthroughs hold the off-template
+      steps where they are used. infra-establish's understanding text
+      §3 says why, in one sentence (decision 2).
+- [ ] Every file under `knowledge/adapted-cases/` carries the Backend
+      Kit's header, but the 15 a Backend Repo owns from birth: the 9
+      Record Stubs, Entry File and scratch space README, and the 6
+      hygiene files, by script. TODO's rewrite item holds the Idea on
+      the header and change-a-kit-copy's `paths:` at each later move
+      (decision 3).
+- [ ] change-a-kit-copy's `paths:` include `.claude/defined-terms.md`,
+      and its understanding text holds no open point on where the
+      Defined Terms sit. The Entry File's Record Stub names the path
+      once. Every Defined Term the Kit Copies use has an entry in the
+      terms text, by script (decision 4).
+- [ ] deliver-the-kit-update's open point on where each kind of file
+      lands has its trigger "the first Kit Update made", and its input
+      the Pure Seed's copy lines and the Backend Kit's header
+      (decision 5).
+- [ ] The Decisions Log's Record Stub holds no birth entry, and no
+      Delivery Pin or Read-Through Commit. The backlog's Record Stub
+      has no *To the deliverer*. The scratch space README says a Kit
+      Update arrives in `temp/`, taken by the take-the-kit-update Agent
+      Skill. The Entry File's Record Stub points at change-a-kit-copy,
+      and points nowhere in the Maintainer Repo (decision 7).
+- [ ] The establishment walk's Stage 4 no longer offers a reference
+      under *To the deliverer* (decision 7; found at the opening).
+- [ ] The container's glossary has none of its 6 entries named in
+      decision 8, and its 4 changed entries read as decided there. The
+      three glossaries' headers point at change-a-kit-copy (decision 8).
+- [ ] take-the-kit-update's item 4 gives the form of
+      `.claude/kit-version.md`: `Kit Version: <commit>` and
+      `Version Snapshot: <commit>` (decision 10).
+- [ ] `delivery/installs/pure-seed.md` copies Change's two Adapted
+      Cases and the terms text, and writes `.claude/kit-version.md`
+      with the full commit hash, all in the second seed commit. It
+      fills no Decisions Log placeholder. Its copy lines, run into a
+      scratch folder, land each file identical to its source. Its step
+      6 check and step 7 prompt name what it now copies (decision 10).
+- [ ] `delivery/README.md` and `ARCHITECTURE.md` say nothing this Plan
+      Step makes untrue; the plural "convention Agent Rules" is gone.
+- [ ] TODO's birth item's Idea on the step 6 check names Change's two
+      Adapted Cases and the terms text. The map's rows for
+      delivered-copies and the Pure Seed say what happened.
+- [ ] The layers of knowledge, in keeping knowledge, and the two Change
+      texts say nothing this Plan Step makes untrue.
+- [ ] `CHANGELOG.md` is unchanged: no entry (decision 11).
+
+**Known already.** The commit-messages Agent Skill has no *Gates*
+section.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `waiting-files-2026-12-02` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      use's dated note, and was handed over for evaluation
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+
+Notes: opened 2026-12-02, the twenty-seventh Plan Step of TODO's
+"Rewrite today's Maintainer Repo into the layers model, by the map".
+It is TODO's "Bring the Backend Kit's waiting files to Change's way",
+whole, which left TODO at this opening; its words are in git at
+`5c5af1f7:TODO.md`. The Pure Seed changes only for what a birth must
+leave; how a birth runs stays TODO's birth item's.
+Decisions, each on the reviewer's word, before the opening:
+1. the cut: the whole item in one Plan Step, so each line changes
+   once. The Record Stubs follow from the Agent Rule's going;
+2. rule 8, Agent Skill Templates, in three parts: copy and fill, in
+   each template's header, its why already in infra-establish's
+   understanding text §3, *Why files to copy*; a template changed only
+   as a Copy Change, by its header (decision 3); the off-template
+   steps written in place in the spring-boot and postgres-setup
+   walkthroughs, their why one sentence in that §3. Nothing new in
+   change-a-kit-copy or Change;
+3. the 13 references and 9 Agent Skill Templates take the Backend
+   Kit's header. The 9 Record Stubs, Entry File and scratch space
+   README, and the 6 hygiene files, stay without: layer 2 makes them
+   the Backend Repo's own from birth (records, in CBC backend design
+   §2; agent files, in CBC backend design §2; repo hygiene, in CBC
+   backend design). The files still shipped from `delivery/` take the
+   header at their own move, an Idea on TODO's rewrite item;
+4. the Backend Kit's Defined Terms land at `.claude/defined-terms.md`:
+   under `.claude/` with every Kit Copy, not under `rules/`, since the
+   terms text is searched, never loaded (Defined Terms, in CBC backend
+   design §4). The Entry File names the path once, and the 24 lines
+   that say "the Backend Kit's Defined Terms" stay. Weighed:
+   `docs/defined-terms.md`, a Kit Copy among the repo's own documents;
+   a path in each of the 24 lines;
+5. the birth sets where each file lands, by the Pure Seed's copy
+   lines. deliver-the-kit-update's open point stays, its trigger the
+   first Kit Update made, its input the Pure Seed's copy lines and the
+   Backend Kit's header. Weighed: a table of landings in that Agent
+   Skill now, a second home before any Kit Update needs it;
+6. the delivered-copies Agent Rule goes whole, nothing new written.
+   Each part measured against Change: rule 1's pin, by the Kit
+   Version and the *settled snapshot*; its "never renamed or deleted",
+   Change's known case of a Kit Copy no longer used; rule 2, by
+   change-a-kit-copy, its "any project would want" changed by Change's
+   proposal; rule 3, weighed and rejected in Change, in CBC backend
+   design §2; rule 4, by the Look for Lessons; rules 5 and 6, by
+   take-the-kit-update; rule 7, by change-a-kit-copy rule 1; rule 8,
+   decision 2. The approach-drafting Approach on Trial points at
+   change-a-kit-copy;
+7. the Record Stubs, the Entry File and the scratch space README
+   change only in their lines of today's way, each from layer 2: the
+   Decisions Log's birth entry and its placeholder paragraph go, and
+   its retrospective line reads as agent files, in CBC backend design
+   §3; the backlog's *To the deliverer* goes; the scratch space README
+   says a Kit Update arrives, and drops "never committed"; the Entry
+   File points at change-a-kit-copy, drops the Delivery Pin from its
+   Records Table, names `.claude/defined-terms.md`, and its pointer
+   into the Maintainer Repo stands alone. The Pure Seed's two
+   Decisions Log `sed`s go. Not now: "Concept Deliverer" in a line
+   that does not rest on today's way, TODO's rename item's;
+8. the three glossaries: 6 entries go, Delivery Pin, Read-Through
+   Commit, Delivery Note, Delivery Staging, Delivery Take and CBC Run
+   Ask; 4 change, Receipt Branch, Agent Rule's example to "one-home
+   rule 2", Agent Skill Template's pointer to infra-establish's
+   understanding text §3, Decisions Log to the agent's own setup
+   decisions; the three headers point at change-a-kit-copy. Not now:
+   Concept Deliverer, CBC Run, CBC Run Reading, Pure Seed and Idea
+   Model, QUESTION-2's fold or TODO's rename item's;
+9. the Foundation Line goes with its last file:
+   | Where | What changes |
+   |---|---|
+   | writing rule 9, ours and the Backend Kit's `rule.md` | the line on a Foundation Line's value goes |
+   | the Backend Kit's writing understanding text | its four things written otherwise become three |
+   | `.claude/rules/foundation-check.md` | step 1 drops files with a Foundation Line; step 2 goes; steps 3 to 6 renumber, and the 2 step references follow |
+   | `.claude/understanding/foundation-check.md` §4 | the marks are the folders alone; "its steps unchanged but for their pointers" names this change |
+   | `one-home-in-keeping-knowledge.md` §4, *The Change Walk* | the search in Foundation Lines goes |
+   | `ARCHITECTURE.md` §2.3 | its Foundation Line sentence goes, with the plural "convention Agent Rules" |
+   | the Borrow Tables of these texts | the Foundation Line row goes where unused |
+
+   Not now: `docs/glossary.md`'s entry, while the model-placing
+   Approach on Trial uses the name (QUESTION-2). The `.claude/` lines
+   go in an agent commit of their own, after the project commit;
+10. the Pure Seed: Change's two Adapted Cases and the terms text
+    copied in the second seed commit, beside one-home and writing;
+    `.claude/kit-version.md` written there, one line, the full commit
+    hash; the Decisions Log's `sed`s gone; step 6's check and step 7's
+    prompt name what is new, and "no provenance header" becomes no
+    header but the Backend Kit's own, on the Kit Copies. The form of
+    `.claude/kit-version.md` is take-the-kit-update's item 4's, two
+    lines, and the Pure Seed's line follows it. The seed commits'
+    subjects keep the short hash;
+11. no `CHANGELOG.md` entry: a change of the delivery is none
+    (`CHANGELOG.md`, its header comment; ADR-0039).
+Found at the opening:
+- 32 lines in 20 files name delivered-copies, by `git grep -c
+  delivered-copies -- delivery knowledge/adapted-cases`: 13 point at
+  rule 8, in 8 templates and 3 references; 1 at rule 4, the
+  establishment walk's Stage 4, which offers a new reference under
+  *To the deliverer*; 5 in the 4 Record Stubs, Entry File and scratch
+  space README; 9 in the container's glossary; 1 in each of the other
+  two glossaries; 1 in the approach-drafting Approach on Trial; 1 in
+  the Backend Kit's writing `rule.md`;
+- 37 of the 74 files under `knowledge/adapted-cases/` carry no Backend
+  Kit header, by script: 13 references, 9 templates, 9 Record Stubs,
+  Entry File and scratch space README, 6 hygiene files;
+- 24 files under `knowledge/adapted-cases/` say "the Backend Kit's
+  Defined Terms", by `git grep -l`; the Pure Seed copies no terms text;
+- 1 file carries a `foundation:` line, delivered-copies, by `git grep -l`;
+- the map's QUESTION-7 puts birth's idea in Change, which keeps birth
+  as the start (§3.7 there); its steps are the birth item's;
+- none of the map's §8 rows lands with these files: the row on the
+  CBC Runs' Approaches on Trial and check scripts lands with the
+  Backend Kit's parts for birth;
+- 2 lines name the item: `ARCHITECTURE.md`'s invariant row on the
+  groups, and deliver-the-kit-update's open point. The row points at
+  this Plan Step from the opening; whether its invariant stands, with
+  no Agent Skill left in a group, is weighed at stage 8. The open
+  point changes at stage 7, an agent commit.
+Stages:
+1. the opening;
+2. rule 8 and the Backend Kit's header: the templates, the references,
+   infra-establish's understanding text (decisions 2 and 3);
+3. the delivered-copies Agent Rule goes, its pointers followed, the
+   glossaries changed (decisions 6 and 8);
+4. the Record Stubs, the Entry File, the scratch space README, and the
+   establishment walk's Stage 4 (decision 7);
+5. Change's two Adapted Cases: change-a-kit-copy's `paths:` and open
+   point, take-the-kit-update's item 4 (decisions 4 and 10);
+6. the Pure Seed (decision 10);
+7. the Foundation Line, a project commit then an agent commit; then
+   deliver-the-kit-update's open point, an agent commit (decisions 5
+   and 9);
+8. the followers: `delivery/README.md`, `ARCHITECTURE.md`, TODO, the
+   map, the layers text and the Change texts;
+9. the close.
+Noticed for other ideas:
