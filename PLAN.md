@@ -152,18 +152,19 @@ Backend Kit's. The approach-drafting and approach-evaluation
 Approaches on Trial are gone, and so are the Names Approach on Trial,
 Approach on Trial Stage and Knowledge on Trial, where decisions 4 and
 9 say.
-Now: stage 1, the opening.
+Now: stage 2, New knowledge, the Backbone Idea.
 Gate:
 
 **At the opening.**
 
-- [ ] The Plan Step's branch `new-knowledge-2026-12-02`, if it has
+- [x] The Plan Step's branch `new-knowledge-2026-12-02`, if it has
       one, is cut from main, and nothing of the Plan Step was done on
-      main.
-- [ ] This Plan Step Gate was written before the work started.
-- [ ] The Plan Step's Work Approach is known: the stages its Notes
+      main (2026-12-02, cut at `0b5171de`, before the opening commit).
+- [x] This Plan Step Gate was written before the work started
+      (2026-12-02, in the opening commit, `25bc4205`).
+- [x] The Plan Step's Work Approach is known: the stages its Notes
       list, from the visual-comparison manual's rewrite and the
-      playbook's Plan Step.
+      playbook's Plan Step (2026-12-02).
 
 **The Plan Step's own items.**
 

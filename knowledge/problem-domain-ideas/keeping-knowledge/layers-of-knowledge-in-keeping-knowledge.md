@@ -123,6 +123,7 @@ Layer 1 holds Backbone Ideas (`knowledge/backbone-ideas/layers-of-knowledge.md` 
 | Commit sets | how work larger than one commit is planned as commits, reviewed as they land, and closed | `knowledge/backbone-ideas/commit-sets.md` |
 | Plain writing | how a text is written so that it can be read once | `knowledge/backbone-ideas/plain-writing.md` |
 | Output Shapes | what a kind of output looks like, written from outputs that exist and read against a new one only after it is made | `knowledge/backbone-ideas/output-shapes.md` |
+| New knowledge | how knowledge no text holds is written: an existing home first, during the work, and what a new text holds | `knowledge/backbone-ideas/new-knowledge.md` |
 
 Which other of today's project-agnostic ideas are Backbone Ideas is open (§5).
 

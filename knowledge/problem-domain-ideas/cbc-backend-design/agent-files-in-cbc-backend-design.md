@@ -40,13 +40,13 @@ Borrowed:
 
 ## 2. At birth
 
-A Backend Repo is born with its agent files from the Backend Kit. Two kinds come as its own from birth, never as Kit Copies: the Entry File, and the Decisions Log's Record Stub. Each holds what one Backend Repo is and did, so a newer Backend Kit has nothing to say to one already filled, as with the records (`knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §2, *At birth*). Its Agent Skills, Agent Rules and ways of working not yet proven come as Kit Copies.
+A Backend Repo is born with its agent files from the Backend Kit. Two kinds come as its own from birth, never as Kit Copies: the Entry File, and the Decisions Log's Record Stub. Each holds what one Backend Repo is and did, so a newer Backend Kit has nothing to say to one already filled, as with the records (`knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §2, *At birth*). Its Agent Skills and Agent Rules come as Kit Copies.
 
 **Rules:**
 
 - A Backend Repo's first commit holds its Entry File and its Decisions Log's Record Stub, its own from then on.
 - No Kit Update changes a Backend Repo's Entry File or Decisions Log after birth.
-- Its Agent Skills, Agent Rules and ways of working not yet proven are Kit Copies.
+- Its Agent Skills and Agent Rules are Kit Copies.
 
 ## 3. The Entry File
 

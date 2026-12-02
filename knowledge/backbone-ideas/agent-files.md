@@ -57,7 +57,6 @@ The failure they answer is a rule restated in the Entry File "so it is always in
 | The Entry File | what every session needs (§4) | the Ambient Channel |
 | Agent Skills | the instructions for one kind of work each (§7) | read when that work begins |
 | Agent Rules | a rule for one part of the tree, or for every task (§7) | loaded by the tool: in every session, or when a file is touched |
-| Ways of working not yet proven | one file for each kind of work no Agent Skill covers yet | nothing loads them: the agent is sent to one when such work starts |
 | The Decisions Log | how the agent files changed, and why (§8) | opened when they change |
 | The settings | the tool's settings: the repo's, and one machine's (§9) | the tool acts on them; none is text for the agent |
 | The operator's file | one operator's settings (§10) | the Ambient Channel, in one checkout |
@@ -131,7 +130,7 @@ Noticing growth has no moment of its own. So a repo names one, at which every li
 
 ## 7. Agent Skills and Agent Rules
 
-An Agent Skill holds the instructions for one kind of work, read when that work begins. A repo adds its own for a rule of its own that has a moment, which the Entry File must not hold (§5). Work no Agent Skill covers starts from a way of working not yet proven (§3). How one becomes an Agent Skill is the idea of trying a new way of working's.
+An Agent Skill holds the instructions for one kind of work, read when that work begins. A repo adds its own for a rule of its own that has a moment, which the Entry File must not hold (§5). Work no Agent Skill or Agent Rule covers writes its own, as new knowledge (`knowledge/backbone-ideas/new-knowledge.md`).
 
 An Agent Rule is loaded by the tool, not chosen by the agent. A Paths Rule loads when a file under its paths is touched. It is the home for a rule true only in one part of the tree, which an Agent Skill would carry only if the agent noticed the moment. Its condition is a place, never an action: "when the work is under `generated/`", not "when committing". So it does not replace an Agent Skill. An Agent Skill is the agent's judgment about an action; a Paths Rule is the tool's check on a touched file.
 
