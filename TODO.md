@@ -719,11 +719,11 @@
         included. The brief names no stack, and framing still chooses
         it; a stack Agent Skill not used gets the line "we do not use
         this" (2026-12-01, the reviewer).
-      - a birth that delivers part of the Backend Kit. Once a Backend
-        Repo's `.claude/kit-version.md` lists its Kit Copies (`PLAN.md`,
-        the Plan Step "Tell a Kit Copy by a list of the Backend Kit's
-        files, not by headers"), it holds what was delivered, and Deliver the Kit
-        Update could compare only those paths; Change, in keeping
+      - a birth that delivers part of the Backend Kit. A Backend
+        Repo's `.claude/kit-version.md` lists its Kit Copies (Change,
+        in keeping knowledge §3.6, item 4), so it holds what was
+        delivered, and Deliver the Kit Update could compare only those
+        paths; Change, in keeping
         knowledge §3.5 says a Kit Update carries every Kit Copy. Still
         to decide then: whether a new Backend Kit file goes to such a
         Backend Repo, and that no Kit Copy points at one not
@@ -787,9 +787,7 @@
       TODO's "Consider renaming five noun-named Agent Skills, and the
       Backend Kit's old words" closed: the birth delivers the Backend
       Kit as the layers model has it, its words decided (2026-12-01,
-      the reviewer). And the Plan Step "Tell a Kit Copy by a list of
-      the Backend Kit's files, not by headers" closed (`PLAN.md`;
-      2026-12-02, the reviewer).
+      the reviewer).
       See: devlog 2026-09-26, evening; and 2026-09-30, night,
       later, where `pure-seed.md` was brought up to date for it;
       devlog 2026-12-01, the close of "The first Exploration Repo,
