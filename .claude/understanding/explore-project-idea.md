@@ -1,7 +1,7 @@
 # Explore a project idea, in this repo
 
 <!--
-What it is: the Adapted Understanding Text of this repo's own Adapted Case for exploring a project idea, at layer 4 (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md §3.4, The layer of a repo's work), and Knowledge on Trial. It says why its Instruction Text is as it is.
+What it is: the Adapted Understanding Text of this repo's own Adapted Case for exploring a project idea, at layer 4 (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md §3.4, The layer of a repo's work). It says why its Instruction Text is as it is.
 What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md, the Problem Domain Idea nearest it: the exploring ends where that text's arrow birth starts (§2, The arrows). It adds what comes before the arrow, which that text does not hold, and never retells it.
 What stands on it: .claude/skills/explore-project-idea/SKILL.md, its Instruction Text, an Agent Skill.
 Its place in the repo: .claude/understanding/ (ADR-0084). It never loads; it is read when its Instruction Text changes.
@@ -28,7 +28,6 @@ Borrowed:
 | Falsifiable Promise | `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms* |
 | Hygiene Base | `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
-| Knowledge on Trial | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Repo Register | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
@@ -98,7 +97,7 @@ This Adapted Case is on trial from 2026-11-30. Its first use is the Plan Step "T
 **2026-12-01, the first use.** The Plan Step carried one brief, `prepaid-balance`'s, to its main, and every gate of the Agent Skill held at the close. 14 agent commits changed this Adapted Case in that one use, 4 of them before the brief's work began.
 - **What it taught:** three stages came from the frozen draft, and practice overturned each. The first commit holds the Hygiene Base, not the brief alone, since every repo starts with it (`c8f0b3a1`). Main exists from that commit, not from the cleanup (`8b21e240`). Main takes the brief in one commit, with no clean branch built (`bdeac287`). And the brief starts with the business behind it, since who it is for depends on who wants it built (`22763608`); it says what and why, never how (`057f6b44`).
 - **What is still not known:** whether the brief carries what framing needs, §7's last point, until the first birth's framing; whether exploring isolated is ever needed, §7's first point.
-- **Verdict:** changed. It stays Knowledge on Trial, for the next exploring.
+- **Verdict:** changed. It stays on trial, for the next exploring.
 
 ## 7. Open
 

@@ -1,7 +1,7 @@
 # Conversation Memory, in this repo
 
 <!--
-What it is: the Adapted Understanding Text of this repo's own Adapted Case for Conversation Memory, at layer 4 (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md §3.4, The layer of a repo's work), and Knowledge on Trial (§3.3 there). It says why its Instruction Text is as it is.
+What it is: the Adapted Understanding Text of this repo's own Adapted Case for Conversation Memory, at layer 4 (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md §3.4, The layer of a repo's work). It says why its Instruction Text is as it is.
 What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md, the Problem Domain Idea nearest it. It adds a record that text does not hold, and never retells it.
 What stands on it: its Instruction Text, the header comment of TODO-CONVERSATION-MEMORY.md.
 Its place in the repo: .claude/understanding/ (ADR-0084). It never loads; it is read when its Instruction Text changes.
@@ -22,7 +22,6 @@ Borrowed:
 | Adapted Understanding Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
-| Knowledge on Trial | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 
 ## 2. Why a record of its own
