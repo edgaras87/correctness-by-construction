@@ -274,6 +274,32 @@ Decisions:
    birth among its arrows; an idea of its own would need a Backbone
    Idea above it, and none holds birth. It becomes one if birth grows
    rules apart from change, such as choosing among several kits.
+Where each idea line went, at stage 4. "KK §4" is Change, in keeping
+knowledge, §4; "CB §4" is Change, in CBC backend design, §4:
+- the Pure Seed's opening: delivers everything and decides nothing,
+  the agent finishes, only mechanical fills, no entry of ours, no
+  earlier conclusions, born from this repo alone, the footer cut: KK
+  §4. The playbook fill, no playbook file, the two files arriving
+  written: CB §4. The Receipt Branch, the Delivery Pin in the
+  subjects, where the files come from: kept, as how the steps do it;
+- the Pure Seed's placeholder name, "the CBC Run Briefing brings the
+  real name": not needed. A Backend Repo born from an Exploration
+  Repo has its name before birth (TODO's birth item);
+- the README's §1, the tree: not needed, `kit-files.md`'s, which
+  lists each file, where it lands and its kind;
+- §2.1, own from birth: KK §4, *What arrives*. §2.2, the Kit Copies:
+  already Change's §3.1 and §3.6; an Agent Skill Template travels with
+  its Agent Skill, as `kit-files.md` lists. §2.3, the Delivery Fill:
+  CB §4, *The plan arrives filled*;
+- §3, the concept's place: CB §4, *Where two of them land*;
+- §4: the Entry File in `.claude/` and the two written files, CB §4;
+  `.claude/kit-version.md` written, never copied, KK §4;
+- §5: the Backend Repo's own decisions and briefs, KK §4's "decides
+  nothing"; the archive repo's agent definitions, not needed, history
+  (ADR-0006); another stack, CB §4;
+- §6: all at once, one Kit Version, KK §4; Stage 0 refusing, CB §4;
+  the Plan Steps from the playbook, CB §4; infra-serve arriving
+  unplanned, not needed, its own trigger says it.
 Its stages:
 1. the opening;
 2. Change, in keeping knowledge: the birth section, renumbered
@@ -284,4 +310,13 @@ Its stages:
 5. the followers: `ARCHITECTURE.md`, `docs/models/tiers.md` under the
    Foundation Check, the map, TODO's birth item;
 6. the close.
-Noticed for other ideas: none yet.
+Noticed for other ideas:
+- `ARCHITECTURE.md`'s codemap still listed `delivery/container/`,
+  `method/` and `spring-postgres/`, emptied by the glossaries Plan
+  Step, whose gate checked names of files and folders, not the
+  codemap's tree. Fixed at stage 4; a lesson for the rewrite item's
+  Ideas at the close.
+- stage 4 moved `ARCHITECTURE.md` and `docs/models/tiers.md` from
+  stage 5 into its own commit: removing the README moves its facts,
+  and the Foundation Check's *A moved section* fixes what points at
+  them in that commit.

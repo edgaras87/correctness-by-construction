@@ -53,9 +53,8 @@ how to use it, is `README.md`.
                          and take what it learned
 ```
 
-Where each group lands, and which files are copies, is the delivery's
-Local Map's
-(`delivery/README.md` §1, *The parts and the tree*, and §2, *Three ways a file lands*).
+Where each file lands, and its kind, is `knowledge/adapted-cases/cbc-backend-design/kit-files.md`'s. What a birth
+delivers is Change's (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*).
 How a change travels between this repo and a Backend Repo is Change,
 in keeping knowledge's
 (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*).
@@ -123,7 +122,7 @@ and the Idea-to-Output Model. The Agent Model's ideas moved to
 
 What ships, by group. Which file ships, where it lands and its kind
 is `knowledge/adapted-cases/cbc-backend-design/kit-files.md`'s; this section is a summary of it. How each group lands in a
-CBC Run is the delivery's Local Map, `delivery/README.md`. What stands on the
+CBC Run at its birth is Change's (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*; `knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*). What stands on the
 concept is the method, derived from it, and the playbook, checked
 against it (§2.1, *The Method Group* and §2.4, *What does not ship*). This list is kept here: the chapters carry none
 (`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*).
@@ -134,7 +133,7 @@ The concept made usable. The method's two
 Agent Skills, cbc-framing and cbc-slice, and the 4 Output Shapes
 their Plan Step Gates read, are kept in the layers, at
 `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/`,
-and the birth copies them (`delivery/README.md` §1, *The parts and the tree*). Each is written from CBC design, in
+and the birth copies them (`knowledge/adapted-cases/cbc-backend-design/kit-files.md`). Each is written from CBC design, in
 CBC backend design, as its understanding text says. The concept's and
 the method's words are in the Backend Kit's terms text.
 
@@ -144,7 +143,7 @@ The stack's three Agent Skills,
 infra-establish, infra-serve and cbc-bootstrap, what one real Spring
 and Postgres project taught, are kept in the layers beside the
 method's two. The birth copies them only for a CBC Run on Spring and
-PostgreSQL (`delivery/README.md` §1, *The parts and the tree*). Each
+PostgreSQL (`knowledge/adapted-cases/cbc-backend-design/kit-files.md`). Each
 is written from CBC design, in CBC backend design, as its
 understanding text says. A CBC Run on another stack takes none of
 them (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).
@@ -159,11 +158,8 @@ which is why it is a group of its own.
 
 ### 2.4 What does not ship
 
-`installs/` and `README.md`:
-
-- **`installs/`** — how a CBC Run is seeded,
-  `delivery/installs/pure-seed.md`. A CBC Run never sees it.
-- **`README.md`** — the delivery's Local Map.
+`installs/`: how a CBC Run is seeded,
+`delivery/installs/pure-seed.md`. A CBC Run never sees it.
 
 ### 2.5 The CBC Runs
 
@@ -239,11 +235,7 @@ docs/
 ├── models/          the Idea Models (§1.3)
 └── baselines/       trial evidence withheld from CBC Runs (ADR-0035)
 delivery/
-├── container/       what a CBC Run is born into (§2.3)
-├── method/          the method's Glossary Names (§2.1)
-├── spring-postgres/ the stack's Glossary Names (§2.2)
-├── installs/        how a CBC Run is seeded (§2.4)
-└── README.md        the delivery's Local Map (§2.4)
+└── installs/        how a CBC Run is seeded (§2.4)
 temp/                drafts and kept files, tracked, deleted once the work that needed them is done
 CLAUDE.md, .claude/  this repo's work arrangement; .claude/decisions.md
                      is a record; .claude/understanding/ holds why an

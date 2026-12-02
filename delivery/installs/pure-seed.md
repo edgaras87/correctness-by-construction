@@ -1,43 +1,31 @@
 # Install: the Pure Seed — material only, the agent finishes
 
-Today's birth of a CBC Run, kept after today's exchange went
-(ADR-0091). It stays until the first Backend Repo's birth, when
+The Maintainer Repo's steps for a birth, kept after today's exchange
+went (ADR-0091). They stay until the first Backend Repo's birth, when
 TODO's "Write the birth Agent Skill while the first Backend Repo is
-born" replaces it.
+born" replaces them. The birth procedure of record (ADR-0016).
 
-The birth procedure of record (ADR-0016). One idea: the Pure Seed
-delivers everything and decides nothing.
+What a birth is, what it delivers and writes, and what it leaves out,
+is Change's. For any Backend Repo, it is Change, in keeping knowledge
+(`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*).
+What the Backend Kit adds is Change, in CBC backend design
+(`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*).
+These steps carry it out.
 
-The delivery is committed on a Receipt Branch, `birth-seed`, in four
-commits. That branch is the manifest: what arrived, from where, at which Delivery
-Pin. Main stays at the hygiene commit, with the same files in its
-worktree, untracked. The Newborn CBC Run's agent finishes the CBC
-Run Birth itself. It reads what is there and commits it under its
-own sequence and split (ADR-0018).
+How the steps do it:
 
-The container comes from the Backend Kit's records, kept at
-`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/`
-(ADR-0024, ADR-0025). The Pure Seed fills only what is mechanical:
-
-- two birth dates;
-- the working name in the two composed files, the Entry File and
-  `README.md`;
-- the playbook's Plan Steps into PLAN, with its "Steps from:" line.
-
-No other field is filled. The other Record Stubs stay as they are,
-and no entry from this repo's own birth is copied. What the agent
-cannot derive is in the seed commits' subjects. Everything else it
-can derive.
-
-Deliberately not delivered:
-
-- anything that encodes an earlier CBC Run's conclusions;
-- a playbook file.
-
-The agent meets the container and the method with nothing added.
-One exception: the two composed files arrive written, in the
-container itself, for the two stances a CBC Run can only receive
-(`delivery/README.md` §4, *What the tree does not show*).
+- **The Receipt Branch.** The delivery is committed on a Receipt
+  Branch, `birth-seed`, in four commits. That branch is the manifest:
+  what arrived, from where, at which Delivery Pin. Main stays at the
+  hygiene commit, with the same files in its worktree, untracked. The
+  new Backend Repo's agent commits them under its own sequence and
+  split (ADR-0018).
+- **The Delivery Pin.** What the agent cannot derive is in the seed
+  commits' subjects.
+- **Where the files come from.** The Backend Kit, kept at
+  `knowledge/adapted-cases/cbc-backend-design/` (ADR-0024, ADR-0025).
+  Which file lands where, and its kind, is
+  `knowledge/adapted-cases/cbc-backend-design/kit-files.md`'s.
 
 **1. Set the paths and capture the Delivery Pin.**
 

@@ -90,8 +90,8 @@ Down is delivery, in two forms:
    owns from then on. It is never re-copied. At the Run Repo's
    retrospective it is merged back by name into the playbook it came
    from. Here, for example, a playbook's Plan
-Steps are written into a CBC Run's plan (`delivery/README.md` §2,
-*Three ways a file lands*).
+Steps are written into a CBC Run's plan
+(`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*).
 
 At a Run Repo's birth the two meet. Both are input to the Run Repo's
 first decisions, which choose what to keep of them. Neither binds
