@@ -1,30 +1,20 @@
-<!-- The CBC Run playbook. At birth, everything from the Plan Step Form
-     down replaces the Plan Steps in a Newborn CBC Run's PLAN.md
-     (delivery/installs/pure-seed.md step 4). This comment and the
-     version line stay here. Checked against concept v1
-     (ADR-0003, ADR-0005).
-     The Record Harvest lands here, the one copy (ADR-0007). Each
-     lesson lands as one of three: a changed Plan Step Gate, a new
-     Plan Step, or a line under a Plan Step's Known already. CBC
-     Framing's and Release's lessons go in this playbook's own copies
-     of those Plan Steps. Each lesson taken bumps the version line.
-     Its history is in the devlog and in this file's git log: the
-     parent it replaced (ADR-0016), the CBC Runs its Plan Steps were
-     harvested from (ADR-0009, ADR-0011), and each version's change
-     and reason. -->
+<!--
+What it is: the playbook, the Plan Steps every Backend Repo starts from, from the first to the last, and the Plan Step Form they keep. It is never shipped as a file: at birth the Pure Seed copies it from The Plan Step Form down into a Backend Repo's PLAN.md, and this header stays here.
+What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md §4, The playbook.
+What stands on it: delivery/installs/pure-seed.md, which fills a Backend Repo's plan from it; and each Backend Repo's PLAN.md, whose "Steps from:" comment names the Kit Version its Plan Steps came at.
+How it is edited: each lesson a Backend Repo's retrospective sends lands here, this file its one copy (ADR-0007), as one of three: a changed Plan Step Gate, a new Plan Step, or a line under a Plan Step's Known already. CBC Framing's and Release's lessons go in this playbook's own copies of those Plan Steps.
+Its story: the devlog and this file's git log: the parent it replaced (ADR-0016), and the CBC Runs its Plan Steps were harvested from (ADR-0011).
+-->
 
 # Playbook: CBC Run — pure
-
-Playbook version: v11 (2026-10-30, provisional; last updated by the
-Concept Deliverer: since v10, written in Glossary Names)
 
 ## The Plan Step Form
 
 <!-- Copied into a Plan Step when it opens, and filled in. Copied, never
      shared: each Plan Step ticks its own items, so one checkbox cannot
      serve every Plan Step.
-     Why the form is as it is: (the Concept Deliverer's
-     knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md §4, The playbook). -->
+     Why the form is as it is: records, in CBC backend design, kept
+     in the Maintainer Repo. -->
 
 ```markdown
 ## Step <n>: <title>  (<the Agent Skill or Approach on Trial it runs, if any>)    [ ]

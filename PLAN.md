@@ -150,7 +150,7 @@ Backend Kit's `plan/` folder in layer 3. A Backend Repo is born with
 its Plan Steps as before, its plan naming the playbook at the Kit
 Version. Each of its Plan Steps' closes decides the Copy Changes
 made in it.
-Now: stage 2, the move.
+Now: stage 3, the headers and the version.
 Gate:
 
 **At the opening.**
@@ -173,11 +173,11 @@ Gate:
       paths, each the Backend Repo's own, and §2 no longer lists
       them. None missed and none extra, by script against
       `git ls-files`.
-- [ ] `PLAN.md` changes in two places only: its pointer to its
+- [x] `PLAN.md` changes in two places only: its pointer to its
       why reads as the other Record Stubs' do, and its "Steps from:"
       placeholder names the playbook at the Kit Version (decisions 2
       and 3).
-- [ ] `playbook.md`'s header says what it is, what it stands on, what
+- [x] `playbook.md`'s header says what it is, what it stands on, what
       stands on it, how it is edited, and its story, as
       `kit-files.md`'s header does. It names no concept version and
       cites none of ADR-0003, ADR-0005 and ADR-0009. No "Playbook
@@ -199,7 +199,7 @@ Gate:
       much a Backend Repo records against what it builds, CBC Runs 4
       and 6's numbers its reason, its trigger the first Backend Repo's
       retrospective (decision 5).
-- [ ] `delivery/installs/pure-seed.md` copies `PLAN.md` from `plan/`,
+- [x] `delivery/installs/pure-seed.md` copies `PLAN.md` from `plan/`,
       reads the playbook from `plan/playbook.md`, and fills "Steps
       from:" with the Kit Version. Its step 6 check says so. Run whole
       into a scratch folder: PLAN's STEPS region equals `playbook.md`

@@ -49,7 +49,7 @@ kit_version=$(git -C "$deliverer_dir" rev-parse HEAD)
 ```
 
 The Kit Version is the same commit, by its full hash, for
-`.claude/kit-version.md` in step 4.
+`.claude/kit-version.md` and PLAN's "Steps from:" comment in step 4.
 
 Everything the Pure Seed copies is under `$deliverer_dir`. A CBC Run
 is born from this repo alone.
@@ -245,12 +245,10 @@ sed -i -e "/<!-- STEPS-BEGIN/r "<(echo; sed -n '/^## The Plan Step Form/,$p' \
     "$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md; echo) \
     -e '/<!-- STEPS-BEGIN/,/<!-- STEPS-END/{/STEPS-BEGIN/b;/STEPS-END/b;d}' \
     PLAN.md
-playbook_version=$(sed -n 's/^Playbook version: \(v[0-9]*\).*/\1/p' \
-    "$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md)
-sed -i "s|<playbook> v<N> at <concept commit>|cbc-run-pure $playbook_version at $deliverer_pin|" \
+sed -i "s|<playbook> at <Kit Version>|the playbook at $kit_version|" \
     PLAN.md
 git add PLAN.md
-git commit -m "chore: seed — Plan Steps into PLAN, cbc-run-pure $playbook_version @ $deliverer_pin"
+git commit -m "chore: seed — Plan Steps into PLAN, pin @ $deliverer_pin"
 ```
 
 The container's commit carries our Delivery Pin too. The container
@@ -302,8 +300,8 @@ way. Then:
 - PLAN's STEPS region holds the pure playbook's sequence,
   identical to `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md` from the Plan Step Form down
   at the subject's Delivery Pin. Both markers are in place, and the "Steps
-  from:" comment names cbc-run-pure at the version the playbook's
-  version line gives, at the Delivery Pin. No
+  from:" comment names the playbook at the Kit Version, the full hash
+  of the Delivery Pin's commit. No
   playbook file exists, and no line of the region states how an
   earlier CBC Run was assembled.
 - The three birth placeholders are filled and no more: ADR-0001's

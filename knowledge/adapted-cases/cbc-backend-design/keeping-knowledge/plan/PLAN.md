@@ -7,10 +7,11 @@
      playbook the Concept Deliverer keeps. The playbook itself is not delivered. A project born
      without a playbook fills the placeholders in place. Either way the two STEPS markers stay:
      they are what makes the swap re-runnable.
-     Why the form is as it is: (the Concept Deliverer's
-     knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md §3, The plan). -->
+     Born from the Backend Kit's Record Stub for the plan: this repo's
+     own from birth, never a Kit Copy. Why its form is as it is:
+     records, in CBC backend design, kept in the Maintainer Repo. -->
 
-<!-- Steps from: <playbook> v<N> at <concept commit>,
+<!-- Steps from: <playbook> at <Kit Version>,
      copied at birth. It is filled in place at birth, and this
      comment stays: RETRO.md's lessons land in what it names. -->
 
