@@ -217,6 +217,16 @@
         concept chapters; the playbook's Plan Steps are filled into
         `PLAN.md` (2026-12-02, the Kit Copy list's Plan Step's
         opening).
+      - when a Plan Step changes how a thing is told apart, the
+        opening greps every Adapted Case that picks it out, our own
+        included, not only the texts its item names: read-copy-changes
+        told a Kit Copy by folder, found only at stage 4 (2026-12-02,
+        the Kit Copy list's Plan Step, decision 10).
+      - when part of a repeated comment goes, the opening asks what
+        rule the rest stands on: the Backend Kit's 15 Instruction
+        Texts pointed at their understanding text with no rule behind
+        it, found by the reviewer's question at stage 3 (2026-12-02,
+        the same Plan Step, decision 8).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
@@ -767,6 +777,11 @@
         Plan Steps). Change's two Adapted Cases, the Defined Terms and
         `.claude/kit-version.md` have a check item of their own
         (2026-12-02, the waiting files' Plan Step).
+      - a check that names a seed commit by its order is compared
+        with the whole run's `git log`, not only its files: step 6
+        named the second seed commit for the third from `76ada18c`,
+        and that Plan Step's whole run passed (2026-12-02, the Kit
+        Copy list's Plan Step, stage 5).
       Trigger: TODO's "Rewrite today's Maintainer Repo into the layers
       model, by the map" closed, the waiting files' item with it, and
       TODO's "Consider renaming five noun-named Agent Skills, and the

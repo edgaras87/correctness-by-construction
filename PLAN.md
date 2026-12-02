@@ -150,20 +150,20 @@ names every Backend Kit file, where it lands in a Backend Repo, and
 whether it is a Kit Copy; a Backend Repo's `.claude/kit-version.md`
 lists its Kit Copies, written at birth and at each Update Take; no
 Backend Kit file names itself one.
-Now: stage 7, the followers.
+Now: stage 8, the close.
 Gate:
 
 **At the opening.**
 
-- [ ] The Plan Step's branch `kit-files-2026-12-02`, if it has one,
-      is cut from main, and nothing of the Plan Step was done on main.
-- [ ] This Plan Step Gate was written before the work started.
-- [ ] The Plan Step's Work Approach is known: the stages its Notes
-      list, from the waiting files' Plan Step.
+- [x] The Plan Step's branch `kit-files-2026-12-02`, if it has one,
+      is cut from main, and nothing of the Plan Step was done on main. (2026-12-02, cut at `163ad1a2`, before the opening commit)
+- [x] This Plan Step Gate was written before the work started. (2026-12-02, in the Plan Step's opening commit, `93a0bef9`)
+- [x] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the waiting files' Plan Step. (2026-12-02)
 
 **The Plan Step's own items.**
 
-- [ ] `knowledge/adapted-cases/cbc-backend-design/kit-files.md` has
+- [x] `knowledge/adapted-cases/cbc-backend-design/kit-files.md` has
       one row for every file under
       `knowledge/adapted-cases/cbc-backend-design/` but itself, and for
       every file shipped from `delivery/` and `concept/`, the playbook's
@@ -171,80 +171,80 @@ Gate:
       and whether it is a Kit Copy or the Backend Repo's own from
       birth. None missed and none extra, by script against
       `git ls-files`. Its header comment says what the list is for
-      (decisions 1 and 4).
-- [ ] No file under `knowledge/adapted-cases/` says it is one of the
+      (decisions 1 and 4). (2026-12-02, `b612dd08`; by script, 86 rows, none missed or extra against `git ls-files`)
+- [x] No file under `knowledge/adapted-cases/` says it is one of the
       Backend Kit's files, by `git grep -i`. The 15 Instruction Texts
       carry no header comment; each of the other 22 headers changed
-      only in those words (decisions 2 and 8).
-- [ ] change-a-kit-copy's rule 3 says where a Kit Copy's Adapted
+      only in those words (decisions 2 and 8). (2026-12-02, `07e34211`; by `git grep -il`, none)
+- [x] change-a-kit-copy's rule 3 says where a Kit Copy's Adapted
       Understanding Text sits, by its name. Its understanding text
       says why the name, and not a pointer in each Instruction Text
-      (decision 8; added at stage 3).
-- [ ] change-a-kit-copy's `rule.md` says a Kit Copy is a file
+      (decision 8; added at stage 3). (2026-12-02, `07e34211` and `2921ed4f`)
+- [x] change-a-kit-copy's `rule.md` says a Kit Copy is a file
       `.claude/kit-version.md` lists. Change, in CBC backend design §2
       says why a list tells a Kit Copy, the header weighed and
       rejected; change-a-kit-copy's understanding text keeps only its
-      own reason, and points there (decisions 3, 4 and 9).
-- [ ] The read-copy-changes Agent Skill's Stage 3 compares the Kit
+      own reason, and points there (decisions 3, 4 and 9). (2026-12-02, `2921ed4f`)
+- [x] The read-copy-changes Agent Skill's Stage 3 compares the Kit
       Copies `.claude/kit-version.md` lists, and each new file in a
       listed Agent Skill's folder. Change, in keeping knowledge §3.2
-      says why (decision 10; added at stage 4).
-- [ ] Change, in keeping knowledge §3.6, item 4, and
+      says why (decision 10; added at stage 4). (2026-12-02, `2921ed4f` and `f8ae852e`)
+- [x] Change, in keeping knowledge §3.6, item 4, and
       take-the-kit-update's item 4 give `.claude/kit-version.md` three
       parts: the Kit Version, the *version snapshot*, and the Kit
       Copies' paths in the Backend Repo. At birth it holds the Kit
-      Version and the paths (decision 3).
-- [ ] Change, in keeping knowledge §3.5, under *Open*, holds the case
+      Version and the paths (decision 3). (2026-12-02, `2921ed4f`)
+- [x] Change, in keeping knowledge §3.5, under *Open*, holds the case
       of a file the Backend Repo owns from birth, added to the Backend
       Kit, or its form changed, after a Backend Repo's birth, with
-      that trigger (decision 3, its open point).
-- [ ] `delivery/installs/pure-seed.md` writes `.claude/kit-version.md`
+      that trigger (decision 3, its open point). (2026-12-02, `2921ed4f`)
+- [x] `delivery/installs/pure-seed.md` writes `.claude/kit-version.md`
       with the Kit Version and the path of every Kit Copy it lands.
       Run whole into a scratch folder, the paths listed equal the Kit
-      Copies landed, by script against `kit-files.md` (decision 3).
-- [ ] The deliver-the-kit-update Agent Skill gives each file of a Kit
+      Copies landed, by script against `kit-files.md` (decision 3). (2026-12-02, `f83754f2`; run whole into a scratch folder: 68 paths, the same set as `kit-files.md`'s Kit Copy rows, each identical to its source, footer stripped)
+- [x] The deliver-the-kit-update Agent Skill gives each file of a Kit
       Update its path in the Backend Repo from `kit-files.md`. Its
-      understanding text holds no open point on where each file lands.
-- [ ] change-a-kit-copy's `paths:` are unchanged (decision 5).
-- [ ] The layers of knowledge, in keeping knowledge, Change, in CBC
+      understanding text holds no open point on where each file lands. (2026-12-02, `f8ae852e`)
+- [x] change-a-kit-copy's `paths:` are unchanged (decision 5). (2026-12-02, by `git diff`)
+- [x] The layers of knowledge, in keeping knowledge, Change, in CBC
       backend design, and `ARCHITECTURE.md` say nothing this Plan Step
-      makes untrue.
-- [ ] Nothing tells a Kit Copy but the list: read whole, Change, in
+      makes untrue. (2026-12-02, read; the layers text's §3.5 and ARCHITECTURE's §2 followed, `ab96040e`)
+- [x] Nothing tells a Kit Copy but the list: read whole, Change, in
       keeping knowledge §3.1, §3.2, §3.5 and §3.6, and Change, in CBC
       backend design; read at the lines a search for Kit Copies finds,
       the understanding texts of read-copy-changes, judge-copy-changes
-      and deliver-the-kit-update (added at stage 4).
-- [ ] `CHANGELOG.md` is unchanged, and no ADR is written (decision 4).
+      and deliver-the-kit-update (added at stage 4). (2026-12-02, read at stage 7; nothing found)
+- [x] `CHANGELOG.md` is unchanged, and no ADR is written (decision 4). (2026-12-02, by `git diff`)
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves. (2026-12-02, by script: every miss is a path in a Backend Repo, a folder fragment, or the weighed `.claude/kit-copies.md`)
+- [x] Every ADR a record cites exists. (2026-12-02, by script over the added lines: none missing)
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill. (2026-12-02, by `cmp` and `diff`: the worked examples, and the approach-drafting Approach on Trial with the container's)
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `kit-files-2026-12-02` follows the commit-messages Agent Skill.
+      about something the Plan Step changed. (2026-12-02, by `grep` of the lines added: only the Now label, this item and dated decisions)
+- [x] New and changed text meets `.claude/rules/writing.md`. (2026-12-02)
+- [x] Every commit on `kit-files-2026-12-02` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*). (2026-12-02, by script: 9 subjects from `163ad1a2` exclusive to `31bd981d`, longest 63, none past 70)
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*). (2026-12-02, by script over the same 9)
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*). (2026-12-02: each is placed, as the Notes say)
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept. (2026-12-02, on the reviewer's word: two Ideas on TODO's rewrite item and one on the birth item)
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*). (2026-12-02: unchanged, each line passes)
+- [x] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*). (2026-12-02: none drafted or used)
 
 Notes: opened 2026-12-02. It is TODO's "Tell a Kit Copy by a list of
 the Backend Kit's files, not by headers", whole, which left TODO at
@@ -379,7 +379,10 @@ Noticed for other ideas:
 - our own Agent Skills and Agent Rules in `.claude/` point at their
   understanding text in a line of their body, as the Backend Kit's
   15 did in a comment (decision 8). Whether ours need it is our
-  layer 4's question; placed at the close.
+  layer 4's question; placed in TODO's "Decide whether our own
+  Agent Skills and Agent Rules keep their line pointing at their
+  understanding text", under *Later* (`31bd981d`).
 - 5 understanding texts' headers still say "Why it carries no
   Foundation Line", by `git grep -l`, though the Foundation Line
-  went with the waiting files' Plan Step. Placed at the close.
+  went with the waiting files' Plan Step. Placed: the line deleted
+  from all 5, on the reviewer's word (`a7f1b4b0`).
