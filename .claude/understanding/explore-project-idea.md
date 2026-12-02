@@ -5,7 +5,6 @@ What it is: the Adapted Understanding Text of this repo's own Adapted Case for e
 What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md, the Problem Domain Idea nearest it: the exploring ends where that text's arrow birth starts (§2, The arrows). It adds what comes before the arrow, which that text does not hold, and never retells it.
 What stands on it: .claude/skills/explore-project-idea/SKILL.md, its Instruction Text, an Agent Skill.
 Its place in the repo: .claude/understanding/ (ADR-0084). It never loads; it is read when its Instruction Text changes.
-Why it carries no Foundation Line: this header names what it stands on (knowledge/backbone-ideas/one-home.md §7, What stands on a text).
 Its first source, input and not rules: temp/common-ground/between-repos-simulation.md §5.0, An idea's repo, frozen; its "briefing" branch is named exploring here, and its brief made true of any kind of project (§4.2).
 -->
 

@@ -5,7 +5,6 @@ What it is: the Adapted Understanding Text of this repo's own Adapted Case for J
 What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md §3.3, Judge Copy Changes, and §3.4, Act on the verdicts, the parts it is written from. It adapts that text, and never retells it.
 What stands on it: .claude/skills/judge-copy-changes/SKILL.md, its Instruction Text, an Agent Skill.
 Its place in the repo: .claude/understanding/ (ADR-0084). It never loads; it is read when its Instruction Text changes.
-Why it carries no Foundation Line: this header names what it stands on (knowledge/backbone-ideas/one-home.md §7, What stands on a text).
 Its first source, input and not rules: temp/common-ground/backend-repo-change-simulation.md §5, Judge Copy Changes, and §6, Act on the verdicts, each step's Chosen.
 -->
 
