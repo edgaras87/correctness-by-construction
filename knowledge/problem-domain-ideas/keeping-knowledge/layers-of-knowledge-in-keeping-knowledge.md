@@ -155,6 +155,7 @@ The Maintainer Repo's own Problem Domain. It works by its own Adapted Cases, wri
 | Visual comparison, in keeping knowledge | Visual comparison | plain text with no build step; the Mermaid trial | `knowledge/problem-domain-ideas/keeping-knowledge/visual-comparison-in-keeping-knowledge.md` |
 | Commit sets, in keeping knowledge | Commit sets | decisions found in the material; a follower for the agent files; the sweep's reach | `knowledge/problem-domain-ideas/keeping-knowledge/commit-sets-in-keeping-knowledge.md` |
 | Plain writing, in keeping knowledge | Plain writing | the Backend Kit's files, and the texts they are written from | `knowledge/problem-domain-ideas/keeping-knowledge/plain-writing-in-keeping-knowledge.md` |
+| New knowledge, in keeping knowledge | New knowledge | its own Adapted Cases in `.claude/`; the Backend Repos' in the Backend Kit; a Backend Repo's own, found by an open question of Change | `knowledge/problem-domain-ideas/keeping-knowledge/new-knowledge-in-keeping-knowledge.md` |
 
 #### 3.2.2 CBC backend design
 
@@ -176,6 +177,7 @@ The Backend Repos' Problem Domain. The Maintainer Repo keeps its Problem Domain 
 | Plain writing, in CBC backend design | Plain writing | a GUARANTEE number carries its slice | `knowledge/problem-domain-ideas/cbc-backend-design/plain-writing-in-cbc-backend-design.md` |
 | Output Shapes, in CBC backend design | Output Shapes | one folder; the Backend Kit's as Kit Copies, with its own illustrations; a Backend Repo's own handed back; trial evidence never shown | `knowledge/problem-domain-ideas/cbc-backend-design/output-shapes-in-cbc-backend-design.md` |
 | Looking back, in CBC backend design | none: only CBC backend design works by it | a finished Backend Repo looks back, then applies its lessons before release, in two Plan Steps | `knowledge/problem-domain-ideas/cbc-backend-design/looking-back-in-cbc-backend-design.md` |
+| New knowledge, in CBC backend design | New knowledge | a Kit Copy first; the Backend Repo's own Adapted Case, never a Kit Copy; nothing handed over | `knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` |
 
 ### 3.3 The Adapted Case layer
 

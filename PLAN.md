@@ -152,7 +152,7 @@ Backend Kit's. The approach-drafting and approach-evaluation
 Approaches on Trial are gone, and so are the Names Approach on Trial,
 Approach on Trial Stage and Knowledge on Trial, where decisions 4 and
 9 say.
-Now: stage 2, New knowledge, the Backbone Idea.
+Now: stage 3, the two Problem Domain Ideas.
 Gate:
 
 **At the opening.**
