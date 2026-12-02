@@ -142,7 +142,7 @@ lives depends on what the repo keeps. CBC Runs worked it, and the
 shape below is theirs.
 
 - **A repo with records** (a plan, ADRs, a devlog: every
-  CBC Run): **no Infrastructure Establishment Log.**
+  Backend Repo): **no Infrastructure Establishment Log.**
   - Decisions are ADRs:
     1. the Execution Environment;
     2. the set of Infrastructure Services, with the Infrastructure

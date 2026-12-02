@@ -20,9 +20,9 @@ it (the compose project name).
 The files themselves are Agent Skill Templates in `templates/`,
 beside this Agent Skill's `references/`. This walkthrough carries the whys
 and the order. The Agent Skill Templates carry the bodies, and their
-comments for recall. Fill one, and the filled file is the CBC Run's
+comments for recall. Fill one, and the filled file is this Backend Repo's
 own. The Agent Skill Templates implement the assumptions above. If
-the CBC Run's decided constraints differ, you are off-template.
+this Backend Repo's decided constraints differ, you are off-template.
 Derive from the Database Role Split
 (`.claude/skills/infra-establish/references/postgres-role-split.md`),
 as the Agent Skill Templates implement it. Record the deviation as a

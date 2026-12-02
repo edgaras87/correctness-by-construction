@@ -1,6 +1,6 @@
 -- Agent Skill Template — the Master Copy is in correctness-by-construction.
--- Copy into a CBC Run at the same path and fill; the filled file is the
--- CBC Run's own.
+-- Copy into this Backend Repo at the same path and fill; the filled file is
+-- this Backend Repo's own.
 
 -- infrastructure/postgres/verify-database-model.sql
 --

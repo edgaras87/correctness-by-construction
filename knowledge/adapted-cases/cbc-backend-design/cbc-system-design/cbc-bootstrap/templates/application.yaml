@@ -1,5 +1,5 @@
 # Agent Skill Template — the Master Copy is in correctness-by-construction.
-# Copy into a CBC Run and fill; the filled file is the CBC Run's
+# Copy into this Backend Repo and fill; the filled file is this Backend Repo's
 # own.
 
 spring:
@@ -7,7 +7,7 @@ spring:
     name: <project>
 
   # The one identity this application knows: <project>_runtime, the data
-  # authority, nothing else (the CBC Run's Infrastructure Contract).
+  # authority, nothing else (this Backend Repo's Infrastructure Contract).
   # Deliberate absences, each a decision:
   #   - no schema pinning here: the Runtime Ground pins search_path server-side
   #     for the runtime role

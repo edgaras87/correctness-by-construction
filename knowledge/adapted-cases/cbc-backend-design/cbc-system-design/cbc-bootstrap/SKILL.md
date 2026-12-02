@@ -142,7 +142,7 @@ why:
      The Adversity Harness accepts an instance only on health with
      the store UP. The question comes back at release, when a test on a
      clean machine shows whether a missing secret matters. It is decided
-     there, unless this CBC Run decides otherwise by name.
+     there, unless this Backend Repo decides otherwise by name.
 
 **Gate: the reviewer confirms the decisions before Stage 2.**
 
@@ -274,7 +274,7 @@ They are merged and filled from
 `.claude/skills/cbc-bootstrap/templates/readme-run-test.md`. Run ends
 in a check that the system answers. Test is the one standard test
 command, checked by structure at certification. The README this
-CBC Run was born with has no Run or Test section. They arrive now, because the
+Backend Repo was born with has no Run or Test section. They arrive now, because the
 Adversity Harness is real.
 
 **Exit test:** the skeleton runs on the real Runtime Ground as the

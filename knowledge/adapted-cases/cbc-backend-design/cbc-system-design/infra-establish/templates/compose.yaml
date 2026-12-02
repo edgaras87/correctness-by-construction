@@ -1,8 +1,8 @@
 # Agent Skill Template — the Master Copy is in correctness-by-construction.
-# Copy into a CBC Run and
-# fill; the filled file is the CBC Run's own.
+# Copy into this Backend Repo and
+# fill; the filled file is this Backend Repo's own.
 
-# The Runtime Ground, as the CBC Run's decisions established it.
+# The Runtime Ground, as this Backend Repo's decisions established it.
 # The command: podman compose. Secrets and machine variance live in .env
 # (git-ignored; shape in .env.example); decided identities are literal.
 name: <project>         # pinned: volume/network identity must not depend

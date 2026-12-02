@@ -1,11 +1,11 @@
 -- Agent Skill Template — the Master Copy is in correctness-by-construction.
--- Copy into a CBC Run at the same path and fill; the filled
--- file is the CBC Run's own.
+-- Copy into this Backend Repo at the same path and fill; the filled
+-- file is this Backend Repo's own.
 
 -- infrastructure/postgres/init/bootstrap.sql
 --
 -- Purpose:
---   Make the Database Role Split real for this project: the two working
+--   Make the Database Role Split real for this Backend Repo: the two working
 --   identities, the application schema, and the privilege boundaries.
 --   Reference: .claude/skills/infra-establish/references/postgres-role-split.md.
 --   This file makes it real, and never derives it again.

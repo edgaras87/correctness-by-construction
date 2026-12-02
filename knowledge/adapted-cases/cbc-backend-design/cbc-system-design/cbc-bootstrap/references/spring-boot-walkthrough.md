@@ -17,8 +17,8 @@ This doc carries **required outcomes**, what must be true, the how
 being yours, and **traps met**, exact facts about this stack and
 environment. It carries no code to copy. Its config files, though,
 are Agent Skill Templates in `templates/` beside this Agent Skill's
-`references/`, and they implement the stack line above. If the CBC
-Run's decided stack differs, you are off-template. Derive from the
+`references/`, and they implement the stack line above. If this Backend
+Repo's decided stack differs, you are off-template. Derive from the
 outcomes here, as the Agent Skill Templates implement them. Record
 the deviation as a decision: what was done instead, and why. Never
 bend a decided constraint to fit an Agent Skill Template. When the
@@ -81,7 +81,7 @@ control over database structure. No JPA, no in-app Flyway, no
 
 The config file is an Agent Skill Template,
 `.claude/skills/cbc-bootstrap/templates/application.yaml`. The
-absences below are in it as comments. The CBC Run's business config
+absences below are in it as comments. This Backend Repo's business config
 grows under its own key, never in the Agent Skill Template.
 
 - Connect **as the `runtime` role only,** with the connection facts

@@ -105,7 +105,7 @@ Service: for PostgreSQL,
 in this Agent Skill's references. Then its set of Infrastructure Service Constraints is the
 default, unless a project fact defeats it:
 
-- check it against this project's facts;
+- check it against this Backend Repo's facts;
 - depart only when a project fact defeats it, and name what defeats
   it;
 - the project's ADR or Infrastructure Establishment Log entry stays, since its own Infrastructure Service Constraints are its
@@ -175,18 +175,18 @@ Against the Infrastructure Establishment as done:
 
 Any no: the Infrastructure Establishment is not done.
 
-When the exit test passes, the CBC Run's README gains its
+When the exit test passes, this Backend Repo's README gains its
 **Prerequisites** section. It holds the environment lines a
 new machine needs before this Runtime Ground can stand. It is
 derived from the Operator Manual, carries only what someone new to the repo needs
 in hand, and links the manual for the rest. The Agent Skill Template is
 `.claude/skills/infra-establish/templates/readme-prerequisites.md`,
-in this Agent Skill. Merge it and fill it, and the section is the CBC
-Run's own.
+in this Agent Skill. Merge it and fill it, and the section is this Backend
+Repo's own.
 
 The stack's own prerequisite line is **not** written here. Its fact
 is created at the CBC Bootstrap, whose Agent Skill carries it. The
-README this CBC Run was born with has no Prerequisites section. It arrives now,
+README this Backend Repo was born with has no Prerequisites section. It arrives now,
 because the exit test made it true.
 
 If the project keeps public docs, derive the setup guide from the

@@ -1,7 +1,7 @@
 <!-- Agent Skill Template — the Master Copy is in correctness-by-construction.
      Merge into
-     the CBC Run's README when the Runtime Ground stands and fill; the filled
-     section is the CBC Run's own. Only the section below
+     this Backend Repo's README when the Runtime Ground stands and fill; the filled
+     section is this Backend Repo's own. Only the section below
      is merged; this header stays with the Master Copy. A different
      Runtime Ground writes different lines. The shape stays: each line
      one thing a new machine needs, and the manual linked. -->

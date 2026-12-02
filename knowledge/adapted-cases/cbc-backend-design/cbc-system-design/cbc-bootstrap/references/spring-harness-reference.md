@@ -17,17 +17,17 @@ corrected.
 - the machine setup that makes containers reachable is the project's
   Operator Manual's.
 
-**The CBC Run's CBC Bootstrap Requirements win over all of them.**
+**This Backend Repo's CBC Bootstrap Requirements win over all of them.**
 Where they forbid something this file shows, the file is wrong for
-that CBC Run.
+this Backend Repo.
 
 **Why code exists here at all.** This file carries code so that no
-CBC Run has to read the last CBC Run's source. The walkthrough
-deliberately carries none: two CBC Runs may end with different code
+Backend Repo has to read another one's source. The walkthrough
+deliberately carries none: two Backend Repos may end with different code
 for the same thing. That holds for the application. It does not hold
 for these five, which are shaped by the stack and the Adversity
 Harness's outcomes, not by the problem, so they come out the same
-in every CBC Run on this stack. **It is a reference, not an Agent Skill
+in every Backend Repo on this stack. **It is a reference, not an Agent Skill
 Template:** imitated, never pasted and filled. Copied without
 thought, it will be wrong in the variation points named at the
 end.
@@ -443,7 +443,7 @@ class ContentionProbeIT extends WebDatabaseIT {
 
 ## 5. What is not in this file
 
-- **The application's own code.** It is the CBC Run's, always. Only
+- **The application's own code.** It is this Backend Repo's, always. Only
   the CBC Bootstrap Probe crosses into `main/`, because the CBC
   Bootstrap needs a door to attack, and the first Invariant Slice
   deletes it.
@@ -472,7 +472,7 @@ class ContentionProbeIT extends WebDatabaseIT {
    here are Infrastructure Establishment's coupling (`bootstrap.sql` ↔
    `.env.example`) carried into the Adversity Harness. They keep the
    suite self-contained: no environment set, no Runtime Ground up. A
-   CBC Run whose CBC Bootstrap Requirements forbid committed test
+   Backend Repo whose CBC Bootstrap Requirements forbid committed test
    credentials leaves this reference at exactly this point. Derive
    its wiring, and record the deviation. Expect it to come back as a
    change to this file.
@@ -484,13 +484,13 @@ class ContentionProbeIT extends WebDatabaseIT {
    tracked directory.
    Catching it nowhere leaves the suite green on a clone that cannot
    migrate.
-5. **How data is accessed** follows the CBC Run's CBC Bootstrap
+5. **How data is accessed** follows this Backend Repo's CBC Bootstrap
    Requirements, not this file: `JdbcClient` appears because plain
    SQL access was required.
 6. **The request count** can be set; it is not a requirement. A
    hundred is what the projects used. What matters is that they are
    released together.
-7. **Package layout** (`testsupport/`, `probe/`) is the CBC Run's.
+7. **Package layout** (`testsupport/`, `probe/`) is this Backend Repo's.
    The layering is the outcome; the names are not. The test packages
    by kind are `.claude/skills/cbc-bootstrap/references/app-structure.md`'s.
 8. **More than one instance, when the System Definition names
@@ -500,7 +500,7 @@ class ContentionProbeIT extends WebDatabaseIT {
    boundary (walkthrough, step 5). A pass in a single process proves
    a shape nobody runs, and a lock inside the process could make it
    pass. One CBC Run built it, and it is carried here as prose until
-   a second CBC Run builds it:
+   a Backend Repo builds it again:
    - **a store holder:** the container and the migration lifted out
      of `DatabaseIT` into a holder of their own, so a test with no
      application context shares the store. The base keeps only the

@@ -69,21 +69,21 @@ Invariant Slices:
   packages were laid out after one CBC Run's Invariant Slices. No CBC
   Run has yet laid them out from its CBC Bootstrap.
 
-This is the shape a CBC Run gets when its ADRs say nothing else.
+This is the shape a Backend Repo gets when its ADRs say nothing else.
 
 ## The decision rule
 
 - **Decided at the CBC Bootstrap, recorded with its why.** As with
   the stack, the Invariant Slices rarely tell structures apart. So
-  the deciding inputs are the CBC Run's own: fluency, audience, and
-  a stated intent. *"This CBC Run practices pattern X"* is a
+  the deciding inputs are this Backend Repo's own: fluency, audience, and
+  a stated intent. *"This Backend Repo practices pattern X"* is a
   legitimate deciding input when it is written down.
-- **Departing from the Stack Default is the CBC Run's own decision,**
+- **Departing from the Stack Default is this Backend Repo's own decision,**
   taken on the inputs above and recorded in its ADR with its why.
   Derive from the chosen pattern's own logic. What you learn comes
   back into this doc as a Copy Change, as
   `.claude/rules/change-a-kit-copy.md` says.
-- **The first CBC Run to use an alternative makes it used.** Its
+- **The first Backend Repo to use an alternative makes it used.** Its
   entry below then stops being a meaning only, and gains a line on
   how it went, when a later delivery brings that back into this doc.
 
@@ -116,6 +116,6 @@ endorsement. A deeper weighing is a conversation, not this doc.
 - **Essays of pros and cons.** They can be derived again in
   conversation at the moment of choice, and here they would go stale.
   The two lines above are for recall and shared words only.
-- **Application code.** It is the CBC Run's, always. The harness
+- **Application code.** It is this Backend Repo's, always. The harness
   reference, `.claude/skills/cbc-bootstrap/references/spring-harness-reference.md`,
   is the only exception that carries code.

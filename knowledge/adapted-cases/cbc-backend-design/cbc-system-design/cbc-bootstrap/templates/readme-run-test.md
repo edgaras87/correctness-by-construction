@@ -1,7 +1,7 @@
 <!-- Agent Skill Template — the Master Copy is in correctness-by-construction.
-     Merge into the CBC Run's README at the cbc-bootstrap Agent Skill's Stage 5, when the Adversity
+     Merge into this Backend Repo's README at the cbc-bootstrap Agent Skill's Stage 5, when the Adversity
      Harness is real, and fill from the certified commands. The filled
-     sections are the CBC Run's own.
+     sections are this Backend Repo's own.
      Only the material below is merged; this header stays with the
      Master Copy. The stack line joins the Prerequisites section that
      Infrastructure Establishment opened. The command bodies are the
