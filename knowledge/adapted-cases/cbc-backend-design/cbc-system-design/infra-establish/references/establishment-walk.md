@@ -157,8 +157,8 @@ document, one section per Infrastructure Service,** grown at every
 later Infrastructure Service Re-entry. What each section says is (`.claude/skills/infra-establish/SKILL.md`, *Records and outputs*).
 The refusals are written as contract terms.
 
-It is where the Runtime Ground's own words are defined; each is
-listed in the project's `docs/glossary.md`. The exit needs both
+It is where the Runtime Ground's own words are first used; each is
+defined in this Backend Repo's `docs/defined-terms.md`. The exit needs both
 manuals standing: this one, and the Operator Manual.
 
 ## Stage 7 — Run the exit test
@@ -194,8 +194,8 @@ Operator Manual now. It is never a second home.
 
 ## The Names defined here
 
-The project's Infrastructure Contract defines its own words, and its
-`docs/glossary.md` lists them. These three are the stack's, listed in `docs/glossary/stack.md`:
+The words this Backend Repo's Infrastructure Contract coins are
+defined in its `docs/defined-terms.md`. These three are the stack's, defined in `.claude/defined-terms.md`:
 
 - **Execution Environment** — the local runtime host for
   infrastructure.

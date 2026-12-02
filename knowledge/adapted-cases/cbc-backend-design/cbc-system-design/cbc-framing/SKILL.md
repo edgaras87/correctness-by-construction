@@ -136,11 +136,11 @@ commit, and the file's first line says what was removed. After it,
 the CBC Run Briefing is history, never edited. So a claim like "no
 divergence from the CBC Run Briefing" can be checked against it.
 
-**The glossary is already there.** `docs/glossary.md`, born with the
-CBC Run, holds this project's own Glossary Names. The Names the
-delivered files are written in arrive in `docs/glossary/`. Each thing
-CBC Framing defines, and each tag kind, gets its Glossary Name in
-`docs/glossary.md`, in one plain sentence, when CBC Framing first
+**This Backend Repo's terms text is already there.** `docs/defined-terms.md`,
+born with this Backend Repo, holds the Defined Terms it coins. The
+ones the Kit Copies use are in `.claude/defined-terms.md`. Each thing
+CBC Framing defines, and each tag kind, gets its entry in
+`docs/defined-terms.md`, in one plain sentence, when CBC Framing first
 uses it. Every later record adds to it.
 
 **Each Agent Skill Stage's result is written once, straight into its

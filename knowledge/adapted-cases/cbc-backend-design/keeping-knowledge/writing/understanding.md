@@ -3,7 +3,7 @@
 <!--
 What it is: the Adapted Understanding Text of its Adapted Case for plain writing. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/plain-writing-in-cbc-backend-design.md, kept in the Maintainer Repo. The rules this Adapted Case shares with every repo, and why each is so, are there and in the Backbone Idea it adapts.
-What stands on it: .claude/rules/writing.md, its Instruction Text, an Agent Rule; and the glossary files its rule 9 points at, the Record Stub delivery/container/docs/glossary.md and the three delivered glossaries, delivery/container/docs/glossary/container.md, delivery/method/docs/glossary/method.md and delivery/spring-postgres/docs/glossary/stack.md. Rule 9 and the glossary files go when the Maintainer Repo's last text outside the layers model is rewritten, and the Backend Kit's Defined Terms take the delivered names (temp/rewrite-map.md §10, Shared questions, QUESTION-2).
+What stands on it: .claude/rules/writing.md, its Instruction Text, an Agent Rule.
 Its first source, input and not rules: the writing manual, docs/conventions/writing/README.md, deleted on 2026-11-28, its last state in git at d8b465fe: Why it arrives this way; What this is made usable as, the shipped files; §2, rule 9, its hyphen count, the four things written otherwise and the glossary (PLAN.md, the writing manual's Plan Step, decision A).
 The decisions behind it: ADR-0053, ADR-0074, ADR-0075, ADR-0076, ADR-0077, ADR-0078 and ADR-0079.
 It never loads; it is read when its Instruction Text changes.
@@ -21,10 +21,10 @@ The rules bind as a text is written, and every answer and every record is a text
 
 So the rules reach the agent as an Agent Rule with no `paths:` line, loaded at the start of every session. The cost is one page in every session, so the Agent Rule stays one page.
 
-## 2. Rule 9 and the glossary
+## 2. Rule 9 and the terms texts
 
 Rule 9 writes a word given a meaning of its own in a fixed form: two or more words, owner or kind first, each capitalized. Why it is written so is Defined Terms' (Defined Terms, kept in the Maintainer Repo, §2, *Why it is marked*). Three parts of rule 9 are this Adapted Case's own:
 
 - **The hyphen count.** A hyphenated word counts as one word, toward the two words a name needs and toward the 4 past which a shorter name is looked for: "never-event" is one word. The 4 is a count, so a script can find a name past it.
 - **Three things written otherwise.** A numbered thing is written by its owner and number; a label inside its owner keeps its case; and a path is written as it is. Each is exact already, and is found by searching for it as it is written.
-- **The glossary.** A word coined and never defined is a word the reader cannot check. So each such name is listed once, with its plain meaning, pointing at the text that defines it. This repo lists its own names in `docs/glossary.md`, started from its Record Stub. The names the Backend Kit's files are written in arrive with each Backend Kit Update, under `docs/glossary/`, one file per group.
+- **The terms texts.** A word coined and never defined is a word the reader cannot check. So each Defined Term is defined once, in one of two terms texts. The Defined Terms the Backend Kit's files use are in `.claude/defined-terms.md`, which arrives with each Backend Kit Update. The ones this Backend Repo coins are in `docs/defined-terms.md`, started from its Record Stub (Defined Terms, in CBC backend design, kept in the Maintainer Repo, §3, *A Backend Repo's own terms*).

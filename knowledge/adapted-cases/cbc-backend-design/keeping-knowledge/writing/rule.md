@@ -19,41 +19,40 @@ commit messages, comments. How it reads, never what it says.
    "KILL-1 to KILL-3 are the same failure, a second order, caused
    three ways."
 6. **Keep names as labels.** Write defined names and references
-   exactly: KILL-5, FACT-CALLER-5, SLICE-1, ADR-0014. List each
-   Glossary Name once in the project's glossary, `docs/glossary.md`,
-   in plain words, pointing at the home that defines it. Coin a word only when plain English cannot
+   exactly: KILL-5, FACT-CALLER-5, SLICE-1, ADR-0014. Define each
+   Defined Term once, in a terms text (rule 9). Coin a word only when plain English cannot
    say it. A number local to one record carries its owner outside
    it: "SLICE-1 GUARANTEE-3", never a bare "GUARANTEE-3".
 7. **Cut what adds nothing.** If a sentence can go without losing
    meaning, it goes.
 8. **Start from what the reader holds.** Before a label, a section
-   number or a Glossary Name, ask whether this reader knows it. If
+   number or a Defined Term, ask whether this reader knows it. If
    not, say first, in plain words, what it is. Not "KILL-2 fails",
    but "KILL-2, the second charge for one order, fails".
-9. **Write a defined thing by its Glossary Name,** two or more
-   words, owner or kind first, each word capitalized, exactly as the
-   project's glossary, `docs/glossary.md`, or a delivered file under
-   `docs/glossary/` lists it: Agent Rule,
-   Record Stub, Output Shape, Agent Skill Template. A Name built on
-   another Name carries it whole, however long it gets: Agent Skill
+9. **Write a defined thing by its Defined Term,** two or more
+   words, owner or kind first, each word capitalized, exactly as a
+   terms text defines it: the Backend Kit's, `.claude/defined-terms.md`,
+   or this Backend Repo's own, `docs/defined-terms.md`. Agent Rule,
+   Record Stub, Output Shape, Agent Skill Template. A Defined Term built on
+   another carries it whole, however long it gets: Agent Skill
    Template, never Skill Template. Past 4 words, every word counted,
-   look for a shorter true Name before taking it; when none is found,
-   the long Name stands. A hyphenated word counts as one, toward the
+   look for a shorter true Defined Term before taking it; when none is found,
+   the long Defined Term stands. A hyphenated word counts as one, toward the
    two and the 4: "never-event" is one word. A lowercase word is
-   English and only English. No Markdown mark marks a Name, but bold
-   once, at the line that defines it. A bold lead, of a list item or a
-   paragraph, may begin with a Name. Written otherwise:
+   English and only English. No Markdown mark marks a Defined Term, but bold
+   once, where a terms text defines it. A bold lead, of a list item or a
+   paragraph, may begin with a Defined Term. Written otherwise:
    - a numbered thing carries its owner and number,
      "one-home rule 2", "the cbc-slice Agent Skill's Stage 3";
    - a label inside its owner keeps its case, "Stage 3", "KILL-2";
    - a path is written as it is.
 
    A thing is defined when a text gives a word a meaning English does
-   not: its Name goes into the glossary in the commit that first uses
-   it, pointing at the text that defines it.
+   not. When neither terms text defines it, its entry goes into
+   `docs/defined-terms.md` in the commit that first uses it.
 10. **Title a section with its subject,** numbered or not. A title is:
     - a label, a noun phrase of 30 characters or fewer;
-    - in sentence case, a Glossary Name inside it keeping its
+    - in sentence case, a Defined Term inside it keeping its
       capitals;
     - one phrase, with no gloss after a dash or colon, joined by a
       comma, or in parentheses;

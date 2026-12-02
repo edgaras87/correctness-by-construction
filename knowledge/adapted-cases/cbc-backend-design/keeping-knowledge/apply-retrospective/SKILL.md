@@ -107,7 +107,7 @@ own small commits.
    readers read each record against the revised records it links
    or summarizes, and report only mismatches. It takes in the
    cross-record checks: the records check, stale "now / today / not
-   yet" lines, Glossary Names missing from this Backend Repo's glossary. One
+   yet" lines, Defined Terms missing from this Backend Repo's terms text. One
    commit per record that changes.
 3. **The stop rule.** If pass 2 changed only wording, the pass
    ends. If it changed a fact, pass 3 runs over those

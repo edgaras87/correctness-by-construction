@@ -27,10 +27,9 @@ Exports to fill the gap.
 `docs/concept/`, and the Agent Skills, Agent Rules, Output Shapes and Approaches on Trial
 that arrived from the Backend Kit, are Kit Copies; how one is changed
 is `.claude/rules/change-a-kit-copy.md`. An Agent Skill, Agent Rule or Approach on Trial
-this project writes is its own. The Defined Terms the Kit Copies use
-are in `.claude/defined-terms.md`. The words these files are written in
-arrive with them, in `docs/glossary/`; this project's own are
-`docs/glossary.md`'s.
+this Backend Repo writes is its own. The Defined Terms the Kit Copies use
+are in `.claude/defined-terms.md`; this Backend Repo's own are
+`docs/defined-terms.md`'s.
 
 ## Records
 
@@ -49,7 +48,7 @@ arrive with them, in `docs/glossary/`; this project's own are
 | Shipped something users can see | What changed, for users | CHANGELOG.md |
 | The system's structure changed, or asking what an Invariant Slice may rely on | The system as it stands: its components, what an Invariant Slice may rely on, one row per invariant | ARCHITECTURE.md |
 | The Falsifiable Promise, the System Layers or the Invariant Slices are in question | CBC Framing Intent, System Definition, Invariant Slice Registry | docs/system/ |
-| Meeting a Glossary Name or a tag you do not know, or defining a thing | The Glossary Names and tag kinds this project defines, one plain sentence each; the delivered ones are in `docs/glossary/` | docs/glossary.md |
+| Meeting a Defined Term or a tag you do not know, or defining a thing | The Defined Terms and tag kinds this Backend Repo coins, one entry each; the Backend Kit's are in `.claude/defined-terms.md` | docs/defined-terms.md |
 | Something became true the outside should see | The first page: what this is, how to use it | README.md |
 | Agent setup changed | Decision, why, rejected options | .claude/decisions.md |
 | The CBC Run has finished building, before Release | What the next CBC Run does differently, and where each lesson lands | RETRO.md (when present) |
