@@ -7,7 +7,7 @@ How each entry is written: adapted from its Defined Term's one home in the Maint
 Its Change Records: in a footer of this text, since it has no Adapted Understanding Text.
 -->
 
-Each Defined Term is written with capitals at every use, and bold only here. Search this text for it in bold.
+Each Defined Term is written with capitals at every use, and bold only where a terms text defines it. Search this text for it in bold. A Defined Term this Backend Repo coins is in its own terms text, `docs/defined-terms.md`.
 
 - **Adapted Case:** a part of the Backend Kit, written for one piece of work or for what all the work uses: an Adapted Understanding Text, with the Instruction Texts built on it. Its home: `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms*.
 - **Adapted Understanding Text:** the text of an Adapted Case that says why its Instruction Texts are as they are. It never loads, and is read when they change. Its home: `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms*.
@@ -48,6 +48,7 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **CBC Framing Export Revision:** a dated change to a CBC Framing Export, saying what changed, why, and what set it off, during CBC Framing or after. Its home: this text.
 - **CBC Framing Intent:** the first CBC Framing Export: the Falsifiable Promise, and the purposes refused. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **CBC Framing Reconciliation:** the Invariant Slice Registry's account of every Enemy Collision Kill as Invariant Slices, Invariant Slice Folds, deferrals or Scope Exclusions, a count of zero included. Its home: this text.
+- **CBC Inversion:** asking what must never happen before asking what a system should do: the System Guarantees come first, the structure is derived from them, and the features come last. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **CBC Run:** a repo born from the Maintainer Repo to build one real system by correctness by construction; one born before 2026-11-29 is named by its number, such as CBC Run 6. Its home: `docs/models/tiers.md` §2.3, *Run Repos*.
 - **CBC Run Briefing:** the text that names the problem this repo builds, read at CBC Framing and committed unchanged. Its home: `.claude/approaches-on-trial/auto-run.md`, *Stages*.
 - **CBC Run Reading:** the Maintainer Repo reading a CBC Run back, and the text that records what it found. Its home: `docs/conventions/exchange/` §6.3, *The CBC Run Reading*, in git at `cd521300`.
@@ -63,14 +64,17 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **Demonstration Mode:** CBC Framing with its reasoning fully shown, to teach the moves; every verdict stays the reviewer's. Its home: this text.
 - **Enemy Census:** the list of Enemy Facts, done when fresh attempts to attack it stop finding anything new. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Enemy Census Audit Checklist:** the reviewer's four questions for checking the agent's Enemy Census. Its home: this text.
+- **Enemy Census Gap:** a place the Enemy Census did not examine, named so a later reader knows where the Enemy Census ends. Its home: this text.
 - **Enemy Census Probe:** one fresh scan of the Enemy Census through an Enemy Census Probe Lens. Its home: this text.
 - **Enemy Census Probe Lens:** the angle an Enemy Census Probe scans by; the cbc-framing Agent Skill's workflow names three, each worked by fixed moves. Its home: this text.
 - **Enemy Census Probe Log:** each Enemy Census Probe's lens, stamps and findings, written into LAYER-1-ENVIRONMENT. Its home: this text.
+- **Enemy Census Probe Stamp:** one of three marks every Enemy Census Probe result gets, said out loud: new fact, nothing new, or out of scope. Its home: this text.
 - **Enemy Census Saturation:** the Enemy Census's end: two Enemy Census Probes in a row find no new Enemy Fact. Its home: this text.
 - **Enemy Collision:** one Enemy Fact set against one System Possession, to see what dies. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Enemy Collision Kill:** what dies in an Enemy Collision, named without its cure. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Enemy Collision Kill Shape:** the Output Shape for an Enemy Collision Kill. Its home: this text.
 - **Enemy Fact:** one attackable fact about something beyond the system's control: it can vanish, duplicate or lie. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **Enemy Sketch:** a rough enemy the cbc-framing Agent Skill's Stage 1 works with; Stage 2 replaces it with Enemy Facts. Its home: this text.
 - **Enforcement Gate:** a check outside the text that turns "should" into "cannot": a hook, CI, a human review. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Entry File:** the file the tool loads at session start, before the first task: this repo's `.claude/CLAUDE.md`. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Escape Hatch:** the second way CBC design fails: a side path goes around the single enforced path, and a System Guarantee stops being true, unseen. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
@@ -82,7 +86,6 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **Execution Environment:** the local runtime host for infrastructure. Its home: this text.
 - **Falsifiable Promise:** one commitment about the facts the system is the single authority on, made to a named audience, whose breaking can be imagined concretely. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **Falsifiable Promise Audience:** who the Falsifiable Promise is made to; never someone who only uses the running system. Its home: this text.
-- **Glossary Name:** the name of a thing this repo defines, or one delivered to it: two or more words, each capitalized, written exactly. This repo's own are listed in `docs/glossary.md`, the delivered ones in `docs/glossary/`. Its home: `.claude/understanding/writing.md` §1, *Its Defined Terms*.
 - **Hygiene Base:** the three files `.gitignore`, `.gitattributes` and `.editorconfig` as this repo was born with them, true for any repo. Each ends at a marked line, for its Stack Overlay. Its home: `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms*.
 - **Infrastructure Contract:** the manual for whoever builds on the Runtime Ground: its identities, how it is reached, what it refuses, and how schema changes are made. Its home: this text.
 - **Infrastructure Establishment:** the infra-establish Agent Skill's work, Stage 0 to Stage 7: the Runtime Ground stood up and verified. Its home: this text.
@@ -129,6 +132,7 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **Scope Verdict:** a boundary question answered by a named verdict: in, out, or censused and excluded; SYSTEM-BOUNDARY-n. Its home: this text.
 - **Stack Default:** the choice a stack's references make by default: local containers under podman, run by compose, departed from only when a demand or a fact about the environment defeats it; packages by feature, departed from by this repo's own deciding inputs. Its home: this text.
 - **Stack Overlay:** the lines this repo's stack adds to each file of the Hygiene Base, appended below its marked line. Its home: `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms*.
+- **Standing Guard:** one of three watches named at the Invariant Slice Close, each named by the failure it watches for: System Guarantee Erosion, Testing Theater and the Escape Hatch. Its home: this text.
 - **State Witness:** the state read from outside, where the truth is stored, that shows whether the invariant held. Its home: this text.
 - **State Witness Reading:** one read of the State Witness. Its home: this text.
 - **Structural Wall:** what makes one System Guarantee impossible to break, not merely detected. Each System Guarantee gets the strongest one available, ranked by who can violate it. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
@@ -137,6 +141,7 @@ Each Defined Term is written with capitals at every use, and bold only here. Sea
 - **System Definition:** the second CBC Framing Export: the system's authority, boundary, adversary and owners. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **System Guarantee:** a System Never-Event stated against a named source of adversity, and held by structure. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **System Guarantee Erosion:** the first way CBC design fails: new features are added without the System Guarantees they might now break being checked again. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
+- **System Guarantee Inventory:** the few System Never-Events whose breaking is expensive or irreversible, each against a named adversity. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **System Layer:** one of the Layered System's five layers, LAYER-1-ENVIRONMENT to LAYER-5-INTERACTION. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **System Never-Event:** a thing that must never happen in the system. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **System Possession:** a fact or responsibility the system must own, since someone else owning it could break the Falsifiable Promise. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
