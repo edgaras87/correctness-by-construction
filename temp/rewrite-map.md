@@ -106,6 +106,8 @@ only inside the Work Approach itself.
 | an Idea Model taking what it borrows | the model-placing Approach on Trial | ours | 111 | 2 ADRs |
 | making a CBC Run Birth | the Pure Seed, `delivery/installs/pure-seed.md` | ours | 338 | 7 ADRs |
 
+Making a birth has its home since: Change's two §4s, *A birth* (the Pure Seed Plan Step, 2026-12-02).
+
 Some ideas have a home, and no Work Approach stands on them:
 
 - **Conversation Memory:** `TODO-CONVERSATION-MEMORY.md`, on trial.
@@ -304,7 +306,7 @@ it for, and nothing goes before the rewrite decides.
 | `concept/02-guarantees-and-walls.md` | System Guarantees and Structural Walls, the Falsifiable Promise | 1 and 2: CBC design, and CBC design in CBC backend design, landed (the concept split's Plan Step, 2026-11-29); `concept/` stays shipped, kept as it stood, changed only when a term it uses changes in them; the rewrite leaves it, and nothing waits on it (2026-12-01, the reviewer); what replaces it is TODO's item | none |
 | `concept/03-cbc-framing.md` | CBC Framing: paper first, the derivation order, what it produces | 1 and 2: CBC design, and CBC design in CBC backend design, landed (the concept split's Plan Step, 2026-11-29); `concept/` stays shipped, kept as it stood, changed only when a term it uses changes in them; the rewrite leaves it, and nothing waits on it (2026-12-01, the reviewer); what replaces it is TODO's item | none |
 | `concept/04-cbc-slice.md` | the Invariant Slice: its four phases, the proof standard | 1 and 2: CBC design, and CBC design in CBC backend design, landed (the concept split's Plan Step, 2026-11-29); `concept/` stays shipped, kept as it stood, changed only when a term it uses changes in them; the rewrite leaves it, and nothing waits on it (2026-12-01, the reviewer); what replaces it is TODO's item | none |
-| `delivery/README.md` | a Local Map: how the delivery's groups land in a CBC Run | 4; goes with the delivery it maps | every text under `delivery/` |
+| `delivery/README.md` | a Local Map: how the delivery's groups land in a CBC Run | 4; goes with the delivery it maps; gone: its tree is `knowledge/adapted-cases/cbc-backend-design/kit-files.md`'s, its birth facts are in Change's two §4s, *A birth*, the rest not needed, each sorted in that Plan Step's PLAN Notes (the Pure Seed Plan Step, 2026-12-02) | every text under `delivery/` |
 | `delivery/container/.claude/CLAUDE.md` | the CBC Run's Entry File | 3, the Backend Kit's | `docs/conventions/agent-arrangement/`; `docs/conventions/project-recording/` |
 | `delivery/container/.claude/rules/delivered-copies.md` | taking a delivery; editing a copy | 3: each part to the Backend Kit's change Adapted Case in place that holds it, the rest beside them; gone, each part held by Change or written where the stack's files use it (the waiting files' Plan Step, 2026-12-02) | `docs/conventions/exchange/` |
 | `delivery/container/.claude/rules/shapes-lifecycle.md` | how an Output Shape is born and changed | 3, landed at `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/shapes-lifecycle/rule.md` (the Output Shapes Plan Step, 2026-12-01) | `docs/conventions/shapes/` |
@@ -321,7 +323,7 @@ it for, and nothing goes before the rewrite decides.
 | `delivery/container/docs/glossary/container.md` | the shared Glossary Names | 3, the Backend Kit's Defined Terms, landed (the glossaries Plan Step, 2026-12-02, decisions 1 and 2); the file is gone | `docs/conventions/writing/` |
 | `delivery/container/temp/README.md` | the Record Stub for `temp/` | 3, the Backend Kit's record forms; QUESTION-1 | `docs/conventions/project-recording/` |
 | `delivery/fills/cbc-run-pure-playbook.md` | a CBC Run's Plan Steps from birth to Release, and the Plan Step Form | 3, the Backend Kit's; the Plan Step Form: QUESTION-1; one item waits here (§8); *At the gate* lands here, as an Agent Skill or an item of *At the close*, its why in `knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2 (the Agent Model's Plan Step, 2026-11-27); landed at `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md` (the playbook's Plan Step, 2026-12-02) | `docs/conventions/project-recording/`; `concept/` |
-| `delivery/installs/pure-seed.md` | making a CBC Run Birth: its idea, written only here (§3), and its steps | idea: 1 or 2; the steps: 4; from commit sets' walk, a Backend Repo's birth opens a Commit Plan, to birth's idea in Change (the commit-plan manual's Plan Step, 2026-11-28); it copies Change's two Adapted Cases and the Defined Terms, and writes `.claude/kit-version.md` (the waiting files' Plan Step, 2026-12-02) | `docs/conventions/exchange/`; `docs/conventions/repo-hygiene/` |
+| `delivery/installs/pure-seed.md` | making a CBC Run Birth: its idea, written only here (§3), and its steps | idea: 1 or 2; the steps: 4; from commit sets' walk, a Backend Repo's birth opens a Commit Plan, to birth's idea in Change (the commit-plan manual's Plan Step, 2026-11-28); it copies Change's two Adapted Cases and the Defined Terms, and writes `.claude/kit-version.md` (the waiting files' Plan Step, 2026-12-02); landed: birth's idea at layer 2, in Change, in keeping knowledge, and Change, in CBC backend design, each §4, *A birth*; its steps stay as ours, layer 4, until TODO's "Write the birth Agent Skill while the first Backend Repo is born" (the Pure Seed Plan Step, 2026-12-02) | `docs/conventions/exchange/`; `docs/conventions/repo-hygiene/` |
 | `delivery/method/.claude/shapes/evidence-test.md` | the Evidence Test Shape | 3, landed at `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/output-shapes/evidence-test.md` (the Output Shapes Plan Step, 2026-12-01) | `docs/conventions/shapes/`; `concept/` |
 | `delivery/method/.claude/shapes/kill.md` | the Enemy Collision Kill Shape | 3, landed at `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/output-shapes/kill.md` (the Output Shapes Plan Step, 2026-12-01) | `docs/conventions/shapes/`; `concept/` |
 | `delivery/method/.claude/shapes/registry-entry.md` | the Invariant Slice Entry Shape | 3, landed at `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/output-shapes/registry-entry.md` (the Output Shapes Plan Step, 2026-12-01) | `docs/conventions/shapes/`; `concept/` |
@@ -590,7 +592,8 @@ Each text it touches names it in §9.
   - **Layer 2, keeping knowledge only:** refinement.
   - **Layer 2, CBC backend design only:** looking back, from the
     retrospective manual, our trial never run.
-  - **No idea of its own:** birth, the Pure Seed's, lands in Change;
+  - **No idea of its own:** birth, the Pure Seed's, lands in Change,
+    landed in its two §4s (the Pure Seed Plan Step, 2026-12-02);
     the Tiers Model and the Idea-to-Output Model go (QUESTION-5).
   - **§8's candidates:** one home, Output Shapes and records stand as
     above; the Concept Deliverer and the CBC Run with their seats go,

@@ -702,14 +702,16 @@
 
 - [ ] Write the birth Agent Skill while the first Backend Repo is born
       (2026-09-26, the reviewer).
-      Context: Change, in keeping knowledge names the arrow *birth*
-      (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
-      §2, *The arrows*), and no Adapted Case runs it. The Pure Seed,
-      `delivery/installs/pure-seed.md`, births a CBC Run, and stays
-      until this item (the exchange manual's Plan Step, 2026-11-29,
-      decision B). The Agent Skill keeps the Pure Seed's intent: it
-      delivers everything and decides nothing. Then `pure-seed.md`
-      goes, and ADR-0016's procedure of record moves. The first Backend Repo to be born is `prepaid-balance`, at `~/IdeaProjects/prepaid-balance`, its brief on main (`ARCHITECTURE.md` §2.5).
+      Context: Change holds birth's idea, and no Adapted Case runs it:
+      for any Backend Repo, Change, in keeping knowledge
+      (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*); what the Backend Kit adds, Change, in CBC backend design
+      (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*). The Pure Seed, `delivery/installs/pure-seed.md`, holds
+      only the steps that birth a CBC Run, and stays until this item
+      (the exchange manual's Plan Step, 2026-11-29, decision B; the
+      Pure Seed Plan Step, 2026-12-02). The Agent Skill is written from
+      those two sections, and takes the Pure Seed's steps, never its
+      idea. Then `pure-seed.md` goes, and ADR-0016's procedure of
+      record moves. The first Backend Repo to be born is `prepaid-balance`, at `~/IdeaProjects/prepaid-balance`, its brief on main (`ARCHITECTURE.md` §2.5).
       Ideas:
       - first-time work on our side, so covered by the cover-new-work
         Agent Skill (ADR-0092).
@@ -720,17 +722,10 @@
         included. The brief names no stack, and framing still chooses
         it; a stack Agent Skill not used gets the line "we do not use
         this" (2026-12-01, the reviewer).
-      - a birth that delivers part of the Backend Kit. A Backend
-        Repo's `.claude/kit-version.md` lists its Kit Copies (Change,
-        in keeping knowledge §3.6, item 4), so it holds what was
-        delivered, and Deliver the Kit Update could compare only those
-        paths; Change, in keeping
-        knowledge §3.5 says a Kit Update carries every Kit Copy. Still
-        to decide then: whether a new Backend Kit file goes to such a
-        Backend Repo, and that no Kit Copy points at one not
-        delivered. Its trigger: the first project that wants part of
-        the Backend Kit, such as a Backend Repo on another stack
-        (2026-12-02, the reviewer).
+      - a birth that delivers part of the Backend Kit: an open point
+        of Change, in keeping knowledge, with its trigger
+        (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*, its *Open*) (2026-12-02, the reviewer; moved there by
+        the Pure Seed Plan Step).
       - a birth branch, cut from main, which holds the brief. The
         Backend Kit Copies are committed there as they arrived: the
         start. The Backend Repo's Step 0 works above it, fills the
