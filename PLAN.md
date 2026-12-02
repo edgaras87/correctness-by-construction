@@ -138,3 +138,164 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: The Backend Kit's glossaries become Defined Terms  (the commit-messages Agent Skill)    [~]
+
+Goal: the Backend Kit holds no glossary. A Backend Repo finds the
+Backend Kit's words in the Backend Kit's terms text, and writes the
+words it coins as Defined Terms in a terms text of its own. The three
+delivered glossaries and the glossary's Record Stub are gone, and no
+line of Living Text points at them.
+Now: stage 1, the opening.
+Gate:
+
+**At the opening.**
+
+- [ ] The Plan Step's branch `glossaries-2026-12-02`, if it has one,
+      is cut from main, and nothing of the Plan Step was done on main.
+- [ ] This Plan Step Gate was written before the work started.
+- [ ] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the New knowledge Plan Step.
+
+**The Plan Step's own items.**
+
+- [ ] By script, each Name the three delivered glossaries list that a
+      Kit Copy uses, `concept/` included, has an entry in the Backend
+      Kit's terms text. The 6 missing at the opening are added: Enemy
+      Census Gap, Enemy Census Probe Stamp, Enemy Sketch and Standing
+      Guard, each "Its home: this text"; CBC Inversion and System
+      Guarantee Inventory, their home
+      `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined
+      Terms*. Idea Model and Receipt Branch, used by no Kit Copy, get
+      none. The 7 old words keep their lines for the rename pass
+      (decision 3).
+- [ ] The Backend Kit's terms text has no Glossary Name entry. Its
+      opening says a Defined Term is searched for in it, and in this
+      Backend Repo's own terms text.
+- [ ] Defined Terms, in CBC backend design, says a Defined Term a
+      Backend Repo coins is defined in that Backend Repo's own terms
+      text, in the form of the Backend Kit's, its home "this text";
+      its header names the Record Stub as what stands on it. Its open
+      question 1 loses the part this answers. Its other part, whether
+      the Defined Term goes up as a lesson, is checked against Change
+      and New knowledge, each in CBC backend design: answered there,
+      or kept with its trigger (decisions 1 and 2).
+- [ ] The Backend Repo's own terms text has its Record Stub at
+      `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/own-defined-terms/defined-terms.md`,
+      landing at `docs/defined-terms.md`. Its header says how an entry
+      is written. `delivery/container/docs/glossary.md` is gone.
+- [ ] `delivery/container/docs/glossary/container.md`,
+      `delivery/method/docs/glossary/method.md` and
+      `delivery/spring-postgres/docs/glossary/stack.md` are gone.
+      `kit-files.md` lists the new Record Stub and none of the four
+      files gone, none missed and none extra, by script against
+      `git ls-files`.
+- [ ] By `git grep`, "Glossary Name" and `docs/glossary` stand on no
+      line of `knowledge/adapted-cases/cbc-backend-design/`,
+      `concept/` or `delivery/`. In particular:
+      - the Backend Kit's writing rule 9 writes a defined thing by its
+        Defined Term, as the two terms texts define it, and its
+        understanding text's §2 says why, with no glossary;
+      - the Entry File's records row and its paragraph on Kit Copies
+        name the two terms texts;
+      - the cbc-framing Agent Skill writes each thing CBC Framing
+        defines, and each tag kind, into the Backend Repo's own terms
+        text;
+      - the apply-retrospective Agent Skill and the infra-establish
+        Agent Skill's establishment walk point at the terms texts.
+      On each line it changes, a word the rename item has decided is
+      applied (decision 3).
+- [ ] `delivery/installs/pure-seed.md` copies no folder this Plan Step
+      emptied, copies the new Record Stub to `docs/defined-terms.md`,
+      and names no `docs/glossary`. Run whole into a scratch folder:
+      each seed commit made, each copied file identical to its source,
+      `docs/defined-terms.md` present and no `docs/glossary` in the
+      new repo.
+- [ ] `delivery/README.md` and `ARCHITECTURE.md` name no file or
+      folder this Plan Step removed. The rest of their account of the
+      delivery waits for the Pure Seed's own Plan Step.
+- [ ] Our `docs/glossary.md` points at the Backend Kit's terms text
+      where it pointed at a delivered glossary. Our defined-terms Agent
+      Rule's rule 4 and its understanding text search no
+      `delivery/*/docs/glossary/`. TODO's concept v2 item points at no
+      delivered glossary.
+- [ ] TODO's rename item: Glossary Name is decided for the whole
+      Backend Kit (decisions 1 and 2), and its sentence on the terms
+      text's missing entries says what this Plan Step added.
+- [ ] The map's §9 rows for the four files gone say where each part
+      landed. Its QUESTION-2 says the Backend Kit's glossary went
+      before ours, which still goes with the rewrite's last text
+      (decision 1).
+- [ ] ADR-0093 records decisions 1 to 3 and the ways weighed.
+      `CHANGELOG.md` is unchanged (ADR-0039).
+
+**Known already.** The commit-messages Agent Skill has no *Gates*
+section; the own items stand alone.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `glossaries-2026-12-02` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+
+Notes: opened 2026-12-02, a Plan Step of TODO's "Rewrite today's
+Maintainer Repo into the layers model, by the map", chosen by the
+reviewer: the three delivered glossaries, into the Backend Kit's
+Defined Terms. The TODO item stays: it is the whole rewrite.
+At the opening, by script: the three delivered glossaries list 132
+Names, 29, 81 and 22; 117 already have an entry in the Backend Kit's
+terms text. Of the other 15, 6 are used by a Kit Copy, 7 are old words
+on Kit Copy lines, and 2 are used nowhere.
+Decisions, each on the reviewer's word, before the opening:
+1. the Backend Repo's own words become Defined Terms too, under the
+   same Backbone Idea, whose §4, *Where it is defined*, already says
+   where. The glossary, the Name Glossary Name and the glossary's
+   rule 9 leave the Backend Kit now; ours stay until the rewrite's
+   last text. Weighed: keeping the Backend Repo's glossary, its Name
+   question left to open question 1; removing it with no home for a
+   Backend Repo's own words;
+2. a Backend Repo writes its own Defined Terms in one terms text of
+   its own, a Record Stub in the form of the Backend Kit's: as the
+   Backend Kit's own names have the terms text as their home, a
+   Backend Repo's own names, of its own work, have its terms text.
+   Weighed: each text that coins one, in its own *Its Defined Terms*,
+   which changes the CBC Framing Exports' form and spreads the search;
+3. old words change only on the lines this Plan Step changes, by the
+   rename item's decided words; every other line, and the 7 old words
+   the delivered glossaries defined, stay with the rename pass, due
+   before the first Backend Repo's birth. Weighed: sweeping whole
+   files, part of the rename pass done early.
+Its stages:
+1. the opening;
+2. the Backend Kit's terms text: the 6 entries, Glossary Name's out,
+   its opening;
+3. Defined Terms, in CBC backend design: open question 1;
+4. the Backend Kit's files: the new Record Stub, the old one and the
+   three delivered glossaries gone, `kit-files.md`, the writing rule
+   and its understanding text, the Entry File, and the lines in
+   cbc-framing, apply-retrospective and the establishment walk;
+5. the Pure Seed, and its whole run; `delivery/README.md`;
+6. the followers: our glossary, `ARCHITECTURE.md`, TODO's two items,
+   the map; our defined-terms Agent Rule and its understanding text,
+   an agent commit;
+7. ADR-0093;
+8. the close.
+Noticed for other ideas: none yet.
