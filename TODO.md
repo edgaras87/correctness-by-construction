@@ -191,6 +191,14 @@
         Skills ship in `delivery/container/.claude/skills/`, untrue
         since the visual-comparison Agent Skill's move, and found only
         at the commit-messages Agent Skill's opening (2026-12-01).
+      - the approach-drafting Approach on Trial, ours and the
+        container's copy, hands an Approach on Trial over by "one line
+        under TODO's *To the deliverer*", in its *Close*, step 2. The
+        backlog's Record Stub has no such section since the waiting
+        files' Plan Step. Its own move decides the hand-over, with
+        Change, in keeping knowledge §5, question 5, *Knowledge on
+        Trial offered back* (2026-12-02, the waiting files' Plan Step,
+        decision 13).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 

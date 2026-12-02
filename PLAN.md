@@ -356,7 +356,12 @@ Decisions, each on the reviewer's word, during the work:
     "this CBC Run's CBC Run Asks point to those decisions", at stage 4.
     CBC Run Asks went with the delivered-copies Agent Rule, and nothing
     in a Backend Repo sends lessons up: the Maintainer Repo reads them.
-    What the retrospective hands over is the playbook's own rewrite's.
+    What the retrospective hands over is the playbook's own rewrite's;
+13. at stage 4: the approach-drafting Approach on Trial's hand-over
+    "under TODO's *To the deliverer*" stays until its own move in the
+    rewrite, which decides how a Backend Repo hands over its own
+    Knowledge on Trial (Change, in keeping knowledge §5, question 5).
+    An Idea on TODO's rewrite item keeps it from being missed.
 Found at the opening:
 - 32 lines in 20 files name delivered-copies, by `git grep -c
   delivered-copies -- delivery knowledge/adapted-cases`: 13 point at
