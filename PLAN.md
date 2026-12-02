@@ -148,7 +148,7 @@ Backend Kit's. The approach-drafting and approach-evaluation
 Approaches on Trial are gone, and so are the Names Approach on Trial,
 Approach on Trial Stage and Knowledge on Trial, where decisions 4 and
 9 say.
-Now: stage 6, our cover-new-work, and its followers.
+Now: stage 9, the close.
 Gate:
 
 **At the opening.**
@@ -164,7 +164,7 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] `knowledge/backbone-ideas/new-knowledge.md` stands, with its row
+- [x] `knowledge/backbone-ideas/new-knowledge.md` stands, with its row
       in §3.1's table of the layers document in keeping knowledge. It
       says when a new text is written, how its way is found and chosen,
       what it holds, and which layer it starts in. It points at Change
@@ -174,7 +174,7 @@ Gate:
       approach-drafting, approach-evaluation and Knowledge on Trial.
       Its header names its first sources: both Approaches on Trial in
       git at the last commit before they go (decision 12).
-- [ ] New knowledge has a Problem Domain Idea in each Problem Domain,
+- [x] New knowledge has a Problem Domain Idea in each Problem Domain,
       each with its row in §3.2.1's or §3.2.2's table of the same
       document. Keeping knowledge's says the Maintainer Repo writes
       new knowledge into the layer it holds for, its own Adapted Cases
@@ -184,60 +184,60 @@ Gate:
       Maintainer Repo finds a Backend Repo's own new text at reading,
       and point at Change, in keeping knowledge §5, question 5, which
       keeps its trigger.
-- [ ] Agent files names New knowledge where it pointed at "the idea of
+- [x] Agent files names New knowledge where it pointed at "the idea of
       trying a new way of working", and its table of agent files lists
       no kind for ways of working not yet proven; nor does agent files,
       in CBC backend design.
-- [ ] The Backend Kit's cover-new-work Adapted Case stands at
+- [x] The Backend Kit's cover-new-work Adapted Case stands at
       `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/cover-new-work/`:
       `SKILL.md` and `understanding.md`, written from New knowledge, in
       CBC backend design. It has no hand-over step. Its landing path,
       `.claude/skills/cover-new-work/`, is under change-a-kit-copy's
       `paths:`. `delivery/container/.claude/approaches-on-trial/` is
       gone (decisions 5 and 6).
-- [ ] `kit-files.md` lists cover-new-work's two files and not
+- [x] `kit-files.md` lists cover-new-work's two files and not
       approach-drafting, none missed and none extra, by script against
       `git ls-files`. The Tool Binding's understanding text lists no
       `.claude/approaches-on-trial/` for a Backend Repo.
-- [ ] `delivery/installs/pure-seed.md` names no
+- [x] `delivery/installs/pure-seed.md` names no
       `.claude/approaches-on-trial`, and copies cover-new-work as the
       other Agent Skills of layer 3. Run whole into a scratch folder:
       each seed commit made, each copied file identical to its source,
       and no `.claude/approaches-on-trial/` in the new repo.
-- [ ] Our cover-new-work Adapted Case stands at
+- [x] Our cover-new-work Adapted Case stands at
       `.claude/skills/cover-new-work/SKILL.md` and
       `.claude/understanding/cover-new-work.md`, written from New
       knowledge, in keeping knowledge, borrowing its Defined Terms as
       the defined-terms Agent Rule says. `approach-drafting.md` and
       `approach-evaluation.md` are gone from
       `.claude/approaches-on-trial/` (decisions 5 and 7).
-- [ ] Knowledge on Trial has no definition. By `git grep`, it stands on
+- [x] Knowledge on Trial has no definition. By `git grep`, it stands on
       no line outside history, the two drafts in `temp/common-ground/`,
       and the map's rows of history. Change's rules are unchanged; its
       open question 5 asks about a Backend Repo's own new text, found
       at reading, with its trigger as it was (decision 9).
-- [ ] By `git grep`, "Approach on Trial" stands only in history, `temp/`,
+- [x] By `git grep`, "Approach on Trial" stands only in history, `temp/`,
       the Backend Kit's files the rename pass changes, `delivery/`'s
       glossaries and README, and `docs/models/idea-to-output.md`
       (decision 4). The rename item lists the Backend Kit's lines left.
-- [ ] The other four files in `.claude/approaches-on-trial/` stay, with
+- [x] The other four files in `.claude/approaches-on-trial/` stay, with
       no "**On trial.**" mark, and point at cover-new-work where they
       pointed at approach-drafting. The two TODO items that evaluated
       auto-run and idea-reread each give it its shape as our own
       Adapted Case, at its trigger as it was (decision 8).
-- [ ] Our Plan Step Form and the playbook's point at cover-new-work for
+- [x] Our Plan Step Form and the playbook's point at cover-new-work for
       work no Agent Skill or Agent Rule covers, and their closes hold
       no hand-over of an Approach on Trial.
-- [ ] `docs/glossary.md` lists no Approach on Trial or Approach on
+- [x] `docs/glossary.md` lists no Approach on Trial or Approach on
       Trial Stage, and the writing Agent Rule's Borrow Table and
       rule 10 name neither.
-- [ ] The map's §8 row on the approach-drafting Approach on Trial, and
+- [x] The map's §8 row on the approach-drafting Approach on Trial, and
       its rows for approach-drafting and approach-evaluation, say
       where each part landed.
-- [ ] The rewrite item holds an Idea: at the rewrite's close, its Ideas
+- [x] The rewrite item holds an Idea: at the rewrite's close, its Ideas
       on writing new ideas into the layers are weighed for New
       knowledge, in keeping knowledge (decision 10).
-- [ ] ADR-0092 records the decisions and the ways weighed. It
+- [x] ADR-0092 records the decisions and the ways weighed. It
       supersedes ADR-0058 and ADR-0069 decision 2, and each says so in
       its Status. `CHANGELOG.md` is unchanged (ADR-0039).
 
@@ -246,30 +246,32 @@ section; the own items stand alone.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
+- [x] Every link and path in the records resolves.
+- [x] Every ADR a record cites exists.
+- [x] Each pair of copies agrees, such as the worked example in the
       cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
       about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `new-knowledge-2026-12-02` follows the commit-messages Agent Skill.
+- [x] New and changed text meets `.claude/rules/writing.md`.
+- [x] Every commit on `new-knowledge-2026-12-02` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
       (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
+- [x] No commit straddles agent and project paths
       (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
       (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
+- [x] The Plan Step's lessons are written back where they came from:
       conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
       three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+- [x] ~~Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).~~
+      Struck: this Plan Step removed the item from the form, and the
+      file it points at (`48dc4ed5`, `2a084713`).
 
 Notes: opened 2026-12-02, a Plan Step of TODO's "Rewrite today's
 Maintainer Repo into the layers model, by the map", chosen by the
