@@ -21,4 +21,3 @@ A Kit Copy sits in the same folders as this repo's own texts, so its path alone 
 ## 3. Open
 
 - **A check at each session's end,** comparing the Kit Copies with their Change Records. Weighed and dropped: it would run every session, needs an Adapted Case of its own, and never runs when a session stops with no warning. The commit and the gate cover what it would find. Its trigger: a gate finds a Copy Change committed in an earlier session with its Change Record missing or wrong.
-- **Where the Backend Kit's Defined Terms sit in this repo,** not yet set. Their path joins the rule's `paths:` then. Its trigger: the first time the Backend Kit's files leave the Maintainer Repo, carrying them.

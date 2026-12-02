@@ -4,6 +4,7 @@ paths:
   - ".claude/skills/**"
   - ".claude/understanding/**"
   - ".claude/shapes/**"
+  - ".claude/defined-terms.md"
 ---
 
 <!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for changing a Kit Copy, a Paths Rule. Why it is as it is: .claude/understanding/change-a-kit-copy.md. -->
