@@ -24,7 +24,7 @@ So the three are one stack's. A Backend Repo is born with them only when it buil
 
 ## 3. Why files to copy
 
-The Runtime Ground's files, such as `compose.yaml` and `bootstrap.sql`, are Agent Skill Templates. A Backend Repo copies each one, fills it, and keeps the filled file as its own.
+The Runtime Ground's files, such as `compose.yaml` and `bootstrap.sql`, are Agent Skill Templates. A Backend Repo copies each one, fills it, and keeps the filled file as its own. When the Backend Repo's decided stack differs from what a template implements, the decided stack wins: a template carries one stack's assumptions, and a decided constraint is the Backend Repo's own. The deviation is recorded as a decision.
 
 Kept in the Agent Skill's folder, each has one master, and the folder holds every file its references point at. A reference is different: the agent reads it and imitates it, and copies nothing from it.
 

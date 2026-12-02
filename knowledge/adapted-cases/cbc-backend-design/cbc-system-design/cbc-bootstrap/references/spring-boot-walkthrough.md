@@ -19,8 +19,11 @@ environment. It carries no code to copy. Its config files, though,
 are Agent Skill Templates in `templates/` beside this Agent Skill's
 `references/`, and they implement the stack line above. If the CBC
 Run's decided stack differs, you are off-template. Derive from the
-outcomes here, and record the deviation as delivered-copies rule 8
-says (`.claude/rules/delivered-copies.md`, rule 8, *An Agent Skill Template is…*).
+outcomes here, as the Agent Skill Templates implement them. Record
+the deviation as a decision: what was done instead, and why. Never
+bend a decided constraint to fit an Agent Skill Template. When the
+work shows a template does not fit, propose a Copy Change to it, as
+`.claude/rules/change-a-kit-copy.md` says.
 **The project's CBC Bootstrap Requirements win over this doc on any
 conflict.** The principle in the Runtime Ground and in the Adversity
 Harness alike: *something outside the app migrates; the app runs.*

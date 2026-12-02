@@ -25,8 +25,11 @@ own. The Agent Skill Templates implement the assumptions above. If
 the CBC Run's decided constraints differ, you are off-template.
 Derive from the Database Role Split
 (`.claude/skills/infra-establish/references/postgres-role-split.md`),
-and record the deviation as delivered-copies rule 8 says
-(`.claude/rules/delivered-copies.md`, rule 8, *An Agent Skill Template is…*).
+as the Agent Skill Templates implement it. Record the deviation as a
+decision: what was done instead, and why. Never bend a decided
+constraint to fit an Agent Skill Template. When the work shows a
+template does not fit, propose a Copy Change to it, as
+`.claude/rules/change-a-kit-copy.md` says.
 
 ## 0. Preconditions
 
