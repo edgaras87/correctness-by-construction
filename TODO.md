@@ -786,6 +786,17 @@
         "the convention Agent Rules", change with it. Left plural
         while delivered-copies is the one left, so each line changes
         once (2026-12-01, the writing Agent Rule's Plan Step).
+      - the Pure Seed changes only for what a birth must leave, as
+        Change says it: Kit Copies at one Kit Version, Change's two
+        Adapted Cases among them, and `.claude/kit-version.md` holding
+        the Kit Version alone
+        (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+        §2, *The arrows*; §3.6, *Take the Kit Update*, item 4). How a
+        birth runs is TODO's "Write the birth Agent Skill while the
+        first Backend Repo is born": Change keeps birth outside (§3.7
+        there, *The cases*). The delivered-copies Agent Rule goes in
+        the same Plan Step as the Pure Seed's change, so no Backend
+        Repo is born with neither (2026-12-02, the reviewer).
       Trigger: due now, worked within TODO's "Rewrite today's
       Maintainer Repo into the layers model, by the map", which runs
       whole before the first Backend Repo's birth (2026-12-01, the
