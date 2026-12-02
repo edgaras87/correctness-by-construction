@@ -131,7 +131,7 @@ The Backend Repo changes a Kit Copy during its own work, and the gate of its Pla
 
 **At the gate.** At the close of the Backend Repo's Plan Step, its Copy Changes are seen together, now that the whole step is seen. The agent compares the Kit Copies against where the step began, checks that each Copy Change has a Change Record that says it, and shows each with its Change Record. The human decides each, the agent proposing: kept, edited or reversed, its Change Record with it. One edited gets its Change Record rewritten. Copy Changes that share one reason are linked: the reason is written in full in one Change Record, and each other one says how its own Kit Copy was affected and points at that one. If the one holding the reason is reversed, the reason moves to one that stays, and the others point there.
 
-**Its Adapted Cases:** the Backend Repo's, in Change, in CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *Its Adapted Cases*).
+**Its Adapted Cases:** the Backend Repo's, in Change, in CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §5, *Its Adapted Cases*).
 
 **Open:**
 - whether a reversed Copy Change leaves a trace for the Maintainer Repo. One tried and undone may be evidence that the Kit Copy was right. Its trigger: the first Copy Change reversed at a gate.
@@ -264,7 +264,7 @@ The Backend Repo takes a waiting Kit Update, at the opening of its next Plan Ste
 
 **What a Change Record stands against.** Every Change Record stands against the last Kit Version taken, or birth's, and every Change Record goes at an Update Take (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §3, *Taking a Kit Update*). This is confirmed at the first Kit Update to reach a Backend Repo whose Kit Copies have Change Records.
 
-**Its Adapted Case.** The Backend Repo's, in Change, in CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *Its Adapted Cases*).
+**Its Adapted Case.** The Backend Repo's, in Change, in CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §5, *Its Adapted Cases*).
 
 **Open:**
 - postponing an Update Take after its Kit Update is staged, so the step opens on the old Kit Copies and the Kit Update waits. For now there is no such choice: a staged Kit Update is taken at the opening, unless the Update Take's check finds main moved (case 2). Once an Update Take can be postponed, main can move before it, so decide then whether the Maintainer Repo must check main before delivery, and whether main alone is enough: a Plan Step on a branch leaves main where it is. Its trigger: the first staged Kit Update the human does not want taken.
@@ -314,7 +314,7 @@ A birth gives a new Backend Repo its start: the files of the Backend Kit it take
 
 **All at once.** Every file it takes arrives at birth, even one first used much later. So every Kit Copy stands at one Kit Version.
 
-**What the birth writes.** Only what needs no judgment:
+**What the birth writes.** Only what needs no judgment, such as:
 - the birth dates and the working name, in the files that ask for them;
 - the list of Kit Copies, `.claude/kit-version.md`: the Kit Version, and the path of each Kit Copy the birth delivered (§3.6, *At the Update Take, in order*, item 4). It is written, never copied.
 

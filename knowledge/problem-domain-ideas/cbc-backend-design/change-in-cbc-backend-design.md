@@ -6,10 +6,12 @@ What it stands on: knowledge/backbone-ideas/change.md, the Backbone Idea it is a
 What stands on it: the Backend Kit's Adapted Cases for keeping knowledge, under knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/: knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-a-kit-copy/understanding.md, from §2; knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/take-the-kit-update/understanding.md, from §3; knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md, its At the close, from §2, At the gate.
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
 Where it started: the Backend Repo's parts of how a change travels, knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md §3.1, Change a Kit Copy, and §3.6, Take the Kit Update (ADR-0087). Drafted as the layers of knowledge, in CBC backend design, it held only change, and was renamed (ADR-0088).
-Its first source, input and not rules: temp/common-ground/backend-repo-change-simulation.md §3 and §8, each step's Chosen.
+Its first sources, input and not rules:
+- temp/common-ground/backend-repo-change-simulation.md §3 and §8, each step's Chosen;
+- for §4, the Pure Seed, delivery/installs/pure-seed.md, and the delivery's Local Map, delivery/README.md, in git at 1c422286.
 -->
 
-This document is Change in the Backend Repos' Problem Domain: how a Backend Repo changes a Kit Copy, and how it takes a Kit Update. What a change is, and the rules every change keeps, are Change's (`knowledge/backbone-ideas/change.md`). Changing a Kit Copy is Change's arrow *fit*, in a Backend Repo (`knowledge/backbone-ideas/change.md` §4, *The arrows*). Where each layer is kept, and what the Backend Kit holds, are the layers of knowledge, in keeping knowledge's (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`). The Backend Kit's Adapted Cases for keeping knowledge are written from this document. How a change travels between the repos, both sides, is the Maintainer Repo's own Problem Domain Idea (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*).
+This document is Change in the Backend Repos' Problem Domain: how a Backend Repo changes a Kit Copy, how it takes a Kit Update, and what the Backend Kit adds to its birth. What a change is, and the rules every change keeps, are Change's (`knowledge/backbone-ideas/change.md`). Changing a Kit Copy is Change's arrow *fit*, in a Backend Repo (`knowledge/backbone-ideas/change.md` §4, *The arrows*). Where each layer is kept, and what the Backend Kit holds, are the layers of knowledge, in keeping knowledge's (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`). The Backend Kit's Adapted Cases for keeping knowledge are written from this document. How a change travels between the repos, both sides, is the Maintainer Repo's own Problem Domain Idea (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*).
 
 ## 1. Its Defined Terms
 
@@ -19,11 +21,15 @@ Borrowed:
 |---|---|
 | Adapted Case | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Adapted Understanding Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
+| Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
+| Agent Skill Stage | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Backbone Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| CBC Framing | `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms* |
 | Change Record | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Entry File | `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms* |
 | Failure Case | `temp/common-ground/common-ground-problem.md`, *Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
@@ -76,14 +82,34 @@ Borrowed:
 
 **What a Change Record stands against.** Every Change Record stands against the last Kit Version taken, or birth's, and every Change Record goes at an Update Take. This is confirmed at the first Kit Update to reach a Backend Repo whose Kit Copies have Change Records.
 
-## 4. Its Adapted Cases
+## 4. A birth
+
+A Backend Repo starts at its birth, from the Backend Kit. What any birth delivers, writes and leaves out is Change, in keeping knowledge's (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*). This section holds what the Backend Kit adds.
+
+**An Agent Skill for later arrives too.** The cbc-slice Agent Skill and the stack's three, cbc-bootstrap, infra-establish and infra-serve, run in Plan Steps long after birth. The first Agent Skill Stage of each refuses to start before its inputs exist. So a copy that arrives early does nothing until its Plan Step.
+
+**Two files arrive written.** The Entry File and `README.md` hold what a Backend Repo can only receive:
+- until CBC Framing is done, the only method work is running the cbc-framing Agent Skill;
+- the concept, in `docs/concept/`, is a Kit Copy, not the Backend Repo's own work.
+
+Both are the Backend Repo's own from birth. The birth fills in only the working name.
+
+**Where two of them land.** The Entry File lands at `.claude/CLAUDE.md`, not at the root: the root is the app's. The concept lands at `docs/concept/`, beside the Backend Repo's own work.
+
+**The plan arrives filled.** The birth fills the playbook's Plan Steps into `PLAN.md`, between its two markers, and its "Steps from:" line names the playbook at the Kit Version. No copy of the playbook is delivered. The Plan Steps are the Backend Repo's own from birth.
+
+**The first Plan Step.** The agent finishes the birth in the playbook's Step 0, *Bootstrap*: the repo, the records and the agent's arrangement exist before any content. CBC Framing comes after it.
+
+**Another stack.** A Backend Repo not on Spring and PostgreSQL takes none of the stack's three Agent Skills. Its birth delivers part of the Backend Kit, which is still open (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*, its *Open*).
+
+## 5. Its Adapted Cases
 
 The Backend Kit's, in its group for keeping knowledge, each written from this document:
 - for changing a Kit Copy, `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-a-kit-copy/`. It loads when a Kit Copy is touched;
 - the gate's part of closing one of the Backend Repo's Plan Steps, *At the gate*: an item of the playbook's *At the close*, and a note on how, in `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md`. A Backend Repo's plan holds them from birth;
 - for taking a Kit Update, `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/take-the-kit-update/`, itself in the Kit Update and taken first.
 
-## 5. Open questions
+## 6. Open questions
 
 None is answered by the text above. Each is answered when work reaches it: its answer goes into the text above, and the question leaves this list.
 
