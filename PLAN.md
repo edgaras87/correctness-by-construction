@@ -146,20 +146,22 @@ delivery's Local Map, has its home in Change. `delivery/README.md` is
 gone, and no line of Living Text points at it. The Pure Seed keeps its
 steps, as our own until the birth item replaces them, and points at
 Change for its idea.
-Now: stage 1, the opening.
+Now: stage 6, the close.
 Gate:
 
 **At the opening.**
 
-- [ ] The Plan Step's branch `pure-seed-2026-12-02`, if it has one,
-      is cut from main, and nothing of the Plan Step was done on main.
-- [ ] This Plan Step Gate was written before the work started.
-- [ ] The Plan Step's Work Approach is known: the stages its Notes
-      list, from the glossaries Plan Step.
+- [x] The Plan Step's branch `pure-seed-2026-12-02`, if it has one,
+      is cut from main, and nothing of the Plan Step was done on main
+      (2026-12-02, cut at `f1e3e727`, before the opening commit).
+- [x] This Plan Step Gate was written before the work started
+      (2026-12-02, in the opening commit, `1c422286`).
+- [x] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the glossaries Plan Step ({D}).
 
 **The Plan Step's own items.**
 
-- [ ] Change, in keeping knowledge, holds birth in a section of its
+- [x] Change, in keeping knowledge, holds birth in a section of its
       own: a new Backend Repo receives every file of the Backend Kit it
       takes, Kit Copies and its own files, at one Kit Version, at once;
       the birth delivers and decides nothing, and the Backend Repo's
@@ -168,8 +170,9 @@ Gate:
       outside, as the start" points at that section. Each of the Pure
       Seed's idea lines, and of `delivery/README.md`'s §2, §4, §5 and
       §6, is landed there or in CBC backend design, or judged not
-      needed, each with its reason in the Notes.
-- [ ] Change, in CBC backend design, holds what a birth is for a
+      needed, each with its reason in the Notes (2026-12-02, `8be715b3`;
+      the sort at stage 4, `c78c3093`).
+- [x] Change, in CBC backend design, holds what a birth is for a
       Backend Repo: every Kit Copy arrives at birth, an Agent Skill for
       a later Plan Step too, since its Stage 0 refuses to start before
       its inputs exist; the Entry File and `README.md` arrive written,
@@ -180,38 +183,44 @@ Gate:
       another stack takes none of the stack's Agent Skills.
       ~~Its header names the Pure Seed as what stands on it.~~ Struck:
       the Pure Seed is a source of birth's idea, never built on it
-      (decision 3).
-- [ ] No new Defined Term, or each one searched for a collision and
+      (decision 3) (2026-12-02, `8cf8a078`).
+- [x] No new Defined Term, or each one searched for a collision and
       defined at the highest layer it holds (the defined-terms Agent
-      Rule, rules 4 and 5).
-- [ ] Every section renumbered in the two Change texts has each Fact
-      Reference to it fixed, by `git grep` of the old number and title.
-- [ ] `delivery/installs/pure-seed.md` opens by saying it is our own
+      Rule, rules 4 and 5) (2026-12-02: none coined; the CBC backend design
+      text borrows the 4 it newly uses).
+- [x] Every section renumbered in the two Change texts has each Fact
+      Reference to it fixed, by `git grep` of the old number and title
+      (2026-12-02: 4 to §6's question 5, 2 to §5, *Its Adapted Cases*; none
+      left to the old numbers).
+- [x] `delivery/installs/pure-seed.md` opens by saying it is our own
       steps for a birth, kept until TODO's "Write the birth Agent Skill
       while the first Backend Repo is born", and points at Change for
       the idea in place of its own idea lines. It names no
       `delivery/README.md`. Its steps are unchanged; run whole into a
       scratch folder, each seed commit is made, as at the glossaries
-      Plan Step's close.
-- [ ] `delivery/README.md` is gone. By `git grep` outside history,
+      Plan Step's close (2026-12-02, `c78c3093`: 4 seed commits, main at the
+      hygiene commit, its worktree equal to the branch tip, 81 files).
+- [x] `delivery/README.md` is gone. By `git grep` outside history,
       `delivery/README` stands on no line of Living Text.
       `ARCHITECTURE.md` points at `kit-files.md` or Change where it
       pointed at it, and its §2.4 no longer lists it.
       `docs/models/tiers.md` points at Change, under the Foundation
-      Check.
-- [ ] The map's §9 rows for `delivery/README.md` and the Pure Seed say
+      Check (2026-12-02, `c78c3093`; the codemap's `delivery/` tree too).
+- [x] The map's §9 rows for `delivery/README.md` and the Pure Seed say
       where each part landed, and that the Pure Seed's steps stay as
       ours until the birth item; §3's row for making a birth says its
       idea's home. The rewrite item's Ideas take this Plan Step's
-      lessons, if any.
-- [ ] TODO's birth item says birth's idea is in Change, and what the
+      lessons, if any (2026-12-02, `9c1ebb41`; the lesson at the close).
+- [x] TODO's birth item says birth's idea is in Change, and what the
       birth Agent Skill then keeps of the Pure Seed: the steps, never
-      the idea.
-- [ ] On each line this Plan Step changes, a word the rename item has
+      the idea (2026-12-02, `9c1ebb41`).
+- [x] On each line this Plan Step changes, a word the rename item has
       decided is applied; every other old word stays with the rename
-      pass.
-- [ ] `CHANGELOG.md` is unchanged (ADR-0039). An ADR only if a
-      decision beyond the map's plan is taken.
+      pass (2026-12-02: the decided words are the Backend Kit's; the Pure
+      Seed's new lines say Backend Repo and Maintainer Repo).
+- [x] `CHANGELOG.md` is unchanged (ADR-0039). An ADR only if a
+      decision beyond the map's plan is taken (2026-12-02: none; decisions 2
+      to 4 follow the map's §9 and §10).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section. The Foundation Check's steps are met at each commit that
@@ -219,27 +228,37 @@ stages `docs/models/`; the own items stand alone.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves (2026-12-02, by script:
+      each path a changed line names exists, but a Backend Repo's
+      landing paths and the files this Plan Step removed).
+- [x] Every ADR a record cites exists (2026-12-02, by script: 7).
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill (2026-12-02,
+      `cmp`: identical).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `pure-seed-2026-12-02` follows the commit-messages Agent Skill.
+      about something the Plan Step changed (2026-12-02, by script: one
+      "today's exchange", the old exchange's name).
+- [x] New and changed text meets `.claude/rules/writing.md` (2026-12-02).
+- [x] Every commit on `pure-seed-2026-12-02` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-12-02, by script: 5 so far, longest 56).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-12-02, by script: none touches `.claude/` or `CLAUDE.md`).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-12-02: the codemap, a lesson on the rewrite item; stage 4's
+      grown commit, for the devlog).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept (2026-12-02: one, an Idea on
+      TODO's rewrite item).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-12-02: unchanged; no line names the delivery's map).
 
 Notes: opened 2026-12-02, a Plan Step of TODO's "Rewrite today's
 Maintainer Repo into the layers model, by the map", chosen by the

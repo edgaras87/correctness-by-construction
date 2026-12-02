@@ -225,6 +225,11 @@
         question of its own, and Defined Terms, in both Problem
         Domains, already answered it (2026-12-02, the glossaries Plan
         Step, decision 1).
+      - when a Plan Step empties or removes a folder, its followers
+        read `ARCHITECTURE.md`'s codemap too, not only `git grep` the
+        names: its `delivery/` tree listed three folders the glossaries
+        Plan Step emptied, found only at the Pure Seed Plan Step's
+        stage 4 (2026-12-02).
       - at the rewrite's close, its Ideas on writing a new idea into
         the layers are weighed for New knowledge, in keeping knowledge
         (2026-12-02, the New knowledge Plan Step, decision 10).
