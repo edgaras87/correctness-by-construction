@@ -18,8 +18,7 @@ own sequence and split (ADR-0018).
 The container comes from `delivery/container/`, this repo's
 (ADR-0024, ADR-0025). The Pure Seed fills only what is mechanical:
 
-- the birth entry's Delivery Pin and date;
-- two other birth dates;
+- two birth dates;
 - the working name in the two composed files, the Entry File and
   `README.md`;
 - the playbook's Plan Steps into PLAN, with its "Steps from:" line.
@@ -46,7 +45,11 @@ new_project_dir=~/IdeaProjects/<placeholder-name>
 deliverer_dir=~/PycharmProjects/engineering/concept-garden/correctness-by-construction
 
 deliverer_pin=$(git -C "$deliverer_dir" rev-parse --short HEAD)
+kit_version=$(git -C "$deliverer_dir" rev-parse HEAD)
 ```
+
+The Kit Version is the same commit, by its full hash, for
+`.claude/kit-version.md` in step 4.
 
 Everything the Pure Seed copies is under `$deliverer_dir`. A CBC Run
 is born from this repo alone.
@@ -72,9 +75,6 @@ cp "$records_dir"/decisions/0001-record-architecture-decisions.md "$new_project_
 cp "$records_dir"/scratch-space/README.md "$new_project_dir"/temp/
 cp "$records_dir"/entry-file/CLAUDE.md "$records_dir"/decisions-log/decisions.md \
    "$new_project_dir"/.claude/
-sed -i -e "s/<delivery-pin>/$deliverer_pin/" \
-    -e "s/<YYYY-MM-DD> Born/$(date +%F) Born/" \
-    "$new_project_dir"/.claude/decisions.md
 sed -i "s/^Date: <YYYY-MM-DD>/Date: $(date +%F)/" \
     "$new_project_dir"/docs/adr/0001-record-architecture-decisions.md
 sed -i "s/^## <YYYY-MM-DD>/## $(date +%F)/" \
@@ -101,19 +101,9 @@ folders beside it, each to the path it lands at, and so are the Entry
 File and the Decisions Log's Record Stub, to `.claude/`. The plan's Record
 Stub and the glossary's still come with the container.
 
-The birth entry takes two placeholders:
-
-- the Delivery Pin, for what was delivered;
-- the date.
-
-Its Read-Through Commit is written as *none* in the Record Stub,
-because nothing has been read before the first Delivery Note. The
-Pure Seed leaves it. One Delivery Pin, because the CBC Run holds one
-delivery (ADR-0025, ADR-0036).
-
-The next two `sed`s fill the other birth dates the container
-carries: the first ADR's, and the devlog's first heading. Three
-records, one moment. The next fills the working name into the two
+The first two `sed`s fill the birth dates the Record Stubs carry:
+the first ADR's, and the devlog's first heading. Two records, one
+moment. The next fills the working name into the two
 composed files. They arrive inside the container, not written over
 Record Stubs. Every `sed` targets a placeholder, not a line number,
 so running the block again is harmless.
@@ -121,7 +111,7 @@ so running the block again is harmless.
 The last command strips every copy's *Decisions* footer, which cites
 decisions the CBC Run cannot open. It cuts the `---` line and the
 section below it, and nothing else
-(`docs/conventions/exchange/` §3.8, *The footer at delivery*, in git at `cd521300`). Installing by hand, fill the five placeholders
+(`docs/conventions/exchange/` §3.8, *The footer at delivery*, in git at `cd521300`). Installing by hand, fill the three placeholders
 yourself before the agent's first session.
 
 **3. Create the repo and make the hygiene commit.** Run it as it
@@ -190,7 +180,7 @@ done
 # The Agent Rule for Output Shapes, shapes-lifecycle, is kept with its
 # understanding text among the Backend Kit's Adapted Cases for keeping
 # knowledge.
-mkdir -p .claude/shapes
+mkdir -p .claude/shapes .claude/rules
 cp "$design_dir"/output-shapes/*.md .claude/shapes/
 keeping_dir="$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/keeping-knowledge
 cp "$keeping_dir"/shapes-lifecycle/rule.md .claude/rules/shapes-lifecycle.md
@@ -210,6 +200,18 @@ for s in retrospective apply-retrospective visual-comparison commit-plan commit-
   cp "$keeping_dir"/$s/SKILL.md .claude/skills/$s/
   cp "$keeping_dir"/$s/understanding.md .claude/understanding/$s.md
 done
+# Change's two Adapted Cases for a Backend Repo, change-a-kit-copy and
+# take-the-kit-update, are kept among the same Adapted Cases, each with
+# its understanding text; the Backend Kit's Defined Terms beside them.
+cp "$keeping_dir"/change-a-kit-copy/rule.md .claude/rules/change-a-kit-copy.md
+cp "$keeping_dir"/change-a-kit-copy/understanding.md .claude/understanding/change-a-kit-copy.md
+mkdir -p .claude/skills/take-the-kit-update
+cp "$keeping_dir"/take-the-kit-update/SKILL.md .claude/skills/take-the-kit-update/
+cp "$keeping_dir"/take-the-kit-update/understanding.md .claude/understanding/take-the-kit-update.md
+cp "$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md .claude/defined-terms.md
+# The Kit Version every Kit Copy here stands at, in the form
+# take-the-kit-update's item 4 gives; at birth, its first line alone.
+printf 'Kit Version: %s\n' "$kit_version" > .claude/kit-version.md
 # Their footers are stripped, as the container's were in step 2.
 find .claude/skills .claude/rules .claude/shapes .claude/approaches-on-trial \
   -name '*.md' -exec python3 -c '
@@ -219,7 +221,8 @@ for p in sys.argv[1:]:
     n = re.sub(r"\n+---\n+## Decisions\n.*\Z", "\n", t, flags=re.S)
     if n != t: open(p, "w", encoding="utf-8").write(n)
 ' {} + 2>/dev/null
-git add .claude/skills .claude/rules .claude/shapes .claude/understanding docs/glossary
+git add .claude/skills .claude/rules .claude/shapes .claude/understanding \
+    .claude/defined-terms.md .claude/kit-version.md docs/glossary
 git commit -m "chore: seed — method and stack Agent Skills, Output Shapes, pin @ $deliverer_pin"
 
 sed -i -e "/<!-- STEPS-BEGIN/r "<(echo; sed -n '/^## The Plan Step Form/,$p' \
@@ -287,14 +290,19 @@ way. Then:
   version line gives, at the Delivery Pin. No
   playbook file exists, and no line of the region states how an
   earlier CBC Run was assembled.
-- The five birth placeholders are filled and no more: the birth
-  entry's Delivery Pin and date, ADR-0001's date, the devlog heading,
-  and the working name in the two composed files. Every other Record Stub
+- The three birth placeholders are filled and no more: ADR-0001's
+  date, the devlog heading, and the working name in the two composed
+  files. Every other Record Stub
   still reads as one, and no entry from this repo's own birth exists.
   `.claude/CLAUDE.md` and `README.md` are byte-identical to the
   Backend Kit's files with the name filled, neither carries a provenance
   header, and no `CLAUDE.md` sits at the root.
-- No provenance header from this repo anywhere in the Newborn CBC Run.
+- The second seed commit holds Change's two Adapted Cases,
+  `.claude/defined-terms.md`, and `.claude/kit-version.md`, whose one
+  line, `Kit Version: <commit>`, names the full hash of the Delivery
+  Pin's commit.
+- No header from this repo in the Newborn CBC Run, but the Backend
+  Kit's own, on the files that carry it.
 
 **7. Start the agent.** Open a fresh session in the Newborn CBC Run,
 never the Concept Deliverer's. Give it this prompt and nothing more:
@@ -305,9 +313,10 @@ shows it. It holds one delivery from correctness-by-construction,
 in two halves:
 - first, the records, the container's Work Approaches and the two composed files,
   the Entry File and README.md;
-- then docs/concept/, ten Agent Skills: the method's, the
-  stack's, the two for looking back, visual-comparison, commit-plan and commit-messages; the four Output Shapes and
-  their Agent Rule; the one-home and writing Agent Rules; their Glossary Names, and the Plan Steps in PLAN.
+- then docs/concept/, eleven Agent Skills: the method's, the
+  stack's, the two for looking back, visual-comparison, commit-plan, commit-messages and take-the-kit-update; the four Output Shapes and
+  their Agent Rule; the one-home, writing and change-a-kit-copy Agent Rules; the Defined Terms and
+  .claude/kit-version.md; their Glossary Names, and the Plan Steps in PLAN.
 Every seed commit names that one Delivery Pin. Main holds the
 same files, untracked, on top of the hygiene commit. The branch
 is a receipt, never merged.
