@@ -361,7 +361,14 @@ Decisions, each on the reviewer's word, during the work:
     "under TODO's *To the deliverer*" stays until its own move in the
     rewrite, which decides how a Backend Repo hands over its own
     Knowledge on Trial (Change, in keeping knowledge §5, question 5).
-    An Idea on TODO's rewrite item keeps it from being missed.
+    An Idea on TODO's rewrite item keeps it from being missed;
+14. at stage 8: `ARCHITECTURE.md`'s rule "An Agent Skill never spans
+    two groups, and nothing that needs Spring, PostgreSQL, Maven or
+    podman sits under `method/`" goes, and its count of rules becomes
+    ten. No Agent Skill is left in a group: the stack's three sit
+    beside the method's in layer 3, kept apart by the Pure Seed's own
+    loop and infra-establish's understanding text. Weighed: the rule
+    rewritten for layer 3, a rule written before any need.
 Found at the opening:
 - 32 lines in 20 files name delivered-copies, by `git grep -c
   delivered-copies -- delivery knowledge/adapted-cases`: 13 point at

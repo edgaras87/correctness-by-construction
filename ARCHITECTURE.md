@@ -31,7 +31,7 @@ does ship: the concept as the method, the conventions as the
 Container Group (§1, *What is stated here*). A CBC Run is born from
 that delivery. It takes newer copies by a Kit Update, and is
 read back here. What it learned changes our Master Copies (§2, *The
-delivery and the CBC Runs*). Eleven rules must hold across all of it (§3, *What must stay true*), and the
+delivery and the CBC Runs*). Ten rules must hold across all of it (§3, *What must stay true*), and the
 codemap says where each thing lives (§4, *Codemap*). What this repo is for, and
 how to use it, is `README.md`.
 
@@ -211,7 +211,6 @@ layout of the tree, or a check at commit review.
 | No text explains a rule that no longer holds | `knowledge/backbone-ideas/one-home.md` §7, *What stands on a text* and §8, *A disagreement* (ADR-0025) | the Foundation Check, `.claude/rules/foundation-check.md`, at each commit |
 | Agent side and project side never share a commit | (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*) | the commit-messages Agent Skill, and commit review |
 | The *settled snapshot* never moves past what was read, judged and acted on | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes* | the judge-copy-changes Agent Skill, whose Stage 6 moves it last |
-| An Agent Skill never spans two groups, and nothing that needs Spring, PostgreSQL, Maven or podman sits under `method/` | `docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`; it waits with the Backend Kit's files (`PLAN.md`, the Plan Step "Bring the Backend Kit's waiting files to Change's way") | the tree: a group is a directory, so a misfiled file shows as a path |
 | A Record Stub goes once, at birth, and is the Backend Repo's own after it | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3, *The layers*, the Backend Kit's item 4 | commit review |
 | The five facts of every flow hold between this repo and its Backend Repos | (`docs/models/tiers.md` §3.5, *What holds on every flow*) | the read-copy-changes, judge-copy-changes and deliver-the-kit-update Agent Skills; the Backend Kit's change-a-kit-copy and take-the-kit-update |
 
