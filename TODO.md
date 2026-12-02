@@ -758,7 +758,9 @@
         which no step has made by then: the Output Shapes land in step
         4. Under `bash -e` step 2 stops there; pasted by hand it runs
         through (devlog 2026-11-30, night; noticed again 2026-12-01,
-        the Output Shapes Plan Step).
+        the Output Shapes Plan Step). Since the waiting files' Plan
+        Step the container holds no `.claude/skills` or `.claude/rules`
+        either (2026-12-02).
       - the Pure Seed's step 6 check says the second seed commit holds
         "the method and stack Agent Skills with the method's Output
         Shapes and their Glossary Names": the shapes-lifecycle Agent
@@ -767,7 +769,9 @@
         Skill's Plan Step), and the one-home and writing Agent Rules
         and the commit-plan and commit-messages Agent Skills, which
         left the first seed commit for the second (2026-12-01, their
-        Plan Steps).
+        Plan Steps). Change's two Adapted Cases, the Defined Terms and
+        `.claude/kit-version.md` have a check item of their own
+        (2026-12-02, the waiting files' Plan Step).
       Trigger: TODO's "Rewrite today's Maintainer Repo into the layers
       model, by the map" closed, the waiting files' item with it, and
       TODO's "Consider renaming five noun-named Agent Skills, and the

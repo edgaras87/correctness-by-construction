@@ -29,7 +29,7 @@ concept*), and the conventions, now the ideas of the layers in
 `docs/models/`. Each is made usable as something that
 does ship: the concept as the method, the conventions as the
 Container Group (§1, *What is stated here*). A CBC Run is born from
-that delivery. It takes newer copies at each Delivery Pin, and is
+that delivery. It takes newer copies by a Kit Update, and is
 read back here. What it learned changes our Master Copies (§2, *The
 delivery and the CBC Runs*). Eleven rules must hold across all of it (§3, *What must stay true*), and the
 codemap says where each thing lives (§4, *Codemap*). What this repo is for, and

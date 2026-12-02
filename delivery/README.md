@@ -4,8 +4,8 @@ A Local Map (ADR-0045): how the parts of `delivery/` relate, and
 where each lands in a CBC Run. What each part is, is
 `ARCHITECTURE.md`'s (`ARCHITECTURE.md` §2, *The delivery and the CBC Runs*). How a CBC
 Run is born is `delivery/installs/pure-seed.md`. How it is updated
-afterwards, and how what it learns comes back, is the Exchange
-Convention, `docs/conventions/exchange/`, in git at `cd521300`.
+afterwards, and how what it learns comes back, is Change, in keeping
+knowledge, `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`.
 
 ## 1. The groups and the tree
 
@@ -49,6 +49,17 @@ understanding text, at
 The birth copies each to `.claude/skills/<name>/`, and its
 understanding text to `.claude/understanding/<name>.md`.
 
+Change's two Adapted Cases for a Backend Repo, change-a-kit-copy and
+take-the-kit-update, are kept in the layers too, each with its
+understanding text, at
+`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/<name>/`.
+The birth copies change-a-kit-copy's `rule.md` to
+`.claude/rules/change-a-kit-copy.md`, take-the-kit-update to
+`.claude/skills/take-the-kit-update/`, and each understanding text to
+`.claude/understanding/<name>.md`. The Backend Kit's Defined Terms,
+`knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`,
+land at `.claude/defined-terms.md`.
+
 The method's own files, such as `docs/system/`, which the
 cbc-framing Agent Skill writes, sit beside the records in the CBC Run,
 not in place of them. Events of the method are recorded where the
@@ -67,24 +78,28 @@ They are never delivered again
 
 ### 2.2 Pinned copies
 
-- the Container Group's convention Agent Rules and Approach on
-  Trial;
+- the Container Group's Approach on Trial;
 - the five Agent Skills of the Backend Kit's CBC system design, and
   its 4 Output Shapes, with the shapes-lifecycle Agent Rule;
 - the Backend Kit's two Agent Skills for looking back, and its
   visual-comparison, commit-plan and commit-messages Agent Skills;
 - the Backend Kit's one-home and writing Agent Rules;
+- Change's two Adapted Cases for a Backend Repo, and the Backend
+  Kit's Defined Terms;
 - each group's delivered Glossary Names, in `docs/glossary/`;
 - the concept (§3, *The one exception*).
 
 (`docs/conventions/exchange/` §3.2, *What goes* and §3.3, *A group's place in the tree*, in git at `cd521300`). They land where the container
-claims nothing. The CBC Run may edit one in place, under the
-Exchange Convention's rule (`docs/conventions/exchange/` §5, *Editing a copy*, in git at `cd521300`). A newer one
-arrives by copying anew at a new Delivery Pin.
+claims nothing. A Backend Repo changes one as the change-a-kit-copy
+Agent Rule says, and takes a newer one by a Kit Update
+(`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+§3.1, *Change a Kit Copy*, and §3.6, *Take the Kit Update*).
 
 An Agent Skill's Agent Skill Templates are delivered with the Agent Skill as pinned copies. How
 a CBC Run fills an Agent Skill Template, and what it does when it deviates
-from one, is the Exchange Convention's (`docs/conventions/exchange/` §5.8, *Agent Skill Templates*, in git at `cd521300`).
+from one, is said where each is used, in its Agent Skill's walkthrough;
+why, in infra-establish's understanding text
+(`knowledge/adapted-cases/cbc-backend-design/cbc-system-design/infra-establish/understanding.md` §3, *Why files to copy*).
 
 ### 2.3 Delivery Fills
 
@@ -111,7 +126,7 @@ CBC Run it is a pinned reference beside the CBC Run's own work
 |---|---|
 | `CLAUDE.md` is at `.claude/CLAUDE.md`, not at the root | a CBC Run builds an app, and the root is the app's |
 | `.claude/CLAUDE.md` and `README.md` carry bodies composed here, not Record Stubs | they hold two stances a CBC Run can only receive: the paragraph that forbids method work before CBC Framing, and the line that says the concept is a pinned copy. Nothing before the CBC Run Briefing produces them (ADR-0019). Each is a whole file, copied, never merged (ADR-0015). |
-| `.claude/decisions.md`'s birth entry carries one Delivery Pin and a Read-Through Commit | the Delivery Pin is ours (ADR-0025); the Read-Through Commit is the Exchange Convention's second number (ADR-0036) |
+| `.claude/kit-version.md` is written, not copied | it names the Kit Version every Kit Copy stands at: the birth writes it, and each Update Take rewrites it (take-the-kit-update's item 4) |
 
 In the two composed files, the title line, the records table
 and the header comments are the Record Stubs' own form.
@@ -129,7 +144,7 @@ also takes no `spring-postgres/` (`docs/conventions/exchange/` §3.4, *One group
 Everything copies at birth, including the Agent Skills for phases
 that run much later. The Stage 0 of the cbc-slice Agent Skill and of the stack's three Agent Skills refuses to start
 before its inputs exist, so an early copy is inert. And one moment
-keeps the whole set at one Delivery Pin. The CBC Run's Plan Steps,
+keeps the whole set at one Kit Version. The CBC Run's Plan Steps,
 and which Agent Skill each opens, come from the playbook,
 `delivery/fills/cbc-run-pure-playbook.md`. Only the infra-serve Agent Skill, for an Infrastructure Service Re-entry,
 arrives unplanned, and its own trigger covers that.
