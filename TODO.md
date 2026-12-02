@@ -689,39 +689,6 @@
       Trigger: the rewrite's end, TODO's "Rewrite today's Maintainer
       Repo into the layers model, by the map".
 
-- [ ] Tell a Kit Copy by a list of the Backend Kit's files, not by
-      headers (2026-12-02, the reviewer).
-      Context: change-a-kit-copy tells a Kit Copy by its header
-      (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-a-kit-copy/understanding.md`
-      §2, *Why the header tells a Kit Copy*). A header is a message to
-      the agent in a file people read. A list can do the job instead:
-      ours, in the Backend Kit, naming each file, where it lands in a
-      Backend Repo, and whether it is a Kit Copy or the Backend Repo's
-      own from birth; and the Kit Copies' paths in the Backend Repo's
-      `.claude/kit-version.md`, written at birth and rewritten at each
-      Update Take. Ours answers deliver-the-kit-update's open point on
-      where each kind of file lands
-      (`.claude/understanding/deliver-the-kit-update.md` §6, *Open*).
-      What changes with it: change-a-kit-copy's first paragraph and
-      its understanding text §2; Change, in keeping knowledge §3.6,
-      *Take the Kit Update*, item 4, "At birth, it holds the Kit
-      Version alone"; take-the-kit-update's item 4 and the Pure Seed's
-      `kit-version.md` line; the headers already written.
-      The files the list covers, none missed, by `git ls-files` and a
-      search for "Backend Kit's files" on 2026-12-02:
-      - under `knowledge/adapted-cases/`, 74 files: 37 with the
-        header; 22 Kit Copies without it, 13 references and 9 Agent
-        Skill Templates; 15 the Backend Repo's own from birth, the 9
-        Record Stubs, Entry File and scratch space README, and the 6
-        hygiene files;
-      - shipped from `delivery/`, none with the header: the
-        container's 4 files, the method's and the stack's glossaries, and the 5 concept
-        chapters; and the playbook's Plan Steps, filled into the plan.
-      Trigger: the close of the Plan Step "Bring the Backend Kit's
-      waiting files to Change's way"; done before the first Backend
-      Repo's birth (2026-12-02, the reviewer).
-      See: PLAN.md, that Plan Step's decision 3.
-
 - [ ] Write the birth Agent Skill while the first Backend Repo is born
       (2026-09-26, the reviewer).
       Context: Change, in keeping knowledge names the arrow *birth*
@@ -743,9 +710,9 @@
         it; a stack Agent Skill not used gets the line "we do not use
         this" (2026-12-01, the reviewer).
       - a birth that delivers part of the Backend Kit. Once a Backend
-        Repo's `.claude/kit-version.md` lists its Kit Copies (TODO's
-        "Tell a Kit Copy by a list of the Backend Kit's files, not by
-        headers"), it holds what was delivered, and Deliver the Kit
+        Repo's `.claude/kit-version.md` lists its Kit Copies (`PLAN.md`,
+        the Plan Step "Tell a Kit Copy by a list of the Backend Kit's
+        files, not by headers"), it holds what was delivered, and Deliver the Kit
         Update could compare only those paths; Change, in keeping
         knowledge §3.5 says a Kit Update carries every Kit Copy. Still
         to decide then: whether a new Backend Kit file goes to such a
@@ -805,9 +772,9 @@
       TODO's "Consider renaming five noun-named Agent Skills, and the
       Backend Kit's old words" closed: the birth delivers the Backend
       Kit as the layers model has it, its words decided (2026-12-01,
-      the reviewer). And TODO's "Tell a Kit Copy by a list of the
-      Backend Kit's files, not by headers" closed (2026-12-02, the
-      reviewer).
+      the reviewer). And the Plan Step "Tell a Kit Copy by a list of
+      the Backend Kit's files, not by headers" closed (`PLAN.md`;
+      2026-12-02, the reviewer).
       See: devlog 2026-09-26, evening; and 2026-09-30, night,
       later, where `pure-seed.md` was brought up to date for it;
       devlog 2026-12-01, the close of "The first Exploration Repo,

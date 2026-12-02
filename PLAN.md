@@ -142,3 +142,163 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: Tell a Kit Copy by a list of the Backend Kit's files, not by headers  (the commit-messages Agent Skill)    [~]
+
+Goal: a Kit Copy is told by a list, never by its header. Our list
+names every Backend Kit file, where it lands in a Backend Repo, and
+whether it is a Kit Copy; a Backend Repo's `.claude/kit-version.md`
+lists its Kit Copies, written at birth and at each Update Take; no
+Backend Kit file names itself one.
+Now: stage 1, the opening.
+Gate:
+
+**At the opening.**
+
+- [ ] The Plan Step's branch `kit-files-2026-12-02`, if it has one,
+      is cut from main, and nothing of the Plan Step was done on main.
+- [ ] This Plan Step Gate was written before the work started.
+- [ ] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the waiting files' Plan Step.
+
+**The Plan Step's own items.**
+
+- [ ] `knowledge/adapted-cases/cbc-backend-design/kit-files.md` has
+      one row for every file under
+      `knowledge/adapted-cases/cbc-backend-design/` but itself, and for
+      every file shipped from `delivery/` and `concept/`, the playbook's
+      Plan Steps one row: its path here, its path in a Backend Repo,
+      and whether it is a Kit Copy or the Backend Repo's own from
+      birth. None missed and none extra, by script against
+      `git ls-files`. Its header comment says what the list is for
+      (decisions 1 and 4).
+- [ ] No file under `knowledge/adapted-cases/` says it is one of the
+      Backend Kit's files, by `git grep -i`. Each of the 36 headers
+      changed only in those words (decision 2).
+- [ ] change-a-kit-copy's `rule.md` says a Kit Copy is a file
+      `.claude/kit-version.md` lists. Its understanding text §2 says
+      why a list tells a Kit Copy, the header weighed and rejected
+      (decisions 3 and 4).
+- [ ] Change, in keeping knowledge §3.6, item 4, and
+      take-the-kit-update's item 4 give `.claude/kit-version.md` three
+      parts: the Kit Version, the *version snapshot*, and the Kit
+      Copies' paths in the Backend Repo. At birth it holds the Kit
+      Version and the paths (decision 3).
+- [ ] Change, in keeping knowledge §3.5, under *Open*, holds the case
+      of a file the Backend Repo owns from birth, added to the Backend
+      Kit, or its form changed, after a Backend Repo's birth, with
+      that trigger (decision 3, its open point).
+- [ ] `delivery/installs/pure-seed.md` writes `.claude/kit-version.md`
+      with the Kit Version and the path of every Kit Copy it lands.
+      Run whole into a scratch folder, the paths listed equal the Kit
+      Copies landed, by script against `kit-files.md` (decision 3).
+- [ ] The deliver-the-kit-update Agent Skill gives each file of a Kit
+      Update its path in the Backend Repo from `kit-files.md`. Its
+      understanding text holds no open point on where each file lands.
+- [ ] change-a-kit-copy's `paths:` are unchanged (decision 5).
+- [ ] The layers of knowledge, in keeping knowledge, Change, in CBC
+      backend design, and `ARCHITECTURE.md` say nothing this Plan Step
+      makes untrue.
+- [ ] `CHANGELOG.md` is unchanged, and no ADR is written (decision 4).
+
+**Known already.** The commit-messages Agent Skill has no *Gates*
+section.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `kit-files-2026-12-02` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      use's dated note, and was handed over for evaluation
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+
+Notes: opened 2026-12-02. It is TODO's "Tell a Kit Copy by a list of
+the Backend Kit's files, not by headers", whole, which left TODO at
+this opening; its words are in git at `163ad1a2:TODO.md`. Its why:
+a header is a message to the agent in a file people read (the
+waiting files' Plan Step, decision 3, in git at `1706dc30:PLAN.md`).
+Decisions, each on the reviewer's word, before the opening:
+1. the list sits at `knowledge/adapted-cases/cbc-backend-design/kit-files.md`,
+   beside `defined-terms/`, and is never shipped. A row for each
+   file: its path here, its path in a Backend Repo, a Kit Copy or
+   the Backend Repo's own from birth. It is the one home of which
+   files are the Backend Kit's, so Deliver the Kit Update compares
+   those. Weighed: the Pure Seed's copy lines, which go with the
+   Pure Seed; layer 2, which never lists the files below it;
+2. the words "one of the Backend Kit's files" leave the 36 headers,
+   nothing else in them: 17 understanding texts, 15 Instruction
+   Texts, 4 Output Shapes and the Defined Terms. With the list they
+   would be a second home. Weighed: kept as a hint for a reader;
+3. `.claude/kit-version.md` holds three parts: `Kit Version:`,
+   `Version snapshot:`, and under `Kit Copies:` each Kit Copy's path
+   in the Backend Repo. A file not listed is the Backend Repo's own.
+   Birth writes the first and the paths, from `kit-files.md`; each
+   Update Take rewrites it whole, the paths those the Kit Update
+   gave. Weighed: a separate `.claude/kit-copies.md`, two files for
+   one state, rewritten in the same commit.
+   Its open point: a file the Backend Repo owns from birth, such as a
+   new Record Stub, never reaches a Backend Repo already born, since
+   a Kit Update carries only Kit Copies; nor does a Record Stub's
+   changed form. It goes in Change, in keeping knowledge §3.5, under
+   *Open*, its trigger: the first file of the Backend Repo's own from
+   birth, added to the Backend Kit, or its form changed, after a
+   Backend Repo's birth;
+4. no ADR: the why sits where the reader of the rule reads it,
+   change-a-kit-copy's understanding text §2, and `kit-files.md`'s
+   header; no ADR is turned. No `CHANGELOG.md` entry
+   (`CHANGELOG.md`, its header comment; ADR-0039);
+5. change-a-kit-copy's `paths:` stay. The 11 shipped files that land
+   outside them are all waiting for their moves; each move checks its
+   landing path, an Idea on TODO's rewrite item (`163ad1a2`).
+   Weighed: the paths widened now, lines their moves change again.
+Before the opening, on main, on the reviewer's word: a birth that
+delivers part of the Backend Kit, an Idea on TODO's birth item
+(`163ad1a2`). Not now: the whole Backend Kit goes to
+`prepaid-balance` (2026-12-01).
+Found at the opening:
+- 74 files under `knowledge/adapted-cases/`, by `git ls-files`: 37
+  say they are one of the Backend Kit's files, by `git grep -il`, 36
+  in a header and 1 in change-a-kit-copy's rule line; 37 do not;
+- 11 files shipped from `delivery/` and `concept/`, by
+  `git ls-files`: the approach-drafting Approach on Trial, the
+  container's `PLAN.md`, the glossary index, three glossaries, and 5
+  concept chapters; and the playbook's Plan Steps, filled into
+  `PLAN.md`. All land outside change-a-kit-copy's `paths:`;
+- no Problem Domain Idea names the header, by `git grep -i header`;
+- 1 line points at change-a-kit-copy's understanding text §2 by its
+  title, the TODO item's own, which leaves with it;
+- 3 lines name the TODO item: TODO's birth item, its Idea and its
+  Trigger, which point at this Plan Step from the opening; and
+  deliver-the-kit-update's open point, which goes at stage 6, an
+  agent commit.
+Stages:
+1. the opening;
+2. `kit-files.md` (decision 1);
+3. the 36 headers (decision 2);
+4. Change's texts: Change, in keeping knowledge §3.5 and §3.6;
+   change-a-kit-copy; take-the-kit-update (decisions 3 and 4);
+5. the Pure Seed, run whole (decision 3);
+6. deliver-the-kit-update, an agent commit;
+7. the followers: the layers text, Change, in CBC backend design,
+   `ARCHITECTURE.md`, TODO;
+8. the close.
+Noticed for other ideas:
