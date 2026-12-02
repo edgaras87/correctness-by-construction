@@ -147,52 +147,73 @@ TODO's "Consider renaming five noun-named Agent Skills, and the
 Backend Kit's old words" decides: cbc-framing and cbc-slice carry
 their new names, each old word is retired, renamed or kept with an
 entry, and every Defined Term they use has one.
-Now: stage 6, the followers.
+Now: stage 7, the close.
 Gate:
 
 **At the opening.**
 
-- [ ] The Plan Step's branch `kit-words-2026-12-02` is cut from main,
-      and nothing of the Plan Step was done on main.
-- [ ] This Plan Step Gate was written before the work started.
-- [ ] The Plan Step's Work Approach is known: the stages its Notes
-      list, from the earlier Plan Steps of the rewrite.
+- [x] The Plan Step's branch `kit-words-2026-12-02` is cut from main,
+      and nothing of the Plan Step was done on main (2026-12-02, cut
+      at `1654a253`, before the opening commit).
+- [x] This Plan Step Gate was written before the work started
+      (2026-12-02, in the opening commit, `325bf62c`).
+- [x] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the earlier Plan Steps of the rewrite (2026-12-02,
+      `325bf62c`; stages 4 to 6 under a Commit Plan, `d3235513` to
+      `d334819f`).
 
 **The Plan Step's own items.**
 
-- [ ] The cbc-framing Agent Skill is `frame-the-system`, and the
+- [x] The cbc-framing Agent Skill is `frame-the-system`, and the
       cbc-slice Agent Skill is `build-the-next-slice`: their folders,
       their `name:` lines and their files' names. By `git grep`
       outside history, the old names stand on no line of Living Text
-      but where named as old.
-- [ ] Each decided word stands in its decided form on every line of
+      but where named as old (2026-12-02, `d5d645cd`, `dc1b6fc2`,
+      `a592bccf`; kept: past Plan Steps' names, the concept chapters'
+      files, source lines in git, the map's rows for the gone
+      `delivery/method/` files).
+- [x] Each decided word stands in its decided form on every line of
       the Backend Kit: "CBC Run", "this repo" and "this project",
       where they mean the reader's own repo, read "this Backend Repo";
       "Concept Deliverer" reads "Maintainer Repo"; "the next CBC Run"
       reads "the next Backend Repo"; CBC Run Reading, Glossary Name,
       Approach on Trial and Approach on Trial Stage stand nowhere. A
       line that keeps "CBC Run" names a real CBC Run, born before
-      2026-11-29.
-- [ ] The terms text's CBC Run entry is narrowed to the repos born
-      before 2026-11-29, and the Backend Kit has a Backend Repo entry.
-- [ ] Each Name built on "CBC Run" that is still used, CBC Run
+      2026-11-29 (2026-12-02, `a4860fa1` to `be3a3300`, `c0dbbbbe`; by
+      script over the Backend Kit and `concept/`, the text joined and
+      its case ignored: each retired word on 0 lines).
+- [x] The terms text's CBC Run entry is narrowed to the repos born
+      before 2026-11-29, and the Backend Kit has a Backend Repo entry
+      (2026-12-02, `be3a3300`; the Backend Repo entry stood already).
+- [x] Each Name built on "CBC Run" that is still used, CBC Run
       Briefing, CBC Run Hand-off and CBC Run Birth, is decided with
-      the reviewer (§37's decision 3b) and applied.
-- [ ] Concept Repo, CBC Run Hand-off, Pure Seed and Work Approach,
+      the reviewer (§37's decision 3b) and applied (2026-12-02:
+      decisions 1 and 3, `6dd9727a`; CBC Run Birth stood in no Backend
+      Kit text).
+- [x] Concept Repo, CBC Run Hand-off, Pure Seed and Work Approach,
       which lost their definition with the glossaries, are each
-      decided with the reviewer and applied.
-- [ ] Every Defined Term the Backend Kit's texts use, a header line's
+      decided with the reviewer and applied (2026-12-02: decisions 3
+      to 6, `6dd9727a`, `34a47f85`).
+- [x] Every Defined Term the Backend Kit's texts use, a header line's
       too, has an entry in the terms text or a row in the text's
-      Borrow Table. By script.
-- [ ] The establishment walk's *The Names defined here* repeats no
-      entry of the terms text in bold.
-- [ ] Framing's input, committed at `docs/system/framing/briefing.md`,
+      Borrow Table. By script (2026-12-02, `be3a3300`: the Backend
+      Kit's capitalized phrases listed, each candidate read; Backbone
+      Idea, Problem Domain and Plan Step Form gained entries; the rest
+      were defined, or English, SQL or product names).
+- [x] The establishment walk's *The Names defined here* repeats no
+      entry of the terms text in bold (2026-12-02, `be3a3300`: it
+      names them in plain words, retitled *Where its words are
+      defined*).
+- [x] Framing's input, committed at `docs/system/framing/briefing.md`,
       is decided with the reviewer: a frozen record, or a pointer to
-      `BRIEF.md`. The `frame-the-system` Agent Skill says which.
-- [ ] `CHANGELOG.md`'s [Unreleased] entries name the two Agent Skills
-      by their new names.
-- [ ] TODO's rename item leaves TODO. Each other TODO line and map row
-      that names an old name or word points at the new one.
+      `BRIEF.md`. The `frame-the-system` Agent Skill says which
+      (2026-12-02: decision 2, a pointer, `6dd9727a`).
+- [x] `CHANGELOG.md`'s [Unreleased] entries name the two Agent Skills
+      by their new names (2026-12-02, `e37539b0`).
+- [x] TODO's rename item leaves TODO. Each other TODO line and map row
+      that names an old name or word points at the new one
+      (2026-12-02, `e37539b0`, `d5d645cd`; lines that tell a past
+      Plan Step keep its words).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section. The Foundation Check stages `concept/` only if a concept
@@ -201,27 +222,49 @@ governs the renamed folders and files. The own items stand alone.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      frame-the-system Agent Skill and in the build-the-next-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves (2026-12-02, by
+      script over the branch's added lines: every path, but those
+      inside a Backend Repo and the gone `delivery/method/` files named
+      as gone; every section number and title).
+- [x] Every ADR a record cites exists (2026-12-02, by script over
+      the branch's added lines).
+- [x] Each pair of copies agrees, such as the worked example in the
+      frame-the-system Agent Skill and in the build-the-next-slice Agent Skill
+      (2026-12-02, by `cmp`: the two worked examples are identical).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `kit-words-2026-12-02` follows the commit-messages Agent Skill.
+      about something the Plan Step changed (2026-12-02, by `grep` of
+      the added lines: the hits name the concept's homes and a README
+      section's arrival, neither changed here; the one "not yet",
+      CBC Run 4's, became true in `f81ff987`).
+- [x] New and changed text meets `.claude/rules/writing.md`
+      (2026-12-02: the two new titles by rule 10, the second fixed in
+      `f81ff987`; two changed headings keep their file's form, a word
+      changed in each: READINESS-6, in its series' "ID — title", and
+      the playbook's first heading).
+- [x] Every commit on `kit-words-2026-12-02` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-12-02, by script: 17 subjects, longest 57, none past 70).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-12-02, by script: 1 agent commit, `dc1b6fc2`, the rest
+      project ones).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-12-02: two; one an Idea on TODO's birth item, `e37539b0`,
+      one fixed in place on the reviewer's word, `f81ff987`).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept (2026-12-02: one, a word
+      sweep's script missing a wrapped or capitalized form, 4 and 3
+      times; the commit-plan Agent Skill §4 already asks for the text
+      joined, and the devlog entry records the case).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-12-02: no line names a word or Agent Skill this Plan Step
+      changed; none changed).
 
 Notes: opened 2026-12-02, TODO's rename item, due before the first
 Backend Repo's birth. The reviewer chose it after the model-placing
@@ -296,7 +339,7 @@ Noticed for other ideas:
   Idea, in commit 8.
 - the frame-the-system workflow's *Open* says "CBC Run 4's is not yet
   read" about the several-owners case. CBC Run 4 was read on
-  2026-11-26, and its reading counts no Responsibility Area. The
-  reviewer decides at the close.
+  2026-11-26, and its reading counts no Responsibility Area. Fixed in
+  place, on the reviewer's word (`f81ff987`).
 
 ---
