@@ -150,7 +150,7 @@ names every Backend Kit file, where it lands in a Backend Repo, and
 whether it is a Kit Copy; a Backend Repo's `.claude/kit-version.md`
 lists its Kit Copies, written at birth and at each Update Take; no
 Backend Kit file names itself one.
-Now: stage 1, the opening.
+Now: stage 2, `kit-files.md`.
 Gate:
 
 **At the opening.**
@@ -270,6 +270,22 @@ Decisions, each on the reviewer's word, before the opening:
    outside them are all waiting for their moves; each move checks its
    landing path, an Idea on TODO's rewrite item (`163ad1a2`).
    Weighed: the paths widened now, lines their moves change again.
+Decisions, each on the reviewer's word, during the work:
+6. at stage 2: of the files shipped from `delivery/` and `concept/`,
+   9 are Kit Copies: the three glossaries, the approach-drafting
+   Approach on Trial and the 5 concept chapters. The container's
+   `PLAN.md`, a Record Stub, the glossary index and the playbook's
+   Plan Steps, filled into `PLAN.md`, are the Backend Repo's own: it
+   ticks and changes them as a record;
+7. at stage 2: the Pure Seed ships 5 files under
+   `knowledge/adapted-cases/` nowhere. The Tool Binding and repo
+   hygiene's understanding text are Kit Copies, landing in
+   `.claude/understanding/`; the Pure Seed gains a copy line for each
+   at stage 5. The 3 files of the Stack Overlay for Java and Spring
+   are a third kind, not shipped, waiting on TODO's "Decide whether
+   the cbc-bootstrap Agent Skill points at the Spring Stack Overlay,
+   or 'grow, never overwrite' stands". Weighed: all 5 not shipped,
+   which would say the Backend Kit's own Tool Binding is not in it.
 Before the opening, on main, on the reviewer's word: a birth that
 delivers part of the Backend Kit, an Idea on TODO's birth item
 (`163ad1a2`). Not now: the whole Backend Kit goes to
