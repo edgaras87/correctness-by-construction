@@ -148,7 +148,7 @@ Adapted Case at layer 4: an Adapted Understanding Text in
 Backbone Idea or Problem Domain Idea of refinement is written. The
 Approach on Trial file is gone, and no line of Living Text points at
 it.
-Now: stage 1, the opening.
+Now: stage 2, the part check.
 Gate:
 
 **At the opening.**
@@ -251,6 +251,56 @@ Decisions:
    (`knowledge/backbone-ideas/new-knowledge.md` §6, *What a new text
    holds*). Weighed: the map's plan, an idea at layer 1 or 2, which
    writes a general idea from one use.
+2. on the reviewer's word, stage 2's part check, each part of the file
+   by its subject:
+   - the Instruction Text: the opening; what a repo holds while a
+     refinement runs, its Plan Step and its file in `temp/`; §1, what
+     it reads; §2.1 to §2.10, the stages, as steps in order;
+   - the understanding text: *What it is for*; each stage's *Found* or
+     *Lived* note, as the why of its rule; §1.1's 3 words, as its
+     Defined Terms; *What this does not cover*, as a line naming its
+     neighbours' homes;
+   - its open questions, each with its trigger: 6 of §3's 8, the
+     order, when one comes again, whether the 3 Refinement Rounds
+     hold, whether the full reads paid, whether the design change in
+     place fits every Plan Step, whether its file needs an Output
+     Shape. "Whether a Commit Set written from the list holds" is
+     checked against the first refinement's close at stage 3: answered
+     there, its answer goes into the text and the question leaves;
+   - its header, as the cases behind its lines: *Uses*, the eval of
+     2026-09-30, CBC Run 3's RETRO D2;
+   - TODO's "Decide how texts are checked to stay true after the
+     rewrite": §3's "whether a refinement is the second check on text
+     kept true", the subject that item holds;
+   - not needed: "on trial" and *Settled when*, since no text is held
+     on trial (`knowledge/backbone-ideas/new-knowledge.md` §2, *What
+     new knowledge is*); *The seats*, since no CBC Run is born now and
+     a Backend Repo's own work is New knowledge's; *Why it arrives this
+     way*; the Change Walk line of *What this is made usable as*.
+   Old words in the stage rules, such as "manual", change to what
+   stands now;
+3. on the reviewer's word: the Instruction Text keeps §2.2's rule
+   alone, sources before what derives from them, every file in one
+   Refinement Layer, the reviewer confirming. Its six Refinement
+   Layers name texts gone, the conventions manual and the other
+   manuals, so they stay in the understanding text as the first
+   refinement's case, and the next refinement sets its own from the
+   tree. Weighed: a new list of today's tree, written ahead of the
+   work (`knowledge/backbone-ideas/new-knowledge.md` §4, *Writing
+   during the work*).
+4. on the reviewer's word: the Instruction Text is an Agent Skill,
+   `.claude/skills/refine-old-text/SKILL.md`, with its understanding
+   text at `.claude/understanding/refine-old-text.md`. A refinement's
+   moment is an action, the reviewer asking for one or a TODO item
+   planning one, and an Agent Skill holds the instructions read when
+   that work begins (`knowledge/backbone-ideas/agent-files.md` §7,
+   *Agent Skills and Agent Rules*); no path marks it, so a Paths Rule
+   does not fit. The name starts with a verb, as cover-new-work and
+   read-copy-changes do, and says what the work does; by `git grep`
+   no Agent Skill or text under `knowledge/` uses it. Weighed:
+   `refinement`, a noun that does not say what is refined;
+   `refine-the-repo`, true of the first refinement, though a later one
+   may read less; `bring-text-to-new-rules`, plain but long.
 Its stages:
 1. the opening;
 2. the part check: each part of the file to its home, the Instruction
