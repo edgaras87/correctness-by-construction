@@ -1,15 +1,15 @@
 # Auto run
 
-**On trial.** How the Concept Deliverer prepares a CBC Run that works on full
+How the Concept Deliverer prepares a CBC Run that works on full
 auto, from its CBC Run Birth to its Release, and runs its CBC Run Birth. Drafted for CBC Run
-5 by `.claude/approaches-on-trial/approach-drafting.md`.
+5 by the way that is now cover-new-work (`.claude/skills/cover-new-work/SKILL.md`).
 
 ## What it is for
 
 So that a CBC Run can go from birth to Release with no stop for the
 reviewer, and still leave behind what a reviewed CBC Run would: every
 decision with what it rejected, its copies edited where the work
-showed them wrong, and an Approach on Trial for each kind of work
+showed them wrong, and its own Adapted Case for each kind of work
 it met with no way written down. The reviewer reads all of it after
 auto ends.
 
@@ -39,8 +39,8 @@ started CBC Run 4 (in git at `4ef580f6^:temp/RUN-4.md`). Never on our Convention
    - what is settled before it starts, if anything;
    - how its copies are edited: the shipped
      change-a-kit-copy Agent Rule;
-   - work with no way written down gets an Approach on Trial,
-     drafted by the shipped approach-drafting Approach on Trial;
+   - work with no way written down gets its own Adapted Case,
+     by the shipped cover-new-work Agent Skill;
    - how far it may grow or shrink:
      - the CBC Run Briefing's Out, what the system will not do, is
        closed, and what CBC Framing finds there is refused in writing;

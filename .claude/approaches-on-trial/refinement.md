@@ -38,7 +38,7 @@ when*, below.
 
 Nothing yet: each piece stays on trial (ADR-0080). While a refinement is open, a repo holds:
 
-- **its Plan Step in `PLAN.md`**, whose Notes list this page's Approach on Trial Stages;
+- **its Plan Step in `PLAN.md`**, whose Notes list this page's stages;
 - **its file, `temp/refinement-<date>.md`**, deleted at the close.
 
 What derives from this page is that list. A change here runs the Change Walk on it.
@@ -76,9 +76,9 @@ The words of this page, each defined once:
 - **Refinement Layer** — a set of files listed together. Refinement Layers go in an order
   that puts a source before what derives from it (§2.2, *List the files*).
 
-## 2. The Approach on Trial Stages
+## 2. The stages
 
-A map of the Approach on Trial Stages. Each section holds its rule.
+A map of the stages. Each section holds its rule.
 
 | Stage | Does | The refinement's file |
 |---|---|---|
@@ -373,9 +373,6 @@ commit, so the file can be read from git.
   Refinement Round 1; whether other added text fits is still to see.
 - **Whether a Commit Set written from the list holds.** The last
   read's is the first; its close says what diverged.
-- **Approach on Trial Stages beside Agent Skill Stages.** The glossary gives this
-  page's phases their own Name; whether the two hold apart is judged
-  at the close.
 - **Whether the full reads again paid.** The counts of findings in
   unchanged text decide whether a narrower read would have done. In
   the first refinement, 54 of the last read's findings were older than
@@ -404,11 +401,12 @@ git at `55e2bd0^:temp/refinement-2026-10-18.md`.
 
 ## Why it arrives this way
 
-An Approach on Trial, first written as a manual on trial by
-first-time work. An Agent Skill written before
-the work would describe a guess. The work corrects this page as it
-goes, and its evaluation at the close places its pieces
-(`.claude/approaches-on-trial/approach-evaluation.md`).
+First written as a manual on trial by first-time work. An Agent
+Skill written before the work would describe a guess. The work
+corrects this page as it goes
+(`knowledge/backbone-ideas/new-knowledge.md` §4, *Writing during the work*).
+Its shape as this repo's own Adapted Case waits for its row in the
+map (`temp/rewrite-map.md` §9, *Every text*).
 
 ## What this does not cover
 
@@ -423,7 +421,7 @@ goes, and its evaluation at the close places its pieces
 
 ## Where to look
 
-- `.claude/approaches-on-trial/approach-drafting.md`
+- `knowledge/backbone-ideas/new-knowledge.md`
 - `19f1d7b^:temp/eval-2026-09-30.md`, the eval, in git
 
 ---
@@ -433,7 +431,8 @@ goes, and its evaluation at the close places its pieces
 - ADR-0053 — *What it is for*: the writing and one-home Agent Rules
 - ADR-0056 — *Why it arrives this way*: first written as a manual on
   trial by first-time work
-- ADR-0058 — *Why it arrives this way*: an Approach on Trial
+- ADR-0058, superseded by ADR-0092 — *Why it arrives this way*:
+  written during first-time work
 - ADR-0080 — *What it is for*, §1 and *Uses*: every piece on trial
   after the first use; text another TODO item already plans to rewrite
   is read here

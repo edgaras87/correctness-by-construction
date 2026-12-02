@@ -1,6 +1,6 @@
 # Idea reread
 
-**On trial.** How ideas under `knowledge/` are read again, to check that each sits rightly in its layer. Drafted on 2026-11-28 from one run, the Plan Step "Reread the Problem Domain Ideas". First evaluated on 2026-11-29, after two uses.
+How ideas under `knowledge/` are read again, to check that each sits rightly in its layer. Drafted on 2026-11-28 from one run, the Plan Step "Reread the Problem Domain Ideas". First evaluated on 2026-11-29, after two uses.
 
 Borrowed:
 
@@ -19,7 +19,7 @@ It also finds a fact written into the wrong idea that no Plan Step noticed (`kno
 
 ## When it opens
 
-- **At a Plan Step's close,** when the Plan Step wrote or rewrote a Problem Domain Idea. Its Plan Step Gate names this Approach on Trial at the opening, and the ideas it reads.
+- **At a Plan Step's close,** when the Plan Step wrote or rewrote a Problem Domain Idea. Its Plan Step Gate names this text at the opening, and the ideas it reads.
 - **When the reviewer asks** for a reread of all the ideas, or some.
 
 ## Stages

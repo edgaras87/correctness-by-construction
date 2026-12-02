@@ -1,6 +1,6 @@
 # Model placing
 
-**On trial.** How an Idea Model that leans on a text below it takes the
+How an Idea Model that leans on a text below it takes the
 general idea it borrows, so the lower text comes to stand on the
 Idea Model. Rewritten in general at its first evaluation, 2026-10-28, from
 one use: the Tiers Model and the Exchange Convention.
@@ -68,7 +68,7 @@ text below it (`knowledge/backbone-ideas/layers-of-knowledge.md` §3, *The layer
 ## Settled when
 
 It has placed a second Idea Model's borrowed facts, from a different
-lower text, and that use changed nothing in its Approach on Trial Stages.
+lower text, and that use changed nothing in its stages.
 
 ## Uses
 

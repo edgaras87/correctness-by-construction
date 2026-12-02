@@ -14,8 +14,6 @@ Borrowed:
 | Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Agent Skill Stage | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Agent Skill Template | `docs/conventions/exchange/` §5.8, *Agent Skill Templates*, in git at `cd521300` |
-| Approach on Trial | `docs/models/idea-to-output.md` §2, *The kinds* |
-| Approach on Trial Stage | `.claude/approaches-on-trial/approach-drafting.md`, *Stages* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Delivery Staging | `docs/conventions/exchange/` §3.1, *Delivery Staging*, in git at `cd521300` |
 | Glossary Name | `.claude/understanding/writing.md` §1, *Its Defined Terms* |
@@ -84,7 +82,7 @@ Why each rule is so: (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each
       written*, never *How*.
 
     The point goes in the first sentence. The manual form's fixed
-    headings, an Agent Skill Stage or Approach on Trial Stage heading, and a numbered rule's bold lead are not
+    headings, an Agent Skill Stage heading, a stage heading in `.claude/approaches-on-trial/`, and a numbered rule's bold lead are not
     titles under this rule.
 11. **Change only the lines the change needs.** The rest stand as
     they are. Markdown has no line width here; 72 is a commit body's
@@ -114,7 +112,7 @@ What the rules govern: (`knowledge/backbone-ideas/plain-writing.md` §3, *What i
 
 - **Chat:** every answer.
 - **Records:** every new or changed line. History keeps its words.
-- **What Backend Repos read:** the Agent Skills, Agent Rules, Output Shapes, Approaches on Trial,
+- **What Backend Repos read:** the Agent Skills, Agent Rules, Output Shapes,
   concept chapters, delivered Glossary Names and notes we write, and the manuals they come
   from, every new or changed line. Older text is rewritten in work
   of its own.
