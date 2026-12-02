@@ -150,7 +150,7 @@ Backend Kit's `plan/` folder in layer 3. A Backend Repo is born with
 its Plan Steps as before, its plan naming the playbook at the Kit
 Version. Each of its Plan Steps' closes decides the Copy Changes
 made in it.
-Now: stage 5, records in CBC backend design §6.
+Now: stage 7, the close.
 Gate:
 
 **At the opening.**
@@ -205,12 +205,12 @@ Gate:
       into a scratch folder: PLAN's STEPS region equals `playbook.md`
       from *The Plan Step Form* down, and "Steps from:" names the
       Delivery Pin's commit (decision 3).
-- [ ] No Living Text names `delivery/container/PLAN.md`,
+- [x] No Living Text names `delivery/container/PLAN.md`,
       `delivery/fills/` or `cbc-run-pure-playbook`, by `git grep`,
       but history, the frozen sources in `temp/`, and the held
       baseline in `docs/baselines/`. The map's two rows say where
       each landed.
-- [ ] `CHANGELOG.md` is unchanged, and no ADR is written
+- [x] `CHANGELOG.md` is unchanged, and no ADR is written
       (`CHANGELOG.md`, its header comment; ADR-0039).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
@@ -218,28 +218,28 @@ section.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
+- [x] Every link and path in the records resolves.
+- [x] Every ADR a record cites exists.
+- [x] Each pair of copies agrees, such as the worked example in the
       cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
       about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `plan-playbook-2026-12-02` follows the commit-messages Agent Skill.
+- [x] New and changed text meets `.claude/rules/writing.md`.
+- [x] Every commit on `plan-playbook-2026-12-02` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
       (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
+- [x] No commit straddles agent and project paths
       (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
       (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
+- [x] The Plan Step's lessons are written back where they came from:
       conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
       three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+- [x] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
       (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
 
@@ -309,4 +309,11 @@ Stages:
 5. records in CBC backend design §6 (decision 5);
 6. the followers of stages 3 to 5, found by grep;
 7. the close.
-Noticed for other ideas:
+Stage 6 found nothing to change: every follower of stages 3 to 5
+still read true, by `git grep`.
+At the close, by script: the paths the branch added resolve, but
+where a file lands in a Backend Repo, short names, and the old paths
+this Plan Step names; the map keeps its rows as they stood at
+`491e673e`, its two rows saying where each landed. 5 subjects,
+longest 51, none past 70. No commit holds agent paths.
+Noticed for other ideas: none.
