@@ -28,7 +28,7 @@ The facts were checked against Claude Code 2.1.310 on 2026-10-24, by its documen
 
 | Agent file | Path |
 |---|---|
-| The Entry File | `CLAUDE.md`, at the root or under `.claude/`. The tool reads it at either address as one file. This repo's sits under `.claude/`. |
+| The Entry File | `CLAUDE.md`, at the root or under `.claude/`. The tool reads it at either address as one file. This Backend Repo's sits under `.claude/`. |
 | Agent Skills | `.claude/skills/<name>/SKILL.md`, one folder each |
 | Agent Rules | `.claude/rules/<name>.md`. A Paths Rule has a `paths:` list in its frontmatter. |
 | Output Shapes | `.claude/shapes/` |
