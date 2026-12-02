@@ -8,7 +8,7 @@ Its first sources, input and not rules: the concept's chapter on CBC Framing, co
 It never loads; it is read when its Instruction Text changes.
 -->
 
-This text says why CBC Framing reaches this repo's agent as an Agent Skill, and why it hands the agent no form to fill for the Invariant Slice Registry. Each Defined Term here is defined in the Backend Kit's Defined Terms.
+This text says why CBC Framing reaches this Backend Repo's agent as an Agent Skill, and why it hands the agent no form to fill for the Invariant Slice Registry. Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 ## 1. Why an Agent Skill
 

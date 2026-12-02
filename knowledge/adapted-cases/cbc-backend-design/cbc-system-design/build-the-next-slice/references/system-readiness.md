@@ -80,7 +80,7 @@ Structural Wall stands, recorded from actual output. The Invariant
 Slice's Gate says so at Stage 1's start. System Readiness is signed
 with READINESS-5 left to that Stage 3.
 
-## READINESS-6 — The CBC Run's records exist
+## READINESS-6 — This Backend Repo's records exist
 
 The Invariant Slice Registry is writable. The project's own record
 scheme, decided when the system was stood up and not by this method,

@@ -11,8 +11,8 @@ Turn a standing project idea into three CBC Framing Exports:
 - the System Definition: its five System Layers;
 - the Invariant Slice Registry: the work, cut and ready.
 
-Documents only: no code, no tech choices. They live in the CBC Run's
-repo, born from Record Stubs. A CBC Framing may end in "no
+Documents only: no code, no tech choices. They live in this Backend
+Repo, born from Record Stubs. A CBC Framing may end in "no
 project". That is a valid exit.
 
 Each Defined Term here is defined in the Backend Kit's Defined Terms.
@@ -43,7 +43,7 @@ method itself:
   Refusals, facts out of scope: each is recorded, never silently
   dropped.
 
-**Delegated-Verdict Mode.** A CBC Run may hand these verdicts to the
+**Delegated-Verdict Mode.** This Backend Repo may hand these verdicts to the
 agent. It does so only through an explicit decision recorded in its
 own Decisions Log, `.claude/decisions.md`. The decision names what is
 delegated, why, and the cost accepted. The cost: the CBC Framing
@@ -177,9 +177,9 @@ links to each result and never restates it. Three rules:
 Where each kind of record lives:
 
 - CBC Framing's verdicts: inline in the CBC Framing Derivation;
-- a delegation arrangement: the CBC Run's Decisions Log, since it is
+- a delegation arrangement: this Backend Repo's Decisions Log, since it is
   agent setup, not project truth;
-- the CBC Framing's adoption: one ADR in the CBC Run's `docs/adr/`,
+- the CBC Framing's adoption: one ADR in this Backend Repo's `docs/adr/`,
   at CBC Framing's close.
 
 ## The CBC Framing Exports
@@ -202,7 +202,7 @@ The **CBC Framing Export Filter** holds throughout: a CBC Framing
 Export never refers to the CBC Framing Derivation's machinery. Its
 conclusions stand on the CBC Framing Exports themselves. The same
 filter refuses **Agent Language**: nothing in a CBC Framing Export
-names this Agent Skill, an Agent Skill Stage, or the CBC Run's
+names this Agent Skill, an Agent Skill Stage, or this Backend Repo's
 arrangement. A reader without the Agent Skills directory must not
 need it to read them.
 
@@ -228,7 +228,7 @@ By default, **commit in derivation order:**
 4. the adoption record;
 5. the README, last, since it derives from what is committed.
 
-So the CBC Run's own history tells the derivation story. The order
+So this Backend Repo's own history tells the derivation story. The order
 is the commits', not the file's. Each layer's commit places its
 section where the workflow presents it, so the System Definition ends
 LAYER-1-ENVIRONMENT to LAYER-5-INTERACTION, from the outside in, and
@@ -262,7 +262,7 @@ What the file must carry, whatever its layout:
 
 ## The README
 
-The CBC Run's README is **derived from the three CBC Framing Exports, never written
+This Backend Repo's README is **derived from the three CBC Framing Exports, never written
 on its own.** Every claim on it has its home in `docs/system/`. A
 fact the reader needs that lives only in the CBC Framing Derivation
 marks a gap in the CBC Framing Exports. Fix the CBC Framing Export
@@ -280,7 +280,7 @@ a second home, and two homes diverge. What each piece derives from:
 Depth is a link into the CBC Framing Exports, never more prose. At
 the CBC Framing close, the thin README is the whole public page. With
 each home linked, a restatement in the README fails: the reader reads
-the home instead. A CBC Run whose conditions differ may argue against
+the home instead. A Backend Repo whose conditions differ may argue against
 this, departing from the default, logged in the Decisions Log. The README is refreshed at
 milestones: an Invariant Slice Close moves the status line. The CBC
 Framing Export Filter applies with full force: the README tells what

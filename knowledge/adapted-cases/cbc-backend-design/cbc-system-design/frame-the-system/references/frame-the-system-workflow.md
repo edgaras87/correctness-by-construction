@@ -114,7 +114,7 @@ one record carries its owner outside it
 
 ## Stage 0 — Choose the Falsifiable Promise (CBC Framing Intent)
 
-*Question: what claim does this project make, and to whom does the
+*Question: what claim does this Backend Repo make, and to whom does the
 proof matter?*
 
 Name the capability. Name who values it. Name what "done"
@@ -444,11 +444,11 @@ same mistake as naming one in a Correctness Specification. And
 coming up with the idea lives upstream: this workflow sharpens a
 standing idea, and does not invent one.
 
-## Open (to be settled by CBC Runs)
+## Open (to be settled by Backend Repos)
 
 - Stage 0 from a raw idea: all six CBC Framings so far started from
-  an idea already shaped, CBC Runs 3 to 6 each from a CBC Run
-  Briefing.
+  an idea already shaped, CBC Runs 3 to 6 each from a written
+  brief.
 - How the Falsifiable Promise generalizes for systems that compute or
   relay rather than own facts, such as a renderer or a proxy.
 - The case with several owners, end to end. The two CBC Framings made
@@ -456,4 +456,4 @@ standing idea, and does not invent one.
   Run 5's found two, CBC Run 6's three, each with a filled
   LAYER-5-INTERACTION, and both CBC Runs went on through their
   Invariant Slices. CBC Run 4's is not yet read. What the case
-  teaches is for each CBC Run's CBC Run Reading.
+  teaches is read back from each Backend Repo's work.
