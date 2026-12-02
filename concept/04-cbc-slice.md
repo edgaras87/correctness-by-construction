@@ -1,7 +1,7 @@
 # The Invariant Slice
 
 <!-- CBC design and its backend case were written from this text, in git
-     at 71c1fcdc, and are now the concept's homes, kept in the Concept Deliverer:
+     at 71c1fcdc, and are now the concept's homes, kept in the Maintainer Repo:
      knowledge/backbone-ideas/cbc-design.md and
      knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md.
      This text is kept as it stood then. It changes only when a term it
