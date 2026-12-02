@@ -42,8 +42,8 @@ how to use it, is `README.md`.
    │ knowledge/adapted-     │  staged ─▶ │ .claude/skills/ copies │
    │  cases/cbc-backend-    │  into its  │ .claude/rules/  copies │
    │  design/               │   temp/    │ .claude/shapes/ copies │
-   │                        │            │ .claude/approaches-on- │
-   │                        │            │  trial/         copies │
+   │                        │            │ .claude/understanding/ │
+   │                        │            │                 copies │
    │                        │            │ .claude/defined-terms  │
    │                        │            │ PLAN, TODO, devlog,    │
    │  Master Copies         │            │ src/ … its own         │

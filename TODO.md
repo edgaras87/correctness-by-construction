@@ -219,6 +219,12 @@
         Texts pointed at their understanding text with no rule behind
         it, found by the reviewer's question at stage 3 (2026-12-02,
         the same Plan Step, decision 8).
+      - at a Plan Step's opening, a part of the old way that the work
+        meets is first checked against the idea the layers already
+        hold for its subject: a Backend Repo's glossary looked like a
+        question of its own, and Defined Terms, in both Problem
+        Domains, already answered it (2026-12-02, the glossaries Plan
+        Step, decision 1).
       - at the rewrite's close, its Ideas on writing a new idea into
         the layers are weighed for New knowledge, in keeping knowledge
         (2026-12-02, the New knowledge Plan Step, decision 10).
@@ -1497,8 +1503,10 @@
 
 - [ ] Filter a maintainer's Container Group out of this repo, when one is
       needed (2026-09-29, the reviewer).
-      Context: `delivery/container/` is the CBC Run's derivation of the
-      conventions, and this repo's own files are the Concept Deliverer's
+      Context: the Backend Kit's Adapted Cases for keeping knowledge,
+      `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/`,
+      are a Backend Repo's derivation of the conventions, and this
+      repo's own files are the Concept Deliverer's
       (ADR-0042). No second maintainer repo exists, so no
       maintainer's Container Group does either.
       Ideas: filter this repo — keep the functionality and layout,
