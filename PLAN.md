@@ -147,7 +147,7 @@ TODO's "Consider renaming five noun-named Agent Skills, and the
 Backend Kit's old words" decides: cbc-framing and cbc-slice carry
 their new names, each old word is retired, renamed or kept with an
 entry, and every Defined Term they use has one.
-Now: stage 1, the opening.
+Now: stage 2, the word list.
 Gate:
 
 **At the opening.**
@@ -235,6 +235,49 @@ in 24; "this project" on 9 in 8; "Concept Deliverer" on 4 in 3;
 "Glossary Name" on none. The Names built on "CBC Run": CBC Run
 Briefing 16 times, CBC Run Reading 8, CBC Run Hand-off 1, CBC Run
 Birth 1. cbc-framing and cbc-slice stand in 42 files of Living Text.
+Decisions:
+1. on the reviewer's word: CBC Run Briefing becomes Project Brief,
+   an Exploration Repo's `BRIEF.md`, defined in the Backend Kit's
+   terms text. Its entry there named our auto-run Approach on Trial
+   as its home, a file no Backend Repo holds, and a Backend Repo born
+   from an Exploration Repo already holds the text. Weighed: CBC Run
+   Briefing kept, which keeps "CBC Run" in a repo that is none; "the
+   brief", one word, not a Name.
+2. on the reviewer's word: framing makes no copy of the Project
+   Brief. The `frame-the-system` Agent Skill names `BRIEF.md` and the
+   commit it read it at; git keeps that version unchanged, so a claim
+   of no divergence can still be checked. Nothing private needs
+   removing: the brief was written in the repo. Weighed: the copy at
+   `docs/system/framing/briefing.md` kept, the same text twice in one
+   repo; the choice left to framing's first run in `prepaid-balance`,
+   which ships a rule already expected to change.
+3. on the reviewer's word: the playbook's line on questions for one
+   repo reads "Questions for one Backend Repo alone come in its
+   Project Brief, never here." CBC Run Hand-off leaves the Backend
+   Kit, with no entry: it named the text this repo prepared for a
+   full-auto CBC Run, which no Backend Repo gets. Weighed: the Name
+   kept with an entry; the line cut, which loses the rule that keeps
+   one repo's questions out of the playbook.
+4. on the reviewer's word: the PLAN Record Stub's comment and the
+   playbook's header say the Maintainer Repo makes the swap at birth,
+   in place of the Pure Seed. Pure Seed leaves the Backend Kit, with
+   no entry: a Backend Repo needs who made the swap, not our script's
+   name, and the file goes with TODO's birth item. Weighed: the Name
+   kept with an entry, for a file about to go; the birth Agent Skill
+   named, not yet written nor named.
+5. on the reviewer's word: the changelog Record Stub's placeholder
+   loses "A Concept Repo versions its concepts."; the SemVer example
+   stays. Concept Repo leaves the Backend Kit, with no entry: the
+   example fits a repo that keeps ideas, and no Backend Repo is one.
+   Weighed: the Name kept with an entry; the sentence reworded for the
+   Maintainer Repo, true but no help to a Backend Repo's own choice.
+6. on the reviewer's word: the playbook's opening item reads "How the
+   Plan Step's work is done is known: …". Work Approach leaves the
+   Backend Kit, with no entry: its one definition is in this repo's
+   glossary, which points at the Idea-to-Output Model, and the line
+   already says what it can be. Weighed: the Name kept with an entry.
+   This repo's own Plan Step Form keeps the Name until the glossary
+   goes.
 Its stages:
 1. the opening;
 2. the word list: every old word and Name, by script, each with its
