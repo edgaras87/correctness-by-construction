@@ -29,12 +29,12 @@ Borrowed:
 ## Stage 1 — is one due
 
 1. Check that a Look for Lessons ran at this Backend Repo, to its end, since the human named it to update. If not, run it first: the read-copy-changes Agent Skill, then the judge-copy-changes Agent Skill.
-2. Compare the Backend Repo's Kit Version, read from `.claude/kit-version.md` at its *settled snapshot*, with the newest. Compare the Backend Kit's files at the two commits, never the commits themselves. If the Backend Repo's is the newest, say so, and stop.
+2. Compare the Backend Repo's Kit Version, read from `.claude/kit-version.md` at its *settled snapshot*, with the newest. Compare the Backend Kit's files at the two commits, those `knowledge/adapted-cases/cbc-backend-design/kit-files.md` lists at each, never the commits themselves. If the Backend Repo's is the newest, say so, and stop.
 3. Check that none of the Backend Repo's Plan Steps is open. If one is, say so, and stop: make nothing.
 
 ## Stage 2 — make it
 
-1. Take every Kit Copy, whole, at the newest Kit Version.
+1. Take every file the list of the Backend Kit's files marks Kit Copy, whole, at the newest Kit Version, each at the path its row gives in a Backend Repo.
 2. Write the Update Note, holding each item Change, in keeping knowledge, lists (§3.5, *What a Kit Update is*). Read each why from the bodies of the Maintainer Repo's commits that changed a Backend Kit file between the two Kit Versions. Cite nothing the Backend Repo cannot open: no path, record or word of the Maintainer Repo's own.
 3. Name the Kit Update by the Maintainer Repo's commit at which its files and Update Note are final.
 4. Show it to the human, who decides it.

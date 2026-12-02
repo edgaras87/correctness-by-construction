@@ -15,6 +15,7 @@ Borrowed:
 | Defined Term | Defined in |
 |---|---|
 | Adapted Case | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
+| Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Change Record | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
@@ -37,7 +38,7 @@ Compare the stop with the *settled snapshot*. If main has not moved, the case is
 
 ## Stage 3 — find each Copy Change
 
-Compare each Kit Copy in the Backend Kit's folders, new files among them, between the older snapshot and the stop. Read each difference with the Change Record in the same diff:
+Compare each Kit Copy the Backend Repo's `.claude/kit-version.md` lists at the stop, and each new file in a listed Agent Skill's folder, between the older snapshot and the stop. Any other new file is the Backend Repo's own: leave it (Change, in keeping knowledge §3.2, *What is compared*). Read each difference with the Change Record in the same diff:
 
 - a Copy Change with its Change Record: take what changed, what happened, which work found it, and the Backend Repo's proposal;
 - a Copy Change with no Change Record: take it from the comparison alone, and mark it "no entry";

@@ -53,11 +53,14 @@ Once staged, each file is compared with the new Kit Version, and the Backend Rep
 - **A second Adapted Case of the Maintainer Repo's checks it, apart from the one that staged it, as at birth.** Birth chose it because the start becomes the base of every Look for Lessons. Here a wrong file is held in the Backend Repo's `temp/`, never in force, and a comparison of files leaves little mistake to share.
 - **Only the Backend Repo's check, at the Update Take.** The Backend Repo cannot open the Backend Kit, so a staged file that differs from it would pass.
 
-## 5. Why an Agent Skill
+## 5. Where each file lands
+
+Each file of a Kit Update goes to the path its row in the list of the Backend Kit's files gives, `knowledge/adapted-cases/cbc-backend-design/kit-files.md`. The birth lands each file at the same path, so a Kit Copy arrives where its old one stands. The list is the one home of which files are the Backend Kit's, so the comparison of two Kit Versions reads it too.
+
+## 6. Why an Agent Skill
 
 Its moments are the human's words: naming a Backend Repo to update, once its Look for Lessons has ended, and then the word to deliver. Neither repo can see when the Backend Repo's work resumes, so nothing else marks the moment.
 
-## 6. Open
+## 7. Open
 
 - A second check of what was staged, as at birth. Its trigger: a staged file found, after an Update Take, to differ from the Backend Kit.
-- Where each kind of Backend Kit file lands in a Backend Repo: an Instruction Text where its kind loads, such as a Paths Rule in `.claude/rules/`, an Adapted Understanding Text in `.claude/understanding/`, and the Backend Kit's Defined Terms at `.claude/defined-terms.md`. The Agent Skill does not yet say it. Its input: where the birth puts each file, the Pure Seed's copy lines, `delivery/installs/pure-seed.md`, step 4. Its trigger: `TODO.md`, the item "Tell a Kit Copy by a list of the Backend Kit's files, not by headers", whose list of the Backend Kit's files answers it.
