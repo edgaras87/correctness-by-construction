@@ -19,7 +19,6 @@ This document says what the layers of knowledge are, in any Problem Domain, and 
 - **Adapted Understanding Text:** the Understanding Text of an Adapted Case. It says why the Adapted Case's Instruction Texts are as they are.
 - **Backbone Idea:** an idea bound to no Problem Domain: its backbone, without the details a Problem Domain adds.
 - **Instruction Text:** a text built on an Understanding Text, to apply it: what the agent acts on.
-- **Knowledge on Trial:** new knowledge used before it is judged: a way of working, an Understanding Text, or a text's form.
 - **Problem Domain:** a kind of project, set by the problem its projects share, such as CBC backend design. A different problem is a different Problem Domain.
 - **Problem Domain Idea:** an idea as one Problem Domain understands it: a Backbone Idea adapted to it, with what the Problem Domain adds, or an idea bound to that Problem Domain.
 - **Understanding Text:** a text that holds what is known, and how it is understood.

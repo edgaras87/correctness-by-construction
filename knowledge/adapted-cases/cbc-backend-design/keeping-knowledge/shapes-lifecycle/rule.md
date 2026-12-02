@@ -88,12 +88,10 @@ the change-a-kit-copy Agent Rule (`.claude/rules/change-a-kit-copy.md`).
 Otherwise the Plan Step Gate finds the part missing when it is too late to
 produce, and the work must be redone.
 
-## 5. Offering an Output Shape back
+## 5. Its own Output Shapes
 
-An Output Shape this Backend Repo wrote is Knowledge on Trial: a
-text's form, used before it is judged. It reaches the Maintainer Repo
-when it is handed over at this Backend Repo's close. An Output Shape
-marks what any project would want (its skeleton) apart from this
+An Output Shape this Backend Repo wrote is its own, and stays here.
+It marks what any project would want (its skeleton) apart from this
 Backend Repo's example (its illustration), so the Maintainer Repo can
 take one and leave the other.
 

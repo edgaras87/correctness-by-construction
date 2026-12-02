@@ -191,14 +191,6 @@
         Skills ship in `delivery/container/.claude/skills/`, untrue
         since the visual-comparison Agent Skill's move, and found only
         at the commit-messages Agent Skill's opening (2026-12-01).
-      - the approach-drafting Approach on Trial, ours and the
-        container's copy, hands an Approach on Trial over by "one line
-        under TODO's *To the deliverer*", in its *Close*, step 2. The
-        backlog's Record Stub has no such section since the waiting
-        files' Plan Step. Its own move decides the hand-over, with
-        Change, in keeping knowledge §5, question 5, *Knowledge on
-        Trial offered back* (2026-12-02, the waiting files' Plan Step,
-        decision 13).
       - a Plan Step that empties a shipped folder runs the Pure Seed
         whole into a scratch folder, not only its copy lines: with
         delivered-copies gone the container made no `.claude/rules/`,
@@ -849,9 +841,9 @@
         the reviewer; the same Plan Step);
       - "CBC Run Ask" and "CBC Run Reading" are retired with today's
         exchange (ADR-0091): what a Backend Repo hands back is a Copy
-        Change, or Knowledge on Trial handed over at its close, and
-        the Maintainer Repo reads it back (2026-12-01, the reviewer;
-        the same Plan Step);
+        Change, and the Maintainer Repo reads it back; its own new
+        text stays in it (2026-12-01, the reviewer; the same Plan
+        Step; narrowed 2026-12-02, the New knowledge Plan Step);
       - "Backend Repo" gets an entry in the terms text (2026-12-01,
         the reviewer; first written in the same Plan Step).
       - "the next CBC Run" becomes "the next Backend Repo", and

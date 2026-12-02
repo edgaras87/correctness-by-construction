@@ -22,7 +22,6 @@ Borrowed:
 |---|---|
 | Adapted Case | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Backbone Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
-| Knowledge on Trial | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 
@@ -34,7 +33,7 @@ Knowledge moves along the arrows of §4. Going down, an idea is adapted and take
 
 ## 3. How the layers fill
 
-Knowledge can enter at any layer. Work meets something new and changes the Adapted Case it works by, or writes one, on trial, where none covers it: Knowledge on Trial. An idea to test may be written first as understanding, in a Problem Domain Idea or in layer 1, and Adapted Cases are then written from it. While a text is written, a part of it may show as the idea above it, and is set apart there: a Problem Domain Idea's backbone in layer 1, or the part of an Adapted Case true for its whole Problem Domain, in its Problem Domain Idea.
+Knowledge can enter at any layer. Work meets something new and changes the Adapted Case it works by, or writes its own where none covers it (`knowledge/backbone-ideas/new-knowledge.md`). An idea to test may be written first as understanding, in a Problem Domain Idea or in layer 1, and Adapted Cases are then written from it. While a text is written, a part of it may show as the idea above it, and is set apart there: a Problem Domain Idea's backbone in layer 1, or the part of an Adapted Case true for its whole Problem Domain, in its Problem Domain Idea.
 
 **Rules:**
 
@@ -73,7 +72,7 @@ Key: each box names a layer's texts, never what they hold, which is the layers o
 - **adapt,** layer 1 to layer 2, and layer 2 to layer 3, or to layer 4 for a project's own Adapted Case: a text is written from the idea above it, narrowed to its need, with what the need adds. A part left out on purpose is marked, with why (§4's **Rules**, *Narrowing, never shrinking*).
 - **lesson,** layer 3 to layer 2, layer 2 to layer 1, and a project's own Adapted Case in layer 4 to layer 2: a lesson goes up as far as it is true (§3).
 - **set apart,** layer 3 to layer 2, layer 2 to layer 1, and layer 4 to layer 3, or to layer 2 from a project's own Adapted Case: while a text is written, a part of it shows as true without what the text adds. The part is written in the layer above, and the text is then adapted from it.
-- **fit,** layer 4 to layer 3: where the work shows the Adapted Case does not fit, the work fits it to what happened. Where no Adapted Case covers the work, the project writes its own, on trial (`knowledge/backbone-ideas/layers-of-knowledge.md` §3.4, *The layer of work*). The change is judged, and goes up the arrow *lesson* as far as it holds.
+- **fit,** layer 4 to layer 3: where the work shows the Adapted Case does not fit, the work fits it to what happened. Where no Adapted Case covers the work, the project writes its own (`knowledge/backbone-ideas/layers-of-knowledge.md` §3.4, *The layer of work*). The change is judged, and goes up the arrow *lesson* as far as it holds.
 
 The arrow *worked by*, layer 3 to layer 4, is the layers of knowledge's: it is what layer 4 holds, not a change (`knowledge/backbone-ideas/layers-of-knowledge.md` §3.4, *The layer of work*).
 
@@ -93,4 +92,4 @@ None is answered by the text above. Each is answered when work reaches it: its a
 
 1. **A lesson the layer above already holds:** a change is true beyond its own Adapted Case, but the idea above already says it, so nothing comes down the arrow *adapt*. How do the other Adapted Cases built on that idea learn of it? Does whoever judges the change decide this, and tell each one? The change work answers it.
 2. **A change that starts at an idea:** when an idea at layer 1 or 2 is written new, or changes, is it carried to every layer below it together, or one layer at a time? A first guess: together, once the idea is clear. Its trigger: depth c simulated, the first such change (`TODO.md`, the item "Simulate depth c, then bring the Change idea to it").
-3. **Other starts:** a lesson from the work of the repo that keeps the texts, Knowledge on Trial handed over at a project's close, and new knowledge from the human. Does each travel as a change found in work does? Its trigger: the first change from each.
+3. **Other starts:** a lesson from the work of the repo that keeps the texts, a project's own new text, and new knowledge from the human. Does each travel as a change found in work does? Its trigger: the first change from each.

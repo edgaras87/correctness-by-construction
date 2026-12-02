@@ -42,7 +42,6 @@ Borrowed:
 | Failure Case | `temp/common-ground/common-ground-problem.md`, *Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Knowledge on Trial | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 | Problem Domain | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
@@ -277,7 +276,6 @@ A Copy Change varies in two ways. What was changed varies how the Backend Repo r
 |---|---|---|---|
 | what changed | one Adapted Case, any of its texts | worked, §3.1 to §3.6 | — |
 | what changed | a Defined Term | not yet checked | — |
-| what changed | delivered Knowledge on Trial | not yet checked | read: compared like any Kit Copy; decided: the original was never proven, so the Copy Change is evidence for its trial |
 | what changed | one reason behind Copy Changes to several Adapted Cases | not yet checked | recorded: one why, naming every Kit Copy it changed; read: the Copy Changes are listed together |
 | how deep | b. the Backend Kit's Adapted Case changes: layer 3 | worked, §3.3 to §3.6 | — |
 | how deep | c, at layer 2. the idea above changes: its Problem Domain Idea | not yet checked | the other Adapted Cases of that Problem Domain Idea are surveyed, the Maintainer Repo's own only when they share it (§3.4) |
@@ -290,7 +288,7 @@ How deep a Copy Change goes is how high it goes: each depth names the highest la
 
 A stretch of work may hold several Copy Changes, alike or mixed. Each is recorded and read on its own, so they add no row but one: one reason behind Copy Changes to several Adapted Cases.
 
-New text of the Backend Repo's own, on trial, is not a case here. It comes from no Kit Copy, so it is not a Copy Change. It is Knowledge on Trial, handed over at the Backend Repo's close. It is one of the other sources, below.
+New text of the Backend Repo's own is not a case here. It comes from no Kit Copy, so it is not a Copy Change, and it stays in the Backend Repo (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §3, *What it sends*). It is one of the other sources, below.
 
 **Known, not ruled.** These can happen, and have no rules until practice meets them. Rules once written for them are in git. Each says what can happen, and its trigger:
 
@@ -300,7 +298,7 @@ New text of the Backend Repo's own, on trial, is not a case here. It comes from 
 
 **Other sources.** A Copy Change is one source of new knowledge. Others exist, and are not yet taken into account here, each left on purpose until Change is finished:
 - a lesson found in the Maintainer Repo's own work (§4). Its start may differ (`TODO.md`, the item "Simulate depth c, then bring the Change idea to it");
-- Knowledge on Trial a Backend Repo hands over at its close (§5, question 5);
+- a Backend Repo's own new text (§5, question 5);
 - new knowledge from the human.
 
 Birth stays outside, as the start: it gives a Backend Repo its first Kit Copies and its *settled snapshot* (§3.2).
@@ -320,4 +318,4 @@ None is answered by the text above. Each is answered when work reaches it: its a
 2. **Where Judge Copy Changes sits:** §3 puts it at layer 3, since a Copy Change is judged against the Adapted Case its Kit Copy came from. The sources say only that it runs in the Maintainer Repo.
 3. **Depth d and the layer above:** which other texts are checked for a loss in narrowing that Judge Copy Changes finds, and whether the idea above is reworded clearer when several lost the same part. Its first guess and its trigger are §3.3's, under *Open*.
 4. **When a change is judged:** a Backend Repo's Copy Change is judged before it reaches layer 3 (§3). The Maintainer Repo's own change reaches its own Adapted Case at once, and is judged after (§4). Does the difference matter? The change work answers it.
-5. **Knowledge on Trial offered back:** a Backend Repo's Knowledge on Trial is handed over at its close (§3.7). It is not a Copy Change, so the arrow *Copy Change, read back* does not carry it, and the picture has no arrow that does. The change work answers it, when the simulation takes its other sources.
+5. **A Backend Repo's own new text:** a Backend Repo writes its own Adapted Case for work no Kit Copy covers, and hands nothing over (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §3, *What it sends*). It is not a Copy Change, so the arrow *Copy Change, read back* does not carry it, and the picture has no arrow that does. How does the Maintainer Repo find it, and take it into its layers? The change work answers it, when the simulation takes its other sources.

@@ -27,7 +27,6 @@ Borrowed:
 | Backend Kit Update | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
-| Knowledge on Trial | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Output Shape | `knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms* |
 | Plan Step Gate | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
@@ -65,11 +64,11 @@ An Output Shape the Backend Kit holds carries its illustrations from the Backend
 
 ## 5. A Backend Repo's own Output Shapes
 
-A Backend Repo writes its own Output Shapes from its own outputs (`knowledge/backbone-ideas/output-shapes.md` §3, *How an Output Shape is written*). An Output Shape it wrote is Knowledge on Trial: a text's form, used before it is judged. It reaches the Maintainer Repo when it is handed over at the Backend Repo's close (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.7, *The cases*), and the Maintainer Repo takes its skeleton and leaves its illustrations (`knowledge/backbone-ideas/output-shapes.md` §6, *Its two layers*). How Knowledge on Trial travels back is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §5, *Open questions*, question 5).
+A Backend Repo writes its own Output Shapes from its own outputs (`knowledge/backbone-ideas/output-shapes.md` §3, *How an Output Shape is written*). An Output Shape it wrote is its own, and stays in it (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §3, *What it sends*). When the Maintainer Repo takes one into its layers, it takes its skeleton and leaves its illustrations (`knowledge/backbone-ideas/output-shapes.md` §6, *Its two layers*). How it finds one is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §5, *Open questions*, question 5).
 
 **Rules:**
 
-- A Backend Repo's own Output Shape is Knowledge on Trial, handed over at its close.
+- A Backend Repo's own Output Shape stays in it, and the Maintainer Repo takes only its skeleton.
 
 ## 6. Trial evidence
 

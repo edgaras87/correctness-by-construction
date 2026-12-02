@@ -26,7 +26,6 @@ Borrowed:
 | Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Fact Reference | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
-| Knowledge on Trial | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 | Problem Domain | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
@@ -77,7 +76,7 @@ A text others stand on changes. The Change Walk finds what relies on it, in the 
 
 It finds only lines that carry a Fact Reference. A line that relies on a fact written elsewhere and carries none is found by nothing. So each new or changed line is asked, at the commit, whether it relies on a fact written elsewhere, and whether it says where.
 
-A home that moves is searched for by each old path, number and title (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*). Here, Knowledge on Trial placed into a lasting text is such a move. A Commit Set's sweep looks again before its close (`knowledge/backbone-ideas/commit-sets.md` §6, *The close*).
+A home that moves is searched for by each old path, number and title (`knowledge/backbone-ideas/one-home.md` §5, *When a home moves*). Here, a piece of a repo's own Adapted Case raised by a lesson into the idea above is such a move. A Commit Set's sweep looks again before its close (`knowledge/backbone-ideas/commit-sets.md` §6, *The close*).
 
 **Rules:**
 
