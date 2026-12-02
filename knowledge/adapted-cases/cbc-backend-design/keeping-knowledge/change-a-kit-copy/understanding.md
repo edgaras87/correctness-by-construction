@@ -8,16 +8,20 @@ Its first source, input and not rules: temp/common-ground/backend-repo-change-si
 It never loads; it is read when its Instruction Text changes.
 -->
 
-This text says why the rule for changing a Kit Copy loads as it does, and what it leaves open.
+This text says why the rule for changing a Kit Copy loads as it does, how it finds a Kit Copy's why, and what it leaves open.
 
 ## 1. Why a Paths Rule
 
 A Kit Copy changes during work, whenever the work shows a misfit. A Paths Rule loads when a file under its paths is touched, so the rule is there each time a Kit Copy is about to change, and costs nothing in a session that touches none. An Agent Skill was weighed: it runs only when the agent sees the moment, and a Kit Copy changed in passing would miss it.
 
-## 2. Why the header tells a Kit Copy
+## 2. Why it loads for both
 
-A Kit Copy sits in the same folders as this repo's own texts, so its path alone does not say it is one. The header of every Backend Kit file names it one. The rule loads for both, and governs only the Kit Copies.
+A Kit Copy sits in the same folders as this repo's own texts, and a Paths Rule loads by folder. So the rule loads for both, and governs only the files `.claude/kit-version.md` lists. Why a list tells a Kit Copy is shared with taking a Kit Update, which writes it (Change, in CBC backend design, kept in the Maintainer Repo, §2, *Which file is a Kit Copy*).
 
-## 3. Open
+## 3. Why a name finds the why
+
+Rule 3 finds a Kit Copy's Adapted Understanding Text by its name, and no Instruction Text points at its own. A pointer in each would be read every time the Instruction Text loads, and is needed only when it changes, the moment this rule loads. A pointer in each Agent Skill's and Agent Rule's header was weighed, and dropped for that.
+
+## 4. Open
 
 - **A check at each session's end,** comparing the Kit Copies with their Change Records. Weighed and dropped: it would run every session, needs an Adapted Case of its own, and never runs when a session stops with no warning. The commit and the gate cover what it would find. Its trigger: a gate finds a Copy Change committed in an earlier session with its Change Record missing or wrong.

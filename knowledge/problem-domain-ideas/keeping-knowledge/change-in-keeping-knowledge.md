@@ -148,6 +148,8 @@ The Maintainer Repo finds what changed in one Backend Repo since it last looked,
 - **The stop** is the Backend Repo's main as it stands when the Look for Lessons begins, named by its commit. Everything is compared against that commit, never against main as it moves, so a commit landing during the Look for Lessons falls into the next one.
 - **The Backend Repo's Kit Version** is read from the *settled snapshot*, never stored anywhere else. It may be behind the newest.
 
+**What is compared.** The Kit Copies the Backend Repo's `.claude/kit-version.md` lists (§3.6, *At the Update Take, in order*, item 4), and each new file in the folder of a listed Agent Skill: a file added to a Kit Copy's Adapted Case changes that Adapted Case. Any other new file is the Backend Repo's own, never a Copy Change (§3.7).
+
 A Look for Lessons ends in one of three cases:
 
 | Case | Main moved | Kit Copy changed | What follows |
@@ -242,6 +244,7 @@ The Update Note is no summary of the Maintainer Repo's work, which the Backend R
 
 **Open:**
 - whether a Kit Update checks each path new to the Backend Repo against the Backend Repo's own files. Every Kit Copy is taken whole, so a Backend Kit file at a path the Backend Repo already uses for a file of its own lands over it. Its trigger: the first Kit Update that brings a path new to the Backend Repo.
+- how a file the Backend Repo owns from birth, such as a record's form, reaches a Backend Repo already born. A Kit Update carries only Kit Copies, so a new one never arrives, and a changed one never changes there. Its trigger: the first file of the Backend Repo's own from birth, added to the Backend Kit, or its form changed, after a Backend Repo's birth.
 
 ### 3.6 Take the Kit Update
 
@@ -255,9 +258,9 @@ The Backend Repo takes a waiting Kit Update, at the opening of its next Plan Ste
 1. the Adapted Case for taking a Kit Update is taken first, on its own, so the rest is taken by the new one (`temp/common-ground/common-ground-problem.md` §4, Failure Case 10);
 2. the files are checked against the Update Note: what changed, and how many (§3.5). A mismatch is said before anything moves;
 3. every Kit Copy is taken whole, at the new Kit Version; each path gone is removed, and each renamed is moved. A part the Backend Repo never changed is taken, and work shows whether it fits (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*). A Kit Copy taken whole takes its Change Records away with it, so clearing them is no act of its own. Nothing is lost: main is the *settled snapshot*, so each was read and judged;
-4. the new Kit Version is recorded, with the commit that holds it: item 3's, the *version snapshot*, every Kit Copy at the new Kit Version. So the check in Deliver the Kit Update can compare it with the newest. It names item 3's commit because a commit cannot hold its own hash, and item 3's is the last before it. Both are written in `.claude/kit-version.md`, rewritten at each Update Take, so Read Copy Changes and Deliver the Kit Update find them at one fixed path. At birth, it holds the Kit Version alone;
+4. the new Kit Version is recorded, with the commit that holds it: item 3's, the *version snapshot*, every Kit Copy at the new Kit Version. So the check in Deliver the Kit Update can compare it with the newest. It names item 3's commit because a commit cannot hold its own hash, and item 3's is the last before it. Both are written in `.claude/kit-version.md`, with the path of every Kit Copy item 3 left, the paths the Kit Update gave. It is rewritten whole at each Update Take, so Read Copy Changes and Deliver the Kit Update find them at one fixed path, and Read Copy Changes finds there which files are Kit Copies (§3.2). At birth, it holds the Kit Version and the paths of the Kit Copies the birth delivered;
 5. the Kit Update and its Update Note are removed from `temp/`;
-6. the Update Take's gate, last. It checks that the Update Take finished: the files matched the Update Note, every Kit Copy is at the new Kit Version, the Kit Version is recorded, and `temp/` holds no Kit Update.
+6. the Update Take's gate, last. It checks that the Update Take finished: the files matched the Update Note, every Kit Copy is at the new Kit Version, the Kit Version and the Kit Copies' paths are recorded, and `temp/` holds no Kit Update.
 
 **What a Change Record stands against.** Every Change Record stands against the last Kit Version taken, or birth's, and every Change Record goes at an Update Take (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §3, *Taking a Kit Update*). This is confirmed at the first Kit Update to reach a Backend Repo whose Kit Copies have Change Records.
 

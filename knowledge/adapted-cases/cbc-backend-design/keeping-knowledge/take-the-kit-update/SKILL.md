@@ -27,6 +27,6 @@ Cut a branch from main. Its first commit is the Kit Update as it arrived, in `te
 1. Take the Adapted Case for taking a Kit Update first, on its own: this Agent Skill and its Adapted Understanding Text. Read the new Agent Skill, and go on by it from item 2.
 2. Check the files against the Update Note: what changed, and how many. On a mismatch, say it before anything moves, and stop.
 3. Take every Kit Copy whole, at the new Kit Version: each file to the path the Kit Update gives it. Remove each path gone, and move each renamed. Their Change Records go with them.
-4. Write `.claude/kit-version.md`, two lines, each a full commit hash: `Kit Version: <commit>`, the new Kit Version, and `Version snapshot: <commit>`, item 3's commit, the *version snapshot*. At birth it held the first line alone.
+4. Rewrite `.claude/kit-version.md` whole, in three parts: `Kit Version: <commit>`, the new Kit Version; `Version snapshot: <commit>`, item 3's commit, the *version snapshot*, each a full commit hash; and under `Kit Copies:`, the path of every Kit Copy item 3 left, one to a line. At birth it held the Kit Version and the paths.
 5. Remove the Kit Update and its Update Note from `temp/`.
-6. The gate: check that the files matched the Update Note, every Kit Copy is at the new Kit Version, `.claude/kit-version.md` says both, and `temp/` holds no Kit Update. At the gate's close, move main to the branch's last commit by fast-forward.
+6. The gate: check that the files matched the Update Note, every Kit Copy is at the new Kit Version, `.claude/kit-version.md` holds all three parts, and `temp/` holds no Kit Update. At the gate's close, move main to the branch's last commit by fast-forward.

@@ -150,7 +150,7 @@ names every Backend Kit file, where it lands in a Backend Repo, and
 whether it is a Kit Copy; a Backend Repo's `.claude/kit-version.md`
 lists its Kit Copies, written at birth and at each Update Take; no
 Backend Kit file names itself one.
-Now: stage 3, the 37 headers.
+Now: stage 4, Change's texts.
 Gate:
 
 **At the opening.**
@@ -181,9 +181,14 @@ Gate:
       says why the name, and not a pointer in each Instruction Text
       (decision 8; added at stage 3).
 - [ ] change-a-kit-copy's `rule.md` says a Kit Copy is a file
-      `.claude/kit-version.md` lists. Its understanding text §2 says
-      why a list tells a Kit Copy, the header weighed and rejected
-      (decisions 3 and 4).
+      `.claude/kit-version.md` lists. Change, in CBC backend design §2
+      says why a list tells a Kit Copy, the header weighed and
+      rejected; change-a-kit-copy's understanding text keeps only its
+      own reason, and points there (decisions 3, 4 and 9).
+- [ ] The read-copy-changes Agent Skill's Stage 3 compares the Kit
+      Copies `.claude/kit-version.md` lists, and each new file in a
+      listed Agent Skill's folder. Change, in keeping knowledge §3.2
+      says why (decision 10; added at stage 4).
 - [ ] Change, in keeping knowledge §3.6, item 4, and
       take-the-kit-update's item 4 give `.claude/kit-version.md` three
       parts: the Kit Version, the *version snapshot*, and the Kit
@@ -204,6 +209,11 @@ Gate:
 - [ ] The layers of knowledge, in keeping knowledge, Change, in CBC
       backend design, and `ARCHITECTURE.md` say nothing this Plan Step
       makes untrue.
+- [ ] Nothing tells a Kit Copy but the list: read whole, Change, in
+      keeping knowledge §3.1, §3.2, §3.5 and §3.6, and Change, in CBC
+      backend design; read at the lines a search for Kit Copies finds,
+      the understanding texts of read-copy-changes, judge-copy-changes
+      and deliver-the-kit-update (added at stage 4).
 - [ ] `CHANGELOG.md` is unchanged, and no ADR is written (decision 4).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
@@ -306,7 +316,32 @@ Decisions, each on the reviewer's word, during the work:
    17 understanding texts', the 4 Output Shapes' and the Defined
    Terms' headers stay: each is read at its own moment, or holds more
    than a pointer. Weighed: the comments removed in a later Plan
-   Step, the same 15 lines changed twice.
+   Step, the same 15 lines changed twice;
+9. at stage 4: the why of the list sits at layer 2, each side in its
+   Change text. Change, in CBC backend design §2, *Which file is a
+   Kit Copy*, the Backend Repo's: a file is a Kit Copy when the list
+   names it, the header weighed. Change, in keeping knowledge §3.6,
+   item 4, the Maintainer Repo's: the three parts, and Read Copy
+   Changes finds the Kit Copies there. change-a-kit-copy's
+   understanding text keeps only its own reasons: why it loads for
+   both kinds of file, and why a name finds the why (decision 8).
+   It turns decision 4's home of the why: change-a-kit-copy,
+   take-the-kit-update and read-copy-changes all rely on it.
+   Weighed: the why whole in change-a-kit-copy's §2, out of reach of
+   take-the-kit-update, which writes the list;
+10. at stage 4: read-copy-changes' Stage 3 told a Kit Copy by "the
+    Backend Kit's folders, new files among them", a third way, its
+    why written nowhere since its first commit, `c282f892`. It
+    compares the Kit Copies the list names, and each new file in a
+    listed Agent Skill's folder, which changes that Adapted Case. Any
+    other new file is the Backend Repo's own, never a Copy Change
+    (Change, in keeping knowledge §3.7). The why goes in §3.2,
+    *What is compared*; the Agent Skill changes at stage 6, an agent
+    commit. Weighed: the list alone, which misses a reference added
+    to a Kit Copy's Agent Skill. On the reviewer's question whether
+    the change simulation is checked again: no, it is input, never
+    rules, and never chose the header; the lighter read of Change
+    joined the gate instead, over a TODO item before the birth.
 Before the opening, on main, on the reviewer's word: a birth that
 delivers part of the Backend Kit, an Idea on TODO's birth item
 (`163ad1a2`). Not now: the whole Backend Kit goes to
@@ -336,7 +371,7 @@ Stages:
 4. Change's texts: Change, in keeping knowledge §3.5 and §3.6;
    change-a-kit-copy; take-the-kit-update (decisions 3 and 4);
 5. the Pure Seed, run whole (decision 3);
-6. deliver-the-kit-update, an agent commit;
+6. deliver-the-kit-update and read-copy-changes, an agent commit;
 7. the followers: the layers text, Change, in CBC backend design,
    `ARCHITECTURE.md`, TODO;
 8. the close.

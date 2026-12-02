@@ -9,7 +9,7 @@ paths:
 
 # Change a Kit Copy
 
-This rule governs every change to a Kit Copy. A file under these paths is a Kit Copy when its header names it one of the Backend Kit's files. This repo's own texts are not, and this rule does not govern them. Each Defined Term here is defined in the Backend Kit's Defined Terms.
+This rule governs every change to a Kit Copy. A file under these paths is a Kit Copy when `.claude/kit-version.md` lists it. This repo's own texts are not, and this rule does not govern them. Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 ## The rules
 
