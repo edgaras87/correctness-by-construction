@@ -171,26 +171,27 @@ Gate:
       Approach on Trial points at change-a-kit-copy (decision 6).
 - [ ] No file in the repo carries a `foundation:` line, by `git grep`.
       The lines of decision 9's table follow, each as decided there.
-- [ ] The 9 Agent Skill Templates' headers say: copy and fill; the
-      filled file drops this header and is this repo's own. The
-      spring-boot and postgres-setup walkthroughs hold the off-template
-      steps where they are used. infra-establish's understanding text
-      §3 says why, in one sentence (decision 2).
-- [ ] Every file under `knowledge/adapted-cases/` carries the Backend
+- [ ] No Agent Skill Template points at delivered-copies; each still
+      says copy and fill. The spring-boot and postgres-setup
+      walkthroughs hold the off-template steps where they are used.
+      infra-establish's understanding text §3 says why (decision 2).
+- [-] ~~Every file under `knowledge/adapted-cases/` carries the Backend
       Kit's header, but the 15 a Backend Repo owns from birth: the 9
       Record Stubs, Entry File and scratch space README, and the 6
       hygiene files, by script. TODO's rewrite item holds the Idea on
       the header and change-a-kit-copy's `paths:` at each later move
-      (decision 3).
+      (decision 3).~~ (struck at stage 2, with decision 3; moved to
+      TODO's "Tell a Kit Copy by a list of the Backend Kit's files, not by headers")
+- [ ] TODO's "Tell a Kit Copy by a list of the Backend Kit's files, not by headers" names every file a birth ships without the Backend Kit's
+      header, with its count by script (decision 3).
 - [ ] change-a-kit-copy's `paths:` include `.claude/defined-terms.md`,
       and its understanding text holds no open point on where the
       Defined Terms sit. The Entry File's Record Stub names the path
       once. Every Defined Term the Kit Copies use has an entry in the
       terms text, by script (decision 4).
 - [ ] deliver-the-kit-update's open point on where each kind of file
-      lands has its trigger "the first Kit Update made", and its input
-      the Pure Seed's copy lines and the Backend Kit's header
-      (decision 5).
+      lands has its trigger TODO's "Tell a Kit Copy by a list of the Backend Kit's files, not by headers", and its input the Pure Seed's copy
+      lines (decision 5).
 - [ ] The Decisions Log's Record Stub holds no birth entry, and no
       Delivery Pin or Read-Through Commit. The backlog's Record Stub
       has no *To the deliverer*. The scratch space README says a Kit
@@ -261,18 +262,28 @@ Decisions, each on the reviewer's word, before the opening:
    once. The Record Stubs follow from the Agent Rule's going;
 2. rule 8, Agent Skill Templates, in three parts: copy and fill, in
    each template's header, its why already in infra-establish's
-   understanding text §3, *Why files to copy*; a template changed only
-   as a Copy Change, by its header (decision 3); the off-template
+   understanding text §3, *Why files to copy*; only the pointer to
+   rule 8 leaves the header; a template changed only as a Copy Change,
+   as change-a-kit-copy says of every Kit Copy; the off-template
    steps written in place in the spring-boot and postgres-setup
    walkthroughs, their why one sentence in that §3. Nothing new in
    change-a-kit-copy or Change;
-3. the 13 references and 9 Agent Skill Templates take the Backend
+3. ~~the 13 references and 9 Agent Skill Templates take the Backend
    Kit's header. The 9 Record Stubs, Entry File and scratch space
    README, and the 6 hygiene files, stay without: layer 2 makes them
    the Backend Repo's own from birth (records, in CBC backend design
    §2; agent files, in CBC backend design §2; repo hygiene, in CBC
    backend design). The files still shipped from `delivery/` take the
-   header at their own move, an Idea on TODO's rewrite item;
+   header at their own move, an Idea on TODO's rewrite item.~~
+   Turned at stage 2, 2026-12-02, on the reviewer's word: a header is
+   a message to the agent in a file people read. A list of the
+   Backend Kit's files, ours and a copy in the Backend Repo, can tell
+   a Kit Copy instead. That is a design change: change-a-kit-copy,
+   Change §3.6 and the 37 headers already written change with it. So
+   it is TODO's own item, done after this Plan Step and before the
+   birth: TODO's "Tell a Kit Copy by a list of the Backend Kit's
+   files, not by headers". No header is added here, so no line
+   changes twice;
 4. the Backend Kit's Defined Terms land at `.claude/defined-terms.md`:
    under `.claude/` with every Kit Copy, not under `rules/`, since the
    terms text is searched, never loaded (Defined Terms, in CBC backend
@@ -281,9 +292,8 @@ Decisions, each on the reviewer's word, before the opening:
    `docs/defined-terms.md`, a Kit Copy among the repo's own documents;
    a path in each of the 24 lines;
 5. the birth sets where each file lands, by the Pure Seed's copy
-   lines. deliver-the-kit-update's open point stays, its trigger the
-   first Kit Update made, its input the Pure Seed's copy lines and the
-   Backend Kit's header. Weighed: a table of landings in that Agent
+   lines. deliver-the-kit-update's open point stays, its trigger
+   TODO's "Tell a Kit Copy by a list of the Backend Kit's files, not by headers" (decision 3), its input the Pure Seed's copy lines. Weighed: a table of landings in that Agent
    Skill now, a second home before any Kit Update needs it;
 6. the delivered-copies Agent Rule goes whole, nothing new written.
    Each part measured against Change: rule 1's pin, by the Kit
@@ -366,8 +376,8 @@ Found at the opening:
   point changes at stage 7, an agent commit.
 Stages:
 1. the opening;
-2. rule 8 and the Backend Kit's header: the templates, the references,
-   infra-establish's understanding text (decisions 2 and 3);
+2. rule 8: the templates, the walkthroughs, infra-establish's
+   understanding text (decision 2); the TODO item of decision 3;
 3. the delivered-copies Agent Rule goes, its pointers followed, the
    glossaries changed (decisions 6 and 8);
 4. the Record Stubs, the Entry File, the scratch space README, and the
