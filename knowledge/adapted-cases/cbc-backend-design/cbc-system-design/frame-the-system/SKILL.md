@@ -129,12 +129,11 @@ Check these before asking the reviewer to close an Agent Skill Stage.
 
 ## The record — the CBC Framing Exports, and one CBC Framing Derivation
 
-**The CBC Run Briefing comes first.** CBC Framing opens by committing
-it, unchanged, at `docs/system/framing/briefing.md`: the problem as
-brought, in its own words. Anything private is removed before that
-commit, and the file's first line says what was removed. After it,
-the CBC Run Briefing is history, never edited. So a claim like "no
-divergence from the CBC Run Briefing" can be checked against it.
+**The Project Brief comes first.** CBC Framing opens on `BRIEF.md`:
+the problem as brought, in its own words. It makes no copy. The CBC
+Framing Derivation names the commit at which CBC Framing read it, and
+git keeps that version unchanged. So a claim like "no divergence from
+the Project Brief" can be checked against it.
 
 **This Backend Repo's terms text is already there.** `docs/defined-terms.md`,
 born with this Backend Repo, holds the Defined Terms it coins. The
@@ -258,7 +257,7 @@ What the file must carry, whatever its layout:
 7. one line, kept current, says which Invariant Slices stand open.
    New work enters by a new CBC Framing, or as a new Invariant Slice
    in the Invariant Slice Registry, never around it;
-8. where the derivation overrode the CBC Run Briefing, each
+8. where the derivation overrode the Project Brief, each
    divergence is written, with its reason.
 
 ## The README

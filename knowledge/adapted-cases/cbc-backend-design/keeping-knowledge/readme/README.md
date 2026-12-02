@@ -5,7 +5,7 @@ Its design is derived from one Falsifiable Promise, by asking what
 must never happen before what it should do. Every invariant is held
 by a Structural Wall, and an Evidence Test that creates its
 adversity proves the Structural Wall. The problem is not yet chosen. It arrives
-with the CBC Run Briefing that opens CBC Framing, and this paragraph
+with the Project Brief that opens CBC Framing, and this paragraph
 is then derived again from the CBC Framing Intent
 ([PLAN.md](PLAN.md), Step 1). Until then the repository holds the
 method, the plan and the records, and no code.

@@ -76,8 +76,8 @@ into the Plan Step Gate. An item is ticked when it comes true, whenever that is.
 playbook, the one PLAN's "Steps from:" comment names. Items the
 playbook already knows a Plan Step needs, whatever its goal, are
 listed under the Plan Step's Known already. They join its own items
-when the Plan Step Gate is written. Questions for one CBC Run alone
-come in its CBC Run Hand-off, never here.
+when the Plan Step Gate is written. Questions for one Backend Repo alone
+come in its Project Brief, never here.
 
 **At the close.**
 
@@ -157,11 +157,11 @@ Notes:
 
 ## Step 1: CBC Framing  (frame-the-system)               [ ]
 
-<!-- This Plan Step opens on the CBC Run Briefing. It is the
+<!-- This Plan Step opens on the Project Brief, BRIEF.md. It is the
      Plan Step's starting input, the first prompt of project work,
-     committed unchanged at docs/system/framing/briefing.md
+     read where it stands and never copied
      (.claude/skills/frame-the-system/SKILL.md, The record — the CBC Framing…). The README purpose paragraph and the devlog's
-     CBC Run Briefing line land here. Names given before it are
+     Project Brief line land here. Names given before it are
      working names. -->
 
 Goal: know what we're building and why, before code.

@@ -50,7 +50,6 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **CBC Framing Reconciliation:** the Invariant Slice Registry's account of every Enemy Collision Kill as Invariant Slices, Invariant Slice Folds, deferrals or Scope Exclusions, a count of zero included. Its home: this text.
 - **CBC Inversion:** asking what must never happen before asking what a system should do: the System Guarantees come first, the structure is derived from them, and the features come last. Its home: `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms*.
 - **CBC Run:** a repo born from the Maintainer Repo to build one real system by correctness by construction; one born before 2026-11-29 is named by its number, such as CBC Run 6. Its home: `docs/models/tiers.md` §2.3, *Run Repos*.
-- **CBC Run Briefing:** the text that names the problem this repo builds, read at CBC Framing and committed unchanged. Its home: `.claude/approaches-on-trial/auto-run.md`, *Stages*.
 - **CBC Run Reading:** the Maintainer Repo reading a CBC Run back, and the text that records what it found. Its home: `docs/conventions/exchange/` §6.3, *The CBC Run Reading*, in git at `cd521300`.
 - **Commit Plan:** the list of a Commit Set's commits, agreed before the first lands: one file at this repo's root, `COMMIT-PLAN.md`, deleted at the close. Its home: `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms*.
 - **Commit Set:** a body of work that needs more than one commit, planned as commits before it starts, reviewed as they land, and closed. Its home: `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms*.
@@ -120,6 +119,7 @@ Each Defined Term is written with capitals at every use, and bold only where a t
 - **Paths Rule:** a rule file with a `paths:` list, loaded when a file it names is touched. Its home: `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*.
 - **Plan Step:** one piece of this repo's plan, closed at its gate. Its home: `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms*.
 - **Plan Step Gate:** a Plan Step's exit criteria: facts that can be checked. The Plan Step is done only when every one is true. Its home: `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms*.
+- **Project Brief:** the text that names the problem this Backend Repo builds: `BRIEF.md`, on main from before its birth. CBC Framing opens on it, and never copies it. Its home: this text.
 - **Pulled Channel:** a file the agent reads because it decided to. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Pushed Channel:** text put in the agent's context at a moment it did not choose: a task type matches, an event occurs. Its home: `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms*.
 - **Record Stub:** a record as this repo was born with it: the Backend Kit's file, its form in its header, its content still to be filled. Its home: `knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §1, *Its Defined Terms*.

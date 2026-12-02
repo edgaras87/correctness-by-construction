@@ -16,7 +16,7 @@
 ## <YYYY-MM-DD>  (Step 0: Bootstrap)
 
 - Project started. Repo initialized from its delivery.
-- CBC Run Briefing: <a link to docs/system/framing/briefing.md, once
-  CBC Framing commits it. Names used before then are working names.>
+- Project Brief: <a link to BRIEF.md, with the commit at which CBC
+  Framing read it. Names used before CBC Framing are working names.>
 - Open: <first open question>
 - Resume: <first concrete action>
