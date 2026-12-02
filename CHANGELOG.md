@@ -27,15 +27,15 @@ concept versions — whole numbers, not SemVer (ADR-0003).
 ### Added
 
 - **The method**, derived from concept v1:
-  - the cbc-framing Agent Skill: an idea worked into one Falsifiable
+  - the frame-the-system Agent Skill: an idea worked into one Falsifiable
     Promise, a System Definition and an Invariant Slice Registry;
-  - the cbc-slice Agent Skill: one invariant carried through specify, plan, build
+  - the build-the-next-slice Agent Skill: one invariant carried through specify, plan, build
     and document, until a test that creates its adversity shows it
     holds.
 
-  Each with its workflow and a worked example, and the cbc-slice
+  Each with its workflow and a worked example, and the build-the-next-slice
   Agent Skill with System Readiness's checklist it hands on
-  (ADR-0008). The cbc-framing Agent Skill hands on no Agent Skill
+  (ADR-0008). The frame-the-system Agent Skill hands on no Agent Skill
   Template: it lists what the Invariant Slice Registry must carry,
   and the Invariant Slice Entry Shape checks it after the work. Both
   Agent Skills are kept in the Backend Kit's layer 3 and carry no Foundation Line:
@@ -65,7 +65,7 @@ concept versions — whole numbers, not SemVer (ADR-0003).
   it stores. A single checked entry path is a Structural Wall only where that
   answer names it the only writer. A plan derived from v1 could hold
   such a path as a Structural Wall with no answer behind it
-  (ADR-0048). The cbc-slice and cbc-framing Agent Skills state the
+  (ADR-0048). The build-the-next-slice and frame-the-system Agent Skills state the
   ranking anew.
 - Chapter 03's sentence on when technology enters, corrected from
   the CBC Runs: after CBC Framing, each choice answerable to the

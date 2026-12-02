@@ -578,8 +578,7 @@
         understanding text §2 argues against. The other 7 are stack
         files a Backend Repo copies (2026-11-30, the stack Plan Step's
         stage 2).
-      - the order: the rename item's sweep, if it has not run; then
-        the worked example's fate; then each Defined
+      - the order: the worked example's fate; then each Defined
         Term the five use, checked against the Backend Kit's terms
         text; then the plain rewrite, so each line changes once
         (2026-11-30, the reviewer).
@@ -766,6 +765,11 @@
       - the Pure Seed's prompt speaks of a Receipt Branch never merged,
         and says the problem arrives later; at this birth the brief is
         already on main.
+      - the Backend Kit's Entry File and README stub say the same:
+        "The problem arrives with the Project Brief", "The problem is
+        not yet chosen". A Backend Repo born from an Exploration Repo
+        holds `BRIEF.md` on main from its birth (2026-12-02, the
+        Backend Kit's words Plan Step).
       - the Pure Seed's step 2 strips footers under `.claude/shapes`,
         which no step has made by then: the Output Shapes land in step
         4. Under `bash -e` step 2 stops there; pasted by hand it runs
@@ -790,107 +794,14 @@
         and that Plan Step's whole run passed (2026-12-02, the Kit
         Copy list's Plan Step, stage 5).
       Trigger: TODO's "Rewrite today's Maintainer Repo into the layers
-      model, by the map" closed, the waiting files' item with it, and
-      TODO's "Consider renaming five noun-named Agent Skills, and the
-      Backend Kit's old words" closed: the birth delivers the Backend
-      Kit as the layers model has it, its words decided (2026-12-01,
-      the reviewer).
+      model, by the map" closed, the waiting files' item with it: the
+      birth delivers the Backend Kit as the layers model has it
+      (2026-12-01, the reviewer). Its words were decided and applied
+      first (2026-12-02, the Backend Kit's words Plan Step).
       See: devlog 2026-09-26, evening; and 2026-09-30, night,
       later, where `pure-seed.md` was brought up to date for it;
       devlog 2026-12-01, the close of "The first Exploration Repo,
       from project idea to birth", where stage 5 was re-cut.
-
-- [ ] Consider renaming five noun-named Agent Skills, and the
-      Backend Kit's old words (2026-11-29, the reviewer; widened
-      2026-11-30).
-      Context: a new Agent Skill is named by its act, a verb, and never
-      shares a name with the idea it applies
-      (`knowledge/backbone-ideas/agent-files.md` §7, *Agent Skills and
-      Agent Rules*). Ours from before that rule are nouns:
-      commit-messages, commit-plan and visual-comparison. Nothing has
-      gone wrong with them. Each is also shipped, kept in
-      `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/`,
-      so a rename reaches the Backend Kit, and every pointer to it moves. The Backend Kit's
-      cbc-framing and cbc-slice are nouns too, and each shares its
-      words with a concept Name, CBC Framing and Invariant Slice, so a
-      search for one finds both (2026-11-30, the cbc-framing Plan
-      Step's opening: renamed here, not at its move). The old words go
-      in the same pass: the Backend Kit's texts still say CBC Run, CBC
-      Run Briefing, "CBC Run" on 73 lines in 24
-      layer-3 files besides cbc-framing's, 58 of them in the stack's
-      three, by `git grep` on 2026-11-30. Each is retired, renamed, or kept with an
-      entry in the Backend Kit's terms text. A word is decided for the
-      whole Backend Kit when a Plan Step first meets it, and applied
-      in that Plan Step's files; this pass applies each decided word
-      to the files not yet touched, and decides the words none has
-      met. Nothing ships before the rewrite closes, so a half-changed
-      Backend Kit never reaches a Backend Repo (2026-12-01, the
-      reviewer). The same pass settles one form
-      for the Backend Repo in every Backend Kit text: "this repo", on
-      58 lines in 26 layer-3 files besides cbc-framing's, reads as the
-      Maintainer Repo when read here; "this Backend Repo" reads right
-      from both sides (2026-11-30, the reviewer). The same pass gives
-      every Defined Term the Backend Kit's texts use an entry, a
-      header line's too: by one search, Backend Repo, Backbone Idea,
-      Problem Domain and Records Table have none, most in the
-      understanding texts' headers (2026-11-30, the cbc-slice Plan
-      Step's close); the glossaries Plan Step added the 6 that the
-      delivered glossaries defined and the terms text lacked. Concept
-      Repo, CBC Run Hand-off, Pure Seed and Work Approach lost their
-      definition with those glossaries, and are decided in this pass.
-      The establishment walk's section *The Names defined here*
-      repeats 3 of the terms text's entries in bold, against its mark
-      (2026-12-02, the glossaries Plan Step, decision 3). Approach on Trial and Approach on Trial Stage
-      are retired, with Knowledge on Trial, and get no entry. The
-      Backend Kit's 7 lines that still name Approach on Trial, by
-      `git grep`, change in this pass: 2 in the playbook, 2 in the
-      Entry File, and 1 each in the one-home, writing and
-      commit-messages Instruction Texts (2026-12-02, the New knowledge
-      Plan Step, decisions 3, 4 and 9).
-      Decided so far, each for the whole Backend Kit:
-      - cbc-framing becomes `frame-the-system`, and cbc-slice
-        `build-the-next-slice`; commit-messages, commit-plan and
-        visual-comparison keep their names (2026-11-30, the reviewer;
-        `TODO-CONVERSATION-MEMORY.md` §37);
-      - "CBC Run", where it means the reader's own repo, becomes
-        "this Backend Repo"; it stays where it names a real past CBC
-        Run, and the terms text's entry is narrowed to the repos born
-        before 2026-11-29 (2026-11-30, the reviewer; §37);
-      - "this project", and "this repo" where it means the reader's
-        own repo, become "this Backend Repo" (2026-12-01, the
-        reviewer; first met in the Output Shapes Plan Step);
-      - "Concept Deliverer" becomes "Maintainer Repo" (2026-12-01,
-        the reviewer; the same Plan Step);
-      - "CBC Run Ask" and "CBC Run Reading" are retired with today's
-        exchange (ADR-0091): what a Backend Repo hands back is a Copy
-        Change, and the Maintainer Repo reads it back; its own new
-        text stays in it (2026-12-01, the reviewer; the same Plan
-        Step; narrowed 2026-12-02, the New knowledge Plan Step);
-      - "Backend Repo" gets an entry in the terms text (2026-12-01,
-        the reviewer; first written in the same Plan Step).
-      - "Glossary Name" retires from the Backend Kit: a Backend Repo
-        writes its own words as Defined Terms in its own terms text,
-        `docs/defined-terms.md` (2026-12-02, the reviewer; the
-        glossaries Plan Step, decisions 1 and 2).
-      - "the next CBC Run" becomes "the next Backend Repo", and
-        `RETRO.md`'s row status "next CBC Run only" becomes "next
-        Backend Repo only" (2026-12-01, the reviewer; first met in the
-        retrospective pair's Plan Step).
-      Open: the compound Names, §37's decision 3b.
-      Ideas:
-      - the brief replaces the CBC Run Briefing as cbc-framing's input:
-        an Exploration Repo hands framing its `BRIEF.md` (2026-11-30,
-        the first Exploration Repo's Plan Step).
-      - cbc-framing commits its input, unchanged, at
-        `docs/system/framing/briefing.md`; with `BRIEF.md` already on
-        main, that is a second copy. A frozen record, or a pointer to
-        `BRIEF.md`: decided in the same pass, or when cbc-framing first
-        runs in a born Exploration Repo (the same Plan Step).
-      Trigger: due before the first Backend Repo's birth, which waits
-      for it (2026-12-01, the reviewer); or the five CBC Agent Skills'
-      restyle, if it comes first: the restyle changes the same lines.
-      See: devlog 2026-11-29, the conventions manual's Plan Step;
-      `TODO-CONVERSATION-MEMORY.md` §37, *The Backend Kit's old words*.
 
 - [ ] Consider adding "Knowledge" to the Names of the layers' Ideas,
       and making "project idea" a Name (2026-11-30, the reviewer).

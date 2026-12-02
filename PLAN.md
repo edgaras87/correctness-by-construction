@@ -147,7 +147,7 @@ TODO's "Consider renaming five noun-named Agent Skills, and the
 Backend Kit's old words" decides: cbc-framing and cbc-slice carry
 their new names, each old word is retired, renamed or kept with an
 entry, and every Defined Term they use has one.
-Now: stage 4, the words applied.
+Now: stage 6, the followers.
 Gate:
 
 **At the opening.**
@@ -289,6 +289,14 @@ Its stages:
    establishment walk's repeats;
 6. the followers: TODO, the map, the glossary, `CHANGELOG.md`;
 7. the close.
-Noticed for other ideas: none yet.
+Noticed for other ideas:
+- the Backend Kit's Entry File and README stub say the problem arrives
+  after the birth; a Backend Repo born from an Exploration Repo holds
+  `BRIEF.md` from its birth. For TODO's birth item: placed there as an
+  Idea, in commit 8.
+- the frame-the-system workflow's *Open* says "CBC Run 4's is not yet
+  read" about the several-owners case. CBC Run 4 was read on
+  2026-11-26, and its reading counts no Responsibility Area. The
+  reviewer decides at the close.
 
 ---
