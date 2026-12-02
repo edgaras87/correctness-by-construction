@@ -1,5 +1,3 @@
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for plain writing, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: .claude/understanding/writing.md. -->
-
 # Writing
 
 **Governs:** everything written here: chat answers, records,

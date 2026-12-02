@@ -7,7 +7,7 @@ Possession. Its form, never its content: which Enemy Fact meets
 which System Possession, and what dies, come from the Enemy
 Collision.
 
-<!-- One of the Backend Kit's files, an Output Shape: what a kind of output looks like, its form and never
+<!-- An Output Shape: what a kind of output looks like, its form and never
      its content. Read at CBC Framing's Plan Step Gate, never while the
      Enemy Collision Kills are written. How Output Shapes live is
      .claude/rules/shapes-lifecycle.md, and not repeated here. Why it is as it is: .claude/understanding/shapes-lifecycle.md. -->

@@ -3,8 +3,6 @@ paths:
   - ".claude/shapes/**"
 ---
 
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for Output Shapes, a Paths Rule. Why it is as it is: .claude/understanding/shapes-lifecycle.md. -->
-
 # Output Shapes
 
 An **Output Shape** says what a kind of output looks like in this Backend Repo:

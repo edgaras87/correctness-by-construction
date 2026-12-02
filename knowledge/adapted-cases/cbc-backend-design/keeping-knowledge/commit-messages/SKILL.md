@@ -3,8 +3,6 @@ name: commit-messages
 description: Conventional Commits format and the 50/72 rules. Use before writing any commit message.
 ---
 
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for commit messages, an Agent Skill. Why it is as it is: .claude/understanding/commit-messages.md. -->
-
 # Commit Messages
 
 ## Format

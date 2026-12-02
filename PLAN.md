@@ -150,7 +150,7 @@ names every Backend Kit file, where it lands in a Backend Repo, and
 whether it is a Kit Copy; a Backend Repo's `.claude/kit-version.md`
 lists its Kit Copies, written at birth and at each Update Take; no
 Backend Kit file names itself one.
-Now: stage 2, `kit-files.md`.
+Now: stage 3, the 37 headers.
 Gate:
 
 **At the opening.**
@@ -173,8 +173,13 @@ Gate:
       `git ls-files`. Its header comment says what the list is for
       (decisions 1 and 4).
 - [ ] No file under `knowledge/adapted-cases/` says it is one of the
-      Backend Kit's files, by `git grep -i`. Each of the 36 headers
-      changed only in those words (decision 2).
+      Backend Kit's files, by `git grep -i`. The 15 Instruction Texts
+      carry no header comment; each of the other 22 headers changed
+      only in those words (decisions 2 and 8).
+- [ ] change-a-kit-copy's rule 3 says where a Kit Copy's Adapted
+      Understanding Text sits, by its name. Its understanding text
+      says why the name, and not a pointer in each Instruction Text
+      (decision 8; added at stage 3).
 - [ ] change-a-kit-copy's `rule.md` says a Kit Copy is a file
       `.claude/kit-version.md` lists. Its understanding text §2 says
       why a list tells a Kit Copy, the header weighed and rejected
@@ -244,10 +249,11 @@ Decisions, each on the reviewer's word, before the opening:
    files are the Backend Kit's, so Deliver the Kit Update compares
    those. Weighed: the Pure Seed's copy lines, which go with the
    Pure Seed; layer 2, which never lists the files below it;
-2. the words "one of the Backend Kit's files" leave the 36 headers,
+2. the words "one of the Backend Kit's files" leave the 37 headers,
    nothing else in them: 17 understanding texts, 15 Instruction
    Texts, 4 Output Shapes and the Defined Terms. With the list they
-   would be a second home. Weighed: kept as a hint for a reader;
+   would be a second home. Weighed: kept as a hint for a reader.
+   Decision 8 took the 15 Instruction Texts' headers whole;
 3. `.claude/kit-version.md` holds three parts: `Kit Version:`,
    `Version snapshot:`, and under `Kit Copies:` each Kit Copy's path
    in the Backend Repo. A file not listed is the Backend Repo's own.
@@ -285,15 +291,31 @@ Decisions, each on the reviewer's word, during the work:
    are a third kind, not shipped, waiting on TODO's "Decide whether
    the cbc-bootstrap Agent Skill points at the Spring Stack Overlay,
    or 'grow, never overwrite' stands". Weighed: all 5 not shipped,
-   which would say the Backend Kit's own Tool Binding is not in it.
+   which would say the Backend Kit's own Tool Binding is not in it;
+8. at stage 3, on the reviewer's question whether the Instruction
+   Texts need their header comment at all: the 15 go whole, the two
+   notes "No paths: line, so it loads in every session" with them.
+   Each only pointed at its Adapted Understanding Text, read every
+   time the Instruction Text loads and needed only when it changes.
+   The Entry File's test 2, *No moment*, says why, by its own reason
+   (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File
+   is written*). change-a-kit-copy, which loads at that moment, says where the
+   Adapted Understanding Text sits instead: `.claude/understanding/`,
+   named after its Agent Skill or Agent Rule, an Output Shape's
+   shapes-lifecycle's. No idea text asked for the pointer. The
+   17 understanding texts', the 4 Output Shapes' and the Defined
+   Terms' headers stay: each is read at its own moment, or holds more
+   than a pointer. Weighed: the comments removed in a later Plan
+   Step, the same 15 lines changed twice.
 Before the opening, on main, on the reviewer's word: a birth that
 delivers part of the Backend Kit, an Idea on TODO's birth item
 (`163ad1a2`). Not now: the whole Backend Kit goes to
 `prepaid-balance` (2026-12-01).
 Found at the opening:
 - 74 files under `knowledge/adapted-cases/`, by `git ls-files`: 37
-  say they are one of the Backend Kit's files, by `git grep -il`, 36
-  in a header and 1 in change-a-kit-copy's rule line; 37 do not;
+  say they are one of the Backend Kit's files, by `git grep -il`, each
+  in its header, and change-a-kit-copy's `rule.md` in its rule line
+  too; 37 do not;
 - 11 files shipped from `delivery/` and `concept/`, by
   `git ls-files`: the approach-drafting Approach on Trial, the
   container's `PLAN.md`, the glossary index, three glossaries, and 5
@@ -309,7 +331,8 @@ Found at the opening:
 Stages:
 1. the opening;
 2. `kit-files.md` (decision 1);
-3. the 36 headers (decision 2);
+3. the 37 headers, and change-a-kit-copy's rule 3 (decisions 2
+   and 8);
 4. Change's texts: Change, in keeping knowledge §3.5 and §3.6;
    change-a-kit-copy; take-the-kit-update (decisions 3 and 4);
 5. the Pure Seed, run whole (decision 3);
@@ -318,3 +341,7 @@ Stages:
    `ARCHITECTURE.md`, TODO;
 8. the close.
 Noticed for other ideas:
+- our own Agent Skills and Agent Rules in `.claude/` point at their
+  understanding text in a line of their body, as the Backend Kit's
+  15 did in a comment (decision 8). Whether ours need it is our
+  layer 4's question; placed at the close.

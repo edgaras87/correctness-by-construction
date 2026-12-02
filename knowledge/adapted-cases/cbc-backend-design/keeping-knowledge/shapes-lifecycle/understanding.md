@@ -1,7 +1,7 @@
 # Output Shapes
 
 <!--
-What it is: one of the Backend Kit's files, the Adapted Understanding Text of its Adapted Case for Output Shapes. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
+What it is: the Adapted Understanding Text of its Adapted Case for Output Shapes. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/output-shapes-in-cbc-backend-design.md, kept in the Maintainer Repo. The rules this Adapted Case shares with every repo, and why each is so, are there and in the Backbone Idea it adapts.
 What stands on it: .claude/rules/shapes-lifecycle.md, its Instruction Text, a Paths Rule. The Backend Kit's four Output Shapes, in .claude/shapes/, name this text for why they are as they are (PLAN.md, the shapes manual's Plan Step, decision C).
 Its first sources, input and not rules: the shapes manual, docs/conventions/shapes/README.md, deleted on 2026-11-29, its last state in git at d53123af: What this is made usable as, its first item; Why it arrives this way. The Agent Rule as it stood in delivery/container/, in git at bf20032e; ADR-0035, which took it from CBC Run 3's lived work; ADR-0037, which keeps an Output Shape's definition in the rule, since a Backend Repo cannot open the Maintainer Repo's texts, and has an Output Shape state its form, never its lifecycle; ADR-0052, which set the one folder read at the Plan Step Gate, the look before an Output Shape is written, the four endings, and an Output Shape that names work asked for by its Agent Skill.

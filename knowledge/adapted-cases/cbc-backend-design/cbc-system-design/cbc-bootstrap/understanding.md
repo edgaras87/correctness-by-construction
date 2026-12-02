@@ -1,7 +1,7 @@
 # CBC Bootstrap
 
 <!--
-What it is: one of the Backend Kit's files, the Adapted Understanding Text of its Adapted Case for the CBC Bootstrap. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
+What it is: the Adapted Understanding Text of its Adapted Case for the CBC Bootstrap. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md §7, Ready for an Invariant Slice, kept in the Maintainer Repo. What must stand before an Invariant Slice, and why, is there and in the Backbone Idea it adapts.
 What stands on it: .claude/skills/cbc-bootstrap/SKILL.md, its Instruction Text, an Agent Skill, with its four references and three Agent Skill Templates.
 Its first sources, input and not rules: the Agent Skill as it stood in delivery/spring-postgres/, in git at 8c941a7b; ADR-0008, which put the files a repo copies and fills in templates/; ADR-0013, which gave the README's Run and Test sections to this Agent Skill's close.

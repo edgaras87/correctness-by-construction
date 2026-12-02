@@ -1,7 +1,7 @@
 # CBC Framing
 
 <!--
-What it is: one of the Backend Kit's files, the Adapted Understanding Text of its Adapted Case for CBC Framing. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
+What it is: the Adapted Understanding Text of its Adapted Case for CBC Framing. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md, kept in the Maintainer Repo. Why CBC Framing works as it does, its order, its steps and what it produces, is there and in the Backbone Idea it adapts.
 What stands on it: .claude/skills/cbc-framing/SKILL.md, its Instruction Text, an Agent Skill, with its three references.
 Its first sources, input and not rules: the concept's chapter on CBC Framing, concept/03-cbc-framing.md; ADR-0008, which gave the Invariant Slice Registry an Agent Skill Template; knowledge/backbone-ideas/output-shapes.md §5, Read only after the work, for §2.

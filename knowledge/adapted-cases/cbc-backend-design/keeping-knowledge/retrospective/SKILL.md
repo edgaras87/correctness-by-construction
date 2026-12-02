@@ -3,8 +3,6 @@ name: retrospective
 description: Walk this finished Backend Repo part by part and decide what the next Backend Repo does differently. Use when this Backend Repo has finished building, before Release, or when the reviewer asks for a retrospective, a look back, or "what would we do differently". Do NOT use to fix this Backend Repo's records; that is the apply-retrospective Agent Skill, after this.
 ---
 
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for looking back, an Agent Skill. Why it is as it is: .claude/understanding/retrospective.md. -->
-
 # Retrospective
 
 This Backend Repo stays as it is. Its lessons go to the next Backend Repo, through what

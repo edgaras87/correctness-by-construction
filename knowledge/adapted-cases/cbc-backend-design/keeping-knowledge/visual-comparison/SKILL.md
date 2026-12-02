@@ -3,8 +3,6 @@ name: visual-comparison
 description: Settle how a structure is shown: a picture, a table or a plain list. Write down what the reader must get, and render every candidate against it. Use when a diagram might be the answer, including deciding it should not be.
 ---
 
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for visual comparison, an Agent Skill. Why it is as it is: .claude/understanding/visual-comparison.md. -->
-
 # Visual Comparison
 
 How a structure is shown is settled by rendering, not by argument.

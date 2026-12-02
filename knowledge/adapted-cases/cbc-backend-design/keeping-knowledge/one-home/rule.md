@@ -1,5 +1,3 @@
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for one home, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: .claude/understanding/one-home.md. -->
-
 # One home per fact
 
 **Governs:** where a fact is written in records, comments and

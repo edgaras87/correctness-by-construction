@@ -3,8 +3,6 @@ name: apply-retrospective
 description: Apply a finished retrospective to this Backend Repo, which it looked back on, before Release. Use when RETRO.md is closed and the reviewer asks to apply it to this Backend Repo, or to "fix the records before Release". Do NOT use to decide what the next Backend Repo does differently (that is the retrospective Agent Skill), or to add new proof.
 ---
 
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for applying the lessons of a look back, an Agent Skill. Why it is as it is: .claude/understanding/apply-retrospective.md. -->
-
 # Apply the retrospective
 
 This Plan Step applies the finished retrospective to this Backend Repo

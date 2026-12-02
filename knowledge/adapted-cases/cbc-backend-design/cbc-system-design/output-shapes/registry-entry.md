@@ -7,7 +7,7 @@ what the invariant and the adversity are comes from CBC Framing, and
 what an Invariant Slice Close answered comes from the Invariant
 Slice Record.
 
-<!-- One of the Backend Kit's files, an Output Shape: what a kind of output looks like, its form and never
+<!-- An Output Shape: what a kind of output looks like, its form and never
      its content. Read at CBC Framing's Plan Step Gate, and at each
      Invariant Slice Close, never while the Invariant Slice Entry is written. How Output Shapes
      live is .claude/rules/shapes-lifecycle.md, and not repeated

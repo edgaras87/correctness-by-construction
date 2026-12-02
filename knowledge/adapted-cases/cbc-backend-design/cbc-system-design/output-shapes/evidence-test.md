@@ -5,7 +5,7 @@ comment, the order of its assertions, and the labels on them. Its
 form only. Which adversity a test creates, and which Invariant Slice
 Guarantee it answers, come from the Invariant Slice Record.
 
-<!-- One of the Backend Kit's files, an Output Shape: what a kind of output looks like, its form and never
+<!-- An Output Shape: what a kind of output looks like, its form and never
      its content. Read at an Invariant Slice's Plan Step Gate, never
      while a test is written. How Output Shapes live is
      .claude/rules/shapes-lifecycle.md, and not repeated here. When a

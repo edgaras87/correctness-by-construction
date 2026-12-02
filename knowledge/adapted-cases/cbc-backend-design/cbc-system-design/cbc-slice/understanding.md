@@ -1,7 +1,7 @@
 # Invariant Slice
 
 <!--
-What it is: one of the Backend Kit's files, the Adapted Understanding Text of its Adapted Case for the Invariant Slice. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
+What it is: the Adapted Understanding Text of its Adapted Case for the Invariant Slice. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md §8, The Invariant Slice, kept in the Maintainer Repo. Why an Invariant Slice works as it does, its unit, its four phases and its proof, is there and in the Backbone Idea it adapts.
 What stands on it: .claude/skills/cbc-slice/SKILL.md, its Instruction Text, an Agent Skill, with its three references.
 Its first sources, input and not rules: the concept's chapter on the Invariant Slice, concept/04-cbc-slice.md.

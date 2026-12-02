@@ -3,8 +3,6 @@ name: commit-plan
 description: How work larger than one commit is sequenced into commits, reviewed at each boundary, and closed. Use before starting a Commit Set that needs more than one commit.
 ---
 
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for commit sets, an Agent Skill. Why it is as it is: .claude/understanding/commit-plan.md. -->
-
 # Commit Plan
 
 A Commit Set is a body of work that needs more than one commit.

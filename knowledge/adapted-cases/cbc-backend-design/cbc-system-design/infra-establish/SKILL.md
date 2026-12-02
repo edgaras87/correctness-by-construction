@@ -3,8 +3,6 @@ name: infra-establish
 description: Run the Infrastructure Establishment of a framed backend project, its Runtime Ground. Decide the Execution Environment against the Stack Default (podman local containers, compose-driven). Choose the Infrastructure Services strictly from the adversity needs of the Invariant Slice Registry, and state each Infrastructure Service Exclusion with its why. Name each Infrastructure Service Constraint with database-level enforcement. Stand the services up, verify both ways (a Catalog Check and a Behavioral Check), and write the two manuals: the Infrastructure Contract for the builder, the Operator Manual for the operator. Use whenever a framed project needs its infrastructure stood up: containers, PostgreSQL, compose files, Flyway or migrations tooling, "set up the database", "stand up the ground", "infrastructure establishment", even if the user just says "the framing is done, let's get it running". It requires the completed CBC Framing Exports (the CBC Framing Intent, the System Definition and the Invariant Slice Registry). Stage 0 checks them, and refuses to go on without them. Do NOT use for CBC Framing (the cbc-framing Agent Skill), for implementing Invariant Slices (the cbc-slice Agent Skill), or for adding a service to an already-established Runtime Ground (the infra-serve Agent Skill).
 ---
 
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for Infrastructure Establishment, an Agent Skill. Why it is as it is: .claude/understanding/infra-establish.md. -->
-
 # Infrastructure Establishment — from no infrastructure to a governed, verified Runtime Ground
 
 Take one framed project to its Runtime Ground:

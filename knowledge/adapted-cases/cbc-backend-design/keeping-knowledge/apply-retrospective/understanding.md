@@ -1,7 +1,7 @@
 # Applying the lessons
 
 <!--
-What it is: one of the Backend Kit's files, the Adapted Understanding Text of its Adapted Case for applying the lessons of a look back. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
+What it is: the Adapted Understanding Text of its Adapted Case for applying the lessons of a look back. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/looking-back-in-cbc-backend-design.md, kept in the Maintainer Repo. The rules this Adapted Case shares with the look back, and why each is so, are there.
 What stands on it: .claude/skills/apply-retrospective/SKILL.md, its Instruction Text, an Agent Skill.
 Its first source, input and not rules: the retrospective manual, docs/conventions/retrospective/README.md, deleted on 2026-11-28, its last state in git at d53123af: Why it arrives this way.

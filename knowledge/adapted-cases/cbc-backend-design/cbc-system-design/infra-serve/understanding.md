@@ -1,7 +1,7 @@
 # Infrastructure Service Re-entry
 
 <!--
-What it is: one of the Backend Kit's files, the Adapted Understanding Text of its Adapted Case for the Infrastructure Service Re-entry. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
+What it is: the Adapted Understanding Text of its Adapted Case for the Infrastructure Service Re-entry. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md §7, Ready for an Invariant Slice, kept in the Maintainer Repo. What must stand before an Invariant Slice, and why, is there and in the Backbone Idea it adapts.
 What stands on it: .claude/skills/infra-serve/SKILL.md, its Instruction Text, an Agent Skill.
 Its first sources, input and not rules: the Agent Skill as it stood in delivery/spring-postgres/, in git at 8c941a7b.

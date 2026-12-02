@@ -3,8 +3,6 @@ name: take-the-kit-update
 description: Take a Backend Kit Update waiting in temp/ into this repo's Kit Copies, on a branch with a gate last. Use when the human says to take the Kit Update, or when the next Plan Step is about to open with a Kit Update waiting in temp/.
 ---
 
-<!-- One of the Backend Kit's files: the Instruction Text of its Adapted Case for taking a Kit Update, an Agent Skill. Why it is as it is: .claude/understanding/take-the-kit-update.md. -->
-
 # Take the Kit Update
 
 Takes a Kit Update waiting in `temp/` into this repo's Kit Copies. Each Defined Term here is defined in the Backend Kit's Defined Terms.
