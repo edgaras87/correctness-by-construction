@@ -4,7 +4,7 @@
      Skills and Output Shapes are written in, each from this
      project's side: one plain sentence, with its owner where it has
      one. A pinned copy, like every delivered file: changed only as
-     .claude/rules/delivered-copies.md says. This project's own Names
+     .claude/rules/change-a-kit-copy.md says. This project's own Names
      are docs/glossary.md's.
      Why it is as it is: (the Concept Deliverer's
      knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/writing/understanding.md

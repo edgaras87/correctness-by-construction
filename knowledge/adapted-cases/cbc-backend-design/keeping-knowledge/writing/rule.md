@@ -46,7 +46,7 @@ commit messages, comments. How it reads, never what it says.
    once, at the line that defines it. A bold lead, of a list item or a
    paragraph, may begin with a Name. Written otherwise:
    - a numbered thing carries its owner and number,
-     "delivered-copies rule 4", "the cbc-slice Agent Skill's Stage 3";
+     "one-home rule 2", "the cbc-slice Agent Skill's Stage 3";
    - a label inside its owner keeps its case, "Stage 3", "KILL-2";
    - a path is written as it is;
    - a Foundation Line's value is written as it is, `concept v1`.

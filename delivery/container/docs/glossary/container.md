@@ -5,7 +5,7 @@
      and its Concept Deliverer, each from this project's side: one
      plain sentence, with its owner where it has one. A pinned copy,
      like every delivered file: changed only as
-     .claude/rules/delivered-copies.md says. This project's own Names
+     .claude/rules/change-a-kit-copy.md says. This project's own Names
      are docs/glossary.md's.
      Why it is as it is: (the Concept Deliverer's
      knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/writing/understanding.md
@@ -18,32 +18,9 @@
   Deliverer to build a real system by correctness by construction.
 - **Concept Repo** — any repository that holds one concept and what
   is made from it; the Concept Deliverer is one.
-- **Delivery Pin** — the Concept Deliverer's commit every delivered
-  copy here equals, but for its *Decisions* footer, kept in the
-  Decisions Log's last delivery entry
-  (`.claude/rules/delivered-copies.md`, rule 1, *Every file delivered here is…*).
 - **Master Copy** — the Concept Deliverer's copy of a file delivered
   here; a copy here follows it and is diffed against it.
-- **Read-Through Commit** — this project's own commit the Concept
-  Deliverer last read up to, named by each Delivery Note
-  (`.claude/rules/delivered-copies.md`, rule 1, *Every file delivered here is…*).
-- **Delivery Note** — the text beside a delivery: what changed since
-  the Delivery Pin, why it matters here, and a verdict on every CBC
-  Run Ask.
-- **Delivery Staging** — a delivery as it arrives in `temp/`: a
-  directory named for the Concept Deliverer's commit, the Delivery
-  Note beside it, in force only once taken
-  (`.claude/rules/delivered-copies.md`, rule 5, *After the reply, the Delivery…*).
-- **Receipt Branch** — a branch that holds a delivery as it arrived,
-  named by its Delivery Pin (`.claude/rules/delivered-copies.md`,
-  rule 5, *After the reply, the Delivery…*).
-- **Delivery Take** — moving a Delivery Staging into place and
-  recording the new Delivery Pin, as `.claude/rules/delivered-copies.md`
-  says.
-- **CBC Run Ask** — one line under TODO's *To the deliverer*, asking the
-  Concept Deliverer for a verdict: on an edit to a copy, a file
-  offered, or a question
-  (`.claude/rules/delivered-copies.md`, rule 4, *At every Plan Step's close…*).
+- **Receipt Branch** — a branch that holds a delivery as it arrived.
 - **CBC Run Reading** — the Concept Deliverer reading this project
   since it last read it, and the text that records what it found;
   read only, it writes nothing here.
@@ -64,7 +41,7 @@
   entry on.
 - **Agent Rule** — a file under `.claude/rules/`, loaded into the
   agent by path or in every session; a numbered line inside one is
-  named by its owner and number, "delivered-copies rule 4".
+  named by its owner and number, "one-home rule 2".
 - **Output Shape** — a presumed output, written from outputs that
   exist and read only at a Plan Step Gate, when the Plan Step closes
   (`.claude/rules/shapes-lifecycle.md`). A particular one is named
@@ -74,7 +51,7 @@
   always written with its kind: the commit-plan Agent Skill.
 - **Agent Skill Template** — a file under an Agent Skill's `templates/`, copied
   and filled by this project, never edited in place
-  (`.claude/rules/delivered-copies.md`, rule 8, *An Agent Skill Template is…*).
+  (`.claude/understanding/infra-establish.md` §3, *Why files to copy*).
 - **Hygiene Base** — the hygiene files every repo gets before it has
   a stack, `.gitignore`, `.gitattributes` and `.editorconfig`, down to
   each one's marked line.
@@ -99,8 +76,7 @@
   numbered, under its own heading
   (`.claude/approaches-on-trial/approach-drafting.md`, *Stages*).
 - **Decisions Log** — `.claude/decisions.md`: the agent's own setup
-  decisions, the Work Approaches held, and each delivery's Delivery Pin
-  and Read-Through Commit.
+  decisions.
 - **Commit Set** — a body of work that needs more than one commit,
   planned in a Commit Plan and closed under the commit-plan Agent Skill.
 - **Commit Plan** — a Commit Set's list of commits, in `COMMIT-PLAN.md`
