@@ -48,8 +48,7 @@ commit messages, comments. How it reads, never what it says.
    - a numbered thing carries its owner and number,
      "one-home rule 2", "the cbc-slice Agent Skill's Stage 3";
    - a label inside its owner keeps its case, "Stage 3", "KILL-2";
-   - a path is written as it is;
-   - a Foundation Line's value is written as it is, `concept v1`.
+   - a path is written as it is.
 
    A thing is defined when a text gives a word a meaning English does
    not: its Name goes into the glossary in the commit that first uses

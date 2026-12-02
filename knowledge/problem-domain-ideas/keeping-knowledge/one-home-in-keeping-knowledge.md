@@ -25,7 +25,6 @@ Borrowed:
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Fact Reference | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
-| Foundation Line | `docs/conventions/conventions/` §1.3, *The Foundation Line*, in git at `a72724c0` |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Knowledge on Trial | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
@@ -83,7 +82,7 @@ A home that moves is searched for by each old path, number and title (`knowledge
 **Rules:**
 
 - The Change Walk searches for the text's path, to find what points at it.
-- It searches for the text's name in Foundation Lines, to find what stands on it: `the <name> convention`. A text of the layers lists what stands on it in its header, and the walk reads that list.
+- It reads the text's header, where a text of the layers lists what stands on it.
 - Each retelling whose Fact Reference names a changed section is re-read, with the paragraph around it. Each text that stands on the changed one is re-read whole.
 - A text that changes for it has its own Change Walk.
 - At each commit, each new or changed line is asked whether it relies on a fact written elsewhere, and whether it says where.
