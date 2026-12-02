@@ -138,3 +138,126 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: Refinement becomes our own Adapted Case  (the commit-messages Agent Skill, the Foundation Check)    [~]
+
+Goal: refinement, held until now only in
+`.claude/approaches-on-trial/refinement.md`, is this repo's own
+Adapted Case at layer 4: an Adapted Understanding Text in
+`.claude/understanding/` and its Instruction Text in `.claude/`. No
+Backbone Idea or Problem Domain Idea of refinement is written. The
+Approach on Trial file is gone, and no line of Living Text points at
+it.
+Now: stage 1, the opening.
+Gate:
+
+**At the opening.**
+
+- [ ] The Plan Step's branch `refinement-2026-12-02` is cut from main,
+      and nothing of the Plan Step was done on main.
+- [ ] This Plan Step Gate was written before the work started.
+- [ ] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the New knowledge Plan Step.
+
+**The Plan Step's own items.**
+
+- [ ] `.claude/understanding/` holds refinement's Adapted Understanding
+      Text. It says what refinement is for, and why each stage is as
+      it is. It defines Finding Kind, Refinement Round and Refinement
+      Layer in its §1. Its header names the Approach on Trial file in
+      git at its last commit as its first source, with the first
+      refinement's file as the case behind its lines.
+- [ ] `.claude/` holds its Instruction Text: the stages, in order, each
+      pointing at its understanding text for why. Its form, Agent Skill
+      or other, and its name are chosen at stage 2, each with its
+      reason in the Notes. It names no file that is gone.
+- [ ] Neither text holds refinement on trial: no *Settled when*, no
+      "on trial" mark (`knowledge/backbone-ideas/new-knowledge.md` §2,
+      *What new knowledge is*). Each question of *Not known yet* is an
+      open question of the understanding text, with its trigger, or
+      goes to the TODO item that holds its subject, or is judged not
+      needed.
+- [ ] Each part of the Approach on Trial file is placed by its subject:
+      in one of the two texts, in the text that already holds its
+      subject, or judged not needed. Each with its reason in the
+      Notes.
+- [ ] Both texts meet the defined-terms Agent Rule: a Borrow Table, no
+      Defined Term used before it is defined or borrowed, and each new
+      one searched for a collision (rules 4 and 5).
+- [ ] `.claude/approaches-on-trial/refinement.md` is gone. By
+      `git grep` outside history, its path stands on no line of Living
+      Text: TODO's two pointers and the glossary's three entries point
+      at the new home.
+- [ ] TODO's "Decide whether looking back and refinement each get a
+      Backbone Idea" has refinement's half answered: no Backbone Idea
+      until a lesson raises one (decision 1). The item keeps looking
+      back's half, with its trigger.
+- [ ] The map's §9 row for refinement and §3's row say where it landed.
+      The rewrite item's Ideas take this Plan Step's lessons, if any.
+- [ ] On each line this Plan Step changes, a word the rename item has
+      decided is applied; every other old word stays with the rename
+      pass.
+- [ ] `CHANGELOG.md` is unchanged (ADR-0039). Decision 1 goes past the
+      map's plan, so an ADR records it.
+
+**Known already.** The commit-messages Agent Skill has no *Gates*
+section. The Foundation Check stages no `docs/models/` or `concept/`
+here; its *A moved section* part governs the file that goes. The own
+items stand alone.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `refinement-2026-12-02` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+
+Notes: opened 2026-12-02, a Plan Step of TODO's "Rewrite today's
+Maintainer Repo into the layers model, by the map", chosen by the
+reviewer: refinement, the only group of the map with work still
+open. The records' forms were weighed first, and found landed at the
+project-recording Plan Step (`35424300`). The TODO item stays: it is
+the whole rewrite.
+At the opening, by `git grep` outside history: the file's path
+stands on 2 lines of `TODO.md`, 3 of `docs/glossary.md` and 1 of the
+map. Finding Kind stands in `TODO.md`, `TODO-CONVERSATION-MEMORY.md`,
+the glossary and the map; Refinement Round in `TODO.md`, the
+glossary and the map; Refinement Layer in the glossary alone. No row
+of the map's §8 names refinement. Two TODO items wait on a later
+refinement, the readability pass and the Levels Finding Kind; their
+triggers do not fire here.
+Decisions:
+1. on the reviewer's word: refinement is our own Adapted Case only,
+   at layer 4, with no Backbone Idea or Problem Domain Idea. It has
+   one use, in one Problem Domain, and a new text names its own work
+   and is made general only by a lesson
+   (`knowledge/backbone-ideas/new-knowledge.md` §6, *What a new text
+   holds*). Weighed: the map's plan, an idea at layer 1 or 2, which
+   writes a general idea from one use.
+Its stages:
+1. the opening;
+2. the part check: each part of the file to its home, the Instruction
+   Text's form and name;
+3. the understanding text and the Instruction Text, an agent commit;
+4. the file gone, and its pointers: TODO, the glossary;
+5. the followers: TODO's Backbone Idea item, the map's rows, the
+   rewrite item's Ideas, the ADR;
+6. the close.
+Noticed for other ideas: none yet.
