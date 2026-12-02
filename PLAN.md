@@ -138,3 +138,114 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: The Backend Kit's words, before the birth  (the commit-messages Agent Skill, the Foundation Check)    [~]
+
+Goal: the Backend Kit's texts, under
+`knowledge/adapted-cases/cbc-backend-design/`, use only the words
+TODO's "Consider renaming five noun-named Agent Skills, and the
+Backend Kit's old words" decides: cbc-framing and cbc-slice carry
+their new names, each old word is retired, renamed or kept with an
+entry, and every Defined Term they use has one.
+Now: stage 1, the opening.
+Gate:
+
+**At the opening.**
+
+- [ ] The Plan Step's branch `kit-words-2026-12-02` is cut from main,
+      and nothing of the Plan Step was done on main.
+- [ ] This Plan Step Gate was written before the work started.
+- [ ] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the earlier Plan Steps of the rewrite.
+
+**The Plan Step's own items.**
+
+- [ ] The cbc-framing Agent Skill is `frame-the-system`, and the
+      cbc-slice Agent Skill is `build-the-next-slice`: their folders,
+      their `name:` lines and their files' names. By `git grep`
+      outside history, the old names stand on no line of Living Text
+      but where named as old.
+- [ ] Each decided word stands in its decided form on every line of
+      the Backend Kit: "CBC Run", "this repo" and "this project",
+      where they mean the reader's own repo, read "this Backend Repo";
+      "Concept Deliverer" reads "Maintainer Repo"; "the next CBC Run"
+      reads "the next Backend Repo"; CBC Run Reading, Glossary Name,
+      Approach on Trial and Approach on Trial Stage stand nowhere. A
+      line that keeps "CBC Run" names a real CBC Run, born before
+      2026-11-29.
+- [ ] The terms text's CBC Run entry is narrowed to the repos born
+      before 2026-11-29, and the Backend Kit has a Backend Repo entry.
+- [ ] Each Name built on "CBC Run" that is still used, CBC Run
+      Briefing, CBC Run Hand-off and CBC Run Birth, is decided with
+      the reviewer (§37's decision 3b) and applied.
+- [ ] Concept Repo, CBC Run Hand-off, Pure Seed and Work Approach,
+      which lost their definition with the glossaries, are each
+      decided with the reviewer and applied.
+- [ ] Every Defined Term the Backend Kit's texts use, a header line's
+      too, has an entry in the terms text or a row in the text's
+      Borrow Table. By script.
+- [ ] The establishment walk's *The Names defined here* repeats no
+      entry of the terms text in bold.
+- [ ] Framing's input, committed at `docs/system/framing/briefing.md`,
+      is decided with the reviewer: a frozen record, or a pointer to
+      `BRIEF.md`. The `frame-the-system` Agent Skill says which.
+- [ ] `CHANGELOG.md`'s [Unreleased] entries name the two Agent Skills
+      by their new names.
+- [ ] TODO's rename item leaves TODO. Each other TODO line and map row
+      that names an old name or word points at the new one.
+
+**Known already.** The commit-messages Agent Skill has no *Gates*
+section. The Foundation Check stages `concept/` only if a concept
+chapter names cbc-framing or cbc-slice; its *A moved section* part
+governs the renamed folders and files. The own items stand alone.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `kit-words-2026-12-02` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+
+Notes: opened 2026-12-02, TODO's rename item, due before the first
+Backend Repo's birth. The reviewer chose it after the model-placing
+Approach on Trial went (`82e9f9b0`). TODO's "Rewrite the five CBC
+Agent Skills in today's plain style" stays for after the birth: it
+changes the same lines again, a cost taken to keep this light.
+At the opening, by `git grep` over the Backend Kit and
+`delivery/`: "CBC Run" on 129 lines in 29 files; "this repo" on 66
+in 24; "this project" on 9 in 8; "Concept Deliverer" on 4 in 3;
+"CBC Run Reading" on 7 in 3; "Approach on Trial" on 6 in 5;
+"Glossary Name" on none. The Names built on "CBC Run": CBC Run
+Briefing 16 times, CBC Run Reading 8, CBC Run Hand-off 1, CBC Run
+Birth 1. cbc-framing and cbc-slice stand in 42 files of Living Text.
+Its stages:
+1. the opening;
+2. the word list: every old word and Name, by script, each with its
+   decision; the open ones decided with the reviewer, one at a time;
+3. the two renames, with every pointer: the Backend Kit's files, then
+   ours, an agent commit apart;
+4. the words applied, file group by file group;
+5. the terms text: the missing entries, CBC Run narrowed, the
+   establishment walk's repeats;
+6. the followers: TODO, the map, the glossary, `CHANGELOG.md`;
+7. the close.
+Noticed for other ideas: none yet.
+
+---
