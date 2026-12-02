@@ -103,6 +103,10 @@ come in its CBC Run Hand-off, never here.
       (`.claude/skills/commit-messages/SKILL.md`, *The agent's own files*).
 - [ ] No implementation file is older than the decision it
       realizes: the log reads decision, then code.
+- [ ] Each Copy Change made in the Plan Step is decided by the
+      human: kept, edited or reversed, its Change Record with it.
+      Where none was made, one line says so
+      (`.claude/rules/change-a-kit-copy.md`, rule 7).
 - [ ] The Plan Step reached main by fast-forward from `<branch>`, on the
       reviewer's word.
 - [ ] Each Approach on Trial the Plan Step drafted or used has this
@@ -112,6 +116,15 @@ come in its CBC Run Hand-off, never here.
 The records item asks for an outcome. A CBC Run may write a script
 that checks it and run it at every close. How a difference with an Output Shape is settled is the shapes-lifecycle Agent Rule's
 (`.claude/rules/shapes-lifecycle.md` §3, *A difference at the close*).
+
+For the Copy Change item, compare the Kit Copies `.claude/kit-version.md`
+lists against main, where the Plan Step began. Check that each Copy
+Change has a Change Record that says it, and show each with its
+Change Record. The human decides each, the agent proposing. Copy
+Changes that share one reason are linked: the reason is written in
+full in one Change Record, and each other one says how its own Kit
+Copy was affected and points at that one. If the one holding the
+reason is reversed, the reason moves to one that stays.
 
 **When every item is ticked and committed,** the next commit
 replaces the Plan Step Gate with one line: the date, what the Plan

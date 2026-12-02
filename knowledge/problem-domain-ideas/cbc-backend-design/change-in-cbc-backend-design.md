@@ -3,7 +3,7 @@
 <!--
 What it is: a Problem Domain Idea of the Backend Repos' Problem Domain, CBC backend design, and its one home (knowledge/backbone-ideas/layers-of-knowledge.md §3.2, The Problem Domain layer). Still a draft and a trial: practice changes it.
 What it stands on: knowledge/backbone-ideas/change.md, the Backbone Idea it is adapted from. It adapts that document, and never retells it. Where each layer is kept, and what the Backend Kit holds, are knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md's.
-What stands on it: the Backend Kit's Adapted Cases for keeping knowledge, under knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/: knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-a-kit-copy/understanding.md, from §2; knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/take-the-kit-update/understanding.md, from §3.
+What stands on it: the Backend Kit's Adapted Cases for keeping knowledge, under knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/: knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-a-kit-copy/understanding.md, from §2; knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/take-the-kit-update/understanding.md, from §3; knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md, its At the close, from §2, At the gate.
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
 Where it started: the Backend Repo's parts of how a change travels, knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md §3.1, Change a Kit Copy, and §3.6, Take the Kit Update (ADR-0087). Drafted as the layers of knowledge, in CBC backend design, it held only change, and was renamed (ADR-0088).
 Its first source, input and not rules: temp/common-ground/backend-repo-change-simulation.md §3 and §8, each step's Chosen.
@@ -80,7 +80,7 @@ Borrowed:
 
 The Backend Kit's, in its group for keeping knowledge, each written from this document:
 - for changing a Kit Copy, `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-a-kit-copy/`. It loads when a Kit Copy is touched;
-- the gate's part of closing one of the Backend Repo's Plan Steps, *At the gate*, written with how a Backend Repo closes a Plan Step, the playbook's *At the close* (`temp/rewrite-map.md` §9, *Every text*, the playbook's row);
+- the gate's part of closing one of the Backend Repo's Plan Steps, *At the gate*: an item of the playbook's *At the close*, and a note on how, in `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md`. A Backend Repo's plan holds them from birth;
 - for taking a Kit Update, `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/take-the-kit-update/`, itself in the Kit Update and taken first.
 
 ## 5. Open questions
@@ -90,3 +90,4 @@ None is answered by the text above. Each is answered when work reaches it: its a
 1. **Finished work under a changed rule:** finished work done under a rule the Kit Update changed may now be wrong. New work follows the new Kit Copy; the Backend Repo lists which Backend Kit changes touch rules its finished work followed, and the human decides. Its trigger: the first Kit Update that changes a rule one of the Backend Repo's finished Plan Steps followed.
 2. **Dropping an open step for a Kit Update:** dropping or restarting the Backend Repo's open Plan Step so the Kit Update is taken sooner, when the Kit Update changes a rule the step rests on. Its trigger: the first Kit Update the human wants taken before an open step finishes.
 3. **Asking at each opening:** whether each opening of the Backend Repo's Plan Steps asks: was this Backend Repo named to update? Without that question, a Backend Repo nobody names opens each step on the old Kit Copies, and falls further behind each time. Its trigger: the first time one of the Backend Repo's Plan Steps opens on old Kit Copies because nobody named the Backend Repo to update.
+4. **At the gate as an Agent Skill:** the playbook's *At the close* holds the gate's part as one item and a note on how. It becomes an Agent Skill of its own if that is not enough. Its trigger: the first gate where the item is not enough, such as a Copy Change missed or a shared reason lost.

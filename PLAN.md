@@ -150,7 +150,7 @@ Backend Kit's `plan/` folder in layer 3. A Backend Repo is born with
 its Plan Steps as before, its plan naming the playbook at the Kit
 Version. Each of its Plan Steps' closes decides the Copy Changes
 made in it.
-Now: stage 3, the headers and the version.
+Now: stage 4, *At the gate*.
 Gate:
 
 **At the opening.**
@@ -184,14 +184,14 @@ Gate:
       version:" line stands in it. The pointer in its Plan Step
       Form's comment reads as the Record Stubs' do (decisions 2 and
       3).
-- [ ] The playbook's *At the close* holds an item: each Copy Change
+- [x] The playbook's *At the close* holds an item: each Copy Change
       made in the Plan Step is decided by the human, kept, edited or
       reversed, its Change Record with it, or one line says none was
       made; it points at change-a-kit-copy's rule 7. A note under the
       list says how: the Kit Copies `.claude/kit-version.md` lists
       compared against main, each Copy Change shown with its Change
       Record, a reason shared by several written once (decision 4).
-- [ ] Change, in CBC backend design §4 points at the playbook's
+- [x] Change, in CBC backend design §4 points at the playbook's
       *At the close* for *At the gate*, not at the map. Its §5 holds
       the open question of an Agent Skill for it, its trigger the
       first gate where the item is not enough (decision 4).
