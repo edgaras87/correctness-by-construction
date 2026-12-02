@@ -15,7 +15,8 @@ worktree, untracked. The Newborn CBC Run's agent finishes the CBC
 Run Birth itself. It reads what is there and commits it under its
 own sequence and split (ADR-0018).
 
-The container comes from `delivery/container/`, this repo's
+The container comes from the Backend Kit's records, kept at
+`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/`
 (ADR-0024, ADR-0025). The Pure Seed fills only what is mechanical:
 
 - two birth dates;
@@ -62,7 +63,6 @@ name.
 
 ```bash
 mkdir -p "$new_project_dir"
-cp -r "$deliverer_dir"/delivery/container/. "$new_project_dir"/
 hygiene_dir="$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/repo-hygiene
 cp "$hygiene_dir"/.gitignore "$hygiene_dir"/.gitattributes \
    "$hygiene_dir"/.editorconfig "$new_project_dir"/
@@ -74,6 +74,7 @@ cp "$records_dir"/readme/README.md "$records_dir"/architecture/ARCHITECTURE.md \
 cp "$records_dir"/devlog/devlog.md "$new_project_dir"/devlog/
 cp "$records_dir"/decisions/0001-record-architecture-decisions.md "$new_project_dir"/docs/adr/
 cp "$records_dir"/scratch-space/README.md "$new_project_dir"/temp/
+cp "$records_dir"/own-defined-terms/defined-terms.md "$new_project_dir"/docs/
 cp "$records_dir"/entry-file/CLAUDE.md "$records_dir"/decisions-log/decisions.md \
    "$new_project_dir"/.claude/
 sed -i "s/^Date: <YYYY-MM-DD>/Date: $(date +%F)/" \
@@ -93,14 +94,12 @@ for p in sys.argv[1:]:
 ' {} + 2>/dev/null)
 ```
 
-The trailing `/.` matters. `delivery/container/*` silently skips the
-whole `.claude/` directory. The three hygiene files, `.gitignore`,
+The three hygiene files, `.gitignore`,
 `.gitattributes` and `.editorconfig`, are copied from
 `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/repo-hygiene/`.
-Seven Record Stubs and the scratch space's README are copied from their
+Eight Record Stubs and the scratch space's README are copied from their
 folders beside it, each to the path it lands at, and so are the Entry
-File and the Decisions Log's Record Stub, to `.claude/`. The glossary's
-Record Stub still comes with the container.
+File and the Decisions Log's Record Stub, to `.claude/`.
 
 The first two `sed`s fill the birth dates the Record Stubs carry:
 the first ADR's, and the devlog's first heading. Two records, one
@@ -145,16 +144,6 @@ cp "$deliverer_dir"/concept/*.md docs/concept/
 git add docs/concept
 git commit -m "chore: seed — the concept, pin @ $deliverer_pin"
 
-# The groups this CBC Run takes, on top of the container that step 2
-# copied. Each group is a piece of the CBC Run's tree, so copying it in
-# place is the whole of the mapping (docs/conventions/exchange/
-# §3.3, A group's place in the tree, in git at cd521300). This CBC Run is
-# Spring and PostgreSQL; a CBC Run on another stack names `method` alone,
-# and is born with the method's two Agent Skills, copied below, not the five of both groups
-# (docs/conventions/exchange/ §3.4, One group per file, in git at cd521300; ADR-0029).
-for g in method spring-postgres; do
-  cp -r "$deliverer_dir"/delivery/$g/. .
-done
 # The method's two Agent Skills, cbc-framing and cbc-slice, are kept in the
 # layers, each with its understanding text
 # (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md
@@ -238,7 +227,7 @@ for p in sys.argv[1:]:
     if n != t: open(p, "w", encoding="utf-8").write(n)
 ' {} + 2>/dev/null
 git add .claude/skills .claude/rules .claude/shapes .claude/understanding \
-    .claude/defined-terms.md .claude/kit-version.md docs/glossary
+    .claude/defined-terms.md .claude/kit-version.md
 git commit -m "chore: seed — method and stack Agent Skills, Output Shapes, pin @ $deliverer_pin"
 
 sed -i -e "/<!-- STEPS-BEGIN/r "<(echo; sed -n '/^## The Plan Step Form/,$p' \
@@ -288,8 +277,8 @@ way. Then:
 
 - Four commits on birth-seed above the hygiene commit: the
   records, the concept, the method and stack
-  Agent Skills with the method's Output Shapes and their Glossary
-  Names, the Plan Steps into PLAN. Main at
+  Agent Skills with the method's Output Shapes, the Plan Steps into
+  PLAN. Main at
   the hygiene commit, its log holding nothing else; main's
   worktree byte-identical to the branch tip, every delivered file
   listed untracked by `git status` (the check above lists
@@ -333,7 +322,7 @@ in two halves:
 - then docs/concept/, twelve Agent Skills: the method's, the
   stack's, the two for looking back, visual-comparison, commit-plan, commit-messages, cover-new-work and take-the-kit-update; the four Output Shapes and
   their Agent Rule; the one-home, writing and change-a-kit-copy Agent Rules; the Defined Terms and
-  .claude/kit-version.md; their Glossary Names, and the Plan Steps in PLAN.
+  .claude/kit-version.md; and the Plan Steps in PLAN.
 Every seed commit names that one Delivery Pin. Main holds the
 same files, untracked, on top of the hygiene commit. The branch
 is a receipt, never merged.

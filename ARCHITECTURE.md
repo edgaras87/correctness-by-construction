@@ -55,7 +55,7 @@ how to use it, is `README.md`.
 
 Where each group lands, and which files are copies, is the delivery's
 Local Map's
-(`delivery/README.md` §1, *The groups and the tree*, and §2, *Three ways a file lands*).
+(`delivery/README.md` §1, *The parts and the tree*, and §2, *Three ways a file lands*).
 How a change travels between this repo and a Backend Repo is Change,
 in keeping knowledge's
 (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*).
@@ -135,7 +135,7 @@ method's Glossary Names, `docs/glossary/method.md`. The method's two
 Agent Skills, cbc-framing and cbc-slice, and the 4 Output Shapes
 their Plan Step Gates read, are kept in the layers, at
 `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/`,
-and the birth copies them beside these (`delivery/README.md` §1, *The groups and the tree*). Each is written from CBC design, in
+and the birth copies them beside these (`delivery/README.md` §1, *The parts and the tree*). Each is written from CBC design, in
 CBC backend design, as its understanding text says.
 
 ### 2.2 The Stack Group
@@ -145,7 +145,7 @@ CBC backend design, as its understanding text says.
 infra-establish, infra-serve and cbc-bootstrap, what one real Spring
 and Postgres project taught, are kept in the layers beside the
 method's two. The birth copies them only for a CBC Run on Spring and
-PostgreSQL (`delivery/README.md` §1, *The groups and the tree*). Each
+PostgreSQL (`delivery/README.md` §1, *The parts and the tree*). Each
 is written from CBC design, in CBC backend design, as its
 understanding text says. A CBC Run on another stack takes no
 `spring-postgres/` (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).

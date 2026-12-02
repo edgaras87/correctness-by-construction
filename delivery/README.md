@@ -7,21 +7,18 @@ Run is born is `delivery/installs/pure-seed.md`. How it is updated
 afterwards, and how what it learns comes back, is Change, in keeping
 knowledge, `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`.
 
-## 1. The groups and the tree
+## 1. The parts and the tree
 
-Which file lands where, and its kind, is `knowledge/adapted-cases/cbc-backend-design/kit-files.md`'s, file by file. This map is a summary of it: why the tree lands as it does, group by group.
+Which file lands where, and its kind, is `knowledge/adapted-cases/cbc-backend-design/kit-files.md`'s, file by file. This map is a summary of it: why the tree lands as it does, part by part.
 
-`container/`, `method/` and `spring-postgres/` are each laid out as
-the part of the CBC Run's tree they land as: inside `delivery/<group>/`,
-every path is the path it lands at. So
-`delivery/method/docs/glossary/method.md` lands at
-`docs/glossary/method.md`, and the three copied on top of one
-another *are* the CBC Run's tree. No mapping, and nothing to forget. A
-group is left out by not naming its directory (ADR-0029, ADR-0036).
+Every part of the Backend Kit is kept in the layers, under
+`knowledge/adapted-cases/cbc-backend-design/`, and the birth copies
+each to the path it lands at. The stack's part is left out for a CBC
+Run on another stack (ADR-0029).
 
 The method's two Agent Skills, cbc-framing and cbc-slice, and the
 stack's three, cbc-bootstrap, infra-establish and infra-serve, are kept
-in the layers instead, at
+at
 `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/<name>/`.
 The birth copies each to `.claude/skills/<name>/`, and its
 understanding text to `.claude/understanding/<name>.md`; the stack's
@@ -60,7 +57,9 @@ The birth copies change-a-kit-copy's `rule.md` to
 `.claude/skills/take-the-kit-update/`, and each understanding text to
 `.claude/understanding/<name>.md`. The Backend Kit's Defined Terms,
 `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`,
-land at `.claude/defined-terms.md`.
+land at `.claude/defined-terms.md`. The Record Stub of a CBC Run's own
+Defined Terms, `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/own-defined-terms/defined-terms.md`,
+lands at `docs/defined-terms.md`.
 
 The method's own files, such as `docs/system/`, which the
 cbc-framing Agent Skill writes, sit beside the records in the CBC Run,
@@ -71,8 +70,7 @@ container's records table and each Record Stub's header comment say.
 
 ### 2.1 Own from birth
 
-The container's two Record Stubs, the plan's and the glossary's; the
-Backend Kit's other Record Stubs, its Entry File, its Decisions Log's
+The Backend Kit's Record Stubs, its Entry File, its Decisions Log's
 Record Stub, its scratch space's README and the Hygiene Base, are
 copied once and are the CBC Run's from then on.
 They are never delivered again
@@ -88,7 +86,6 @@ They are never delivered again
 - the Backend Kit's one-home and writing Agent Rules;
 - Change's two Adapted Cases for a Backend Repo, and the Backend
   Kit's Defined Terms;
-- each group's delivered Glossary Names, in `docs/glossary/`;
 - the concept (§3, *The one exception*).
 
 (`docs/conventions/exchange/` §3.2, *What goes* and §3.3, *A group's place in the tree*, in git at `cd521300`). They land where the container
@@ -139,7 +136,7 @@ Its own decisions, its own `temp/RUN-n.md` files that brief the next CBC Run, an
 are the CBC Run's to make. Nor the agent definitions of the archive
 repo the concept came from, since the Agent Skills carry the method
 whole (ADR-0006). A CBC Run on another stack
-also takes no `spring-postgres/` (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).
+also takes none of the stack's three Agent Skills (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).
 
 ## 6. When it lands
 
