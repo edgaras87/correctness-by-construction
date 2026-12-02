@@ -38,7 +38,7 @@ started CBC Run 4 (in git at `4ef580f6^:temp/RUN-4.md`). Never on our Convention
      rejected;
    - what is settled before it starts, if anything;
    - how its copies are edited: the shipped
-     delivered-copies Agent Rule;
+     change-a-kit-copy Agent Rule;
    - work with no way written down gets an Approach on Trial,
      drafted by the shipped approach-drafting Approach on Trial;
    - how far it may grow or shrink:

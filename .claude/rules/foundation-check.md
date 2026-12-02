@@ -72,7 +72,7 @@ sentence for what it now claims.
 - **How a Backend Repo's Copy Change is taken** —
   `.claude/skills/judge-copy-changes/SKILL.md`, Stage 5.
 - **How a Backend Repo changes a Kit Copy it holds** —
-  `delivery/container/.claude/rules/delivered-copies.md`.
+  `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-a-kit-copy/rule.md`.
 
 ---
 

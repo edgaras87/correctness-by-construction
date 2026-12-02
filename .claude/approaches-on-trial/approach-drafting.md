@@ -24,7 +24,7 @@ A Plan Step's opening items ask this.
 First ask: **is it new, or a gap in an Agent Skill, Agent Rule or Approach on Trial this
 project holds?** A gap is an edit to that file, and this Approach on Trial
 stops here. In a CBC Run, how a delivered copy is edited is
-`.claude/rules/delivered-copies.md`'s.
+`.claude/rules/change-a-kit-copy.md`'s.
 
 ## Stages
 
