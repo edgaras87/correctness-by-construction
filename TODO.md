@@ -208,6 +208,15 @@
         only its path: 32 lines named delivered-copies, and 3 more
         rested on its section *To the deliverer*, found only at stage 4
         (2026-12-02, the same Plan Step).
+      - when a shipped file moves into layer 3, its Plan Step checks
+        that its landing path in a Backend Repo is under
+        change-a-kit-copy's `paths:`, or adds it in the same work. 11
+        shipped files land outside them, by `git ls-files delivery`:
+        the approach-drafting Approach on Trial, the container's
+        `PLAN.md`, the glossary index and three glossaries, and the 5
+        concept chapters; the playbook's Plan Steps are filled into
+        `PLAN.md` (2026-12-02, the Kit Copy list's Plan Step's
+        opening).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
@@ -733,6 +742,17 @@
         included. The brief names no stack, and framing still chooses
         it; a stack Agent Skill not used gets the line "we do not use
         this" (2026-12-01, the reviewer).
+      - a birth that delivers part of the Backend Kit. Once a Backend
+        Repo's `.claude/kit-version.md` lists its Kit Copies (TODO's
+        "Tell a Kit Copy by a list of the Backend Kit's files, not by
+        headers"), it holds what was delivered, and Deliver the Kit
+        Update could compare only those paths; Change, in keeping
+        knowledge §3.5 says a Kit Update carries every Kit Copy. Still
+        to decide then: whether a new Backend Kit file goes to such a
+        Backend Repo, and that no Kit Copy points at one not
+        delivered. Its trigger: the first project that wants part of
+        the Backend Kit, such as a Backend Repo on another stack
+        (2026-12-02, the reviewer).
       - a birth branch, cut from main, which holds the brief. The
         Backend Kit Copies are committed there as they arrived: the
         start. The Backend Repo's Step 0 works above it, fills the
