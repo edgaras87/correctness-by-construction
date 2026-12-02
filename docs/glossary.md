@@ -265,13 +265,13 @@ of its own, beside the Backend Kit's
   Stage it is in
   (`knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*).
 - **Refinement Layer** — a set of files the refinement lists together
-  (`.claude/approaches-on-trial/refinement.md` §1.1, *The refinement's words*).
+  (`.claude/understanding/refine-old-text.md` §1, *Its Defined Terms*).
 - **Refinement Round** — the Finding Kinds whose fixes do the same to
   the text, read together
-  (`.claude/approaches-on-trial/refinement.md` §1.1, *The refinement's words*).
+  (`.claude/understanding/refine-old-text.md` §1, *Its Defined Terms*).
 - **Finding Kind** — one rule the refinement reads against, and the
   findings it makes
-  (`.claude/approaches-on-trial/refinement.md` §1.1, *The refinement's words*).
+  (`.claude/understanding/refine-old-text.md` §1, *Its Defined Terms*).
 - **Commit Set** — a body of work that needs more than one commit,
   planned as commits before it starts, reviewed as they land, and
   closed (`knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms*).

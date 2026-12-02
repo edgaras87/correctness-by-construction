@@ -1098,6 +1098,13 @@
         it, never what a rule such as a writing rule governs (from
         "Make the conventions index a full Local Map", 2026-09-30,
         which left at the conventions manual's Plan Step).
+      - whether a refinement is the second check on text kept true:
+        the checks at each change are the first, a refinement the
+        second, and a finding's cause the way back from the second to
+        the first; the reviewer's view, 2026-10-31 (the refinement
+        Approach on Trial, *Not known yet*, in git at `2a084713`;
+        `.claude/understanding/refine-old-text.md` §6, *A finding and
+        its rule*).
       Trigger: the rewrite done.
       See: `TODO-CONVERSATION-MEMORY.md` §14, *A sweep, and what
       looking back is*, §21, *A full read for missing fact
@@ -1194,7 +1201,7 @@
       hard to read (2026-10-18, the reviewer).
       Context: a refinement's finding names a broken rule, so text
       that meets the rules stays, even when it could read better
-      (`.claude/approaches-on-trial/refinement.md` §2.4, *Reading the Finding Kinds*). Polish
+      (`.claude/understanding/refine-old-text.md` §6, *A finding and its rule*). Polish
       with no rule has no end: a reader asked to look always finds
       something. The reviewer is the reader the text fails, and asks
       "explain simpler" after most answers with parts.
@@ -1231,8 +1238,9 @@
       - a passage of why in an Instruction Text moves to its
         Understanding Text, or goes.
       - a Finding Kind of the next refinement, if one comes again
-        (`.claude/approaches-on-trial/refinement.md` §3, *Not known
-        yet*); ADR-0078 is the new rule that makes it due.
+        (`.claude/understanding/refine-old-text.md` §11, *Open
+        questions*, question 2); ADR-0078 is the new rule that makes it
+        due.
       Trigger: a refinement of the rewritten repo is planned.
       See: ADR-0078; `TODO-CONVERSATION-MEMORY.md` §28, *Text at the
       wrong level of the chain*.
