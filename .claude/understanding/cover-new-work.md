@@ -21,6 +21,7 @@ Borrowed:
 | Agent Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 
