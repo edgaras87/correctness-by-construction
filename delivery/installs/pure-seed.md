@@ -209,9 +209,24 @@ mkdir -p .claude/skills/take-the-kit-update
 cp "$keeping_dir"/take-the-kit-update/SKILL.md .claude/skills/take-the-kit-update/
 cp "$keeping_dir"/take-the-kit-update/understanding.md .claude/understanding/take-the-kit-update.md
 cp "$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md .claude/defined-terms.md
-# The Kit Version every Kit Copy here stands at, in the form
-# take-the-kit-update's item 4 gives; at birth, its first line alone.
-printf 'Kit Version: %s\n' "$kit_version" > .claude/kit-version.md
+# The Tool Binding and repo hygiene's understanding text are kept among
+# the same Adapted Cases, and land beside the other understanding texts.
+for u in claude-code-tool-binding repo-hygiene; do
+  cp "$keeping_dir"/$u/understanding.md .claude/understanding/$u.md
+done
+# The Kit Version every Kit Copy here stands at, and the path of each
+# Kit Copy landed, in the form take-the-kit-update's item 4 gives; at
+# birth, without the version snapshot. Each path is a row the Backend
+# Kit's list of its files marks Kit Copy, and that landed here.
+{ printf 'Kit Version: %s\n\nKit Copies:\n' "$kit_version"
+  python3 - "$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/kit-files.md <<'PY'
+import os, re, sys
+for line in open(sys.argv[1], encoding="utf-8"):
+    m = re.match(r"\| `[^`]+` \| `([^`]+)` \| Kit Copy \|", line)
+    if m and os.path.exists(m.group(1)):
+        print("- " + m.group(1))
+PY
+} > .claude/kit-version.md
 # Their footers are stripped, as the container's were in step 2.
 find .claude/skills .claude/rules .claude/shapes .claude/approaches-on-trial \
   -name '*.md' -exec python3 -c '
@@ -297,10 +312,13 @@ way. Then:
   `.claude/CLAUDE.md` and `README.md` are byte-identical to the
   Backend Kit's files with the name filled, neither carries a provenance
   header, and no `CLAUDE.md` sits at the root.
-- The second seed commit holds Change's two Adapted Cases,
-  `.claude/defined-terms.md`, and `.claude/kit-version.md`, whose one
+- The third seed commit holds Change's two Adapted Cases, the Tool
+  Binding and repo hygiene's understanding text,
+  `.claude/defined-terms.md`, and `.claude/kit-version.md`. Its first
   line, `Kit Version: <commit>`, names the full hash of the Delivery
-  Pin's commit.
+  Pin's commit. Under `Kit Copies:` it lists every row
+  `knowledge/adapted-cases/cbc-backend-design/kit-files.md` marks Kit
+  Copy whose path landed, and every path it lists is present.
 - No header from this repo in the Newborn CBC Run, but the Backend
   Kit's own, on the files that carry it.
 

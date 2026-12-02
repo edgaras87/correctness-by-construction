@@ -150,7 +150,7 @@ names every Backend Kit file, where it lands in a Backend Repo, and
 whether it is a Kit Copy; a Backend Repo's `.claude/kit-version.md`
 lists its Kit Copies, written at birth and at each Update Take; no
 Backend Kit file names itself one.
-Now: stage 4, Change's texts.
+Now: stage 5, the Pure Seed.
 Gate:
 
 **At the opening.**
