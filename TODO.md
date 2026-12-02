@@ -804,7 +804,7 @@
       search for one finds both (2026-11-30, the cbc-framing Plan
       Step's opening: renamed here, not at its move). The old words go
       in the same pass: the Backend Kit's texts still say CBC Run, CBC
-      Run Briefing and Glossary Name, "CBC Run" on 73 lines in 24
+      Run Briefing, "CBC Run" on 73 lines in 24
       layer-3 files besides cbc-framing's, 58 of them in the stack's
       three, by `git grep` on 2026-11-30. Each is retired, renamed, or kept with an
       entry in the Backend Kit's terms text. A word is decided for the
@@ -822,7 +822,13 @@
       header line's too: by one search, Backend Repo, Backbone Idea,
       Problem Domain and Records Table have none, most in the
       understanding texts' headers (2026-11-30, the cbc-slice Plan
-      Step's close). Approach on Trial and Approach on Trial Stage
+      Step's close); the glossaries Plan Step added the 6 that the
+      delivered glossaries defined and the terms text lacked. Concept
+      Repo, CBC Run Hand-off, Pure Seed and Work Approach lost their
+      definition with those glossaries, and are decided in this pass.
+      The establishment walk's section *The Names defined here*
+      repeats 3 of the terms text's entries in bold, against its mark
+      (2026-12-02, the glossaries Plan Step, decision 3). Approach on Trial and Approach on Trial Stage
       are retired, with Knowledge on Trial, and get no entry. The
       Backend Kit's 7 lines that still name Approach on Trial, by
       `git grep`, change in this pass: 2 in the playbook, 2 in the
@@ -850,6 +856,10 @@
         Step; narrowed 2026-12-02, the New knowledge Plan Step);
       - "Backend Repo" gets an entry in the terms text (2026-12-01,
         the reviewer; first written in the same Plan Step).
+      - "Glossary Name" retires from the Backend Kit: a Backend Repo
+        writes its own words as Defined Terms in its own terms text,
+        `docs/defined-terms.md` (2026-12-02, the reviewer; the
+        glossaries Plan Step, decisions 1 and 2).
       - "the next CBC Run" becomes "the next Backend Repo", and
         `RETRO.md`'s row status "next CBC Run only" becomes "next
         Backend Repo only" (2026-12-01, the reviewer; first met in the
@@ -1367,7 +1377,7 @@
       Context: so a stranger, or future-you, can read, cite and copy
       from this repo without the archive. Four items of its own:
       - a CHANGELOG entry for the release;
-      - README true for a stranger, who meets the method's words in the chapters (`delivery/method/docs/glossary/method.md` lists them);
+      - README true for a stranger, who meets the method's words in the chapters (the Backend Kit's terms text, `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`, defines them);
       - `docs/models/` checked against the repo, since `CLAUDE.md`
         sends a stranger there;
       - known issues filed here.

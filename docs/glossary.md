@@ -17,17 +17,17 @@
      word. Entries sit in
      groups by what they name; a new Name goes in its group, after
      the Names it uses. The concept's, the method's and the stack's
-     Names are written once, in the file each group delivers, and
-     read there; their groups here point at it. A Name that file
-     delivery/container/docs/glossary/container.md also lists is
-     shared: its entry there follows this one, from the CBC Run's
-     side.
+     words are the Backend Kit's Defined Terms, defined once in its
+     terms text,
+     knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md,
+     and read there; their groups here point at it.
      Why it is as it is: (.claude/understanding/writing.md §3, Rule 9
      and the glossary). -->
 
 The Names used in this repo, each pointing at the home that defines
-its thing. A CBC Run keeps a glossary of its own, and receives the
-delivered files below.
+its thing. A Backend Repo keeps its own Defined Terms in a terms text
+of its own, beside the Backend Kit's
+(`knowledge/problem-domain-ideas/cbc-backend-design/defined-terms-in-cbc-backend-design.md` §3, *A Backend Repo's own terms*).
 
 ## The repositories
 
@@ -199,7 +199,7 @@ delivered files below.
 - **Record Stub** — a record as it is born: the shipped file with its
   header comment and headings, which a project fills from its first
   entry on. The Backend Kit holds one per record, each named by
-  its record; the plan's and the glossary's still sit in the Container Group
+  its record
   (`knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §1, *Its Defined Terms*).
 - **Hygiene Base** — the stack-agnostic hygiene files every repo
   gets, correct for a records-only one; a Stack Overlay is appended
@@ -317,8 +317,8 @@ delivered files below.
 
 ## The concept and the method
 
-Their Names are in `delivery/method/docs/glossary/method.md`.
+Their words are the Backend Kit's Defined Terms, in `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`.
 
 ## The stack
 
-Its Names are in `delivery/spring-postgres/docs/glossary/stack.md`.
+Its words are the Backend Kit's Defined Terms, in `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`.

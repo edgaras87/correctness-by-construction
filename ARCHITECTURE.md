@@ -39,12 +39,12 @@ how to use it, is `README.md`.
           this repo                              a CBC Run
    ┌────────────────────────┐            ┌────────────────────────┐
    │ concept/               │            │ docs/concept/   copy   │
-   │ delivery/method/       │  staged ─▶ │ .claude/skills/ copies │
-   │ delivery/spring-…/     │  into its  │ .claude/rules/  copies │
-   │ delivery/container/    │   temp/    │ .claude/shapes/ copies │
+   │ knowledge/adapted-     │  staged ─▶ │ .claude/skills/ copies │
+   │  cases/cbc-backend-    │  into its  │ .claude/rules/  copies │
+   │  design/               │   temp/    │ .claude/shapes/ copies │
    │                        │            │ .claude/approaches-on- │
    │                        │            │  trial/         copies │
-   │                        │            │ docs/glossary/  copies │
+   │                        │            │ .claude/defined-terms  │
    │                        │            │ PLAN, TODO, devlog,    │
    │  Master Copies         │            │ src/ … its own         │
    └────────────────────────┘            └────────────────────────┘
@@ -130,31 +130,30 @@ against it (§2.1, *The Method Group* and §2.4, *What does not ship*). This lis
 
 ### 2.1 The Method Group
 
-`delivery/method/`: the concept made usable. The concept's and the
-method's Glossary Names, `docs/glossary/method.md`. The method's two
+The concept made usable. The method's two
 Agent Skills, cbc-framing and cbc-slice, and the 4 Output Shapes
 their Plan Step Gates read, are kept in the layers, at
 `knowledge/adapted-cases/cbc-backend-design/cbc-system-design/`,
-and the birth copies them beside these (`delivery/README.md` §1, *The parts and the tree*). Each is written from CBC design, in
-CBC backend design, as its understanding text says.
+and the birth copies them (`delivery/README.md` §1, *The parts and the tree*). Each is written from CBC design, in
+CBC backend design, as its understanding text says. The concept's and
+the method's words are in the Backend Kit's terms text.
 
 ### 2.2 The Stack Group
 
-`delivery/spring-postgres/`: the stack's Glossary Names,
-`docs/glossary/stack.md`. The stack's three Agent Skills,
+The stack's three Agent Skills,
 infra-establish, infra-serve and cbc-bootstrap, what one real Spring
 and Postgres project taught, are kept in the layers beside the
 method's two. The birth copies them only for a CBC Run on Spring and
 PostgreSQL (`delivery/README.md` §1, *The parts and the tree*). Each
 is written from CBC design, in CBC backend design, as its
-understanding text says. A CBC Run on another stack takes no
-`spring-postgres/` (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).
+understanding text says. A CBC Run on another stack takes none of
+them (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).
 
 ### 2.3 The Container Group
 
-`delivery/container/`: the conventions made usable. The glossary's
-Record Stub and the shared
-Glossary Names, `docs/glossary/container.md`. A project with no
+The conventions made usable: the Backend Kit's Record Stubs, its
+Entry File, its Adapted Cases for keeping knowledge and its terms
+text, kept at `knowledge/adapted-cases/cbc-backend-design/`. A project with no
 correctness-by-construction in it would still want most of this,
 which is why it is a group of its own.
 
