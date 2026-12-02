@@ -2,7 +2,9 @@
 
 Date: 2026-10-27
 Status: Accepted (2026-10-27, at the set's records commit; opened
-Proposed under the commit plan for layer 5's work, unchanged since).
+Proposed under the commit plan for layer 5's work). Decision 2
+superseded 2026-12-02 by ADR-0092: approach-drafting went, each
+seat's copy becoming its own cover-new-work.
 
 ## Context
 

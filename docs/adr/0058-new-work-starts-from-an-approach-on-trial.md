@@ -5,7 +5,9 @@ Status: Accepted (2026-10-20, at the set's records commit; opened
 Proposed under the commit plan for approaches, inside the
 refinement's round 1). Supersedes ADR-0056 decisions 1, 2, 3, 5 and
 6, and ADR-0057 decision 5; amends ADR-0056 decision 7, as ADR-0057
-carried it into our step form.
+carried it into our step form. Superseded 2026-12-02 by ADR-0092,
+but decision 8 and decision 6's stages from earlier work: new work
+writes new knowledge, and no text is held on trial.
 
 ## Context
 
