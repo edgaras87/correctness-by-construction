@@ -2,12 +2,12 @@
 
 <!-- The Record Stub ships the pure form. The Plan Steps below are
      placeholders that show it: a goal, and a Plan Step Gate of facts
-     that can be checked. At birth the Pure Seed replaces the region
+     that can be checked. At birth the Maintainer Repo replaces the region
      between the STEPS markers with the full sequence of Plan Steps from a
-     playbook the Concept Deliverer keeps. The playbook itself is not delivered. A project born
+     playbook the Maintainer Repo keeps. The playbook itself is not delivered. A Backend Repo born
      without a playbook fills the placeholders in place. Either way the two STEPS markers stay:
      they are what makes the swap re-runnable.
-     Born from the Backend Kit's Record Stub for the plan: this repo's
+     Born from the Backend Kit's Record Stub for the plan: this Backend Repo's
      own from birth, never a Kit Copy. Why its form is as it is:
      records, in CBC backend design, kept in the Maintainer Repo. -->
 
@@ -54,7 +54,7 @@ Gate: TBD — depends on <decision that unlocks it>.
 
 Now: <where the Plan Step stands, one line>
 Gate:
-- [ ] <the facts that make this project done or shipped>
+- [ ] <the facts that make this Backend Repo done or shipped>
 Notes:
 
 <!-- STEPS-END -->

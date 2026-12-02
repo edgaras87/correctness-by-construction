@@ -5,7 +5,7 @@ Status: Accepted
 
 ## Context
 
-Significant decisions will be made throughout this project: what to
+Significant decisions will be made throughout this Backend Repo: what to
 use, where a boundary falls, what to build and what to take, what a
 term means. Without a record, the *why* is lost:
 debates recur, and future maintainers can't distinguish deliberate choices
@@ -38,6 +38,6 @@ decision time.
 
 <!-- The form of the next ADR: copy this file, bump the number,
      replace every section. Keep it under one page.
-     Born from the Backend Kit's Record Stub for the decisions: this repo's
+     Born from the Backend Kit's Record Stub for the decisions: this Backend Repo's
      own from birth, never a Kit Copy. Why its form is as it is:
      records, in CBC backend design, kept in the Maintainer Repo. -->

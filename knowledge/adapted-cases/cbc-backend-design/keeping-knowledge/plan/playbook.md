@@ -1,12 +1,12 @@
 <!--
-What it is: the playbook, the Plan Steps every Backend Repo starts from, from the first to the last, and the Plan Step Form they keep. It is never shipped as a file: at birth the Pure Seed copies it from The Plan Step Form down into a Backend Repo's PLAN.md, and this header stays here.
+What it is: the playbook, the Plan Steps every Backend Repo starts from, from the first to the last, and the Plan Step Form they keep. It is never shipped as a file: at birth the Maintainer Repo copies it from The Plan Step Form down into a Backend Repo's PLAN.md, and this header stays here.
 What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md §4, The playbook.
 What stands on it: delivery/installs/pure-seed.md, which fills a Backend Repo's plan from it; and each Backend Repo's PLAN.md, whose "Steps from:" comment names the Kit Version its Plan Steps came at.
 How it is edited: each lesson a Backend Repo's retrospective sends lands here, this file its one copy (ADR-0007), as one of three: a changed Plan Step Gate, a new Plan Step, or a line under a Plan Step's Known already. CBC Framing's and Release's lessons go in this playbook's own copies of those Plan Steps.
 Its story: the devlog and this file's git log: the parent it replaced (ADR-0016), and the CBC Runs its Plan Steps were harvested from (ADR-0011).
 -->
 
-# Playbook: CBC Run — pure
+# Playbook: Backend Repo — pure
 
 ## The Plan Step Form
 
@@ -17,7 +17,7 @@ Its story: the devlog and this file's git log: the parent it replaced (ADR-0016)
      in the Maintainer Repo. -->
 
 ```markdown
-## Step <n>: <title>  (<the Agent Skill or Approach on Trial it runs, if any>)    [ ]
+## Step <n>: <title>  (<the Agent Skill it runs, if any>)    [ ]
 
 Goal: <one sentence: what is true when this Plan Step is done>
 Now: <where the Plan Step stands, one line>
@@ -32,9 +32,8 @@ Notes: <opened <date>; its stages, if it runs no Agent Skill; what the
 
 **The Now line names the stage the Plan Step is in, and changes when
 it enters a new one, not at every commit.** A Plan Step that runs
-an Agent Skill uses its Agent Skill Stages, and one that runs an
-Approach on Trial uses its Approach on Trial Stages. A Plan Step with
-neither splits its work into a few stages when it opens, and lists
+an Agent Skill uses its Agent Skill Stages. A Plan Step with none
+splits its work into a few stages when it opens, and lists
 them in its Notes.
 Two examples:
 
@@ -59,7 +58,7 @@ the branch is cut is not on it.
 - [ ] The Plan Step's branch `<branch>` is cut from main, and the Plan Step
       has not been worked anywhere else.
 - [ ] This Plan Step Gate was written before the work started.
-- [ ] The Plan Step's Work Approach is known: the Agent Skill it runs, or
+- [ ] How the Plan Step's work is done is known: the Agent Skill it runs, or
       stages from earlier work, listed in its Notes. If none, the Plan
       Step covered it, as the cover-new-work Agent Skill says.
 
@@ -95,7 +94,7 @@ come in its Project Brief, never here.
 - [ ] Every commit on `<branch>` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (the Concept Deliverer's knowledge/backbone-ideas/commit-messages.md
+      (the Maintainer Repo's knowledge/backbone-ideas/commit-messages.md
       §3, *The subject*).
 - [ ] No commit straddles agent and project paths
       (`.claude/skills/commit-messages/SKILL.md`, *The agent's own files*).
@@ -108,7 +107,7 @@ come in its Project Brief, never here.
 - [ ] The Plan Step reached main by fast-forward from `<branch>`, on the
       reviewer's word.
 
-The records item asks for an outcome. A CBC Run may write a script
+The records item asks for an outcome. This Backend Repo may write a script
 that checks it and run it at every close. How a difference with an Output Shape is settled is the shapes-lifecycle Agent Rule's
 (`.claude/rules/shapes-lifecycle.md` §3, *A difference at the close*).
 
@@ -211,10 +210,10 @@ Notes:
 ## Step N-2: Retrospective  (retrospective)    [ ]
 
 Goal: two things are true:
-- every lesson the next CBC Run should act on is a decision in
-  RETRO.md, with an example from this CBC Run and the place it
+- every lesson the next Backend Repo should act on is a decision in
+  RETRO.md, with an example from this Backend Repo and the place it
   lands;
-- what only the next CBC Run can check is listed, each with the
+- what only the next Backend Repo can check is listed, each with the
   Plan Step that judges it.
 Now:
 Gate:
@@ -225,7 +224,7 @@ decides is the retrospective Agent Skill's.
 ## Step N-1: Apply the retrospective  (apply-retrospective)    [ ]
 
 Goal: two things are true:
-- this CBC Run hands over what its retrospective showed could be
+- this Backend Repo hands over what its retrospective showed could be
   better, where that changes how its records read and not what it
   proved;
 - RETRO.md says what happened to each decision.
@@ -248,7 +247,7 @@ Known already:
 - Release's own lessons added to RETRO.md, as decision blocks
   (`.claude/skills/retrospective/SKILL.md`, Stage 2, item 4).
 
-Checked here, each unless this CBC Run records its own exclusion:
+Checked here, each unless this Backend Repo records its own exclusion:
 - monitoring and alerts in place;
 - deploy and rollback documented and tried once.
 

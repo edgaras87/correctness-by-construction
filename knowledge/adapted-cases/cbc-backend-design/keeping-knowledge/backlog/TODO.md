@@ -21,7 +21,7 @@
      or declined, and the verdict goes with the work. When an item
      changes, rewrite it true for today. Never stack a dated update on
      it: the change's story is the devlog's.
-     Born from the Backend Kit's Record Stub for the backlog: this repo's
+     Born from the Backend Kit's Record Stub for the backlog: this Backend Repo's
      own from birth, never a Kit Copy. Why its form is as it is:
      records, in CBC backend design, kept in the Maintainer Repo. -->
 

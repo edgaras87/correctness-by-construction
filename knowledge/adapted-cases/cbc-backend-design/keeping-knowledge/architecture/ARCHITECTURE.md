@@ -6,7 +6,7 @@
      by Invariant Slice: an Invariant Slice's close adds or changes rows
      in Invariants, never a paragraph. How the Invariant Slice got there
      is its Invariant Slice Record's.
-     Born from the Backend Kit's Record Stub for the architecture: this repo's
+     Born from the Backend Kit's Record Stub for the architecture: this Backend Repo's
      own from birth, never a Kit Copy. Why its form is as it is:
      records, in CBC backend design, kept in the Maintainer Repo. -->
 
