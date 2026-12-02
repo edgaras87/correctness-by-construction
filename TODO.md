@@ -199,6 +199,15 @@
         Change, in keeping knowledge §5, question 5, *Knowledge on
         Trial offered back* (2026-12-02, the waiting files' Plan Step,
         decision 13).
+      - a Plan Step that empties a shipped folder runs the Pure Seed
+        whole into a scratch folder, not only its copy lines: with
+        delivered-copies gone the container made no `.claude/rules/`,
+        and the second seed commit failed, found only by the whole run
+        (2026-12-02, the waiting files' Plan Step, stage 6).
+      - when a text goes, the opening greps the names it defined, not
+        only its path: 32 lines named delivered-copies, and 3 more
+        rested on its section *To the deliverer*, found only at stage 4
+        (2026-12-02, the same Plan Step).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
@@ -697,8 +706,7 @@
         Record Stubs, Entry File and scratch space README, and the 6
         hygiene files;
       - shipped from `delivery/`, none with the header: the
-        container's 4 files once the delivered-copies Agent Rule goes,
-        the method's and the stack's glossaries, and the 5 concept
+        container's 4 files, the method's and the stack's glossaries, and the 5 concept
         chapters; and the playbook's Plan Steps, filled into the plan.
       Trigger: the close of the Plan Step "Bring the Backend Kit's
       waiting files to Change's way"; done before the first Backend

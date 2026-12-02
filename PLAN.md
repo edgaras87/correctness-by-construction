@@ -150,7 +150,7 @@ delivered-copies Agent Rule and the Foundation Line are gone, and
 every file that rested on them follows. A birth installs Change's two
 Adapted Cases, the Backend Kit's Defined Terms and
 `.claude/kit-version.md`.
-Now: stage 1, the opening.
+Now: stage 9, the close.
 Gate:
 
 **At the opening.**
@@ -165,16 +165,16 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] `delivery/container/.claude/rules/delivered-copies.md` is gone.
+- [x] `delivery/container/.claude/rules/delivered-copies.md` is gone.
       No Living Text names it, or the delivered-copies Agent Rule, but
       history and this Plan Step, by `git grep`. The approach-drafting
-      Approach on Trial points at change-a-kit-copy (decision 6).
-- [ ] No file in the repo carries a `foundation:` line, by `git grep`.
-      The lines of decision 9's table follow, each as decided there.
-- [ ] No Agent Skill Template points at delivered-copies; each still
+      Approach on Trial points at change-a-kit-copy (decision 6). (2026-12-02, `fe47bab5` and `5891ed9b`; by `git grep`, only history, this Plan Step, TODO's dated Ideas, and `temp/` drafts, left as with the exchange manual)
+- [x] No file in the repo carries a `foundation:` line, by `git grep`.
+      The lines of decision 9's table follow, each as decided there. (2026-12-02, `2044f667` and `868530e1`)
+- [x] No Agent Skill Template points at delivered-copies; each still
       says copy and fill. The spring-boot and postgres-setup
       walkthroughs hold the off-template steps where they are used.
-      infra-establish's understanding text §3 says why (decision 2).
+      infra-establish's understanding text §3 says why (decision 2). (2026-12-02, `babfd477`)
 - [-] ~~Every file under `knowledge/adapted-cases/` carries the Backend
       Kit's header, but the 15 a Backend Repo owns from birth: the 9
       Record Stubs, Entry File and scratch space README, and the 6
@@ -182,76 +182,79 @@ Gate:
       the header and change-a-kit-copy's `paths:` at each later move
       (decision 3).~~ (struck at stage 2, with decision 3; moved to
       TODO's "Tell a Kit Copy by a list of the Backend Kit's files, not by headers")
-- [ ] TODO's "Tell a Kit Copy by a list of the Backend Kit's files, not by headers" names every file a birth ships without the Backend Kit's
-      header, with its count by script (decision 3).
-- [ ] change-a-kit-copy's `paths:` include `.claude/defined-terms.md`,
+- [x] TODO's "Tell a Kit Copy by a list of the Backend Kit's files, not by headers" names every file a birth ships without the Backend Kit's
+      header, with its count by script (decision 3). (2026-12-02, `6cae60f1`)
+- [x] change-a-kit-copy's `paths:` include `.claude/defined-terms.md`,
       and its understanding text holds no open point on where the
       Defined Terms sit. The Entry File's Record Stub names the path
       once. Every Defined Term the Kit Copies use has an entry in the
-      terms text, by script (decision 4).
-- [ ] deliver-the-kit-update's open point on where each kind of file
+      terms text, by script (decision 4). (2026-12-02, `c2dfe2ac` and `e3fcae70`; by script, every Defined Term in Change's two Adapted Cases and in the lines this Plan Step added has an entry)
+- [x] deliver-the-kit-update's open point on where each kind of file
       lands has its trigger TODO's "Tell a Kit Copy by a list of the Backend Kit's files, not by headers", and its input the Pure Seed's copy
-      lines (decision 5).
-- [ ] The Decisions Log's Record Stub holds no birth entry, and no
+      lines (decision 5). (2026-12-02, `a155d9a9`)
+- [x] The Decisions Log's Record Stub holds no birth entry, and no
       Delivery Pin or Read-Through Commit. The backlog's Record Stub
       has no *To the deliverer*. The scratch space README says a Kit
       Update arrives in `temp/`, taken by the take-the-kit-update Agent
       Skill. The Entry File's Record Stub points at change-a-kit-copy,
-      and points nowhere in the Maintainer Repo (decision 7).
-- [ ] The establishment walk's Stage 4 no longer offers a reference
-      under *To the deliverer* (decision 7; found at the opening).
-- [ ] The playbook's retrospective Plan Step names no CBC Run Ask
-      (decision 12).
-- [ ] The container's glossary has none of its 6 entries named in
+      and points nowhere in the Maintainer Repo (decision 7). (2026-12-02, `e3fcae70`)
+- [x] The establishment walk's Stage 4 no longer offers a reference
+      under *To the deliverer* (decision 7; found at the opening). (2026-12-02, `e3fcae70`)
+- [x] The playbook's retrospective Plan Step names no CBC Run Ask
+      (decision 12). (2026-12-02, `e3fcae70`)
+- [x] The container's glossary has none of its 6 entries named in
       decision 8, and its 4 changed entries read as decided there. The
-      three glossaries' headers point at change-a-kit-copy (decision 8).
-- [ ] take-the-kit-update's item 4 gives the form of
+      three glossaries' headers point at change-a-kit-copy (decision 8). (2026-12-02, `fe47bab5`)
+- [x] take-the-kit-update's item 4 gives the form of
       `.claude/kit-version.md`: `Kit Version: <commit>` and
-      `Version Snapshot: <commit>` (decision 10).
-- [ ] `delivery/installs/pure-seed.md` copies Change's two Adapted
+      `Version Snapshot: <commit>` (decision 10). (2026-12-02, `c2dfe2ac`; the label written `Version snapshot`, as Change writes it)
+- [x] `delivery/installs/pure-seed.md` copies Change's two Adapted
       Cases and the terms text, and writes `.claude/kit-version.md`
       with the full commit hash, all in the second seed commit. It
       fills no Decisions Log placeholder. Its copy lines, run into a
       scratch folder, land each file identical to its source. Its step
-      6 check and step 7 prompt name what it now copies (decision 10).
-- [ ] `delivery/README.md` and `ARCHITECTURE.md` say nothing this Plan
-      Step makes untrue; the plural "convention Agent Rules" is gone.
-- [ ] TODO's birth item's Idea on the step 6 check names Change's two
+      6 check and step 7 prompt name what it now copies (decision 10). (2026-12-02, `76ada18c`; run whole into a scratch folder: four seed commits, each new file identical to its source)
+- [x] `delivery/README.md` and `ARCHITECTURE.md` say nothing this Plan
+      Step makes untrue; the plural "convention Agent Rules" is gone. (2026-12-02, `15575ab1` and `31418780`)
+- [x] TODO's birth item's Idea on the step 6 check names Change's two
       Adapted Cases and the terms text. The map's rows for
-      delivered-copies and the Pure Seed say what happened.
-- [ ] The layers of knowledge, in keeping knowledge, and the two Change
-      texts say nothing this Plan Step makes untrue.
-- [ ] `CHANGELOG.md` is unchanged: no entry (decision 11).
+      delivered-copies and the Pure Seed say what happened. (2026-12-02, `15575ab1`)
+- [x] The layers of knowledge, in keeping knowledge, and the two Change
+      texts say nothing this Plan Step makes untrue. (2026-12-02, read; nothing untrue, nothing changed)
+- [x] `CHANGELOG.md` is unchanged: no entry (decision 11). (2026-12-02, by `git diff`)
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves. (2026-12-02, by script: every miss is a path in a Backend Repo or a dated line)
+- [x] Every ADR a record cites exists. (2026-12-02, by script: 36 cited, none missing)
+- [x] Each pair of copies agrees, such as the worked example in the
+      cbc-framing Agent Skill and in the cbc-slice Agent Skill. (2026-12-02, by `cmp` and `diff`: the worked examples, and the approach-drafting Approach on Trial with the container's)
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `waiting-files-2026-12-02` follows the commit-messages Agent Skill.
+      about something the Plan Step changed. (2026-12-02, by `grep` of the lines added; TODO's new item's "once the delivered-copies Agent Rule goes" fixed at the close)
+- [x] New and changed text meets `.claude/rules/writing.md`. (2026-12-02)
+- [x] Every commit on `waiting-files-2026-12-02` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*). (2026-12-02, by script: 14 subjects from `5c5af1f7` exclusive to `31418780`, longest 70, none past 70)
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*). (2026-12-02, by script over the same 14)
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*). (2026-12-02: each is placed, as the Notes say)
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept. (2026-12-02, on the
+      reviewer's word: two Ideas on TODO's rewrite item, the Pure Seed
+      run whole when a shipped folder empties, and a going text's
+      defined names grepped at the opening)
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*). (2026-12-02: unchanged, each line passes)
+- [x] Each Approach on Trial the Plan Step drafted or used has this
       use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
+      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*). (2026-12-02: none drafted or used)
 
 Notes: opened 2026-12-02, the twenty-seventh Plan Step of TODO's
 "Rewrite today's Maintainer Repo into the layers model, by the map".
@@ -412,3 +415,10 @@ Stages:
    map, the layers text and the Change texts;
 9. the close.
 Noticed for other ideas:
+- the container holds no `.claude/skills` or `.claude/rules` since
+  delivered-copies went, so the Pure Seed's step 2 finds neither:
+  placed in TODO's birth item, its Idea on step 2 (`15575ab1`);
+- the approach-drafting Approach on Trial's hand-over under *To the
+  deliverer*: placed in TODO's rewrite item (decision 13, `f893eb5c`);
+- the playbook's retrospective goal on CBC Run Asks: placed, decision
+  12 (`e3fcae70`).
