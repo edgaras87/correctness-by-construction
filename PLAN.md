@@ -177,8 +177,10 @@ Gate:
       lands in `.claude/`, since the root is the app's; the playbook's
       Plan Steps are filled into `PLAN.md`, and no playbook file is
       delivered; `concept/` lands at `docs/concept/`; a Backend Repo on
-      another stack takes none of the stack's Agent Skills. Its header
-      names the Pure Seed as what stands on it.
+      another stack takes none of the stack's Agent Skills.
+      ~~Its header names the Pure Seed as what stands on it.~~ Struck:
+      the Pure Seed is a source of birth's idea, never built on it
+      (decision 3).
 - [ ] No new Defined Term, or each one searched for a collision and
       defined at the highest layer it holds (the defined-terms Agent
       Rule, rules 4 and 5).
@@ -262,7 +264,16 @@ Decisions:
    birth arrow: birth is keeping knowledge's own, layer 3 to layer 4
    (Change, in keeping knowledge §2, *The arrows*). The Pure Seed
    stays at `delivery/installs/pure-seed.md`: moving it changes 13
-   pointers for a file the birth removes.
+   pointers for a file the birth removes. Agreed by the reviewer;
+3. on the reviewer's word: neither Change text names the Pure Seed as
+   what stands on it. It was not written from Change: Change takes
+   birth's idea from it, so it is a first source. The birth's Agent
+   Skill joins the headers when it is written;
+4. on the reviewer's word: birth stays a section of Change, not an
+   idea of its own, as the map's §10 has it. Change already names
+   birth among its arrows; an idea of its own would need a Backbone
+   Idea above it, and none holds birth. It becomes one if birth grows
+   rules apart from change, such as choosing among several kits.
 Its stages:
 1. the opening;
 2. Change, in keeping knowledge: the birth section, renumbered

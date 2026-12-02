@@ -64,7 +64,7 @@ An Output Shape the Backend Kit holds carries its illustrations from the Backend
 
 ## 5. A Backend Repo's own Output Shapes
 
-A Backend Repo writes its own Output Shapes from its own outputs (`knowledge/backbone-ideas/output-shapes.md` §3, *How an Output Shape is written*). An Output Shape it wrote is its own, and stays in it (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §3, *What it sends*). When the Maintainer Repo takes one into its layers, it takes its skeleton and leaves its illustrations (`knowledge/backbone-ideas/output-shapes.md` §6, *Its two layers*). How it finds one is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §5, *Open questions*, question 5).
+A Backend Repo writes its own Output Shapes from its own outputs (`knowledge/backbone-ideas/output-shapes.md` §3, *How an Output Shape is written*). An Output Shape it wrote is its own, and stays in it (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §3, *What it sends*). When the Maintainer Repo takes one into its layers, it takes its skeleton and leaves its illustrations (`knowledge/backbone-ideas/output-shapes.md` §6, *Its two layers*). How it finds one is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §6, *Open questions*, question 5).
 
 **Rules:**
 

@@ -50,7 +50,7 @@ A Backend Repo coins Defined Terms of its own as it works: CBC Framing names the
 
 So a Backend Repo keeps a terms text of its own, as the names of the Backend Kit's own work have the Backend Kit's terms text for their home. It is born as a Record Stub, in the form of the Backend Kit's terms text, and is the Backend Repo's own from then on.
 
-Whether the Maintainer Repo takes such a Defined Term into its layers is not this document's. A Backend Repo hands nothing over for its own texts (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §3, *What it sends*), and how the Maintainer Repo finds them is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §5, *Open questions*, question 5).
+Whether the Maintainer Repo takes such a Defined Term into its layers is not this document's. A Backend Repo hands nothing over for its own texts (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §3, *What it sends*), and how the Maintainer Repo finds them is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §6, *Open questions*, question 5).
 
 **Rules:**
 

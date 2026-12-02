@@ -41,7 +41,7 @@ Work no Kit Copy and no text of its own covers gets the Backend Repo's own Adapt
 
 ## 3. What it sends
 
-The Backend Repo sends nothing for its own Adapted Case. It stays in the Backend Repo. How the Maintainer Repo finds it, and takes it into its layers, is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §5, *Open questions*, question 5).
+The Backend Repo sends nothing for its own Adapted Case. It stays in the Backend Repo. How the Maintainer Repo finds it, and takes it into its layers, is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §6, *Open questions*, question 5).
 
 **Rules:**
 

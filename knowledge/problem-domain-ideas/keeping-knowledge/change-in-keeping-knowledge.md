@@ -8,11 +8,12 @@ Its place in the repo: knowledge/problem-domain-ideas/keeping-knowledge/ (ADR-00
 Where it started: the layers document's §4, How knowledge moves, moved here whole, with the Defined Terms of a change's travel and the open questions on change (ADR-0088).
 Its first sources, input and not rules:
 - temp/common-ground/backend-repo-change-simulation.md, the six parts and depths, and how each rule was chosen;
-- temp/common-ground/common-ground-problem.md §2.1 and §3.
+- temp/common-ground/common-ground-problem.md §2.1 and §3;
+- for §4, the Pure Seed's opening, delivery/installs/pure-seed.md, and the delivery's Local Map, delivery/README.md, in git at 1c422286.
 How it is edited: §3's picture is checked at every change against §3's table of parts and §3.7's table of cases.
 -->
 
-This document is Change in the Maintainer Repo's Problem Domain: the arrows between the Maintainer Repo and the Backend Repos, how a Copy Change travels them, and the Maintainer Repo's own lessons. What a change is, and the rules every change keeps, are Change's (`knowledge/backbone-ideas/change.md`). Where each layer is kept, and what the Backend Kit holds, are the layers document's: the layers of knowledge, in keeping knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`).
+This document is Change in the Maintainer Repo's Problem Domain: the arrows between the Maintainer Repo and the Backend Repos, how a Copy Change travels them, a birth, and the Maintainer Repo's own lessons. What a change is, and the rules every change keeps, are Change's (`knowledge/backbone-ideas/change.md`). Where each layer is kept, and what the Backend Kit holds, are the layers document's: the layers of knowledge, in keeping knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`).
 
 ## 1. Its Defined Terms
 
@@ -50,7 +51,7 @@ Borrowed:
 ## 2. The arrows
 
 - **adapt,** **lesson** and **set apart,** between layers 1, 2 and 3: as Change has them (`knowledge/backbone-ideas/change.md` §4, *The arrows*). A lesson, or a part set apart, can come from the Backend Kit's Adapted Cases or from the Maintainer Repo's own.
-- **birth,** layer 3 to layer 4: a new Backend Repo receives Kit Copies of the Backend Kit, at one Backend Kit Version.
+- **birth,** layer 3 to layer 4: a new Backend Repo receives Kit Copies of the Backend Kit, at one Backend Kit Version (§4).
 - **Kit Update,** layer 3 to layer 4: a Backend Kit Update (the layers document's §3) brings a Backend Repo's Kit Copies to a newer Backend Kit Version. The Backend Repo takes it by its own Kit Copy of the Adapted Case for taking a Kit Update.
 - **Copy Change, read back,** layer 4 to layer 3: a Backend Repo changes a Kit Copy and records why. The Maintainer Repo reads it back and judges it against the Adapted Case the Kit Copy came from.
 - **adapt,** **lesson** and **set apart,** between layer 2 and layer 4, for the Maintainer Repo's own Adapted Cases: they are written from its Problem Domain Ideas, and its lessons, and the parts it sets apart, go up to them (`knowledge/backbone-ideas/change.md` §4, *The arrows*).
@@ -297,25 +298,50 @@ New text of the Backend Repo's own is not a case here. It comes from no Kit Copy
 - **a verdict sent down:** a verdict the Backend Repo would act on: unsound, misread, or a proposal that did not hold. In the case worked, every Copy Change is taken, and the Kit Update brings it back with the lesson as its why. A proposal that did not hold is cleared with its Change Record at the Update Take, and the human already decided it when it judged Copy Changes (§3.3). Today's exchange sent every verdict, in its Delivery Note (`docs/conventions/exchange/` §6.5, *Verdicts*, in git at `cd521300`). Its trigger: the first Copy Change the Backend Kit does not take, or a Backend Repo that needs a verdict it was not sent.
 
 **Other sources.** A Copy Change is one source of new knowledge. Others exist, and are not yet taken into account here, each left on purpose until Change is finished:
-- a lesson found in the Maintainer Repo's own work (§4). Its start may differ (`TODO.md`, the item "Simulate depth c, then bring the Change idea to it");
-- a Backend Repo's own new text (§5, question 5);
+- a lesson found in the Maintainer Repo's own work (§5). Its start may differ (`TODO.md`, the item "Simulate depth c, then bring the Change idea to it");
+- a Backend Repo's own new text (§6, question 5);
 - new knowledge from the human.
 
-Birth stays outside, as the start: it gives a Backend Repo its first Kit Copies and its *settled snapshot* (§3.2).
+Birth stays outside, as the start: it gives a Backend Repo its first Kit Copies and its *settled snapshot* (§3.2; §4).
 
-## 4. The Maintainer Repo's lessons
+## 4. A birth
+
+A birth gives a new Backend Repo its start: the files of the Backend Kit it takes, at one Kit Version, all at once. The birth delivers, and decides nothing. The Backend Repo's agent finishes it.
+
+**What arrives.** Each file of the Backend Kit arrives as one of two kinds:
+- a Kit Copy stays the Backend Kit's. The Backend Repo changes it only by a Copy Change (§3.1), and each Kit Update brings it at a newer Kit Version (§3.6);
+- a file of the Backend Repo's own, such as a record's form, is the Backend Repo's from birth. No Kit Update carries it again (§3.5, *Open*).
+
+**All at once.** Every file it takes arrives at birth, even one first used much later. So every Kit Copy stands at one Kit Version.
+
+**What the birth writes.** Only what needs no judgment:
+- the birth dates and the working name, in the files that ask for them;
+- the list of Kit Copies, `.claude/kit-version.md`: the Kit Version, and the path of each Kit Copy the birth delivered (§3.6, *At the Update Take, in order*, item 4). It is written, never copied.
+
+Then the Maintainer Repo writes the Backend Repo's row in the Repo Register, its *settled snapshot* set to the start (§3.2).
+
+**What it leaves out.** Everything comes from the Maintainer Repo alone. Nothing comes from another Backend Repo, and nothing holds an earlier Backend Repo's conclusions. A record's form arrives empty, with no entry of the Maintainer Repo's own. A Kit Copy arrives without its footer of the Maintainer Repo's decisions, which the Backend Repo cannot open.
+
+**The agent finishes it.** The Backend Repo's agent reads everything that arrived, and makes it a working project: its own arrangement, its records filled, and its first Plan Step closed at its gate. It chooses its own order of commits, and can say why each is so. That work takes more than one commit, so it is a Commit Set (`knowledge/backbone-ideas/commit-sets.md` §2, *What a Commit Set is*).
+
+**Its Adapted Case.** The Maintainer Repo's own, for making a birth. It holds this part's own steps, and why each is so.
+
+**Open:**
+- a birth that delivers part of the Backend Kit, such as to a Backend Repo on another stack. Its list of Kit Copies holds what was delivered, and a Kit Update carries every Kit Copy (§3.5). Still to decide then: whether a new Backend Kit file goes to such a Backend Repo, and that no Kit Copy points at one not delivered. Its trigger: the first project that wants part of the Backend Kit.
+
+## 5. The Maintainer Repo's lessons
 
 A lesson from the Maintainer Repo's own work starts in layer 4. Since that work is done by its own Adapted Cases, kept with it, the lesson changes its own Adapted Case at once. It is then judged as a Copy Change read back is, by whether the idea above already holds it and how high it is true, and goes up the arrow *lesson* as far as it holds (§3.3). If it reaches layer 1, it comes down the arrow *adapt*, to the Backend Repos' Adapted Cases too, and reaches Backend Repos by a Kit Update.
 
 It has no Read Copy Changes, Deliver the Kit Update or Take the Kit Update of its own: nothing crosses between repos until a Kit Update carries it to a Backend Repo.
 
 
-## 5. Open questions
+## 6. Open questions
 
 None is answered by the text above. Each is answered when work reaches it: its answer goes into the text above, and the question leaves this list.
 
 1. **A name for the movement:** what runs from a Copy Change to the Update Take of the next Kit Update, as one thing (§3), so the simulation can name it.
 2. **Where Judge Copy Changes sits:** §3 puts it at layer 3, since a Copy Change is judged against the Adapted Case its Kit Copy came from. The sources say only that it runs in the Maintainer Repo.
 3. **Depth d and the layer above:** which other texts are checked for a loss in narrowing that Judge Copy Changes finds, and whether the idea above is reworded clearer when several lost the same part. Its first guess and its trigger are §3.3's, under *Open*.
-4. **When a change is judged:** a Backend Repo's Copy Change is judged before it reaches layer 3 (§3). The Maintainer Repo's own change reaches its own Adapted Case at once, and is judged after (§4). Does the difference matter? The change work answers it.
+4. **When a change is judged:** a Backend Repo's Copy Change is judged before it reaches layer 3 (§3). The Maintainer Repo's own change reaches its own Adapted Case at once, and is judged after (§5). Does the difference matter? The change work answers it.
 5. **A Backend Repo's own new text:** a Backend Repo writes its own Adapted Case for work no Kit Copy covers, and hands nothing over (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §3, *What it sends*). It is not a Copy Change, so the arrow *Copy Change, read back* does not carry it, and the picture has no arrow that does. How does the Maintainer Repo find it, and take it into its layers? The change work answers it, when the simulation takes its other sources.

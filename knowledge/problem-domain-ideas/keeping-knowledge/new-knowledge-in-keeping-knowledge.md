@@ -43,7 +43,7 @@ The Maintainer Repo writes new knowledge into the layer it holds for (`knowledge
 
 ## 3. A Backend Repo's own
 
-A Backend Repo writes its own Adapted Case for work no Kit Copy covers (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §2, *Its own Adapted Case*). It is no Kit Copy, so a Look for Lessons does not read it as a Copy Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes*). How the Maintainer Repo finds it and takes it into its layers is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §5, *Open questions*, question 5).
+A Backend Repo writes its own Adapted Case for work no Kit Copy covers (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §2, *Its own Adapted Case*). It is no Kit Copy, so a Look for Lessons does not read it as a Copy Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes*). How the Maintainer Repo finds it and takes it into its layers is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §6, *Open questions*, question 5).
 
 ## 4. Open questions
 
