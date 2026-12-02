@@ -50,7 +50,7 @@ The Problem Domain Idea searches every text a new Defined Term may be read with 
 
 **Rules:**
 
-- Before a Defined Term is defined, its bold mark is searched for under `knowledge/` and `.claude/understanding/`, and its words in `docs/glossary.md` and the delivered Glossary Names, `delivery/*/docs/glossary/`.
+- Before a Defined Term is defined, its bold mark is searched for under `knowledge/` and `.claude/understanding/`, and its words in `docs/glossary.md`.
 - A hit that is not a listed twin is a collision, and one of the two names changes.
 
 ## 5. Why a Paths Rule
