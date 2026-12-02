@@ -1599,6 +1599,23 @@
       Trigger: a CBC Run first writing public docs beyond its README.
       See: devlog 2026-08-30 (doc projection checked).
 
+- [ ] Decide whether our own Agent Skills and Agent Rules keep their
+      line pointing at their understanding text (2026-12-02, the
+      reviewer).
+      Context: 11 of them point at their understanding text, by
+      `git grep` on 2026-12-02: in their body, such as "Why each
+      stage is so: `.claude/understanding/read-copy-changes.md`", or
+      in a top comment. The Backend Kit's 15 Instruction Texts lost
+      theirs: a pointer is read at every load and needed only at a
+      change, and change-a-kit-copy, which loads at that moment, says
+      where the Adapted Understanding Text sits by its name. Here no
+      rule loads when one of our own Adapted Cases changes, so the
+      naming would need another loaded text to say it.
+      Trigger: the next Plan Step that changes how our own Agent
+      Skills or Agent Rules open.
+      See: devlog 2026-12-02, the Kit Copy list's Plan Step, its
+      decision 8.
+
 ## Known issues (deferred deliberately — each entry: what, why accepted, when to revisit)
 
 - The postgres image tag floats (2026-08-28). The infra-establish Agent
