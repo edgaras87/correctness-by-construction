@@ -5,7 +5,7 @@ What it is: a Problem Domain Idea of CBC backend design, the Backend Repos' Prob
 What it stands on: knowledge/backbone-ideas/records.md, the Backbone Idea it is adapted from. It adapts that document, and never retells it.
 What stands on it: the Backend Kit's Adapted Cases for the records, the Record Stubs and the playbook, and for the scratch space, its README.
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
-Its first sources, input and not rules: the project-recording manual, docs/conventions/project-recording/README.md, deleted on 2026-11-27, its last state in git at 3bb95746: What this is made usable as; The seats, The CBC Run's seat, and its items 4 to 6; §2.4, §3.3, §3.4, §7.5, §8.1, §8.4 and §9; the records' exception, docs/conventions/exchange/README.md §2.4, its last state in git at cd521300.
+Its first sources, input and not rules: the project-recording manual, docs/conventions/project-recording/README.md, deleted on 2026-11-27, its last state in git at 3bb95746: What this is made usable as; The seats, The CBC Run's seat, and its items 4 to 6; §2.4, §3.3, §3.4, §7.5, §8.1, §8.4 and §9; the records' exception, docs/conventions/exchange/README.md §2.4, its last state in git at cd521300; for §6's question 1, TODO's item "Decide how much a CBC Run records against what it builds", its last state in git at f83d146b: CBC Run 6 wrote about 3 words of record to 1 of code and tests, and CBC Run 4 about 85 words to a line of main Java.
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
 
@@ -85,4 +85,6 @@ A Backend Repo builds a running system, released in versions, so four records ho
 
 ## 6. Open questions
 
-None is open now. A question joins this list when work meets one, and leaves it once its answer is in the text above.
+None is answered by the text above. Each is answered when work reaches it: its answer goes into the text above, and the question leaves this list.
+
+1. **How much a Backend Repo records:** how much a Backend Repo writes in its records against what it builds, and whether any record is held to a size. Its trigger: the first Backend Repo born from the Backend Kit reaches its look back, which measures it (`knowledge/problem-domain-ideas/cbc-backend-design/looking-back-in-cbc-backend-design.md` §4, *How the look back decides*).

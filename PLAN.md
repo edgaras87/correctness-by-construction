@@ -150,7 +150,7 @@ Backend Kit's `plan/` folder in layer 3. A Backend Repo is born with
 its Plan Steps as before, its plan naming the playbook at the Kit
 Version. Each of its Plan Steps' closes decides the Copy Changes
 made in it.
-Now: stage 4, *At the gate*.
+Now: stage 5, records in CBC backend design §6.
 Gate:
 
 **At the opening.**
@@ -195,7 +195,7 @@ Gate:
       *At the close* for *At the gate*, not at the map. Its §5 holds
       the open question of an Agent Skill for it, its trigger the
       first gate where the item is not enough (decision 4).
-- [ ] Records, in CBC backend design §6 holds the open question of how
+- [x] Records, in CBC backend design §6 holds the open question of how
       much a Backend Repo records against what it builds, CBC Runs 4
       and 6's numbers its reason, its trigger the first Backend Repo's
       retrospective (decision 5).
