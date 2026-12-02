@@ -87,7 +87,7 @@ Plan Step that uses none has only its own items.
 - [ ] Every link and path in the records resolves.
 - [ ] Every ADR a record cites exists.
 - [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+      frame-the-system Agent Skill and in the build-the-next-slice Agent Skill.
 - [ ] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
       about something the Plan Step changed.
@@ -147,7 +147,7 @@ TODO's "Consider renaming five noun-named Agent Skills, and the
 Backend Kit's old words" decides: cbc-framing and cbc-slice carry
 their new names, each old word is retired, renamed or kept with an
 entry, and every Defined Term they use has one.
-Now: stage 2, the word list.
+Now: stage 4, the words applied.
 Gate:
 
 **At the opening.**
@@ -204,7 +204,7 @@ governs the renamed folders and files. The own items stand alone.
 - [ ] Every link and path in the records resolves.
 - [ ] Every ADR a record cites exists.
 - [ ] Each pair of copies agrees, such as the worked example in the
-      cbc-framing Agent Skill and in the cbc-slice Agent Skill.
+      frame-the-system Agent Skill and in the build-the-next-slice Agent Skill.
 - [ ] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
       about something the Plan Step changed.
