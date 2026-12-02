@@ -67,7 +67,7 @@ hygiene_dir="$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/keeping-
 cp "$hygiene_dir"/.gitignore "$hygiene_dir"/.gitattributes \
    "$hygiene_dir"/.editorconfig "$new_project_dir"/
 records_dir="$deliverer_dir"/knowledge/adapted-cases/cbc-backend-design/keeping-knowledge
-mkdir -p "$new_project_dir"/devlog "$new_project_dir"/docs/adr "$new_project_dir"/temp
+mkdir -p "$new_project_dir"/.claude "$new_project_dir"/devlog "$new_project_dir"/docs/adr "$new_project_dir"/temp
 cp "$records_dir"/readme/README.md "$records_dir"/architecture/ARCHITECTURE.md \
    "$records_dir"/changelog/CHANGELOG.md "$records_dir"/backlog/TODO.md \
    "$records_dir"/plan/PLAN.md "$new_project_dir"/
@@ -83,7 +83,7 @@ sed -i "s/^## <YYYY-MM-DD>/## $(date +%F)/" \
 name=$(basename "$new_project_dir")
 sed -i "s/<working-name>/$name/g" \
     "$new_project_dir"/.claude/CLAUDE.md "$new_project_dir"/README.md
-(cd "$new_project_dir" && find .claude/skills .claude/rules .claude/shapes .claude/approaches-on-trial \
+(cd "$new_project_dir" && find .claude/skills .claude/rules .claude/shapes \
   -name '*.md' -exec python3 -c '
 import re, sys
 for p in sys.argv[1:]:
@@ -136,7 +136,7 @@ hygiene commit.
 git switch -c birth-seed
 
 git add -A
-git commit -m "chore: seed — records and Work Approaches, pin @ $deliverer_pin"
+git commit -m "chore: seed — records, pin @ $deliverer_pin"
 
 # concept/ lands at docs/concept/, the mapping's one exception
 # (docs/conventions/exchange/ §3.3, A group's place in the tree, in git at cd521300).
@@ -193,10 +193,10 @@ for r in one-home writing; do
   cp "$keeping_dir"/$r/understanding.md .claude/understanding/$r.md
 done
 # The two Agent Skills for looking back, retrospective and
-# apply-retrospective, and the visual-comparison, commit-plan and
-# commit-messages Agent Skills are kept among the same Adapted Cases, each
-# with its understanding text.
-for s in retrospective apply-retrospective visual-comparison commit-plan commit-messages; do
+# apply-retrospective, and the visual-comparison, commit-plan,
+# commit-messages and cover-new-work Agent Skills are kept among the same
+# Adapted Cases, each with its understanding text.
+for s in retrospective apply-retrospective visual-comparison commit-plan commit-messages cover-new-work; do
   mkdir -p .claude/skills/$s
   cp "$keeping_dir"/$s/SKILL.md .claude/skills/$s/
   cp "$keeping_dir"/$s/understanding.md .claude/understanding/$s.md
@@ -229,7 +229,7 @@ for line in open(sys.argv[1], encoding="utf-8"):
 PY
 } > .claude/kit-version.md
 # Their footers are stripped, as the container's were in step 2.
-find .claude/skills .claude/rules .claude/shapes .claude/approaches-on-trial \
+find .claude/skills .claude/rules .claude/shapes \
   -name '*.md' -exec python3 -c '
 import re, sys
 for p in sys.argv[1:]:
@@ -287,7 +287,7 @@ nothing when the worktree equals it. It empties the index either
 way. Then:
 
 - Four commits on birth-seed above the hygiene commit: the
-  records and Work Approaches, the concept, the method and stack
+  records, the concept, the method and stack
   Agent Skills with the method's Output Shapes and their Glossary
   Names, the Plan Steps into PLAN. Main at
   the hygiene commit, its log holding nothing else; main's
@@ -328,10 +328,10 @@ never the Concept Deliverer's. Give it this prompt and nothing more:
 This repo was seeded, not born whole. The branch birth-seed
 shows it. It holds one delivery from correctness-by-construction,
 in two halves:
-- first, the records, the container's Work Approaches and the two composed files,
+- first, the records and the two composed files,
   the Entry File and README.md;
-- then docs/concept/, eleven Agent Skills: the method's, the
-  stack's, the two for looking back, visual-comparison, commit-plan, commit-messages and take-the-kit-update; the four Output Shapes and
+- then docs/concept/, twelve Agent Skills: the method's, the
+  stack's, the two for looking back, visual-comparison, commit-plan, commit-messages, cover-new-work and take-the-kit-update; the four Output Shapes and
   their Agent Rule; the one-home, writing and change-a-kit-copy Agent Rules; the Defined Terms and
   .claude/kit-version.md; their Glossary Names, and the Plan Steps in PLAN.
 Every seed commit names that one Delivery Pin. Main holds the

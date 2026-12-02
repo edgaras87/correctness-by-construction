@@ -45,7 +45,7 @@ The birth copies each `rule.md` to `.claude/rules/<name>.md`, and its
 understanding text to `.claude/understanding/<name>.md`.
 
 The Backend Kit's two Agent Skills for looking back, retrospective and
-apply-retrospective, and its visual-comparison, commit-plan and commit-messages Agent Skills are kept in the layers too, each with its
+apply-retrospective, and its visual-comparison, commit-plan, commit-messages and cover-new-work Agent Skills are kept in the layers too, each with its
 understanding text, at
 `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/<name>/`.
 The birth copies each to `.claude/skills/<name>/`, and its
@@ -80,11 +80,11 @@ They are never delivered again
 
 ### 2.2 Pinned copies
 
-- the Container Group's Approach on Trial;
 - the five Agent Skills of the Backend Kit's CBC system design, and
   its 4 Output Shapes, with the shapes-lifecycle Agent Rule;
 - the Backend Kit's two Agent Skills for looking back, and its
-  visual-comparison, commit-plan and commit-messages Agent Skills;
+  visual-comparison, commit-plan, commit-messages and cover-new-work
+  Agent Skills;
 - the Backend Kit's one-home and writing Agent Rules;
 - Change's two Adapted Cases for a Backend Repo, and the Backend
   Kit's Defined Terms;

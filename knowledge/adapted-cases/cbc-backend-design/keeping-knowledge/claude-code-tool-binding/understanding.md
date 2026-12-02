@@ -31,7 +31,6 @@ The facts were checked against Claude Code 2.1.310 on 2026-10-24, by its documen
 | The Entry File | `CLAUDE.md`, at the root or under `.claude/`. The tool reads it at either address as one file. This repo's sits under `.claude/`. |
 | Agent Skills | `.claude/skills/<name>/SKILL.md`, one folder each |
 | Agent Rules | `.claude/rules/<name>.md`. A Paths Rule has a `paths:` list in its frontmatter. |
-| Ways of working not yet proven | `.claude/approaches-on-trial/`, one file each |
 | Output Shapes | `.claude/shapes/` |
 | The Decisions Log | `.claude/decisions.md` |
 | The repo's settings | `.claude/settings.json`, tracked |

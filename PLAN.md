@@ -152,7 +152,7 @@ Backend Kit's. The approach-drafting and approach-evaluation
 Approaches on Trial are gone, and so are the Names Approach on Trial,
 Approach on Trial Stage and Knowledge on Trial, where decisions 4 and
 9 say.
-Now: stage 4, Knowledge on Trial retires.
+Now: stage 5, the Backend Kit's cover-new-work.
 Gate:
 
 **At the opening.**

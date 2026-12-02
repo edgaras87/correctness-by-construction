@@ -85,6 +85,8 @@ The Backend Kit's Adapted Cases, its Defined Terms and its Output Shapes, kept b
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/commit-messages/understanding.md` | `.claude/understanding/commit-messages.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/commit-plan/SKILL.md` | `.claude/skills/commit-plan/SKILL.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/commit-plan/understanding.md` | `.claude/understanding/commit-plan.md` | Kit Copy |
+| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/cover-new-work/SKILL.md` | `.claude/skills/cover-new-work/SKILL.md` | Kit Copy |
+| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/cover-new-work/understanding.md` | `.claude/understanding/cover-new-work.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/decisions-log/decisions.md` | `.claude/decisions.md` | the Backend Repo's own |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/decisions/0001-record-architecture-decisions.md` | `docs/adr/0001-record-architecture-decisions.md` | the Backend Repo's own |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/devlog/devlog.md` | `devlog/devlog.md` | the Backend Repo's own |
@@ -124,7 +126,6 @@ Files that still wait for their move into layer 3. Each move changes its row in 
 | `concept/02-guarantees-and-walls.md` | `docs/concept/02-guarantees-and-walls.md` | Kit Copy |
 | `concept/03-cbc-framing.md` | `docs/concept/03-cbc-framing.md` | Kit Copy |
 | `concept/04-cbc-slice.md` | `docs/concept/04-cbc-slice.md` | Kit Copy |
-| `delivery/container/.claude/approaches-on-trial/approach-drafting.md` | `.claude/approaches-on-trial/approach-drafting.md` | Kit Copy |
 | `delivery/container/docs/glossary.md` | `docs/glossary.md` | the Backend Repo's own |
 | `delivery/container/docs/glossary/container.md` | `docs/glossary/container.md` | Kit Copy |
 | `delivery/method/docs/glossary/method.md` | `docs/glossary/method.md` | Kit Copy |
