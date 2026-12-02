@@ -241,7 +241,7 @@ section, if any, at `f83d146b:TODO-CONVERSATION-MEMORY.md`.
 | How much a CBC Run records against what it builds | the playbook, `delivery/fills/cbc-run-pure-playbook.md`; the Record Stubs hold little of it (records' Plan Step, 2026-11-27) | 205 | — |
 | How a Work Approach and an Output Shape divide an output | the shapes manual, `docs/conventions/shapes/`; decided: an Instruction Text asks for what goes in and never carries the form, the three untried cases open questions (`knowledge/backbone-ideas/output-shapes.md` §5, *Read only after the work*, and §8, *Open questions*; the shapes manual's Plan Step, 2026-11-29, decision B) | 701 | §2, *How an approach and a shape divide an output* |
 | Whether our own forms become Output Shapes, and whether an Output Shape's part can be optional | the exchange manual, `docs/conventions/exchange/`, with the form in `.claude/rules/exchange-reading.md`; decided: the CBC Run Reading's form went with today's exchange (ADR-0091), and whether the Repo Reading's form becomes an Output Shape is an open point of Change, in keeping knowledge §3.2, *Read Copy Changes*, its trigger the first Repo Reading written (the exchange manual's Plan Step, 2026-11-29, decision C); the manual's form goes with the conventions manual (QUESTION-4). Moved from the shapes manual, which kept our forms out (the shapes manual's Plan Step, 2026-11-29, decision A). The optional part is an open question of Output Shapes (`knowledge/backbone-ideas/output-shapes.md` §8, *Open questions*, question 1) | 927 | §3, *Layouts as shapes* |
-| Whether the approach-drafting Approach on Trial becomes a convention | `.claude/approaches-on-trial/approach-drafting.md` | 740 | — |
+| Whether the approach-drafting Approach on Trial becomes a convention | `.claude/approaches-on-trial/approach-drafting.md`; decided: no convention, the idea New knowledge, `knowledge/backbone-ideas/new-knowledge.md`, and its Adapted Cases cover-new-work (the New knowledge Plan Step, 2026-12-02) | 740 | — |
 | Whether writing rule 10 reaches unnumbered headings | the writing manual, `docs/conventions/writing/` | 995 | — |
 | A Fact Reference from the method's texts to each part of a concept chapter they use | the method's texts, `delivery/method/`, and the chapters, `concept/`; decided: no Fact Reference points into `concept/`. Each Adapted Case's understanding text names the idea it stands on, and that idea's header names what stands on it; the concept's chapter is a first source (the cbc-slice Plan Step, 2026-11-30, decision 5, for cbc-framing's texts too) | 1092 | §6, *The method's plain rewrite: `cbc-slice`'s opening* |
 | Sort `docs/baselines/` by kind, read with care: a wrong move destroys a measurement | `docs/baselines/` | 1164 | — |
@@ -263,9 +263,9 @@ it for, and nothing goes before the rewrite decides.
 
 | Text | Parts | Layer | Needs first |
 |---|---|---|---|
-| `.claude/approaches-on-trial/approach-drafting.md` and `delivery/container/.claude/approaches-on-trial/approach-drafting.md` | trying a new way of working, its idea written only here (§3); the stages | idea: 1 or 2, with §8's approach-drafting row; ours: 4; the CBC Run's copy: 3; its stage 1 lists the parts a Work Approach file holds, the form of its own output, which §8's row on our own forms weighs (the shapes manual's Plan Step, 2026-11-29) | none |
-| `.claude/approaches-on-trial/approach-evaluation.md` | trying a new way of working: judging an Approach on Trial and placing its pieces | 4 | `.claude/approaches-on-trial/approach-drafting.md` |
-| `.claude/approaches-on-trial/auto-run.md` | a CBC Run on full auto: preparing it and its birth | 4, on trial; TODO's "Evaluate the auto-run Approach on Trial" waits | `delivery/installs/pure-seed.md` |
+| `.claude/approaches-on-trial/approach-drafting.md` and `delivery/container/.claude/approaches-on-trial/approach-drafting.md` | trying a new way of working, its idea written only here (§3); the stages | idea: 1 or 2, with §8's approach-drafting row; ours: 4; the CBC Run's copy: 3; its stage 1 lists the parts a Work Approach file holds, the form of its own output, which §8's row on our own forms weighs (the shapes manual's Plan Step, 2026-11-29); landed: the idea as New knowledge at layers 1 and 2, ours as `.claude/skills/cover-new-work/`, the CBC Run's copy as `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/cover-new-work/` (the New knowledge Plan Step, 2026-12-02) | none |
+| `.claude/approaches-on-trial/approach-evaluation.md` | trying a new way of working: judging an Approach on Trial and placing its pieces | 4; gone: two parts into New knowledge §3, the rest Change's or not needed (the New knowledge Plan Step, 2026-12-02) | `.claude/approaches-on-trial/approach-drafting.md` |
+| `.claude/approaches-on-trial/auto-run.md` | a CBC Run on full auto: preparing it and its birth | 4, on trial; TODO's "Give auto-run its shape as our own Adapted Case" waits | `delivery/installs/pure-seed.md` |
 | `.claude/approaches-on-trial/model-placing.md` | an Idea Model taking what it borrows from a text below it | goes (QUESTION-5): Change's arrow *lesson* does its job | none |
 | `.claude/approaches-on-trial/refinement.md` | bringing old text up to a new rule: Refinement Rounds, Finding Kinds, the last read | idea: 1 or 2; the stages: 4 | none |
 | `.claude/decisions.md` and `delivery/container/.claude/decisions.md`, its form | the Decisions Log's form; the entries are history | form: 4, open (QUESTION-1) | `docs/conventions/agent-arrangement/` |
@@ -572,13 +572,14 @@ Each text it touches names it in §9.
     the project-recording manual; commit messages; a set of commits,
     from the commit-plan manual; repo hygiene; visual comparison;
     trying a new way of working, from the approach-drafting Approach
-    on Trial. How instructions are written for an agent, once listed
+    on Trial, landed as New knowledge (the New knowledge Plan Step, 2026-12-02). How instructions are written for an agent, once listed
     here, landed in agent files (the conventions manual's Plan Step,
     2026-11-29, decision A).
     Agent files lists the folder of ways of working on trial in plain
     words until the idea of trying a new way of working defines
     Approach on Trial; the line takes the Defined Term then (the
     agent-arrangement manual's Plan Step, 2026-11-27, decision D).
+    Ended: the row went, and agent files points at New knowledge (the New knowledge Plan Step, 2026-12-02).
   - **Layer 1, one Problem Domain adapts it:** Output Shapes,
     adapted in CBC backend design (the shapes manual's Plan Step,
     2026-11-29, decision E).

@@ -59,11 +59,9 @@ the branch is cut is not on it.
 - [ ] The Plan Step's branch `<branch>` is cut from main, and the Plan Step
       has not been worked anywhere else.
 - [ ] This Plan Step Gate was written before the work started.
-- [ ] The Plan Step's Work Approach is known: the Agent Skill it runs; an Approach
-      on Trial in `.claude/approaches-on-trial/` that covers the
-      work; or stages from earlier work, listed in its Notes. If none,
-      the Plan Step drafted one
-      (`.claude/approaches-on-trial/approach-drafting.md`).
+- [ ] The Plan Step's Work Approach is known: the Agent Skill it runs, or
+      stages from earlier work, listed in its Notes. If none, the Plan
+      Step covered it, as the cover-new-work Agent Skill says.
 
 **The Plan Step's own items.** Ask of the goal: "how would I check that's
 true?" Each answer is one item: a fact, checkable by looking, what
@@ -109,9 +107,6 @@ come in its CBC Run Hand-off, never here.
       (`.claude/rules/change-a-kit-copy.md`, rule 7).
 - [ ] The Plan Step reached main by fast-forward from `<branch>`, on the
       reviewer's word.
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
-      use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
 
 The records item asks for an outcome. A CBC Run may write a script
 that checks it and run it at every close. How a difference with an Output Shape is settled is the shapes-lifecycle Agent Rule's

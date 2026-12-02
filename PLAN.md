@@ -31,10 +31,10 @@ alone. TODO never repeats the open Plan Step; a TODO item that
 becomes a Plan Step leaves TODO.
 
 ```markdown
-## Step: <title>  (<the Agent Skills, Agent Rules and Approaches on Trial it uses, if any>)    [~]
+## Step: <title>  (<the Agent Skills, Agent Rules and other agent files it uses, if any>)    [~]
 
 Goal: <one sentence: what is true when this Plan Step is done>
-Now: <the Agent Skill Stage or Approach on Trial Stage this Plan Step is in, or a stage its Notes list; one line>
+Now: <the Agent Skill Stage this Plan Step is in, or a stage its Notes list; one line>
 Gate:
 <the opening items below, filled in>
 <this Plan Step's own items, asked of the goal, then checked against
@@ -47,8 +47,8 @@ Notes: <opened <date>; its stages, and what each uses; what the
 
 **The Now line names the stage the Plan Step is in, and changes when the
 Plan Step enters a new one, not at every commit.** A Plan Step whose Work Approach
-is known lists its stages in its Notes: an Agent Skill's, an Approach on
-Trial's, or those of earlier work.
+is known lists its stages in its Notes: an Agent Skill's, those of a file
+in `.claude/approaches-on-trial/`, or those of earlier work.
 
 Inside a Commit Plan, it and the branch's log show where the
 work is.
@@ -63,10 +63,9 @@ does not set a standard the work was held to.
       and nothing of the Plan Step was done on main.
 - [ ] This Plan Step Gate was written before the work started.
 - [ ] The Plan Step's Work Approach is known: the Agent Skills and Agent Rules it uses;
-      an Approach on Trial in `.claude/approaches-on-trial/` that
-      covers the work; or the stages its Notes list from earlier
-      work. If none, the Plan Step drafted one
-      (`.claude/approaches-on-trial/approach-drafting.md`).
+      a file in `.claude/approaches-on-trial/` that covers the work;
+      or the stages its Notes list from earlier work. If none, the
+      Plan Step covered it (`.claude/skills/cover-new-work/SKILL.md`).
 
 **The Plan Step's own items,** written first, from the goal alone. Ask of
 the goal: "how would I check that's true?" Each answer is one item:
@@ -106,9 +105,6 @@ Plan Step that uses none has only its own items.
       conventions, the playbook, the concept.
 - [ ] `CLAUDE.md` read top to bottom; each line still passes its
       three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
-- [ ] Each Approach on Trial the Plan Step drafted or used has this
-      use's dated note, and was handed over for evaluation
-      (`.claude/approaches-on-trial/approach-drafting.md` §3, *Close*).
 
 **When every item is ticked and committed,** main takes the Plan Step's
 branch, if it has one, by fast-forward on the reviewer's word. Then
@@ -152,7 +148,7 @@ Backend Kit's. The approach-drafting and approach-evaluation
 Approaches on Trial are gone, and so are the Names Approach on Trial,
 Approach on Trial Stage and Knowledge on Trial, where decisions 4 and
 9 say.
-Now: stage 5, the Backend Kit's cover-new-work.
+Now: stage 6, our cover-new-work, and its followers.
 Gate:
 
 **At the opening.**

@@ -151,14 +151,9 @@ delivered files below.
 - **Made Usable** — what a body of text becomes in the delivery: the
   concept becomes the method, the conventions become the Container
   Group.
-- **Work Approach** — how a piece of work is done. An Agent Skill or an
-  Agent Rule is a Work Approach proven and placed; an Approach on
-  Trial is not yet proven (`docs/models/idea-to-output.md` §2, *The kinds*).
-- **Approach on Trial** — the written Work Approach to one kind of
-  work, not yet proven, at `.claude/approaches-on-trial/<work>.md`.
-  It is drafted during its first use, used again, and in the end
-  placed into conventions or dropped:
-  `.claude/approaches-on-trial/approach-evaluation.md`.
+- **Work Approach** — how a piece of work is done: an Agent Skill, an
+  Agent Rule, or a file in `.claude/approaches-on-trial/` not yet in
+  its shape (`docs/models/idea-to-output.md` §2, *The kinds*).
 - **Output Form** — how an output is written, read while it is
   written: rules for the writing and the output's layout, together.
   A Work Approach (`docs/models/idea-to-output.md` §2, *The kinds*).
@@ -269,9 +264,6 @@ delivered files below.
   Stage 3, the cbc-framing Agent Skill's Stage 2. A Plan Step's Now line names the Agent Skill
   Stage it is in
   (`knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*).
-- **Approach on Trial Stage** — one phase of an Approach on Trial, numbered
-  the same way (`.claude/approaches-on-trial/approach-drafting.md`,
-  *Stages*).
 - **Refinement Layer** — a set of files the refinement lists together
   (`.claude/approaches-on-trial/refinement.md` §1.1, *The refinement's words*).
 - **Refinement Round** — the Finding Kinds whose fixes do the same to

@@ -153,8 +153,7 @@ understanding text says. A CBC Run on another stack takes no
 ### 2.3 The Container Group
 
 `delivery/container/`: the conventions made usable. The glossary's
-Record Stub, an
-Approach on Trial, and the shared
+Record Stub and the shared
 Glossary Names, `docs/glossary/container.md`. A project with no
 correctness-by-construction in it would still want most of this,
 which is why it is a group of its own.

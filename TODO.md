@@ -204,7 +204,7 @@
         that its landing path in a Backend Repo is under
         change-a-kit-copy's `paths:`, or adds it in the same work. 11
         shipped files land outside them, by `git ls-files delivery`:
-        the approach-drafting Approach on Trial, the container's
+        the approach-drafting file, since moved as cover-new-work, the container's
         `PLAN.md`, the glossary index and three glossaries, and the 5
         concept chapters; the playbook's Plan Steps are filled into
         `PLAN.md` (2026-12-02, the Kit Copy list's Plan Step's
@@ -219,6 +219,9 @@
         Texts pointed at their understanding text with no rule behind
         it, found by the reviewer's question at stage 3 (2026-12-02,
         the same Plan Step, decision 8).
+      - at the rewrite's close, its Ideas on writing a new idea into
+        the layers are weighed for New knowledge, in keeping knowledge
+        (2026-12-02, the New knowledge Plan Step, decision 10).
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
@@ -702,8 +705,8 @@
       delivers everything and decides nothing. Then `pure-seed.md`
       goes, and ADR-0016's procedure of record moves. The first Backend Repo to be born is `prepaid-balance`, at `~/IdeaProjects/prepaid-balance`, its brief on main (`ARCHITECTURE.md` §2.5).
       Ideas:
-      - first-time work on our side, so an Approach on Trial
-        drafted by the approach-drafting Approach on Trial (ADR-0058).
+      - first-time work on our side, so covered by the cover-new-work
+        Agent Skill (ADR-0092).
       - the birth starts by choosing the kit from the brief's kind
         of project; with one kit, it checks the kit fits. No text
         says how yet (2026-12-01, the reviewer).
@@ -819,12 +822,13 @@
       header line's too: by one search, Backend Repo, Backbone Idea,
       Problem Domain and Records Table have none, most in the
       understanding texts' headers (2026-11-30, the cbc-slice Plan
-      Step's close). Approach on Trial, and Approach on Trial Stage
-      built on it (2026-12-01, the writing Agent Rule's Plan Step,
-      decision 3), have none either: no text under
-      `knowledge/` defines them before the approach-drafting Approach
-      on Trial is rewritten (2026-12-01, the one-home Agent Rule's
-      Plan Step, decision 3).
+      Step's close). Approach on Trial and Approach on Trial Stage
+      are retired, with Knowledge on Trial, and get no entry. The
+      Backend Kit's 7 lines that still name Approach on Trial, by
+      `git grep`, change in this pass: 2 in the playbook, 2 in the
+      Entry File, and 1 each in the one-home, writing and
+      commit-messages Instruction Texts (2026-12-02, the New knowledge
+      Plan Step, decisions 3, 4 and 9).
       Decided so far, each for the whole Backend Kit:
       - cbc-framing becomes `frame-the-system`, and cbc-slice
         `build-the-next-slice`; commit-messages, commit-plan and
@@ -887,7 +891,7 @@
       `TODO-CONVERSATION-MEMORY.md` §38, *Knowledge in the Ideas' Names*.
 
 - [ ] Decide whether the concept, the conventions and the
-      Approaches on Trial keep examples (2026-10-21, the reviewer).
+      ways of working keep examples (2026-10-21, the reviewer).
       Context: CBC Run 4 read CBC Run 3's real Enemy Collision Kills in the Output Shapes' examples
       at birth, and its CBC Framing copied them in places (ADR-0061).
       The method's worked example, 328 lines in both the cbc-framing
@@ -923,15 +927,15 @@
       changed model mid-run with no record of why. `/doctor`,
       2026-10-22: 69 general-purpose agents in 29 days, none given
       a model, so all on Opus: 11% of a week's usage. New challenges
-      have the approach-drafting Approach on Trial; looking back was tried in CBC Run 5. CBC Run 5 delegated nothing.
+      have the cover-new-work Agent Skill; looking back was tried in CBC Run 5. CBC Run 5 delegated nothing.
       Ideas:
       - low effort to read and collect; the highest to find the
         options; medium or high to implement and summarise.
       - a lead agent fans out readers and keeps the decisions.
       - each delegation leaves one line: the kind of work, the
         model, the effort, whether it paid.
-      - an Approach on Trial before any convention (ADR-0058); a
-        convention of its own, or a section of agent files.
+      - written during the work first, by the cover-new-work Agent
+        Skill; a convention of its own, or a section of agent files.
       - one default model for every subagent, offered by `/doctor`
         and held for this item.
       - before a new Agent Skill is proposed, search what exists: the
@@ -985,8 +989,9 @@
       See: devlog 2026-10-21, evening; `TODO-CONVERSATION-MEMORY.md`
       §11, *How work is run by agents*; `.claude/decisions.md`, 2026-10-22, the account Agent Skills.
 
-- [ ] Evaluate the auto-run Approach on Trial, for preparing a
-      full-auto CBC Run (2026-10-22, the Plan Step that birthed CBC Run 5).
+- [ ] Give auto-run its shape as our own Adapted Case, for preparing a
+      full-auto CBC Run (2026-10-22, the Plan Step that birthed CBC Run 5;
+      reworded 2026-12-02, the New knowledge Plan Step, decision 8).
       Context: drafted for CBC Run 5 and used twice, for CBC Runs 5
       and 6 (`.claude/approaches-on-trial/auto-run.md`, its use note;
       CBC Run 6's note written at its CBC Run Birth's close, `e5bb8ca`). Its
@@ -1000,8 +1005,9 @@
       See: devlog 2026-10-22; `temp/reading-run-6-2026-11-26.md` §6,
       *The work*.
 
-- [ ] Evaluate the idea-reread Approach on Trial (2026-11-28, the
-      retrospective manual's Plan Step).
+- [ ] Give idea-reread its shape as our own Adapted Case (2026-11-28,
+      the retrospective manual's Plan Step; reworded 2026-12-02, the New
+      knowledge Plan Step, decision 8).
       Context: drafted from the reread of the Problem Domain Ideas,
       it was used four times since, at the closes of the retrospective
       manual's, the writing manual's, the shapes manual's and the
@@ -1116,7 +1122,8 @@
         twin for work that has landed.
       - a section of records' devlog part
         (`knowledge/backbone-ideas/records.md` §6, *The devlog*), since most of it is devlog writes.
-      - an Approach on Trial first (ADR-0058).
+      - written during the work first, by the cover-new-work Agent
+        Skill (ADR-0092).
       - an Agent Rule loaded every session, naming each duty and its
         home.
       - its twin, a session's start: what is read first.
@@ -1450,9 +1457,9 @@
       CBC Run 3's RETRO D4 says a trial names the close that judges it,
       and the Plan Step Form says so since `0cdc50c`.
       Ideas:
-      - ship it as an Approach on Trial: in force only when a Plan Step
-        takes it as its Work Approach, and each use comes back as a note
-        (ADR-0058).
+      - ship it as a way of working on trial: in force only when a
+        Plan Step takes it as its Work Approach, and each use comes back
+        as a note (ADR-0058; trials retired by ADR-0092).
       Trigger: an Agent Rule we would ship that one CBC Run alone has lived.
       See: devlog 2026-10-08.
 
