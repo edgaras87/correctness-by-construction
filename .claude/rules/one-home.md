@@ -45,7 +45,7 @@ Borrowed:
 5. **Make every copy a follower:** one is the owner, the other
    follows it and is checked against it. A retelling with a Fact
    Reference is one. Two copies that cannot be avoided are another:
-   the worked example sits in the cbc-framing and cbc-slice Agent Skills, and
+   the worked example sits in the frame-the-system and build-the-next-slice Agent Skills, and
    the two must stay identical (`TODO.md`, the item "Decide how the worked example's two copies are kept").
 6. **Ask each new or changed line at the commit** whether it relies
    on a fact written elsewhere, and whether it says where. Nothing
