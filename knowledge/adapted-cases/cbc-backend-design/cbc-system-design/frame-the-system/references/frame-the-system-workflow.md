@@ -444,7 +444,9 @@ same mistake as naming one in a Correctness Specification. And
 coming up with the idea lives upstream: this workflow sharpens a
 standing idea, and does not invent one.
 
-## Open (to be settled by Backend Repos)
+## Open questions
+
+Backend Repos settle these.
 
 - Stage 0 from a raw idea: all six CBC Framings so far started from
   an idea already shaped, CBC Runs 3 to 6 each from a written
@@ -455,5 +457,6 @@ standing idea, and does not invent one.
   before the first CBC Run and CBC Run 3's found one Responsibility Area each. CBC
   Run 5's found two, CBC Run 6's three, each with a filled
   LAYER-5-INTERACTION, and both CBC Runs went on through their
-  Invariant Slices. CBC Run 4's is not yet read. What the case
+  Invariant Slices. CBC Run 4 has been read, but its reading did not
+  count them. What the case
   teaches is read back from each Backend Repo's work.
