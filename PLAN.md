@@ -200,6 +200,8 @@ Gate:
       and points nowhere in the Maintainer Repo (decision 7).
 - [ ] The establishment walk's Stage 4 no longer offers a reference
       under *To the deliverer* (decision 7; found at the opening).
+- [ ] The playbook's retrospective Plan Step names no CBC Run Ask
+      (decision 12).
 - [ ] The container's glossary has none of its 6 entries named in
       decision 8, and its 4 changed entries read as decided there. The
       three glossaries' headers point at change-a-kit-copy (decision 8).
@@ -349,6 +351,12 @@ Decisions, each on the reviewer's word, before the opening:
     subjects keep the short hash;
 11. no `CHANGELOG.md` entry: a change of the delivery is none
     (`CHANGELOG.md`, its header comment; ADR-0039).
+Decisions, each on the reviewer's word, during the work:
+12. at stage 3: the playbook's retrospective Plan Step loses its goal
+    "this CBC Run's CBC Run Asks point to those decisions", at stage 4.
+    CBC Run Asks went with the delivered-copies Agent Rule, and nothing
+    in a Backend Repo sends lessons up: the Maintainer Repo reads them.
+    What the retrospective hands over is the playbook's own rewrite's.
 Found at the opening:
 - 32 lines in 20 files name delivered-copies, by `git grep -c
   delivered-copies -- delivery knowledge/adapted-cases`: 13 point at

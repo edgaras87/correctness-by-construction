@@ -81,7 +81,8 @@ This is the shape a CBC Run gets when its ADRs say nothing else.
 - **Departing from the Stack Default is the CBC Run's own decision,**
   taken on the inputs above and recorded in its ADR with its why.
   Derive from the chosen pattern's own logic. What you learn comes
-  back into this doc, offered under TODO's *To the deliverer*.
+  back into this doc as a Copy Change, as
+  `.claude/rules/change-a-kit-copy.md` says.
 - **The first CBC Run to use an alternative makes it used.** Its
   entry below then stops being a meaning only, and gains a line on
   how it went, when a later delivery brings that back into this doc.

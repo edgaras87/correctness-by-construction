@@ -40,10 +40,3 @@
 ## Known issues (deferred deliberately — each entry: what, why accepted, when to revisit)
 
 - <issue>. Accepted because <reason>. Revisit at <Plan Step / condition>.
-
-## To the deliverer
-
-<!-- CBC Run Asks: lines this project addresses to its Concept Deliverer, for an
-     edit made to a delivered copy, a question or an offer. Each goes when
-     the Delivery Pin that answers it arrives. How:
-     .claude/rules/delivered-copies.md. -->

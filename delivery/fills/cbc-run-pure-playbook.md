@@ -212,11 +212,10 @@ Notes:
 
 ## Step N-2: Retrospective  (retrospective)    [ ]
 
-Goal: three things are true:
+Goal: two things are true:
 - every lesson the next CBC Run should act on is a decision in
   RETRO.md, with an example from this CBC Run and the place it
   lands;
-- this CBC Run's CBC Run Asks point to those decisions;
 - what only the next CBC Run can check is listed, each with the
   Plan Step that judges it.
 Now:

@@ -121,9 +121,8 @@ How an Infrastructure Service Constraint is made real can be the same across pro
 it is a reference, not a project fact: keep it generic, and keep the
 project's concrete wiring in its manuals. When an Infrastructure Establishment derives a
 new one that can be reused, for a new family of services, write it
-up as a reference of the project's own, in its docs, and offer it
-under TODO's *To the deliverer*, so no later project derives it
-again (`.claude/rules/delivered-copies.md`, rule 4, *At every Plan Step's close…*).
+up as a reference of the project's own, in its docs. It is handed
+over at the project's close, so no later project derives it again.
 
 ## Stage 5 — Stand the Infrastructure Services up, and verify both ways
 

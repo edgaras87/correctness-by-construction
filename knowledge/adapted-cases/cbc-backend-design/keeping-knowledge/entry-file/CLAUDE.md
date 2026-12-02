@@ -25,9 +25,10 @@ Skill jointly with the reviewer. Never invent the CBC Framing
 Exports to fill the gap.
 
 `docs/concept/`, and the Agent Skills, Agent Rules, Output Shapes and Approaches on Trial
-that arrived with a delivery, are copies, pinned; what may be done to
-them is `.claude/rules/delivered-copies.md`. An Agent Skill, Agent Rule or Approach on Trial
-this project writes is its own. The words these files are written in
+that arrived from the Backend Kit, are Kit Copies; how one is changed
+is `.claude/rules/change-a-kit-copy.md`. An Agent Skill, Agent Rule or Approach on Trial
+this project writes is its own. The Defined Terms the Kit Copies use
+are in `.claude/defined-terms.md`. The words these files are written in
 arrive with them, in `docs/glossary/`; this project's own are
 `docs/glossary.md`'s.
 
@@ -37,8 +38,7 @@ arrive with them, in `docs/glossary/`; this project's own are
      once opened, and nothing else says when. Three things per row:
      the moment, what it holds, the path. Never the rule itself: what
      an ADR contains is inside the ADR. Adding a record means adding
-     its row (the Concept Deliverer's knowledge/backbone-ideas/records.md §12, The
-     Records Table). -->
+     its row. -->
 
 | When | What's in it | Record |
 |---|---|---|
@@ -51,7 +51,7 @@ arrive with them, in `docs/glossary/`; this project's own are
 | The Falsifiable Promise, the System Layers or the Invariant Slices are in question | CBC Framing Intent, System Definition, Invariant Slice Registry | docs/system/ |
 | Meeting a Glossary Name or a tag you do not know, or defining a thing | The Glossary Names and tag kinds this project defines, one plain sentence each; the delivered ones are in `docs/glossary/` | docs/glossary.md |
 | Something became true the outside should see | The first page: what this is, how to use it | README.md |
-| Agent setup changed, or a Work Approach arrives | Decision, why, rejected options; the Work Approaches held, the Delivery Pin | .claude/decisions.md |
+| Agent setup changed | Decision, why, rejected options | .claude/decisions.md |
 | The CBC Run has finished building, before Release | What the next CBC Run does differently, and where each lesson lands | RETRO.md (when present) |
 | Work needs more than one commit | In-flight Commit Set | COMMIT-PLAN.md (when present) |
 
