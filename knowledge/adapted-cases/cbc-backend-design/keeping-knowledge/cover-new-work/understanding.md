@@ -8,7 +8,7 @@ Its first source, input and not rules: the text the Backend Kit shipped for work
 It never loads; it is read when its Instruction Text changes.
 -->
 
-This text says why new work gets this repo's own Adapted Case, why it is written during the work, why a Kit Copy comes first, why nothing is sent, and why it is an Agent Skill.
+This text says why new work gets this Backend Repo's own Adapted Case, why it is written during the work, why a Kit Copy comes first, why nothing is sent, and why it is an Agent Skill.
 
 ## 1. Why during the work
 
@@ -16,12 +16,12 @@ A text written before the work describes a guess. Written while the work is firs
 
 ## 2. Why a Kit Copy first
 
-A piece a Kit Copy lacks is a gap in it. Changed there, the Kit Copy keeps saying what this repo does, and its Change Record says why. A text of this repo's own written beside it was weighed: the Kit Copy would go on saying what this repo no longer does, and the next agent reads the Kit Copy.
+A piece a Kit Copy lacks is a gap in it. Changed there, the Kit Copy keeps saying what this Backend Repo does, and its Change Record says why. A text of this Backend Repo's own written beside it was weighed: the Kit Copy would go on saying what this Backend Repo no longer does, and the next agent reads the Kit Copy.
 
 ## 3. Why nothing is sent
 
-The Adapted Case stays in this repo. How the Maintainer Repo finds such a text, and takes it into the Backend Kit, is a question it keeps open on its own side. A hand-over at this repo's close was weighed, and dropped: the Maintainer Repo reads this repo's main itself.
+The Adapted Case stays in this Backend Repo. How the Maintainer Repo finds such a text, and takes it into the Backend Kit, is a question it keeps open on its own side. A hand-over at this Backend Repo's close was weighed, and dropped: the Maintainer Repo reads this Backend Repo's main itself.
 
 ## 4. Why an Agent Skill
 
-Its moment is an action: a piece of work begins that nothing covers. An Agent Skill fires on that, and loads nothing into a session that needs none. The opening of this repo's Plan Steps asks whether a Plan Step's work is covered, and points here. A small item, or work inside a Plan Step, has no such opening, and the Agent Skill's description catches it.
+Its moment is an action: a piece of work begins that nothing covers. An Agent Skill fires on that, and loads nothing into a session that needs none. The opening of this Backend Repo's Plan Steps asks whether a Plan Step's work is covered, and points here. A small item, or work inside a Plan Step, has no such opening, and the Agent Skill's description catches it.

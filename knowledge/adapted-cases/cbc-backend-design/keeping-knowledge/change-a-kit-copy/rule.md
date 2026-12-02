@@ -18,9 +18,9 @@ This rule governs every change to a Kit Copy. A file under these paths is a Kit 
 3. **Write its Change Record with it,** in a footer of the Kit Copy's Adapted Understanding Text. It is `.claude/understanding/<name>.md`, named after the Agent Skill or Agent Rule the Kit Copy belongs to; an Output Shape belongs to shapes-lifecycle. When only an Instruction Text changes, its Change Record goes there too. An Instruction Text with no Adapted Understanding Text carries its Change Record in its own footer.
 4. **The Change Record holds:**
    - what changed, by meaning: the part, and what it says now. When some of the Adapted Case's texts were left as they were, whether they still match the Copy Change;
-   - what happened, concretely, in this repo's own words, never written to sound general;
+   - what happened, concretely, in this Backend Repo's own words, never written to sound general;
    - which work found it;
-   - your proposal, marked as one: this repo's own problem, or one any repo would meet.
+   - your proposal, marked as one: this Backend Repo's own problem, or one any repo would meet.
 5. **Commit the Copy Change and its Change Record together.** Never commit a change to a Kit Copy without its Change Record. An Update Take is not a Copy Change, so its commits pass.
 6. **Edit or reverse a Copy Change the same way.** Rewrite its Change Record to say the Copy Change as it stands; git keeps the old one.
 7. **The gate of the Plan Step decides each Copy Change made in it:** kept, edited or reversed, its Change Record with it.

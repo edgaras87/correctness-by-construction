@@ -8,7 +8,7 @@ Its first source, input and not rules: the agent-arrangement manual, docs/conven
 It never loads; it is read when an Instruction Text that rests on it changes, and when the tool's release is checked again. Each fact names the release it was checked against, and is changed here alone.
 -->
 
-This text says what Claude Code, the tool this repo is worked with, gives each channel and the Enforcement Gate, and where each agent file sits for it. Each Defined Term here is defined in the Backend Kit's Defined Terms.
+This text says what Claude Code, the tool this Backend Repo is worked with, gives each channel and the Enforcement Gate, and where each agent file sits for it. Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 The facts were checked against Claude Code 2.1.310 on 2026-10-24, by its documentation, by what could be seen in the Maintainer Repo, and by bug reports; first against 2.1.284 on 2026-09-29. A fact checked against another release says so.
 

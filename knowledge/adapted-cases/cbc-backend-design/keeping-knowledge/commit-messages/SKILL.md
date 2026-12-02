@@ -107,7 +107,7 @@ Why it is so: (commit messages, kept in the Maintainer Repo, §4, *What shares a
 `CLAUDE.md` and `.claude/` are the working arrangement.
 Neither is a project record. A
 commit that touches them is scoped `agent`, and touches nothing else.
-`chore(agent)` adds, installs or updates an Agent Skill, an Agent Rule or an Approach on Trial.
+`chore(agent)` adds, installs or updates an Agent Skill or an Agent Rule.
 
 ## Rules
 

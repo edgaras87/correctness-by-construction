@@ -17,6 +17,6 @@
      At the project retrospective's close, the entries are read
      again, top to bottom.
      Born from the Backend Kit's Record Stub for the Decisions Log:
-     this repo's own from birth, never a Kit Copy. Why its form is as
+     this Backend Repo's own from birth, never a Kit Copy. Why its form is as
      it is: agent files, in CBC backend design, kept in the Maintainer
      Repo. -->

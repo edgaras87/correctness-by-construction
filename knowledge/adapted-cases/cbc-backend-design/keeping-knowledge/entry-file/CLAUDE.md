@@ -24,10 +24,8 @@ Framing. The only method work then is running the frame-the-system Agent
 Skill jointly with the reviewer. Never invent the CBC Framing
 Exports to fill the gap.
 
-`docs/concept/`, and the Agent Skills, Agent Rules, Output Shapes and Approaches on Trial
-that arrived from the Backend Kit, are Kit Copies; how one is changed
-is `.claude/rules/change-a-kit-copy.md`. An Agent Skill, Agent Rule or Approach on Trial
-this Backend Repo writes is its own. The Defined Terms the Kit Copies use
+`docs/concept/`, and the Agent Skills, Agent Rules and Output Shapes that arrived from the Backend Kit, are Kit Copies; how one is changed
+is `.claude/rules/change-a-kit-copy.md`. An Agent Skill or Agent Rule this Backend Repo writes is its own. The Defined Terms the Kit Copies use
 are in `.claude/defined-terms.md`; this Backend Repo's own are
 `docs/defined-terms.md`'s.
 
@@ -51,13 +49,13 @@ are in `.claude/defined-terms.md`; this Backend Repo's own are
 | Meeting a Defined Term or a tag you do not know, or defining a thing | The Defined Terms and tag kinds this Backend Repo coins, one entry each; the Backend Kit's are in `.claude/defined-terms.md` | docs/defined-terms.md |
 | Something became true the outside should see | The first page: what this is, how to use it | README.md |
 | Agent setup changed | Decision, why, rejected options | .claude/decisions.md |
-| The CBC Run has finished building, before Release | What the next CBC Run does differently, and where each lesson lands | RETRO.md (when present) |
+| This Backend Repo has finished building, before Release | What the next Backend Repo does differently, and where each lesson lands | RETRO.md (when present) |
 | Work needs more than one commit | In-flight Commit Set | COMMIT-PLAN.md (when present) |
 
 <!-- This file is loaded in full on every task, relevant or not, so
      every line below passes three tests or leaves
      (agent files, kept in the Maintainer Repo, How the Entry File is written):
-     1. True of this project and nowhere else. Otherwise it belongs in a
+     1. True of this Backend Repo and nowhere else. Otherwise it belongs in a
         delivered Agent Skill, Agent Rule or Record Stub, stated once.
      2. No moment. Otherwise it goes where the moment is: the record's
         Record Stub, README, a project Agent Skill, or .claude/rules/ with a
@@ -66,7 +64,7 @@ are in `.claude/defined-terms.md`; this Backend Repo's own are
         would notice was missing.
      Longer than a screen means a line is failing. Shrinking it is
      maintenance, not tidying.
-     Born from the Backend Kit's Entry File: this repo's own from
+     Born from the Backend Kit's Entry File: this Backend Repo's own from
      birth, never a Kit Copy. Why it is as it is: agent files, in CBC
      backend design, kept in the Maintainer Repo. -->
 

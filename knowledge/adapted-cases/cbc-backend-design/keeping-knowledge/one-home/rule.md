@@ -24,8 +24,7 @@ config. Where it lives, never how it reads.
    other its follower, and let a check compare them. Example: the
    version lives in the build file; the CHANGELOG follows it.
 6. **Cite a decision where its reader needs it.** A record cites it
-   inside the sentence; an Agent Skill, Agent Rule, Approach on Trial
-   or Output Shape this Backend Repo writes cites it once, in its
+   inside the sentence; an Agent Skill, Agent Rule or Output Shape this Backend Repo writes cites it once, in its
    *Decisions* footer, never in a sentence, as `ADR-nnnn`. A Kit Copy
    has none: its decisions are the Maintainer Repo's.
 

@@ -8,11 +8,11 @@ Its first source, input and not rules: the repo-hygiene manual, docs/conventions
 It never loads; it is read when its Instruction Text changes.
 -->
 
-This text says why repo hygiene reaches this repo as three files, and not as a text the agent reads. Each Defined Term here is defined in the Backend Kit's Defined Terms.
+This text says why repo hygiene reaches this Backend Repo as three files, and not as a text the agent reads. Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 ## 1. Why files
 
-The three files act by being there. Nobody follows a `.gitignore`: git leaves out what it names. So the Hygiene Base is its own Instruction Text, with nothing beside it for the agent to read. A rule that cannot be a line in one of the three files cannot reach this repo this way.
+The three files act by being there. Nobody follows a `.gitignore`: git leaves out what it names. So the Hygiene Base is its own Instruction Text, with nothing beside it for the agent to read. A rule that cannot be a line in one of the three files cannot reach this Backend Repo this way.
 
 ## 2. Why a marked line
 
@@ -20,4 +20,4 @@ A Stack Overlay is appended to the end of each file, as it is. So each file of t
 
 ## 3. Open
 
-- **How a Stack Overlay reaches this repo:** nothing gives one to it at the Plan Step that first builds the application on its stack, so this repo writes its stack's lines itself. The Maintainer Repo holds this question open.
+- **How a Stack Overlay reaches this Backend Repo:** nothing gives one to it at the Plan Step that first builds the application on its stack, so this Backend Repo writes its stack's lines itself. The Maintainer Repo holds this question open.

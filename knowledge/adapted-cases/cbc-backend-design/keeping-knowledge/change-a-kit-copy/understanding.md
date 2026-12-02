@@ -16,7 +16,7 @@ A Kit Copy changes during work, whenever the work shows a misfit. A Paths Rule l
 
 ## 2. Why it loads for both
 
-A Kit Copy sits in the same folders as this repo's own texts, and a Paths Rule loads by folder. So the rule loads for both, and governs only the files `.claude/kit-version.md` lists. Why a list tells a Kit Copy is shared with taking a Kit Update, which writes it (Change, in CBC backend design, kept in the Maintainer Repo, §2, *Which file is a Kit Copy*).
+A Kit Copy sits in the same folders as this Backend Repo's own texts, and a Paths Rule loads by folder. So the rule loads for both, and governs only the files `.claude/kit-version.md` lists. Why a list tells a Kit Copy is shared with taking a Kit Update, which writes it (Change, in CBC backend design, kept in the Maintainer Repo, §2, *Which file is a Kit Copy*).
 
 ## 3. Why a name finds the why
 

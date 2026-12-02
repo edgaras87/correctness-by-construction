@@ -1,20 +1,20 @@
 ---
 name: cover-new-work
-description: Write this repo's own Adapted Case for work that no Kit Copy and no text of this repo covers, while the work is first done. Use when a piece of work begins and no Agent Skill or Agent Rule covers it.
+description: Write this Backend Repo's own Adapted Case for work that no Kit Copy and no text of this Backend Repo covers, while the work is first done. Use when a piece of work begins and no Agent Skill or Agent Rule covers it.
 ---
 
 # Cover New Work
 
-Writes this repo's own Adapted Case for work nothing here covers: its Adapted Understanding Text and its Instruction Text. Each Defined Term here is defined in the Backend Kit's Defined Terms.
+Writes this Backend Repo's own Adapted Case for work nothing here covers: its Adapted Understanding Text and its Instruction Text. Each Defined Term here is defined in the Backend Kit's Defined Terms.
 
 ## When
 
-- A piece of work begins, and no Agent Skill, Agent Rule or other text of this repo covers it.
+- A piece of work begins, and no Agent Skill, Agent Rule or other text of this Backend Repo covers it.
 - Propose it; the human decides.
 
 ## Stage 0 — Look for a home
 
-1. Look for a Kit Copy, or a text of this repo's own, whose subject the work is.
+1. Look for a Kit Copy, or a text of this Backend Repo's own, whose subject the work is.
 2. If one covers the work but lacks a piece of it, that is a gap. Change that text, and stop here. A Kit Copy is changed as change-a-kit-copy says, with its Change Record.
 3. If none covers the work, go on.
 
@@ -34,7 +34,7 @@ Writes this repo's own Adapted Case for work nothing here covers: its Adapted Un
 2. When the work shows it wrong, change it first, then go on. It says what is done now, not what was planned.
 3. Each change is a commit of its own, its body saying what the work taught. It is an agent file, so it never shares a commit with the project's files, as the commit-messages Agent Skill says.
 
-It is this repo's own, never a Kit Copy: `.claude/kit-version.md` does not list it, and change-a-kit-copy does not govern it.
+It is this Backend Repo's own, never a Kit Copy: `.claude/kit-version.md` does not list it, and change-a-kit-copy does not govern it.
 
 ## When it fails
 
@@ -42,4 +42,4 @@ When the work shows the Adapted Case wrong as a whole, drop it. The devlog says 
 
 ## What it sends
 
-Nothing. The Adapted Case stays in this repo.
+Nothing. The Adapted Case stays in this Backend Repo.
