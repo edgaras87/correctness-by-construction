@@ -54,7 +54,7 @@ The case is *Copy Change read*. Write the Repo Reading to its form (Change, in k
 
 Then stop. Ask the human to check that the list is whole. Judging starts only after.
 
-## When the human asks which have new work
+## Which Backend Repos have moved
 
 Compare every Backend Repo's main with its *settled snapshot* in the Repo Register. Say which have moved, and do nothing more.
 

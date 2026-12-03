@@ -33,7 +33,7 @@ Borrowed:
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Repo Reading | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 
-## 2. Judge and Act in one Adapted Case
+## 2. Judge and Act together
 
 Act on the verdicts runs right after the human decides the verdicts, in the same pass over one Backend Repo. What each depth asks, the survey, the rewording and the stop moving are layer 2's, since other parts rely on them. Act's own steps are few. So one Adapted Case holds both, and one Agent Skill runs them in order.
 
@@ -50,7 +50,7 @@ They run from the cheapest check to the dearest, and stop at the first that hold
 3. **Does the idea above already hold it?** Then the Adapted Case lost the part in narrowing, and the fix comes from the idea above, not from a new lesson. A part lost has no mark, and one left out on purpose has its mark (`knowledge/backbone-ideas/change.md` §4, *The arrows*, its **Rules**, *Narrowing, never shrinking*), so the two are told apart.
 4. **How high is it true?** It reads across texts, the dearest check, so it comes last. A lesson goes as high as it is true (`knowledge/backbone-ideas/change.md` §3, *How the layers fill*). How it is answered is open (§8).
 
-## 5. From the reason, never the wording
+## 5. Depth from the reason
 
 The depth comes from the reason, never the edit. A cap raised from 50 to 60 is the Backend Repo's own, depth a, when its reason is "our scope names are long". The same edit is a lesson for its Problem Domain Idea, depth c at layer 2, when its reason is "the cap counts the scope, which any repo with scopes meets". A Copy Change worded for one project may still be a lesson for every repo: the Backend Repo writes in its own words on purpose (Change, in keeping knowledge, §3.1, *Change a Kit Copy*), and making a lesson general is rewording, after judging (Change, in keeping knowledge, §3.4).
 

@@ -23,7 +23,7 @@ Borrowed:
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Stack Overlay | `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms* |
 
-## 2. Why the reviewer's file is tracked
+## 2. Tracking the reviewer's file
 
 The Hygiene Base ignores the file of one person's own instructions to the agent, `CLAUDE.local.md`. This repo has one reviewer, and that file holds the settings that shape how the agent works here. Ignored, no reader of the repo would see them, and they would have no history. So this repo tracks it (ADR-0062).
 

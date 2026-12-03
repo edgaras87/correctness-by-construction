@@ -33,7 +33,7 @@ Borrowed:
 | Update Note | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Update Take | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 
-## 2. Making and staging in one Adapted Case
+## 2. Making and staging together
 
 Staging is one step of the same work, taken after the human's word. So one Adapted Case holds both, and one Agent Skill runs them as two stages, the human's word between (ADR-0087).
 

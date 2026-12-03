@@ -46,7 +46,7 @@ Borrowed:
 3. Write the Kit Update into the Backend Repo's `temp/`, nowhere else there. It replaces a Kit Update already waiting.
 4. Compare each staged file with the new Kit Version.
 
-## When the human asks which are behind
+## Which Backend Repos are behind
 
 Compare each Backend Repo's Kit Version with the newest, as in Stage 1, step 2. Say which are behind, and make nothing.
 
