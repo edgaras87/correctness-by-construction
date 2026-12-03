@@ -421,7 +421,7 @@
       Context: one Maintainer Repo exists, so a kit would be written
       from one example and no repo would be born from it yet. The
       question and its facts are the draft's.
-      Trigger: a second Concept Repo.
+      Trigger: a second Maintainer Repo.
       See: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §5, *Open questions*,
       "A kit for new Maintainer Repos".
 
