@@ -50,12 +50,12 @@ concept versions — whole numbers, not SemVer (ADR-0003).
   The shapes-lifecycle Agent Rule says how each lives, and a Kit Copy
   of one changes as any other Copy Change does.
 - **The stack's Agent Skills:** the infra-establish, infra-serve and
-  cbc-bootstrap Agent Skills, for a Spring and PostgreSQL CBC Run,
-  with the Agent Skill Templates a CBC Run fills and then owns
+  cbc-bootstrap Agent Skills, for a Spring and PostgreSQL Backend Repo,
+  with the Agent Skill Templates a Backend Repo fills and then owns
   (ADR-0029). They are kept in the Backend Kit's layer 3 beside the
   method's, and carry no Foundation Line: each stands on what must
   stand before an Invariant Slice, in CBC design's backend case. The
-  Stack Group keeps the stack's Glossary Names.
+  Backend Kit's Defined Terms hold the stack's words (ADR-0093).
 
 ### Changed
 

@@ -15,18 +15,17 @@
 
 ## The Plan Step Form
 
-<!-- Copied into a Plan Step when it opens, and filled in. The CBC Run's
+<!-- Copied into a Plan Step when it opens, and filled in. The Backend Kit's
      form, knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md, adapted to this
-     Convention Seat (ADR-0057).
+     repo (ADR-0057).
      Why the form is as it is: (records, knowledge/backbone-ideas/records.md
      §4, The plan; and records, in keeping knowledge,
      knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md §3). -->
 
-**A Plan Step is the one piece of work being done now:** a CBC Run Reading,
-or a TODO item big enough for a branch. It needs no Commit Plan when
+**A Plan Step is the one piece of work being done now:** a TODO item big enough for a branch. It needs no Commit Plan when
 each of its stages is one commit or a few: the stages already list the
 commits. A stage that takes many commits opens a Commit Plan, under the
-commit-plan Agent Skill. A small item needs no Plan Step, nor does a delivery
+commit-plan Agent Skill. A small item needs no Plan Step, nor does a Kit Update
 alone. TODO never repeats the open Plan Step; a TODO item that
 becomes a Plan Step leaves TODO.
 
@@ -70,9 +69,9 @@ does not set a standard the work was held to.
 **The Plan Step's own items,** written first, from the goal alone. Ask of
 the goal: "how would I check that's true?" Each answer is one item:
 a fact, checkable by looking, what and not how. Together they equal
-the goal. For the goal of the Plan Step Birth CBC Run 6, "CBC Run 6 is born from
-this repo at one Delivery Pin on main", one item is "CBC Run 6's birth entry names
-one Delivery Pin, ours, and nothing from another repo". What a stage uses sets the order of
+the goal. For the goal of a Plan Step that births a Backend Repo, "the Backend Repo is born from
+the Backend Kit at one Kit Version", one item is "its `.claude/kit-version.md` names
+one Kit Version, ours, and nothing from another repo". What a stage uses sets the order of
 work, and its stages are not copied into the Plan Step Gate. An item is ticked
 when it comes true, whenever that is.
 
@@ -102,7 +101,7 @@ Plan Step that uses none has only its own items.
       or goes to TODO
       (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
 - [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
+      the ideas under `knowledge/`, the Backend Kit, the concept.
 - [ ] `CLAUDE.md` read top to bottom; each line still passes its
       three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
 

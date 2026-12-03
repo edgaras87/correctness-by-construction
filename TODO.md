@@ -228,7 +228,7 @@
       Context: one Maintainer Repo exists, so a kit would be written
       from one example and no repo would be born from it yet. The
       question and its facts are the draft's.
-      Trigger: a second Maintainer Repo.
+      Trigger: three Maintainer Repos have lived.
       See: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §5, *Open questions*,
       "A kit for new Maintainer Repos".
 
@@ -1154,8 +1154,7 @@
       knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
       §5, *Open questions*). Its trigger, the second of this repo's
       own Adapted Cases, has passed: `.claude/understanding/` holds
-      14 texts. The rewrite adds more, so the answer is weighed once
-      it is done.
+      18 texts, counted 2026-12-03.
       Trigger: the rewrite's close, TODO's "Rewrite today's
       Maintainer Repo into the layers model, by the map". Fired 2026-12-03, at the rewrite's close.
       See: devlog 2026-11-28, the Problem Domain Ideas' reread, G1.
@@ -1244,13 +1243,6 @@
       Trigger: a Backend Repo's work shows it writing one unprompted.
       See: devlog 2026-09-17, later still.
 
-- [ ] Move the Agent Skills' `foundation` to concept v2 at the release
-      (2026-10-08, ADR-0048).
-      Context: the Method Group's Agent Skills say `foundation: concept v1`.
-      ADR-0048 makes the next release v2, and the build-the-next-slice and
-      frame-the-system Agent Skills already state its ranking.
-      Trigger: the release that names v2.
-
 - [ ] Decide whether an Agent Rule can be delivered on trial, as an Output Shape
       can (2026-10-08, CBC Run 3).
       Context: an Output Shape reaches a CBC Run but binds nothing until a
@@ -1264,7 +1256,7 @@
       - ship it as a way of working on trial: in force only when a
         Plan Step takes it as its Work Approach, and each use comes back
         as a note (ADR-0058; trials retired by ADR-0092).
-      Trigger: an Agent Rule we would ship that one CBC Run alone has lived.
+      Trigger: an Agent Rule we would ship that one Backend Repo alone has lived.
       See: devlog 2026-10-08.
 
 - [ ] Number the concept chapters' sections (2026-09-30).
@@ -1366,7 +1358,7 @@
       own instance killed mid-write and an outcome its caller cannot
       know. The worked example has no such Invariant Slice and no such
       adversity. One CBC Run's Invariant Slice, so held.
-      Trigger: a second CBC Run whose Invariant Slice inherits its Structural Wall.
+      Trigger: a Backend Repo whose Invariant Slice inherits its Structural Wall.
       See: devlog 2026-10-10.
 
 - [ ] Decide whether the build-the-next-slice Agent Skill says a Red Run removes the Structural Wall Backstop too
@@ -1385,7 +1377,7 @@
       walkthrough (2026-08-28).
       Context: beside `postgres-setup-walkthrough.md`; the test is
       long, sequenced, likely to recur.
-      Trigger: a CBC Run first standing up a non-PostgreSQL service.
+      Trigger: a Backend Repo first standing up a non-PostgreSQL service.
 
 - [ ] Revisit "backend" in the Agent Skills' description lines
       (2026-09-06).
@@ -1393,20 +1385,20 @@
       every CBC Run so far is one. The Stack Group's Agent Skills' bodies
       (compose, Flyway, Spring Boot) are backend-born too.
       Ideas: start with the description lines.
-      Trigger: the first non-backend CBC Run.
+      Trigger: the first repo born from here that is not a backend.
       See: devlog 2026-09-07.
 
 - [ ] Tune the Stack Group's Agent Skills' trigger descriptions (2026-08-28).
       Context: unoptimized since import (archive STATUS).
-      Trigger: an Agent Skill under- or over-firing in a CBC Run.
+      Trigger: an Agent Skill under- or over-firing in a Backend Repo.
 
-- [ ] Harvest how public docs beyond the README live, when a CBC Run
+- [ ] Harvest how public docs beyond the README live, when a Backend Repo
       lives it (2026-08-30).
       Context: public docs beyond the README, written once there is
       something to say, saying only what is already true, and
       refreshed at each Invariant Slice Close. Seen in the
       safe-reservations repo, never lived by a CBC Run of ours.
-      Trigger: a CBC Run first writing public docs beyond its README.
+      Trigger: a Backend Repo first writing public docs beyond its README.
       See: devlog 2026-08-30 (doc projection checked).
 
 - [ ] Decide whether our own Agent Skills and Agent Rules keep their
@@ -1432,5 +1424,5 @@
   Skill's Agent Skill Template `templates/compose.yaml` and the Adversity Harness reference both say `postgres:17`, so they can
   pull different minors at different times. Accepted: the shared
   major is a deliberate coupling, and no CBC Run has hit drift.
-  Revisit: a CBC Run's first minor-drift surprise — then pin both
+  Revisit: a Backend Repo's first minor-drift surprise — then pin both
   tighter, to a full version or a digest.
