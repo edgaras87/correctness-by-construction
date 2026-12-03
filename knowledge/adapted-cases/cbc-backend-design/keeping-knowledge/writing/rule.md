@@ -51,7 +51,10 @@ commit messages, comments. How it reads, never what it says.
    not. When neither terms text defines it, its entry goes into
    `docs/defined-terms.md` in the commit that first uses it.
 10. **Title a section with its subject,** numbered or not. A title is:
-    - a label, a noun phrase of 30 characters or fewer;
+    - a label, a noun phrase of 30 characters or fewer; past 30,
+      look for a shorter true title, and when a Defined Term it
+      must carry runs it past 30 and none is found, the long title
+      stands;
     - in sentence case, a Defined Term inside it keeping its
       capitals;
     - one phrase, with no gloss after a dash or colon, joined by a

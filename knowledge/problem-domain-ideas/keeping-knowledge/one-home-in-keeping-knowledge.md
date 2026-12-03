@@ -55,7 +55,7 @@ A Backend Repo cannot open a Maintainer Repo text. So a Backend Kit file's line 
 - A Fact Reference is written in the form above, in parentheses.
 - In a comment, an HTML one or a line of YAML or SQL, the title takes no asterisks: there they show as written.
 - In a list whose items are only addresses, the address stands without parentheses. A section in it still carries its title.
-- A section's title is carried whole. Titles are 30 characters or fewer (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each rule*, item 9). A numbered rule's bold lead over 30 characters is cut at a word boundary, to 30 or fewer, ending in "…".
+- A section's title is carried whole. Titles are 30 characters or fewer, but for one that must carry a long Defined Term (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each rule*, item 9). A numbered rule's bold lead over 30 characters is cut at a word boundary, to 30 or fewer, ending in "…".
 
 ## 3. Numbering a section's parts
 
