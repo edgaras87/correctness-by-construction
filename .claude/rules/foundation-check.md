@@ -11,7 +11,6 @@ Borrowed:
 |---|---|
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Canonical Description | `docs/models/idea-to-output.md` §2, *The kinds* |
 | Change Walk | `knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Commit Set | `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms* |
 | Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
@@ -22,11 +21,11 @@ Borrowed:
 
 ## The check
 
-1. **Look at the staged paths first.** Only Canonical Descriptions
-   are checked: `docs/models/` and `concept/`
+1. **Look at the staged paths first.** Only a text others stand on
+   is checked: one whose header has a "What stands on it" line
    (`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*).
    If none is staged, the check is done.
-2. **A Canonical Description changed:** run the Change Walk on what derives from it
+2. **A text others stand on changed:** run the Change Walk on what stands on it
    (`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §4, *The Change Walk*).
 3. **List every disagreement before deciding any.** For each, show
    the reviewer what the foundation says, what the change says, and
@@ -41,7 +40,7 @@ Borrowed:
    A change on the other side goes in the same commit, or in the
    next when one side is an agent file and the other is not
    (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-5. **A foundation that changes is a Canonical Description changed.** Step 2
+5. **A foundation that changes is a text others stand on, changed.** Step 2
    runs on it again, and what it finds goes through steps 3 and 4.
    The check ends when a Change Walk finds nothing new. When the changes
    need more than one commit, they are a Commit Set.
@@ -57,7 +56,7 @@ sentence for what it now claims.
 
 ## What this does not cover
 
-- **What a Canonical Description and what stands on it are** —
+- **What a text others stand on is, and what stands on it** —
   `knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*.
 - **How a Backend Repo's Copy Change is taken** —
   `.claude/skills/judge-copy-changes/SKILL.md`, Stage 5.
