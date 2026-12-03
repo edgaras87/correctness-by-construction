@@ -77,16 +77,16 @@ The Backend Kit's Adapted Cases, its Defined Terms and its Output Shapes, kept b
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/looking-back/apply-retrospective/understanding.md` | `.claude/understanding/apply-retrospective.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/records/architecture/ARCHITECTURE.md` | `ARCHITECTURE.md` | the Backend Repo's own |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/records/backlog/TODO.md` | `TODO.md` | the Backend Repo's own |
-| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change/change-a-kit-copy/rule.md` | `.claude/rules/change-a-kit-copy.md` | Kit Copy |
-| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change/change-a-kit-copy/understanding.md` | `.claude/understanding/change-a-kit-copy.md` | Kit Copy |
+| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-knowledge/change-a-kit-copy/rule.md` | `.claude/rules/change-a-kit-copy.md` | Kit Copy |
+| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-knowledge/change-a-kit-copy/understanding.md` | `.claude/understanding/change-a-kit-copy.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/records/changelog/CHANGELOG.md` | `CHANGELOG.md` | the Backend Repo's own |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/tool-binding/claude-code-tool-binding/understanding.md` | `.claude/understanding/claude-code-tool-binding.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/ways-of-working/commit-messages/SKILL.md` | `.claude/skills/commit-messages/SKILL.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/ways-of-working/commit-messages/understanding.md` | `.claude/understanding/commit-messages.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/ways-of-working/commit-plan/SKILL.md` | `.claude/skills/commit-plan/SKILL.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/ways-of-working/commit-plan/understanding.md` | `.claude/understanding/commit-plan.md` | Kit Copy |
-| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/ways-of-working/cover-new-work/SKILL.md` | `.claude/skills/cover-new-work/SKILL.md` | Kit Copy |
-| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/ways-of-working/cover-new-work/understanding.md` | `.claude/understanding/cover-new-work.md` | Kit Copy |
+| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-knowledge/cover-new-work/SKILL.md` | `.claude/skills/cover-new-work/SKILL.md` | Kit Copy |
+| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-knowledge/cover-new-work/understanding.md` | `.claude/understanding/cover-new-work.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/agent-files/decisions-log/decisions.md` | `.claude/decisions.md` | the Backend Repo's own |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/records/decisions/0001-record-architecture-decisions.md` | `docs/adr/0001-record-architecture-decisions.md` | the Backend Repo's own |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/records/devlog/devlog.md` | `devlog/devlog.md` | the Backend Repo's own |
@@ -109,8 +109,8 @@ The Backend Kit's Adapted Cases, its Defined Terms and its Output Shapes, kept b
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/records/scratch-space/README.md` | `temp/README.md` | the Backend Repo's own |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/ways-of-working/shapes-lifecycle/rule.md` | `.claude/rules/shapes-lifecycle.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/ways-of-working/shapes-lifecycle/understanding.md` | `.claude/understanding/shapes-lifecycle.md` | Kit Copy |
-| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change/take-the-kit-update/SKILL.md` | `.claude/skills/take-the-kit-update/SKILL.md` | Kit Copy |
-| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change/take-the-kit-update/understanding.md` | `.claude/understanding/take-the-kit-update.md` | Kit Copy |
+| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-knowledge/take-the-kit-update/SKILL.md` | `.claude/skills/take-the-kit-update/SKILL.md` | Kit Copy |
+| `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-knowledge/take-the-kit-update/understanding.md` | `.claude/understanding/take-the-kit-update.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/ways-of-working/visual-comparison/SKILL.md` | `.claude/skills/visual-comparison/SKILL.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/ways-of-working/visual-comparison/understanding.md` | `.claude/understanding/visual-comparison.md` | Kit Copy |
 | `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/ways-of-working/writing/rule.md` | `.claude/rules/writing.md` | Kit Copy |
