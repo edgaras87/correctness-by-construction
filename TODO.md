@@ -34,19 +34,6 @@
 
 ## Next (each due at its trigger)
 
-- [ ] Rename the three ideas whose name is a Defined Term's words
-      (2026-12-03, the reviewer).
-      Context: an idea's name is plain words, never a Defined Term
-      (ADR-0098, decision 4). Three break it: Commit sets, for Commit
-      Set; Defined Terms; Output Shapes. Eight idea files: the three
-      Backbone Ideas, two Problem Domain Ideas each for Commit sets and
-      Defined Terms, one for Output Shapes. The Defined Terms stay,
-      defined in each idea's §1. A Commit Set of its own, each new name
-      chosen with the reviewer, one at a time.
-      Trigger: the close of the Commit Set for Change knowledge. Due
-      before the birth of `prepaid-balance` resumes.
-      See: ADR-0098.
-
 - [ ] Move the stack's shared reason up out of infra-establish's
       understanding text (2026-12-03, the rewrite's close Plan Step,
       decision 12).
@@ -1106,7 +1093,7 @@
       See: devlog 2026-11-29, the shapes manual's Plan Step.
 
 - [ ] Decide whether a record's use of Defined Terms belongs in
-      Defined Terms, in keeping knowledge (2026-12-03, the reviewer).
+      Defined terms, in keeping knowledge (2026-12-03, the reviewer).
       Context: a record here uses a Defined Term and never defines or
       borrows one (ADR-0095, decision 1). That exception is written
       only in this repo's own Adapted Case

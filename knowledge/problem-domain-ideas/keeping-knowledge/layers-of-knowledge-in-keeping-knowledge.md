@@ -110,7 +110,7 @@ Layer 1 holds Backbone Ideas (`knowledge/backbone-ideas/layers-of-knowledge.md` 
 | The layers of knowledge | the layers knowledge sits in, and what each holds | `knowledge/backbone-ideas/layers-of-knowledge.md` |
 | How an agent works | how a rule written in a repo reaches the agent, and what each channel guarantees | `knowledge/backbone-ideas/how-an-agent-works.md` |
 | CBC design | how a system is designed by CBC, for no one kind of system | `knowledge/backbone-ideas/cbc-design.md` |
-| Defined Terms | what a Defined Term is, and what keeps its meaning exact | `knowledge/backbone-ideas/defined-terms.md` |
+| Defined terms | what a Defined Term is, and what keeps its meaning exact | `knowledge/backbone-ideas/defined-terms.md` |
 | Change knowledge | any change to knowledge, wherever it starts, and what holds for every one | `knowledge/backbone-ideas/change-knowledge.md` |
 | Repo hygiene | the files every repo carries from its first commit, and why | `knowledge/backbone-ideas/repo-hygiene.md` |
 | Records | which records a repo keeps, what each answers, and how they feed each other | `knowledge/backbone-ideas/records.md` |
@@ -120,7 +120,7 @@ Layer 1 holds Backbone Ideas (`knowledge/backbone-ideas/layers-of-knowledge.md` 
 | Visual comparison | how the way a structure is shown is chosen: a picture, a table or a plain list | `knowledge/backbone-ideas/visual-comparison.md` |
 | Commit sets | how work larger than one commit is planned as commits, reviewed as they land, and closed | `knowledge/backbone-ideas/commit-sets.md` |
 | Plain writing | how a text is written so that it can be read once | `knowledge/backbone-ideas/plain-writing.md` |
-| Output Shapes | what a kind of output looks like, written from outputs that exist and read against a new one only after it is made | `knowledge/backbone-ideas/output-shapes.md` |
+| Output shapes | what a kind of output looks like, written from outputs that exist and read against a new one only after it is made | `knowledge/backbone-ideas/output-shapes.md` |
 | New knowledge | how knowledge no text holds is written: an existing home first, during the work, and what a new text holds | `knowledge/backbone-ideas/new-knowledge.md` |
 
 Which other of today's project-agnostic ideas are Backbone Ideas is open (§5).
@@ -142,7 +142,7 @@ The Maintainer Repo's own Problem Domain. It works by its own Adapted Cases, wri
 | Problem Domain Idea | Adapted from | What it adds | Home |
 |---|---|---|---|
 | The layers of knowledge, in keeping knowledge | The layers of knowledge | where each layer is kept | this document |
-| Defined Terms, in keeping knowledge | Defined Terms | the mark; where each is defined; the Borrow Table; finding one | `knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md` |
+| Defined terms, in keeping knowledge | Defined terms | the mark; where each is defined; the Borrow Table; finding one | `knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md` |
 | Change knowledge, in keeping knowledge | Change knowledge | the arrows between the Maintainer Repo and the Backend Repos; how a change travels them | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` |
 | How an agent works, in keeping knowledge | How an agent works | two sets of rules; a miss seen in the session | `knowledge/problem-domain-ideas/keeping-knowledge/how-an-agent-works-in-keeping-knowledge.md` |
 | Repo hygiene, in keeping knowledge | Repo hygiene | no stack; the Backend Kit's files it keeps | `knowledge/problem-domain-ideas/keeping-knowledge/repo-hygiene-in-keeping-knowledge.md` |
@@ -163,7 +163,7 @@ The Backend Repos' Problem Domain. The Maintainer Repo keeps its Problem Domain 
 |---|---|---|---|
 | CBC design, in CBC backend design | CBC design | backends as the kind of system | `knowledge/problem-domain-ideas/cbc-backend-design/cbc-design-in-cbc-backend-design.md` |
 | How an agent works, in CBC backend design | How an agent works | the Backend Repo seen only at read-back; warnings told by hand; a test of P2 | `knowledge/problem-domain-ideas/cbc-backend-design/how-an-agent-works-in-cbc-backend-design.md` |
-| Defined Terms, in CBC backend design | Defined Terms | the Backend Kit's Defined Terms, read in a Backend Repo without layers 1 and 2, and the Backend Repo's own | `knowledge/problem-domain-ideas/cbc-backend-design/defined-terms-in-cbc-backend-design.md` |
+| Defined terms, in CBC backend design | Defined terms | the Backend Kit's Defined Terms, read in a Backend Repo without layers 1 and 2, and the Backend Repo's own | `knowledge/problem-domain-ideas/cbc-backend-design/defined-terms-in-cbc-backend-design.md` |
 | Change knowledge, in CBC backend design | Change knowledge | how a Backend Repo changes a Kit Copy, and takes a Kit Update | `knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` |
 | Repo hygiene, in CBC backend design | Repo hygiene | the files at birth; the stack's lines at their Plan Step | `knowledge/problem-domain-ideas/cbc-backend-design/repo-hygiene-in-cbc-backend-design.md` |
 | Records, in CBC backend design | Records | the Record Stubs at birth; the plan from the playbook; the playbook | `knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` |
@@ -173,7 +173,7 @@ The Backend Repos' Problem Domain. The Maintainer Repo keeps its Problem Domain 
 | Visual comparison, in CBC backend design | Visual comparison | the Backend Repo picks its own notations; the Maintainer Repo's trial not delivered | `knowledge/problem-domain-ideas/cbc-backend-design/visual-comparison-in-cbc-backend-design.md` |
 | Commit sets, in CBC backend design | Commit sets | coherent as software; nothing else differs | `knowledge/problem-domain-ideas/cbc-backend-design/commit-sets-in-cbc-backend-design.md` |
 | Plain writing, in CBC backend design | Plain writing | a GUARANTEE number carries its slice | `knowledge/problem-domain-ideas/cbc-backend-design/plain-writing-in-cbc-backend-design.md` |
-| Output Shapes, in CBC backend design | Output Shapes | one folder; the Backend Kit's as Kit Copies, with its own illustrations; a Backend Repo's own, kept in it; trial evidence never shown | `knowledge/problem-domain-ideas/cbc-backend-design/output-shapes-in-cbc-backend-design.md` |
+| Output shapes, in CBC backend design | Output shapes | one folder; the Backend Kit's as Kit Copies, with its own illustrations; a Backend Repo's own, kept in it; trial evidence never shown | `knowledge/problem-domain-ideas/cbc-backend-design/output-shapes-in-cbc-backend-design.md` |
 | Looking back, in CBC backend design | none: only CBC backend design works by it | a finished Backend Repo looks back, then applies its lessons before release, in two Plan Steps | `knowledge/problem-domain-ideas/cbc-backend-design/looking-back-in-cbc-backend-design.md` |
 | New knowledge, in CBC backend design | New knowledge | a Kit Copy first; the Backend Repo's own Adapted Case, never a Kit Copy; nothing handed over | `knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` |
 
@@ -222,7 +222,7 @@ A Backend Repo's layer 4 is kept in the Backend Repo.
 
 - One folder per layer, and no number in a folder's name.
 - A folder is made when its first file lands.
-- A file is named after its idea, and its title matches. An idea's name is plain words, never a Defined Term: the Defined Terms an idea is about are defined in its §1, and borrowed where they are used (ADR-0098, decision 4). A layer-2 title is its layer-1 title, ", in" and its Problem Domain; one adapted from no Backbone Idea takes its own title, ", in" and its Problem Domain.
+- A file is named after its idea, and its title matches. An idea's name is plain words, never a Defined Term in its capitals: a Defined Term's words in lowercase are plain words. The Defined Terms an idea is about are defined in its §1, and borrowed where they are used (ADR-0098, decision 4; ADR-0099). A layer-2 title is its layer-1 title, ", in" and its Problem Domain; one adapted from no Backbone Idea takes its own title, ", in" and its Problem Domain.
 - A new idea gets its row in §3.1's or §3.2's table, with its Home.
 
 ## 4. How knowledge moves

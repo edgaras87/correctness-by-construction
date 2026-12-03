@@ -1,4 +1,4 @@
-# Output Shapes
+# Output shapes
 
 <!--
 What it is: a Backbone Idea, bound to no Problem Domain, and its one home (knowledge/backbone-ideas/layers-of-knowledge.md §3.1, The Backbone Idea layer).

@@ -14,7 +14,7 @@
      as the Backend Kit's terms text names NOT-OURS-n.
      Born from the Backend Kit's Record Stub for a Backend Repo's own
      Defined Terms: this Backend Repo's own from birth, never a Kit
-     Copy. Why its form is as it is: Defined Terms, in CBC backend
+     Copy. Why its form is as it is: Defined terms, in CBC backend
      design, kept in the Maintainer Repo, §3, A Backend Repo's own
      terms. -->
 

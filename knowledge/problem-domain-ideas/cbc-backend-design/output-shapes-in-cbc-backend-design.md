@@ -1,4 +1,4 @@
-# Output Shapes, in CBC backend design
+# Output shapes, in CBC backend design
 
 <!--
 What it is: a Problem Domain Idea of CBC backend design, the Backend Repos' Problem Domain, and its one home (knowledge/backbone-ideas/layers-of-knowledge.md §3.2, The Problem Domain layer). Still a draft and a trial: practice changes it.

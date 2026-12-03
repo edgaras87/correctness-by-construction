@@ -1,4 +1,4 @@
-# Defined Terms, in keeping knowledge
+# Defined terms, in keeping knowledge
 
 <!--
 What it is: a Problem Domain Idea of keeping knowledge, and its one home (knowledge/backbone-ideas/layers-of-knowledge.md §3.2, The Problem Domain layer).
