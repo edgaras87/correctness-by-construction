@@ -141,10 +141,8 @@ work.
 ## Step: The glossary's end  (the defined-terms, writing and one-home Agent Rules; the Foundation Check)    [~]
 
 Goal: `docs/glossary.md` is gone: each Glossary Name still needed is a Defined Term at its home, and each other is out of use.
-Now: stage 4, change the rules. Stage 2 had no work: decision 2 keeps
-no Name without a Defined Term. Stage 3 left two lines to stage 4: the
-writing Agent Rule's Decisions footer and
-`.claude/understanding/defined-terms.md` §3.
+Now: stage 6, close. Stage 2 had no work: decision 2 keeps no Name
+without a Defined Term.
 Gate:
 
 **At the opening.**
@@ -159,18 +157,25 @@ Gate:
 
 **The Plan Step's own items.**
 
-- [ ] `docs/glossary.md` is gone, and no Living Text names it.
-- [ ] Each of the 44 Glossary Names at the opening is in this Plan Step's
+- [x] `docs/glossary.md` is gone, and no Living Text names it (`38bd8f49`,
+      `8c344a33`). The two header lines of decision 3 name its last state
+      in git, by design.
+- [x] Each of the 44 Glossary Names at the opening is in this Plan Step's
       decisions: already a Defined Term, defined at a named home, or retired.
-- [ ] Each Name kept has a definition by its bold mark, `**<Name>:**`,
-      under `knowledge/` or `.claude/understanding/`.
-- [ ] No Living Text uses a retired Name. History keeps its words.
-- [ ] No Living Text uses the words "Glossary Name".
-- [ ] The writing and defined-terms Agent Rules say what governs a defined
+      29 already Defined Terms, in the Notes; 15 retired, decision 2.
+- [x] Each Name kept has a definition by its bold mark, `**<Name>:**`,
+      under `knowledge/` or `.claude/understanding/`: 28 of 28, by script,
+      Glossary Name gone with the glossary.
+- [x] No Living Text uses a retired Name. History keeps its words. By
+      script, outside decision 3's places: only first-sources lines, a
+      past Plan Step's title, and one quoted word (`426bd8e2`, `c8dce017`).
+- [x] No Living Text uses the words "Glossary Name". By script: one
+      quote of `pure-seed.md`'s step 6 in `TODO.md`.
+- [x] The writing and defined-terms Agent Rules say what governs a defined
       thing in every text of this repo, and neither splits the repo into
-      two sets.
-- [ ] An ADR records the glossary's end, and names each earlier ADR it
-      changes.
+      two sets (`61d95382`, `065e8218`).
+- [x] An ADR records the glossary's end, and names each earlier ADR it
+      changes: ADR-0095 (`e6cb1f85`, `7c37e612`).
 
 **At the close.**
 
