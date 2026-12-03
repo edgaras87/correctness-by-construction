@@ -33,7 +33,7 @@ Borrowed:
 | Problem Domain | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 
-## 2. Where a Backend Repo keeps them
+## 2. The Output Shapes folder
 
 A Backend Repo keeps its Output Shapes in one folder, which nothing loads (`knowledge/problem-domain-ideas/cbc-backend-design/agent-files-in-cbc-backend-design.md` §5, *Output Shapes*). Its Plan Step Gate sends the agent there when the Plan Step closes. The folder holds the Backend Kit Copies of the Backend Kit's Output Shapes and the Backend Repo's own, side by side.
 
@@ -41,7 +41,7 @@ A Backend Repo keeps its Output Shapes in one folder, which nothing loads (`know
 
 - The Backend Kit's Output Shapes and the Backend Repo's own share that one folder.
 
-## 3. Output Shapes from the Backend Kit
+## 3. Output Shapes the kit holds
 
 An Output Shape the Backend Kit holds reaches a Backend Repo as a Backend Kit Copy, at birth and with every Backend Kit Update. It travels with what it shapes: a Backend Repo that receives no part of the Backend Kit for a kind of work never receives its Output Shape. A Backend Repo on another stack receives the Output Shapes of CBC design's records, and never one for a stack it does not use. So they are grouped with the Backend Kit's CBC system design, the part every Backend Repo receives.
 
@@ -54,7 +54,7 @@ When an Output Shape comes to name a part only the work can produce, the Instruc
 - The Backend Kit's Output Shape reaches a Backend Repo with the part of the Backend Kit whose output it shapes.
 - A change to a Backend Kit Copy of an Output Shape, or of the Instruction Text that must ask for a part it names, is a Backend Kit Copy Change.
 
-## 4. The Backend Kit's illustrations
+## 4. Output Shape illustrations
 
 An Output Shape the Backend Kit holds carries its illustrations from the Backend Kit's own worked example, never from a Backend Repo's work. The next Backend Repo may build the same problem, and a Backend Repo's illustration is its answer.
 
@@ -62,7 +62,7 @@ An Output Shape the Backend Kit holds carries its illustrations from the Backend
 
 - The Backend Kit's Output Shape takes its illustrations from the Backend Kit's worked example, never from a Backend Repo.
 
-## 5. A Backend Repo's own Output Shapes
+## 5. A repo's own Output Shapes
 
 A Backend Repo writes its own Output Shapes from its own outputs (`knowledge/backbone-ideas/output-shapes.md` §3, *How an Output Shape is written*). An Output Shape it wrote is its own, and stays in it (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §3, *What it sends*). When the Maintainer Repo takes one into its layers, it takes its skeleton and leaves its illustrations (`knowledge/backbone-ideas/output-shapes.md` §6, *Its two layers*). How it finds one is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §6, *Open questions*, question 5).
 

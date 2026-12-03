@@ -18,11 +18,11 @@ The Update Take runs on a branch of its own, one commit per item, its gate last,
 - **A Plan Step of its own, for the Update Take alone.** It gives the Update Take an opening, for work the Update Note already orders. The branch keeps the one thing it needs from a Plan Step: the gate.
 - **One commit on main,** the rule that main moves only at a gate's close narrowed for the Update Take. The branch keeps that rule whole.
 
-## 2. Why the Kit Update is committed first
+## 2. The branch's first commit
 
 The branch's first commit is the Kit Update as it arrived, before anything changes. It records what came, so a mismatch found at item 2 can be shown against it.
 
-## 3. Why item 4 names item 3's commit
+## 3. The version snapshot
 
 A commit cannot hold its own hash. Item 3's commit is the last before the Kit Version is written, and every Kit Copy stands at the new Kit Version there, so it is the *version snapshot*.
 

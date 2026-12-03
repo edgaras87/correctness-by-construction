@@ -109,7 +109,7 @@ A reader in another repo takes the skeleton and leaves the illustrations, and no
 
 - An Output Shape marks its illustrations apart from its skeleton.
 
-## 7. A difference at the Plan Step Gate
+## 7. The Plan Step Gate comparison
 
 An Output Shape opens with one line that names the output it governs: which parts, of which kind of output. At the Plan Step Gate, what the Plan Step made is read against every Output Shape that governs it. When none does, nothing is checked, and that is an answer, not a gap.
 

@@ -16,7 +16,7 @@ Working an Invariant Slice is one whole piece of work, with a clear moment: the 
 
 Its three references are the workflow, System Readiness and a worked example. As parts of the Agent Skill, they are read only while an Invariant Slice is worked, and load nothing into a session that works none.
 
-## 2. Why System Readiness comes inside it
+## 2. Where System Readiness sits
 
 System Readiness is the checklist a system passes before any Invariant Slice opens. CBC Framing hands off to it, and the Agent Skills that stand the system up point at it.
 
