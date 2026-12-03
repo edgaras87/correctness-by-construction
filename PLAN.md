@@ -251,7 +251,7 @@ Decisions:
    stay open
    (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §4, *A birth*, its *Open*).
 
-From the TODO item, the reviewer's of 2026-09-26, moved here at the opening, its lines as they stood:
+From the TODO item, the reviewer's of 2026-09-26, moved here at the opening, its lines as they stood, and one Idea added since, dated:
 
 Context: Change knowledge holds birth's idea, and no Adapted Case runs it:
 for any Backend Repo, Change knowledge, in keeping knowledge
@@ -332,6 +332,10 @@ Ideas:
   Plan Steps). Change knowledge's two Adapted Cases, the Defined Terms and
   `.claude/kit-version.md` have a check item of their own
   (2026-12-02, the waiting files' Plan Step).
+- `pure-seed.md` copies the keeping-knowledge cases from
+  `$keeping_dir/<case>`, at the group's top. Since ADR-0096 each
+  sits in a subject folder, so those copies fail (2026-12-03, the
+  Commit Set for Change knowledge, commit 4).
 - a check that names a seed commit by its order is compared
   with the whole run's `git log`, not only its files: step 6
   named the second seed commit for the third from `76ada18c`,
