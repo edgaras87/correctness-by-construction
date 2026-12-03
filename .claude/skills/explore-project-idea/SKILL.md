@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 A project idea is explored in its own repo, and decided on: build it, or drop it. Its brief is worked on `exploring`, and main takes it once, clean. The birth comes after, and is not this Agent Skill's.
 
-Why each stage is so: `.claude/understanding/change/explore-project-idea.md`. This Agent Skill is on trial (§6 there): when the work shows a stage wrong, change it first, in a commit of its own, then go on.
+Why each stage is so: `.claude/understanding/change-knowledge/explore-project-idea.md`. This Agent Skill is on trial (§6 there): when the work shows a stage wrong, change it first, in a commit of its own, then go on.
 
 Borrowed:
 
@@ -17,7 +17,7 @@ Borrowed:
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | CBC Framing | `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms* |
-| Exploration Repo | `.claude/understanding/change/explore-project-idea.md` §1, *Its Defined Terms* |
+| Exploration Repo | `.claude/understanding/change-knowledge/explore-project-idea.md` §1, *Its Defined Terms* |
 | Falsifiable Promise | `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms* |
 | Hygiene Base | `knowledge/backbone-ideas/repo-hygiene.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |

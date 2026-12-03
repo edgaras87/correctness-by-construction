@@ -43,7 +43,7 @@ Conversation Memory is on trial since 2026-10-21. The evidence is in the devlog:
 
 **Rules:**
 
-- If the trial holds, Conversation Memory reaches the Backend Repos as any lesson does (`knowledge/backbone-ideas/change.md` §4, *The arrows*, the arrow *lesson*). If not, it goes.
+- If the trial holds, Conversation Memory reaches the Backend Repos as any lesson does (`knowledge/backbone-ideas/change-knowledge.md` §4, *The arrows*, the arrow *lesson*). If not, it goes.
 
 ## 4. Open
 

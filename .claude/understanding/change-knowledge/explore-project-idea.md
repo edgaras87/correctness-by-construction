@@ -2,13 +2,13 @@
 
 <!--
 What it is: the Adapted Understanding Text of this repo's own Adapted Case for exploring a project idea, at layer 4 (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md §3.4, The layer of a repo's work). It says why its Instruction Text is as it is.
-What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md, the Problem Domain Idea nearest it: the exploring ends where that text's arrow birth starts (§2, The arrows). It adds what comes before the arrow, which that text does not hold, and never retells it.
+What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md, the Problem Domain Idea nearest it: the exploring ends where that text's arrow birth starts (§2, The arrows). It adds what comes before the arrow, which that text does not hold, and never retells it.
 What stands on it: .claude/skills/explore-project-idea/SKILL.md, its Instruction Text, an Agent Skill.
 Its place in the repo: .claude/understanding/ (ADR-0084). It never loads; it is read when its Instruction Text changes.
 Its first source, input and not rules: temp/common-ground/between-repos-simulation.md §5.0, An idea's repo, frozen; its "briefing" branch is named exploring here, and its brief made true of any kind of project (§4.2).
 -->
 
-This text says why a project idea is explored in a repo of its own before anything is built, and why the Agent Skill runs as it does. What the birth does after it is Change, in keeping knowledge's (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §2, *The arrows*).
+This text says why a project idea is explored in a repo of its own before anything is built, and why the Agent Skill runs as it does. What the birth does after it is Change knowledge, in keeping knowledge's (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §2, *The arrows*).
 
 ## 1. Its Defined Terms
 
@@ -30,7 +30,7 @@ Borrowed:
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
-| Repo Register | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Repo Register | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 
 ## 2. A repo of its own
 

@@ -9,7 +9,7 @@ Its first source, input and not rules: .claude/approaches-on-trial/refinement.md
 The cases behind its lines: the first refinement, 2026-10-18 to 2026-11-02, three Refinement Rounds and a last read, its file in git at 55e2bd0^:temp/refinement-2026-10-18.md; the eval of 2026-09-30 to 2026-10-02, a refinement before the name, 68 findings and 10 decisions, its file in git at 19f1d7b^:temp/eval-2026-09-30.md; CBC Run 3's RETRO D2, records written in the method's voice though its memory said to explain plainly.
 -->
 
-This text says why this repo refines old text the way its Agent Skill does. What each rule a refinement reads against says, and why, is that rule's own home. How a fact's copies are kept together is one home's (`knowledge/backbone-ideas/one-home.md`). How the work's commits are planned is commit sets' (`knowledge/backbone-ideas/commit-sets.md`). The check on one change at its commit is the Foundation Check (`.claude/rules/foundation-check.md`). Reading a Backend Repo is Change's (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes*).
+This text says why this repo refines old text the way its Agent Skill does. What each rule a refinement reads against says, and why, is that rule's own home. How a fact's copies are kept together is one home's (`knowledge/backbone-ideas/one-home.md`). How the work's commits are planned is commit sets' (`knowledge/backbone-ideas/commit-sets.md`). The check on one change at its commit is the Foundation Check (`.claude/rules/foundation-check.md`). Reading a Backend Repo is Change knowledge's (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §3.2, *Read Copy Changes*).
 
 ## 1. Its Defined Terms
 

@@ -13,7 +13,7 @@ Borrowed:
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Change Walk | `knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Commit Set | `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms* |
-| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Fact Reference | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
 | Foundation Check | `.claude/understanding/one-home/foundation-check.md` §1, *Its Defined Terms* |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
@@ -61,7 +61,7 @@ sentence for what it now claims.
 - **How a Backend Repo's Copy Change is taken** —
   `.claude/skills/judge-copy-changes/SKILL.md`, Stage 5.
 - **How a Backend Repo changes a Kit Copy it holds** —
-  `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change/change-a-kit-copy/rule.md`.
+  `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-knowledge/change-a-kit-copy/rule.md`.
 
 ---
 

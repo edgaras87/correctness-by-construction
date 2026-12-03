@@ -6,9 +6,9 @@ disable-model-invocation: true
 
 # Read Copy Changes
 
-The first part of a Look for Lessons. It ends in one of three cases, and hands Judge Copy Changes a Repo Reading, or nothing to judge (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes*).
+The first part of a Look for Lessons. It ends in one of three cases, and hands Judge Copy Changes a Repo Reading, or nothing to judge (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §3.2, *Read Copy Changes*).
 
-Why each stage is so: `.claude/understanding/change/read-copy-changes.md`.
+Why each stage is so: `.claude/understanding/change-knowledge/read-copy-changes.md`.
 
 Borrowed:
 
@@ -18,14 +18,14 @@ Borrowed:
 | Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Change Record | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Change Record | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Look for Lessons | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Look for Lessons | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Repo Reading | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Repo Register | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Update Take | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Repo Reading | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Repo Register | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Update Take | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 
 ## Stage 1 — the two snapshots
 
@@ -38,7 +38,7 @@ Compare the stop with the *settled snapshot*. If main has not moved, the case is
 
 ## Stage 3 — find each Copy Change
 
-Compare each Kit Copy the Backend Repo's `.claude/kit-version.md` lists at the stop, and each new file in a listed Agent Skill's folder, between the older snapshot and the stop. Any other new file is the Backend Repo's own: leave it (Change, in keeping knowledge §3.2, *What is compared*). Read each difference with the Change Record in the same diff:
+Compare each Kit Copy the Backend Repo's `.claude/kit-version.md` lists at the stop, and each new file in a listed Agent Skill's folder, between the older snapshot and the stop. Any other new file is the Backend Repo's own: leave it (Change knowledge, in keeping knowledge §3.2, *What is compared*). Read each difference with the Change Record in the same diff:
 
 - a Copy Change with its Change Record: take what changed, what happened, which work found it, and the Backend Repo's proposal;
 - a Copy Change with no Change Record: take it from the comparison alone, and mark it "no entry";
@@ -50,7 +50,7 @@ If nothing differs, the case is *no Copy Change*: write no Repo Reading, and han
 
 ## Stage 4 — write the Repo Reading
 
-The case is *Copy Change read*. Write the Repo Reading to its form (Change, in keeping knowledge, §3.2, *The Repo Reading*): one line per Copy Change, nothing judged; Copy Changes linked by one reason together, under it; its stop named. If a Repo Reading for this Backend Repo is still open, extend it.
+The case is *Copy Change read*. Write the Repo Reading to its form (Change knowledge, in keeping knowledge, §3.2, *The Repo Reading*): one line per Copy Change, nothing judged; Copy Changes linked by one reason together, under it; its stop named. If a Repo Reading for this Backend Repo is still open, extend it.
 
 Then stop. Ask the human to check that the list is whole. Judging starts only after.
 
