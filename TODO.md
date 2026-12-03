@@ -228,16 +228,6 @@
       See: ADR-0082; `TODO-CONVERSATION-MEMORY.md` §31, *Keeping what
       we know true*, in git at `60f692d`.
 
-- [ ] Decide what becomes of the branch `experiment-simulation-auto`
-      (2026-11-19, the reviewer).
-      Context: 9 commits on the simulation, of 2026-11-12, kept, not
-      merged. 8 were taken onto `knowledge-2026-11-05`, now in main.
-      The one left, `401e68b`, puts an "Its rules:" line under each
-      part heading, pointing at the problem file's rules, which were
-      cut on 2026-11-19 (`71dfe16`).
-      Trigger: the reviewer's word.
-      See: devlog 2026-11-12, the simulation made plain.
-
 - [ ] Decide whether a Maintainer Kit should exist, for a new
       Maintainer Repo to be born from (2026-11-14, the reviewer).
       Context: one Maintainer Repo exists, so a kit would be written
