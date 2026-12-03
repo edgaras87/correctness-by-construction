@@ -27,7 +27,7 @@ Borrowed:
 | Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Backbone Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| CBC Run | `docs/models/tiers.md` §2.3, *Run Repos* |
+| CBC Run | `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md` |
 | Commit Plan | `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms* |
 | Commit Set | `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms* |
 | Fact Reference | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |

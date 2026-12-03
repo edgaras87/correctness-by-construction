@@ -1,6 +1,6 @@
 # correctness-by-construction
 
-A Concept Repo (`docs/models/tiers.md` §2.2, *Concept Repos*): one
+A Concept Repo (`docs/models/tiers.md` §2.2, *Concept Repos*, in git at `3ff99c86`): one
 concept in plain words, and what is made from it. It is the
 Concept Deliverer. A project repo builds a real system by the
 concept: a CBC Run, born before 2026-11-29, or a Backend Repo, born
