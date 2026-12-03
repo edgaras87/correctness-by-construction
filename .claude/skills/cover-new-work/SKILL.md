@@ -45,7 +45,7 @@ Borrowed:
 ## Stage 2 — write and work
 
 1. Write each piece where it holds, while the work is first done, never ahead of it:
-   - **this repo's own work:** its own Adapted Case. Its Adapted Understanding Text goes in `.claude/understanding/<name>.md`: what the work is for, the ways weighed with their reasons, and what is not known yet, each with the trigger that will test it. Its Instruction Text goes where its kind loads: an Agent Skill in `.claude/skills/<name>/SKILL.md` when its moment is an action; a Paths Rule in `.claude/rules/<name>.md` when its moment is a touched file;
+   - **this repo's own work:** its own Adapted Case. Its Adapted Understanding Text goes in `.claude/understanding/<folder>/<name>.md`, in the folder of its subject (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3.5, *Where each layer is kept*): what the work is for, the ways weighed with their reasons, and what is not known yet, each with the trigger that will test it. Its Instruction Text goes where its kind loads: an Agent Skill in `.claude/skills/<name>/SKILL.md` when its moment is an action; a Paths Rule in `.claude/rules/<name>.md` when its moment is a touched file;
    - **the Backend Repos' work:** into the Backend Kit, after the Problem Domain Idea of CBC backend design above it;
    - **an idea with no way of working yet:** in the layer it holds for, under `knowledge/`.
 
