@@ -35,17 +35,17 @@ repo is for, and how to use it, is `README.md`.
 
 ```
           this repo                              a Backend Repo
-   ┌────────────────────────┐            ┌────────────────────────┐
-   │ knowledge/             │            │ docs/concept/   copies │
-   │  backbone-ideas/       │            │ .claude/skills/ copies │
-   │  problem-domain-ideas/ │   birth,   │ .claude/rules/  copies │
-   │   the ideas, never     │ then each  │ .claude/shapes/ copies │
-   │   shipped              │ Kit Update │ .claude/understanding/ │
-   │  adapted-cases/cbc-    │  ────────▶ │                 copies │
-   │   backend-design/      │            │ .claude/defined-terms  │
-   │   the Backend Kit      │            │ PLAN, TODO, devlog,    │
-   │ concept/               │            │ src/ … its own         │
-   └────────────────────────┘            └────────────────────────┘
+   ┌────────────────────────┐            ┌──────────────────────────┐
+   │ knowledge/             │            │ docs/concept/   copies   │
+   │  backbone-ideas/       │            │ .claude/skills/ copies   │
+   │  problem-domain-ideas/ │   birth,   │ .claude/rules/  copies   │
+   │   the ideas, never     │ then each  │ .claude/shapes/ copies   │
+   │   shipped              │ Kit Update │ .claude/understanding/   │
+   │  adapted-cases/cbc-    │  ────────▶ │                 copies   │
+   │   backend-design/      │            │ .claude/defined-terms.md │
+   │   the Backend Kit      │            │ PLAN, TODO, devlog,      │
+   │ concept/               │            │ src/ … its own           │
+   └────────────────────────┘            └──────────────────────────┘
               ▲                                       │
               └──── we read its changes to its ───────┘
                     copies, and take what holds
