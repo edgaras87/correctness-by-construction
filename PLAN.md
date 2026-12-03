@@ -138,3 +138,108 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: The rewrite's close  (the commit-messages Agent Skill, the Foundation Check)    [~]
+
+Goal: TODO's "Rewrite today's Maintainer Repo into the layers model,
+by the map" is done: every row of the map is settled, the texts kept
+outside the layers model rest on nothing the rewrite retired,
+`README.md` and `ARCHITECTURE.md` say what stands, and the item leaves
+TODO.
+Now: stage 1, the opening.
+Gate:
+
+**At the opening.**
+
+- [ ] The Plan Step's branch `rewrite-close-2026-12-03` is cut from
+      main, and nothing of the Plan Step was done on main.
+- [ ] This Plan Step Gate was written before the work started.
+- [ ] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the earlier Plan Steps of the rewrite.
+
+**The Plan Step's own items.**
+
+- [ ] The Foundation Check names no folder of a text that is going,
+      and borrows no Defined Term from `docs/models/`. Its
+      understanding text, `.claude/understanding/foundation-check.md`,
+      says how it now finds a text others stand on.
+- [ ] Each of the 12 Glossary Names whose home is in `docs/models/` is
+      decided with the reviewer, and the decision applied.
+- [ ] `docs/models/idea-to-output.md` and `docs/models/tiers.md` each
+      hold only sections that Living Text outside `knowledge/` and
+      `.claude/understanding/` still uses, or are gone. Every pointer
+      to them resolves. By `git grep`.
+- [ ] `docs/glossary.md` lists only Names that Living Text outside
+      `knowledge/` and `.claude/understanding/` still uses, each
+      pointing at a home that exists. By script.
+- [ ] Every row of the map's §9 reads landed, gone, in place, or kept
+      with its reason and trigger. None reads "open".
+- [ ] Each of the map's 6 §8 rows with no decision is decided with
+      the reviewer, or goes back to TODO as an item of its own.
+- [ ] The rewrite item's Ideas on writing a new idea into the layers
+      are weighed for New knowledge: each placed, or judged not
+      needed (the item's own Idea, 2026-12-02).
+- [ ] `README.md` and `ARCHITECTURE.md` are read whole and say what
+      stands after the rewrite. Every path they name resolves.
+- [ ] The fate of `temp/rewrite-map.md` is decided with the reviewer,
+      and carried out.
+- [ ] TODO's rewrite item leaves TODO. Each other TODO line that waits
+      on the rewrite names what it waits on now.
+
+**Known already.** The commit-messages Agent Skill has no *Gates*
+section. The Foundation Check governs every commit that stages
+`docs/models/`, and its *A moved section* part governs each section
+that moves or goes. The own items stand alone.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      frame-the-system Agent Skill and in the build-the-next-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `rewrite-close-2026-12-03` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+
+Notes: opened 2026-12-03, on the reviewer's word, as one Plan Step
+for what the rewrite has left before the birth (devlog 2026-12-02,
+night, *Next*). auto-run stays in place, its trigger changed first, on
+main (`7a362ca8`).
+At the opening, by script: the glossary holds 68 Names, 12 of them
+homed in `docs/models/`, 5 in the Idea-to-Output Model and 7 in the
+Tiers Model. Outside history and `temp/`, `docs/models/` is named in
+19 files. Of the map's §9 rows, 6 are not settled: auto-run, the
+Foundation Check, `docs/baselines/spring-slice-reference.md` and the
+glossary, none of them landed, gone or in place; and the two models,
+whose parts have landed but which still stand. Only the glossary's
+row reads "open". Of its 11 §8 rows, 6 have no decision.
+Decisions:
+Its stages:
+1. the opening;
+2. the Foundation Check: its two ties to `docs/models/` decided with
+   the reviewer, then applied, an agent commit apart;
+3. the two models and the glossary: each Glossary Name, by script,
+   with the Living Text that still uses it; each decided with the
+   reviewer, then applied;
+4. the map's open rows: §9's glossary row, §8's 6 rows, and the Ideas
+   weighed for New knowledge;
+5. `README.md` and `ARCHITECTURE.md`, rewritten last;
+6. the followers: TODO, the map's fate, the rewrite item leaving TODO;
+7. the close.
+Noticed for other ideas:
+
+---
