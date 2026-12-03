@@ -1,7 +1,7 @@
 # 0085. Defined Terms at their homes
 
 Date: 2026-11-23
-Status: Accepted (2026-11-23, in the final records commit of the commit plan for knowledge/; since it was proposed: Work Domain became Problem Domain; writing rule 9 steps aside for `.claude/understanding/` and the Agent Skills and Agent Rules built there too (decisions 2 and 3), and the Paths Rule's paths with it (decision 1))
+Status: Accepted (2026-11-23, in the final records commit of the commit plan for knowledge/; since it was proposed: Work Domain became Problem Domain; writing rule 9 steps aside for `.claude/understanding/` and the Agent Skills and Agent Rules built there too (decisions 2 and 3), and the Paths Rule's paths with it (decision 1)); superseded in part by ADR-0095, decision 3, the glossary kept until the rewrite
 
 ## Context
 

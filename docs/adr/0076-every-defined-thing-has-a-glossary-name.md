@@ -4,7 +4,8 @@ Date: 2026-10-29
 Status: Accepted (2026-10-29, at commit 9 of the commit plan for
 round 3's check; rewritten whole at its commit 5c, the same day,
 from a catalogue of every sense of seven words, the first text at
-`e43894f`); superseded in part by ADR-0093, for the Backend Kit
+`e43894f`); superseded in part by ADR-0093, for the Backend Kit, and by
+ADR-0095, decisions 2 and 4, for the glossary
 
 ## Context
 
