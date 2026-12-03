@@ -20,6 +20,7 @@ Borrowed:
 | Adapted Understanding Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Defined Term | `knowledge/backbone-ideas/defined-terms.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 
@@ -37,7 +38,7 @@ Borrowed:
 
 - A new part names its reader when it is added.
 - A part whose reader no longer reads it goes.
-- The words the architecture uses are a record of their own, `docs/glossary.md`, never a part of it.
+- The words the architecture uses are Defined Terms, each defined at its home, never a part of it.
 - A line found wrong and not fixed at once is a known issue in `TODO.md` until it is.
 
 ## 3. Open

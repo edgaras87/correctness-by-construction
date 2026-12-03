@@ -4,6 +4,10 @@ How the Maintainer Repo prepares a CBC Run that works on full
 auto, from its CBC Run Birth to its Release, and runs its CBC Run Birth. Drafted for CBC Run
 5 by the way that is now cover-new-work (`.claude/skills/cover-new-work/SKILL.md`).
 
+Its old words, CBC Run Birth, CBC Run Hand-off and the rest, are
+defined in the glossary's last state: `docs/glossary.md`, in git at
+`48d1c231` (ADR-0095).
+
 ## What it is for
 
 So that a CBC Run can go from birth to Release with no stop for the
