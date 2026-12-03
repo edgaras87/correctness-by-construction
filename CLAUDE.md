@@ -24,7 +24,7 @@ no Backend Repo.
 | Starting work, or noticing something to do later | What's next; the backlog | TODO.md |
 | A talk shaped a TODO item or an open question, or one is being worked | The Conversation Memory of each item, on trial | TODO-CONVERSATION-MEMORY.md |
 | Session ending, a dead end hit, or a TODO item added | Work history, dead ends, a TODO item's story | devlog/<YYYY-MM>.md |
-| The concept changed, or an Agent Skill derived from or checked against it | What changed, for those who pin a concept version | CHANGELOG.md |
+| The concept changed, or an Agent Skill derived from or checked against it | What changed, until the first Kit Update is sent | CHANGELOG.md |
 | Something became true the outside should see | The first page: what this is, how to use it | README.md |
 | How the repo's parts tie together changed | What stands now, and how its parts tie | ARCHITECTURE.md |
 | Meeting a Glossary Name, or defining a thing where writing rule 9 applies | The Glossary Names, each pointing at its home | docs/glossary.md |
