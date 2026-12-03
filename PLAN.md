@@ -179,26 +179,33 @@ Gate:
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
+- [x] Every link and path in the records resolves. By script over the
+      branch's added lines: four do not, each by design: two short names
+      beside their full paths, `docs/glossary.md` in git, and `.claude/shapes`,
+      a path `pure-seed.md` makes in a new repo.
+- [x] Every ADR a record cites exists, by script over the branch's added lines.
+- [x] Each pair of copies agrees, such as the worked example in the
       frame-the-system Agent Skill and in the build-the-next-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      Neither was touched.
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `glossary-end-2026-12-03` follows the commit-messages Agent Skill.
+      about something the Plan Step changed, by script and a read of each hit.
+- [x] New and changed text meets `.claude/rules/writing.md`.
+- [x] Every commit on `glossary-end-2026-12-03` follows the commit-messages Agent Skill.
+      By script: 17 subjects before this commit, longest 57, none past 70.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
       (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
+- [x] No commit straddles agent and project paths, by script
       (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed (`9e4f6e80`),
       or goes to TODO
       (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      the ideas under `knowledge/`, the Backend Kit, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+- [x] The Plan Step's lessons are written back where they came from:
+      the ideas under `knowledge/`, the Backend Kit, the concept. One, a
+      record's use of Defined Terms, waits in TODO for its trigger, on the
+      reviewer's word (`32d27e0a`).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
       three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
 
 Notes: opened 2026-12-03, on the reviewer's word, after Delivery Fill left
