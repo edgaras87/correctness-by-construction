@@ -3,7 +3,7 @@
 <!--
 What it is: the Adapted Understanding Text of this repo's own Adapted Case for plain writing, at layer 4 (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md §3.4, The layer of a repo's work). It says why its Instruction Text is as it is, where only this repo relies on the reason.
 What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/plain-writing-in-keeping-knowledge.md, the Problem Domain Idea it is written from. It adapts that text, and never retells it.
-What stands on it: its Instruction Text, the writing Agent Rule, .claude/rules/writing.md; and the glossary its rule 9 points at, docs/glossary.md. Rule 9 and the glossary go when the last text outside the layers model is rewritten (temp/rewrite-map.md §10, Shared questions, QUESTION-2, in git at 2cb32800).
+What stands on it: its Instruction Text, the writing Agent Rule, .claude/rules/writing.md.
 Its place in the repo: .claude/understanding/ (ADR-0084). It never loads; it is read when its Instruction Text changes.
 Its first sources, input and not rules: the writing manual, docs/conventions/writing/README.md, deleted on 2026-11-28, its last state in git at d8b465fe: What this is made usable as, this repo's Agent Rule and glossary; The seats, the Concept Deliverer's half; Why it arrives this way; §2, rule 9, its hyphen count, the four things written otherwise and the glossary (PLAN.md, the writing manual's Plan Step, decision A); and the writing Agent Rule's header comment, at 4c6938f8.
 -->
@@ -11,8 +11,6 @@ Its first sources, input and not rules: the writing manual, docs/conventions/wri
 This text says why this repo's writing Agent Rule loads in every session, why its rule 9 is as it is, and why it differs from the Backend Kit's. Why plain writing is needed at all is plain writing's (`knowledge/backbone-ideas/plain-writing.md` §2, *Why plain writing*).
 
 ## 1. Its Defined Terms
-
-- **Glossary Name:** the name of a thing a text outside the layers model's set defines: two or more words, owner or kind first, each capitalized, listed once in `docs/glossary.md`.
 
 Borrowed:
 
@@ -24,6 +22,7 @@ Borrowed:
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Change Walk | `knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Defined Term | `knowledge/backbone-ideas/defined-terms.md` §1, *Its Defined Terms* |
 | Paths Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 
 ## 2. Why every session
@@ -36,13 +35,12 @@ The rules bind as a text is written. This repo writes a text at every task: an a
 
 So the rules reach the agent as an Agent Rule with no `paths:` line. It costs one page in every session, so it stays one page.
 
-## 3. Rule 9 and the glossary
+## 3. Rule 9 and Defined Terms
 
-Rule 9 writes a Glossary Name in a fixed form: two or more words, owner or kind first, each capitalized. Why it is written so is Defined Terms' (`knowledge/backbone-ideas/defined-terms.md` §2, *Why it is marked*). It binds outside `knowledge/` and `.claude/understanding/`, and outside the Agent Skills and Agent Rules whose understanding sits there. Inside, the defined-terms Agent Rule governs, and the glossary lists none of those names (ADR-0085). Three parts of rule 9 are this repo's own:
+Rule 9 says how every text of this repo uses a Defined Term: exactly as its home defines it, found by a search for its bold mark. How a Defined Term is made, its mark included, is Defined Terms' (`.claude/understanding/defined-terms.md` §2, *Where a Defined Term lives*). Rule 9 holds none of it, so the same rules are not written twice (ADR-0095). Two parts of rule 9 are this repo's own:
 
-- **The hyphen count.** A hyphenated word counts as one word, toward the two words a Glossary Name needs and toward the 4 past which a shorter one is looked for: "never-event" is one word. The 4 is a count, so a script can find a Glossary Name past it.
 - **Three things written otherwise.** A numbered thing is written by its owner and number; a label inside its owner keeps its case; and a path is written as it is.
-- **The glossary,** `docs/glossary.md`. A word coined and never defined is a word the reader cannot check. So each Glossary Name is listed there once, in plain words, pointing at the home that defines it; the glossary's header comment holds the form of an entry. A Glossary Name a rewritten text now defines stays listed, pointing at its new home, until no text outside the layers model uses it (QUESTION-2). The Backend Kit's glossary files are its own Adapted Case's.
+- **A text that only uses Defined Terms.** The defined-terms Agent Rule loads only under `knowledge/` and `.claude/understanding/`, and rule 9 loads in every session. So rule 9 tells a text outside them that it never defines or borrows a Defined Term. Why is Defined Terms' (`.claude/understanding/defined-terms.md` §3, *Texts that only use them*).
 
 ## 4. What is ours alone
 

@@ -13,17 +13,15 @@ Borrowed:
 | Agent Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Agent Skill Stage | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
-| Agent Skill Template | `docs/conventions/exchange/` §5.8, *Agent Skill Templates*, in git at `cd521300` |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Delivery Staging | `docs/conventions/exchange/` §3.1, *Delivery Staging*, in git at `cd521300` |
-| Glossary Name | `.claude/understanding/writing.md` §1, *Its Defined Terms* |
+| Defined Term | `knowledge/backbone-ideas/defined-terms.md` §1, *Its Defined Terms* |
 | Master Copy | `docs/conventions/exchange/` §1, *What cannot change*, fact 3, in git at `cd521300` |
 | Output Shape | `knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms* |
 | Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 
 ## The rules
 
-Why each rule is so: (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each rule*); rule 9's own parts: (`.claude/understanding/writing.md` §3, *Rule 9 and the glossary*).
+Why each rule is so: (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each rule*); rule 9's own parts: (`.claude/understanding/writing.md` §3, *Rule 9 and Defined Terms*).
 
 1. **Lead with the answer.** The first line says the point. The
    reasons follow.
@@ -36,48 +34,41 @@ Why each rule is so: (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each
    act of the exchange", but "a third step of the exchange."
 6. **Keep names as labels.** Write defined names and references
    exactly: ADR-0052, FINDING-7, WORK-9, the read-copy-changes Agent Skill.
-   List each Glossary Name once in `docs/glossary.md`, in plain words,
-   pointing at the home that defines it. Coin a
+   Coin a
    word only when plain English cannot say it. A number
    local to one document carries its owner outside it: "CBC Run 3's RETRO
    D22", never a bare "D22": every Backend Repo's RETRO has one.
 7. **Cut what adds nothing.** If a sentence can go without losing
    meaning, it goes.
 8. **Start from what the reader holds.** Before a label, a section
-   number or a Glossary Name, ask whether this reader knows it. If
+   number or a Defined Term, ask whether this reader knows it. If
    not, say first, in plain words, what it is. Not "Stale lines has
    a weak rule", but "Stale lines, the kind that finds lines no
    longer true, has a weak rule".
-9. **Write a defined thing by its Glossary Name,** two or more
-   words, owner or kind first, each word capitalized, exactly as
-   `docs/glossary.md` lists it, or the file it points at for the
-   concept's, the method's and the stack's: Plan Step, Agent Rule,
-   Output Shape, Delivery Staging. A Name built on another Name
-   carries it whole, however long it gets: Agent Skill Template, never
-   Skill Template. Past 4 words, every word counted, look for a
-   shorter true Name before taking it; when none is found, the long
-   Name stands. A hyphenated word counts as one, toward the two and the 4:
-   "never-event" is one word. A lowercase word is English and
-   only English. No Markdown mark marks a Name, but bold once, at
-   the line that defines it. A bold lead, of a list item or a paragraph, may
-   begin with a Name. Written otherwise:
+9. **Write a defined thing by its Defined Term,** exactly as its
+   home defines it: Plan Step, Agent Rule, Output Shape. Find the
+   definition by a search for its bold mark, `**<Defined Term>:**`,
+   under `knowledge/` and `.claude/understanding/`. A lowercase word
+   is English and only English. No Markdown mark marks a Defined
+   Term; a bold lead, of a list item or a paragraph, may begin with
+   one. Written otherwise:
    - a numbered thing carries its owner and number,
      "one-home rule 2", "the walk's step 3";
    - a label inside its owner keeps its case, "Step 0";
    - a path is written as it is.
 
-   A thing is defined when a text gives
-   a word a meaning English does not: its Name goes into the glossary
-   in the commit that first uses it, pointing at the home that
-   defines it.
-
-   Under `knowledge/` and `.claude/understanding/`, and in an Agent Skill or Agent Rule whose understanding sits there, this rule does not apply. A defined thing there follows `knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md`, and the glossary does not list it.
+   A text outside those two folders, and outside the Agent Skills and
+   Agent Rules built on a text there, never defines or borrows a
+   Defined Term. When it gives a word a meaning English does not, the
+   thing gets its Defined Term at its home there first, by the
+   defined-terms Agent Rule
+   (`.claude/understanding/defined-terms.md` §3, *Texts that only use them*).
 10. **Title a section with its subject,** numbered or not. A title is:
     - a label, a noun phrase of 30 characters or fewer; past 30,
-      look for a shorter true title, and when a Glossary Name or
+      look for a shorter true title, and when a
       Defined Term it must carry runs it past 30 and none is found,
       the long title stands;
-    - in sentence case, a Glossary Name inside it keeping its
+    - in sentence case, a Defined Term inside it keeping its
       capitals;
     - one phrase, with no gloss after a dash or colon, joined by a
       comma, or in parentheses;
@@ -116,7 +107,7 @@ What the rules govern: (`knowledge/backbone-ideas/plain-writing.md` §3, *What i
 - **Chat:** every answer.
 - **Records:** every new or changed line. History keeps its words.
 - **What Backend Repos read:** the Agent Skills, Agent Rules, Output Shapes,
-  concept chapters, delivered Glossary Names and notes we write, and the manuals they come
+  concept chapters, delivered Defined Terms and notes we write, and the manuals they come
   from, every new or changed line. Older text is rewritten in work
   of its own.
 - **Reading a dense text:** follow what it says, not how it says
@@ -140,15 +131,11 @@ this rule then names that kind and its style
   overlay, shape and form
 - ADR-0075 — rule 10: a numbered section's title names its subject,
   30 characters at most, standing alone
-- ADR-0076 — rule 9: every defined thing has a Glossary Name of two
-  or more words, capitalized; the glossary is the list of Names
+- ADR-0076 — rule 9: a numbered thing, a label inside its owner and
+  a path are written otherwise
 - ADR-0077 — rule 11: an edit changes only the lines its change
   needs; Markdown has no line width
-- ADR-0078 — rule 9: a Name built on another Name carries it whole;
-  past 4 words, a trigger to look for a shorter one
-- ADR-0079 — rule 9: bold once at a Name's home, a list item's bold
-  lead, a Foundation Line's value; rule 10: a comma or a parenthesis
-  is a gloss
-- ADR-0085 — rule 9 does not apply under `knowledge/` or
-  `.claude/understanding/`, nor in what is built on the latter, and
-  the glossary does not list what is defined there
+- ADR-0079 — rule 10: a comma or a parenthesis is a gloss
+- ADR-0095 — rule 9: every text writes a defined thing by its Defined
+  Term, and the rule keeps only how one is used; a text outside the
+  layers model's texts never defines or borrows one; the glossary goes
