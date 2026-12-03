@@ -172,6 +172,9 @@ Gate:
 - [ ] `delivery/installs/pure-seed.md` is gone. No Living Text points at
       it, except by design. ADR-0016's birth procedure of record has
       moved, by an ADR. Auto-run's stage 6 names the birth Agent Skill.
+- [ ] Each Adapted Understanding Text the birth delivered sits in a
+      subject folder under `.claude/understanding/`, none at its top,
+      by decision 5 (added with it).
 - [ ] Each Idea moved here from the TODO item, below, is in a decision,
       in a text, or a TODO item.
 
@@ -220,6 +223,8 @@ Stages, from the cover-new-work Agent Skill and the TODO item:
    - a birth branch in `prepaid-balance`, or the start straight on main;
    - where the Repo Register lives;
    - how the birth meets a repo that already exists.
+1b. **Group the understanding texts:** decision 5's work, in the
+   Backend Kit, before stage 3. The Foundation Check runs.
 2. **Look for a home and choose the way:** the cover-new-work Agent
    Skill's Stages 0 and 1. Input: the two *A birth* sections,
    `pure-seed.md`'s steps, and the birth approaches CBC Runs 5 and 6
@@ -287,6 +292,21 @@ Decisions:
      from an Exploration Repo. A birth into a new, empty folder is not
      written now. Its trigger: the first birth with no Exploration
      Repo before it.
+5. **A Backend Repo's understanding texts land in subject folders,
+   one level, as ours do** (2026-12-03, the reviewer). Each
+   Adapted Understanding Text the Backend Kit delivers lands in
+   `.claude/understanding/<folder>/<name>.md`, none at the top:
+   `cbc-system-design/` 5, `change-knowledge/` 3, `looking-back/` 2,
+   `ways-of-working/` 7, `tool-binding/` 1. The CBC design group is a
+   folder of its own; keeping knowledge's subject folders stand
+   beside it. A Backend Repo's own new understanding text goes in a
+   folder the same way. Before the birth, since it changes what the
+   birth delivers: 18 landing paths in `kit-files.md`, the
+   change-a-kit-copy and cover-new-work Adapted Cases, which say
+   `.claude/understanding/<name>.md`, and 8 pointers in Backend Kit
+   texts. Rejected: the Backend Kit's whole tree mirrored, its
+   `keeping-knowledge/` level holding one entry; the flat folder,
+   unlike ours.
 
 From the TODO item, the reviewer's of 2026-09-26, moved here at the opening, its lines as they stood, and one Idea added since, dated:
 
