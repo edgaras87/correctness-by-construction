@@ -222,7 +222,6 @@ knowledge/           the layers model, one folder per layer (ADR-0084)
 └── adapted-cases/   layer 3: the Backend Kit's Adapted Cases, by Problem Domain and group
 docs/
 ├── adr/             record
-├── glossary.md      record
 └── baselines/       held baselines, never shipped (ADR-0035; §2.4)
 delivery/
 └── installs/        how a repo is seeded at its birth (§2.4)
@@ -241,4 +240,4 @@ COMMIT-PLAN.md       record, when present
 
 ## The words
 
-The Glossary Names, and what each means, are `docs/glossary.md`.
+Each Defined Term the architecture uses is defined at its home under `knowledge/` or `.claude/understanding/`, found by a search for its bold mark (`.claude/rules/writing.md`, rule 9).

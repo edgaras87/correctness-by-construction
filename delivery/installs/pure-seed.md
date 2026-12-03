@@ -5,6 +5,10 @@ went (ADR-0091). They stay until the first Backend Repo's birth, when
 TODO's "Write the birth Agent Skill while the first Backend Repo is
 born" replaces them. The birth procedure of record (ADR-0016).
 
+Its old words, Pure Seed, Delivery Pin, Receipt Branch and the rest,
+are defined in the glossary's last state: `docs/glossary.md`, in git at
+`48d1c231` (ADR-0095).
+
 What a birth is, what it delivers and writes, and what it leaves out,
 is Change's. For any Backend Repo, it is Change, in keeping knowledge
 (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*).
