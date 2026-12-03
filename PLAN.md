@@ -237,6 +237,20 @@ Stages, from the cover-new-work Agent Skill and the TODO item:
 Out of scope: `prepaid-balance`'s own Step 0, which its agent works
 after the birth (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*).
 
+Decisions:
+1. **The birth delivers the whole Backend Kit, the stack's three Agent
+   Skills included** (2026-12-03, the reviewer, as on 2026-12-01).
+   `BRIEF.md` names no stack: its line 81 asks for "a place to run it,
+   and a database", and CBC Framing chooses the stack. Each stack Agent
+   Skill refuses to start before its inputs exist
+   (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*).
+   One not used gets the line "we do not use this" (2026-12-01, the
+   reviewer).
+   Rejected: a part of the Backend Kit. Its trigger is the first project
+   that wants a part, and `prepaid-balance` does not. Its two questions
+   stay open
+   (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*, its *Open*).
+
 From the TODO item, the reviewer's of 2026-09-26, moved here at the opening, its lines as they stood:
 
 Context: Change holds birth's idea, and no Adapted Case runs it:
