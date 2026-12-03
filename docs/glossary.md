@@ -63,11 +63,6 @@ of its own, beside the Backend Kit's
   by the Delivery Pin, so the next diff of its edits is exact (`docs/conventions/exchange/` §4,
   *The Delivery Take*, step 3, in git at `cd521300`; `delivery/installs/pure-seed.md`).
   Today's exchange's, kept while a text uses it (ADR-0091).
-- **Delivery Fill** — text one group writes, when a delivery is staged, into
-  a marked place in another group's file, the playbook's Plan Steps
-  into `PLAN.md`; the only delivery that is not a copy
-  (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).
-  Today's exchange's, kept while a text uses it (ADR-0091).
 - **CBC Run Reading** — the Concept Deliverer reading a CBC Run
   since it last read it, and the text that records what it found
   (`docs/conventions/exchange/` §6.3, *The CBC Run Reading*, in git at `cd521300`).
