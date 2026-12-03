@@ -188,7 +188,7 @@ The Maintainer Repo judges each line of the Repo Reading, and writes its verdict
 - a lesson for its Adapted Case, depth b;
 - held, with its trigger.
 
-Lines under one reason share one verdict, and each line says how its own Kit Copy is affected. No verdict goes down to the Backend Repo, and what becomes of a Copy Change the Backend Kit does not take is not ruled (§3.7, *Known, not ruled*). What the Backend Repo gets reaches it with the next Kit Update.
+Lines under one reason share one verdict, and each line says how its own Kit Copy is affected. No verdict goes down to the Backend Repo, and what becomes of a Copy Change the Backend Kit does not take is not ruled (§3.7, *The cases*, its *Known, not ruled*). What the Backend Repo gets reaches it with the next Kit Update.
 
 **Its Adapted Case.** The Maintainer Repo's own, for judging a Repo Reading and acting on its verdicts. It holds this part's own steps, and why each is so.
 

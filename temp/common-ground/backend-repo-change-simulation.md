@@ -12,7 +12,10 @@
      frozen temp/common-ground/between-repos-simulation.md, §5.2, *Work in a System
      Repo*, and §5.3, *Reading a System Repo*. It goes once what it
      holds has landed in the rewrite into the layers model, and git
-     keeps every version. -->
+     keeps every version.
+     Its pointers into texts since deleted point at each as it last
+     stood, in git: `docs/conventions/exchange/` at `cd521300`; `.claude/skills/exchange-read/`, `.claude/skills/exchange-deliver/` and `.claude/rules/exchange-reading.md` at `10ad34c6`; `delivery/container/.claude/rules/delivered-copies.md` at `babfd477`; `delivery/fills/cbc-run-pure-playbook.md` at `b0f58b4f`.
+     -->
 
 This document simulates the cases of a Backend Repo's change (§2), step by step, and keeps how each rule was chosen. The rules are in Change, in keeping knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*). One case is simulated through every step: a Backend Repo changes one Adapted Case, and the Backend Kit takes the Copy Change: its Adapted Case changes (depth b, §5). The other cases are checked against it (§2). It uses the Defined Terms of the layers document, of Change, in keeping knowledge, and of the Common Ground Problem (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*; `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*; `temp/common-ground/common-ground-problem.md`, *Defined Terms*).
 
@@ -74,12 +77,12 @@ Two steps:
   - d leaves the Kit Copy saying it for good, and the next agent reads the Kit Copy, not the Backend Repo's records.
 
   **Weighed and dropped:** a check at each session's end, comparing the Kit Copies with their Change Records. It would run every session, needs an Adapted Case of its own, and never runs when a session stops with no warning. The commit's check and the gate's comparison (step 2) cover what it would find. It comes back if a gate finds a Copy Change committed in an earlier session with its Change Record missing or wrong.
-- **Its rules:** when a Kit Copy changes, and its commit, in Change, in CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*); the Change Record, in Change, in keeping knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.1, *Change a Kit Copy*); the check at each session's end, in the Backend Kit's Adapted Case (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-a-kit-copy/understanding.md` §3, *Open*).
+- **Its rules:** when a Kit Copy changes, and its commit, in Change, in CBC backend design (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*); the Change Record, in Change, in keeping knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.1, *Change a Kit Copy*); the check at each session's end, in the Backend Kit's Adapted Case (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/change-a-kit-copy/understanding.md` §4, *Open*).
 - **Today:**
   - borrowed: an edit comes from something that happened, never a speculation (`delivery/container/.claude/rules/delivered-copies.md`, rule 2; `docs/conventions/exchange/` §5.1, *When a copy may be edited*);
   - borrowed: the rule for changing a copy loads when a copy is touched (`delivery/container/.claude/rules/delivered-copies.md`, its `paths:`);
   - borrowed: the Change Record names which work found the Copy Change, as a Decisions Log entry names the CBC Run's Plan Step (`delivery/container/.claude/rules/delivered-copies.md`, rule 2);
-  - changed: today d is required when the need is the CBC Run's own: "never this CBC Run's own answer", and what only it needs goes in its records (`docs/conventions/exchange/` §5.1). So today forbids an edit for the Backend Repo's own reason. Here the Backend Repo makes it; what becomes of it at the Update Take is not ruled (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.7, *Known, not ruled*);
+  - changed: today d is required when the need is the CBC Run's own: "never this CBC Run's own answer", and what only it needs goes in its records (`docs/conventions/exchange/` §5.1). So today forbids an edit for the Backend Repo's own reason. Here the Backend Repo makes it; what becomes of it at the Update Take is not ruled (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.7, *The cases*, its *Known, not ruled*);
   - changed: today nothing is written into a copy but the edit, since "a file says how to use it, never its own history", and the why goes in the Decisions Log (`docs/conventions/exchange/` §5.1). Here the why goes in the Kit Copy's Adapted Understanding Text, which is not read while working;
   - changed: today every edit must claim to be for any CBC Run. Here the Backend Repo proposes, and the Maintainer Repo judges;
   - borrowed: a check fires at the commit because, before, it had to be remembered (`.claude/rules/foundation-check.md`, its header comment). That one is the Maintainer Repo's own.
@@ -127,7 +130,7 @@ Four steps:
 - **Its rules:** in Change, in keeping knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes*), and this repo's own Adapted Case for it (`.claude/understanding/read-copy-changes.md`).
 - **Today:**
   - borrowed: a CBC Run's Plan Step reaches main by fast-forward at its close, on the reviewer's word (`delivery/fills/cbc-run-pure-playbook.md`, *At the close*);
-  - borrowed: the Maintainer Repo keeps where each Backend Repo lives (`ARCHITECTURE.md` §2.5, *The CBC Runs*);
+  - borrowed: the Maintainer Repo keeps where each Backend Repo lives (`ARCHITECTURE.md` §2.5, *The repos*);
   - changed: today the state of the list of CBC Runs, such as "through Release, not yet read", is written by hand (`ARCHITECTURE.md` §2.5). Here it is found by comparison when asked;
   - changed: today a CBC Run Reading runs to the CBC Run's `HEAD`, and names work not yet committed (`.claude/skills/exchange-read/SKILL.md`, Stages 2 and 3). Here a Look for Lessons runs to main, and work past it waits.
 
@@ -143,7 +146,7 @@ Four steps:
 - **Its rules:** in Change, in keeping knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes*).
 - **Today:**
   - changed: today the stop is written first, as the Repo Reading's first line, before anything is read (`.claude/skills/exchange-read/SKILL.md`, Stage 2). Here it is taken when the Look for Lessons begins, and the Repo Reading names it when it is written;
-  - borrowed: the Repo Register keeps where each Backend Repo lives, as today's list of CBC Runs does (`ARCHITECTURE.md` §2.5, *The CBC Runs*). It gains the *settled snapshot*;
+  - borrowed: the Repo Register keeps where each Backend Repo lives, as today's list of CBC Runs does (`ARCHITECTURE.md` §2.5, *The repos*). It gains the *settled snapshot*;
   - borrowed: a CBC Run Reading is a draft in `temp/`, deleted once the work that needed it is done (`temp/README.md`; `.claude/skills/exchange-read/SKILL.md`, Stage 4);
   - changed: today the stop, the Read-Through Commit, is kept in the CBC Run, carried there by the next Delivery Note, because "it is the only place the Concept Deliverer can look" (`docs/conventions/exchange/` §2.2, *The CBC Run*). Today every CBC Run Reading is followed by a delivery, so the stop always arrives. Here a Look for Lessons may have no Kit Update after it;
   - changed: today a CBC Run is born with its Read-Through Commit written as *none*, and the exchange-read Agent Skill names no span for it (`delivery/installs/pure-seed.md`, step 2). Here birth writes the start as the *settled snapshot*, and the first Look for Lessons starts there.
@@ -229,7 +232,7 @@ Two steps:
 - **Its rules:** in Change, in keeping knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.3, *Judge Copy Changes*).
 - **Today:**
   - borrowed: a verdict carries its why (`docs/conventions/exchange/` §6.5, *Verdicts*);
-  - changed: today every verdict goes down in the Delivery Note (`docs/conventions/exchange/` §6.5). Here the verdict is the Maintainer Repo's, and none goes down (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.7, *Known, not ruled*);
+  - changed: today every verdict goes down in the Delivery Note (`docs/conventions/exchange/` §6.5). Here the verdict is the Maintainer Repo's, and none goes down (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.7, *The cases*, its *Known, not ruled*);
   - changed: today a verdict is taken, declined or held (`docs/conventions/exchange/` §6.5). Here it is a depth, or unsound, misread, covered or held;
   - changed: today no verdict answers a proposal, since every edit claims to be for any CBC Run (`docs/conventions/exchange/` §5.1). Here each says whether the proposal holds.
 
@@ -275,7 +278,7 @@ Two steps:
   - borrowed: the Delivery Note carries what is gone (`docs/conventions/exchange/` §3.6, *Absence in a delivery*);
   - borrowed: one CBC Run Reading is open per CBC Run at a time, and a new read extends it (`.claude/skills/exchange-read/SKILL.md`, Stage 4);
   - changed: today every read ends with a Delivery Note, even an empty one, to carry the Read-Through Commit (`docs/conventions/exchange/` §6.6). Here a Kit Update goes only when it carries a Backend Kit change;
-  - changed: today the Delivery Note gives a verdict on everything the CBC Run addressed to the Concept Deliverer (`docs/conventions/exchange/` §3.7). Here none goes down (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.7, *Known, not ruled*).
+  - changed: today the Delivery Note gives a verdict on everything the CBC Run addressed to the Concept Deliverer (`docs/conventions/exchange/` §3.7). Here none goes down (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.7, *The cases*, its *Known, not ruled*).
 
 **Step 2. The Kit Update is delivered.**
 
@@ -327,6 +330,6 @@ Two steps:
   - changed: today nothing at the Delivery Take is decided at a gate. Here the Update Take's gate checks that the Update Take finished;
   - borrowed: being behind the Concept Deliverer is acceptable (`delivery/container/.claude/rules/delivered-copies.md`, rule 6). A Backend Repo not named to update is that;
   - changed: today an edit made after the Read-Through Commit is re-applied on top, its record standing (`delivery/container/.claude/rules/delivered-copies.md`, rule 5, step 3). Here the opening order leaves no such edit;
-  - changed: today a declined edit is gone at the Delivery Take, and never edited back in (`delivery/container/.claude/rules/delivered-copies.md`, rule 5). Here what becomes of a Copy Change the Backend Kit did not take is not ruled (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.7, *Known, not ruled*);
+  - changed: today a declined edit is gone at the Delivery Take, and never edited back in (`delivery/container/.claude/rules/delivered-copies.md`, rule 5). Here what becomes of a Copy Change the Backend Kit did not take is not ruled (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.7, *The cases*, its *Known, not ruled*);
   - changed: today work continues on the edited copy when a CBC Run's Plan Step opens before the reply (`delivery/container/.claude/rules/delivered-copies.md`, rule 6). Here the next step waits for the Update Take, once the human has named the Backend Repo to update.
 

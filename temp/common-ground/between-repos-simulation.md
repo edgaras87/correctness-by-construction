@@ -3,7 +3,7 @@
 <!-- A draft of the knowledge work (ADR-0082). It simulates, step by step, what passes between the
      Maintainer Repo and a System Repo, and inside the Maintainer
      Repo when understanding changes. What it finds goes into
-     temp/common-ground/common-ground-problem.md §2.1, *What passes between the
+     temp/common-ground/common-ground-problem.md §2.1, *As intended*, its *What passes between the
      repos*; how it differs from today goes into that draft's §2.2,
      for the sorting of where common ground was lost. The talk
      behind it: TODO-CONVERSATION-MEMORY.md §31, its part of
@@ -16,7 +16,10 @@
      sorts it, and drops it.
      It keeps the names System Repo and System Kit, from before
      ADR-0086: here they mean a repo and a kit for any kind of
-     system, not only backends. Its TODO item settles them first. -->
+     system, not only backends. Its TODO item settles them first.
+     Its pointers into texts since deleted point at each as it last
+     stood, in git: `docs/conventions/exchange/` at `cd521300`; `.claude/skills/exchange-read/` at `10ad34c6`; `delivery/container/.claude/rules/delivered-copies.md` at `babfd477`; `delivery/fills/cbc-run-pure-playbook.md` at `b0f58b4f`.
+     -->
 
 This document simulates how understanding moves between the repos, one step at a time. It is written for the system as intended, starting fresh, not from today's exchange. Each step says what happens, and what must be marked for a later step. A later step that finds something missing adds it to the earlier step, and says why.
 
@@ -109,7 +112,7 @@ A brief states the problem: the situation, and what is hostile in it, with no pr
   - in the Maintainer Repo, a register entry: the idea's repo, where it lives, and its state, *briefing*. The register is the only place the Maintainer Repo can find it again. A dropped idea stays in the register, marked *dropped*;
   - in the idea's repo, a briefing branch that holds its first commit. Main does not exist until the brief is finished (step 3).
 - **Borrowed:**
-  - the register is today's table of CBC Runs, each with where it lives and its state (`ARCHITECTURE.md` §2.5, *The CBC Runs*);
+  - the register is today's table of CBC Runs, each with where it lives and its state (`ARCHITECTURE.md` §2.5, *The repos*);
   - the brief is today's CBC Run Briefing (`docs/glossary.md`, *CBC Run Briefing*).
 - **Changed from today:** a brief is drafted in a repo of its own. Today it is drafted in the Concept Deliverer's `temp/`, such as `temp/run-6-briefing.md`, and its drafting history stays in the Concept Deliverer's. The Maintainer Repo now keeps only the register entry.
 - **Can go wrong:**
@@ -192,7 +195,7 @@ Birth happens in the idea's repo, which becomes the System Repo. Its main holds 
 - **Marks:**
   - a birth branch, cut from main, which holds the brief;
   - the start: on the birth branch, the System Kit Copies, committed as they arrived, before the agent acts. No edit of the System Repo's can be in it. It reaches main unchanged through the birth's cleanup (step 4). Every change after it is the System Repo's own, and the first reading back starts there (scenario 3);
-  - the moment of the System Kit the copies were taken at, in each commit of the start and in the System Repo's first record entry. The moment says what the copies came from, in the Maintainer Repo's history. The start says where the System Repo's changes begin, in its own. Reading back needs both, and both are kept in the System Repo, since the Maintainer Repo can look only there. An update needs the moment to know what is new (scenario 6). The Common Ground Problem already asks for it (§2.1, *An update*);
+  - the moment of the System Kit the copies were taken at, in each commit of the start and in the System Repo's first record entry. The moment says what the copies came from, in the Maintainer Repo's history. The start says where the System Repo's changes begin, in its own. Reading back needs both, and both are kept in the System Repo, since the Maintainer Repo can look only there. An update needs the moment to know what is new (scenario 6). The Common Ground Problem already asks for it (§2.1, *An update*, in git at `6522799a`);
   - in each file, whether it is a System Kit Copy or the System Repo's own. A System Kit Copy may be updated later (scenario 6). A text of its own, such as the brief or a record it fills, never is;
   - in each Instruction Text, the Adapted Understanding Text it stands on, so an Adapted Case is read, checked and updated together;
   - in a copy of Knowledge on Trial, its mark, so the System Repo can tell it from what is proven.
@@ -310,7 +313,7 @@ The example starts here (§3).
   - a copy is never renamed or deleted; one not used gets a line, "we do not use this" (`docs/conventions/exchange/` §5.5, *Renaming or deleting a copy*);
   - an Approach on Trial takes a dated note of each use (`docs/conventions/exchange/` §5.1).
 - **Changed from today:**
-  - an edit for the System Repo's own problem stays in its copy. Today an edit must ask what any CBC Run would want, "never this CBC Run's own answer", and what only the CBC Run needs goes in its records (`docs/conventions/exchange/` §5.1; `delivery/container/.claude/rules/delivered-copies.md`, rules 2 and 3). The intent keeps a System Repo's specific changes in its copy (`temp/common-ground/common-ground-problem.md` §2.1, *An update*). Today's rule forbids the example's edit;
+  - an edit for the System Repo's own problem stays in its copy. Today an edit must ask what any CBC Run would want, "never this CBC Run's own answer", and what only the CBC Run needs goes in its records (`docs/conventions/exchange/` §5.1; `delivery/container/.claude/rules/delivered-copies.md`, rules 2 and 3). The intent keeps a System Repo's specific changes in its copy (`temp/common-ground/common-ground-problem.md` §2.1, *An update*, in git at `6522799a`). Today's rule forbids the example's edit;
   - the System Repo's own reading of whether an edit is its own or for every repo. Today the rule makes every edit claim to be for every repo;
   - the mark on the other half. Today the explanation stays home, so a copy has no other half.
 - **Can go wrong:**
@@ -330,7 +333,7 @@ The example starts here (§3).
   - in the register, on the human's word, that the System Repo has work to read back.
 - **Borrowed:**
   - at every Plan Step's close, the CBC Run writes one line per edited copy under *To the deliverer* (`delivery/container/.claude/rules/delivered-copies.md`, rule 4);
-  - the register's states, such as "through Release, not yet read" (`ARCHITECTURE.md` §2.5, *The CBC Runs*).
+  - the register's states, such as "through Release, not yet read" (`ARCHITECTURE.md` §2.5, *The repos*).
 - **Can go wrong:**
   - the human never tells the Maintainer Repo, so the System Repo is not read back (Failure Case 1);
   - the register says a System Repo was read when it has new work (Failure Case 2).
@@ -344,7 +347,7 @@ It ends in a list of what changed, nothing judged. Judging is scenario 4.
 - **Who acts:** the agent, on the human's word, from the Maintainer Repo. It only reads the System Repo.
 - **Adapted Case:** the Maintainer Repo's, for reading a System Repo. For this step it says: find the System Repo by the register; find where the last reading stopped, or the start if none has; write where this reading stops before reading anything.
 - **Reads:** the register; in the System Repo, its records, for where the last reading stopped, and its history, for the start.
-- **Decides:** the human decides which System Repo is read, and when: when the register says it has work to read back, or when work resumes in it. Work resuming goes in a fixed order: reading back, judging, then the update (`temp/common-ground/common-ground-problem.md` §2.1, *An update*).
+- **Decides:** the human decides which System Repo is read, and when: when the register says it has work to read back, or when work resumes in it. Work resuming goes in a fixed order: reading back, judging, then the update (`temp/common-ground/common-ground-problem.md` §2.1, *An update*, in git at `6522799a`).
 - **Marks:**
   - in the reading, its first line: the System Repo's commit this reading stops at;
   - that commit reaches the System Repo with the update (scenario 6), so the next reading starts there. The System Repo holds it, since the Maintainer Repo can look only there.

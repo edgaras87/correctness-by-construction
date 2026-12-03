@@ -10,7 +10,10 @@
      not chosen. Its
      home is decided as today's repo is rewritten into the layers
      model; it goes once what it holds has landed, and git keeps
-     every version. -->
+     every version.
+     Its pointers into texts since deleted point at each as it last
+     stood, in git: `docs/conventions/exchange/` at `cd521300`; `docs/models/` at `3ff99c86`; `docs/conventions/` at `ea07c6dd`, before its first manual went.
+     -->
 
 This document states the Common Ground Problem. It chooses no answer; answers met along the way are kept as options to weigh (§8). It is written about the system as intended (§2.1), and its options are weighed there; what the Maintainer Repo has today, and what was already noticed there, is set apart (§2.2). The next step sets the two against each other, and an answer is tried on the real repo only where they fit.
 
@@ -175,7 +178,7 @@ What the Maintainer Repo has today, for each Defined Term of the intent:
 | Defined Term | In the Maintainer Repo today |
 |---|---|
 | Maintainer Repo | the Concept Deliverer, a Concept Repo by its Tiers Model: `correctness-by-construction` |
-| Maintainer Repo Register | the list of CBC Runs (`ARCHITECTURE.md` §2.5, *The CBC Runs*). Its *settled snapshot* is today's Read-Through Commit, kept in the CBC Run instead |
+| Maintainer Repo Register | the list of CBC Runs (`ARCHITECTURE.md` §2.5, *The repos*). Its *settled snapshot* is today's Read-Through Commit, kept in the CBC Run instead |
 | Backend Repo | a CBC Run |
 | Backend Kit | the delivery, `delivery/`: the Container Group, the Method Group and a Stack Group, with the concept and each group's Glossary Names |
 | Backend Kit Copy | a CBC Run's copy of a Master Copy |
