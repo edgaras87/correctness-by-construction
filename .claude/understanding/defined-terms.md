@@ -29,7 +29,7 @@ Borrowed:
 
 ## 2. Two sets of texts
 
-While the rewrite runs (ADR-0082), this repo's texts stand in two sets. The layers model's set is every text under `knowledge/` or `.claude/understanding/`, and every Agent Skill or Agent Rule built on one there. Defined Terms govern it. Writing rule 9 and the glossary govern the rest (`.claude/understanding/writing.md` §3, *Rule 9 and the glossary*). The agent reads both sets in one session, so a Defined Term and a Glossary Name meet.
+Since the rewrite (ADR-0082), this repo's texts stand in two sets. The layers model's set is every text under `knowledge/` or `.claude/understanding/`, and every Agent Skill or Agent Rule built on one there. Defined Terms govern it. Writing rule 9 and the glossary govern the rest (`.claude/understanding/writing.md` §3, *Rule 9 and the glossary*). The agent reads both sets in one session, so a Defined Term and a Glossary Name meet.
 
 **Rules:**
 
