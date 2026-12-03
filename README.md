@@ -62,7 +62,7 @@ understanding, and the kit that project repos work from
 | Architecture | [ARCHITECTURE.md](ARCHITECTURE.md) | What is here, what ships, and what must stay true |
 | Backlog | [TODO.md](TODO.md) | What's next, and what's known but not done |
 | Backlog's talk | [TODO-CONVERSATION-MEMORY.md](TODO-CONVERSATION-MEMORY.md) | The talk that shaped each TODO item, on trial |
-| Changelog | [CHANGELOG.md](CHANGELOG.md) | What changed per concept version, for those who pin one |
+| Changelog | [CHANGELOG.md](CHANGELOG.md) | What changed per concept version, until the first Kit Update is sent |
 | Devlog | [devlog/](devlog/) | What happened, the dead ends, where to resume |
 
 A summary. Which records a repo keeps, and what each answers, is

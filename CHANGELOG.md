@@ -7,8 +7,11 @@ reviewed or re-derived.
 Format: [Keep a Changelog](https://keepachangelog.com/) · Versions are
 concept versions — whole numbers, not SemVer (ADR-0003).
 
-<!-- Write entries WHEN the change lands, for the pinners: CBC Runs
-     and Agent Skills citing a concept version. A version bump = a change
+<!-- Write entries WHEN the change lands. No repo pins a concept
+     version now: a Backend Repo pins a Kit Version, and this file goes
+     once the first Kit Update is sent (records, in keeping knowledge,
+     knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md
+     §6, No changelog). A version bump = a change
      that could invalidate a derived Agent Skill; editorial fixes go
      in the next version (ADR-0003). Categories:
      Added · Changed · Removed · Fixed.
