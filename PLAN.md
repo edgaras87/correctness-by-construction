@@ -235,5 +235,13 @@ Decisions:
    repo's own Defined Terms texts in `.claude/`. Rejected: a Borrow Table
    in every record. `TODO.md` alone runs to 1442 lines, and tables that
    size go stale.
+2. **All 15 Names with no Defined Term retire; none is defined**
+   (2026-12-03, the reviewer). Each names a part of the old exchange
+   with the CBC Runs, which are no longer born, or, Foundation Line,
+   a line the "What stands on it" line replaced. Their uses outside
+   history, about 49 lines, 29 of them in `TODO.md`, take plain words.
+   A first-sources line that quotes a deleted manual's title keeps it.
+   Rejected: defining Pure Seed and its kin under `knowledge/`, new
+   knowledge for a procedure the birth deletes.
 
 Noticed for other ideas:
