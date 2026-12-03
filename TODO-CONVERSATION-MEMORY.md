@@ -2,7 +2,7 @@
      asked, what exists, the options weighed, what was said for and
      against, the reviewer's own words. A record that decides
      nothing and tells no story: the item's ADR decides, and the
-     devlog tells. Our Convention Seat only, on trial
+     devlog tells. Kept in this repo only, on trial
      (.claude/understanding/conversation-memory.md; ADR-0060).
 
      One section per item: a TODO item, or an open question another
