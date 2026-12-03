@@ -21,7 +21,7 @@ Borrowed:
 | Backbone Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Defined Term | `knowledge/backbone-ideas/defined-terms.md` §1, *Its Defined Terms* |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
@@ -31,9 +31,9 @@ Borrowed:
 
 ## 2. Where a Backend Repo finds one
 
-A Backend Repo works by its Kit Copies, and cannot see the Maintainer Repo (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.5, *Deliver the Kit Update*). A Kit Copy that pointed at a Defined Term's home in the Maintainer Repo would point at nothing it can open.
+A Backend Repo works by its Kit Copies, and cannot see the Maintainer Repo (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §3.5, *Deliver the Kit Update*). A Kit Copy that pointed at a Defined Term's home in the Maintainer Repo would point at nothing it can open.
 
-Defined Terms says a Defined Term is defined in one text, and every other text points there (`knowledge/backbone-ideas/defined-terms.md` §4, *Where it is defined*). Here that rule is narrowed, and marked: a Backend Repo cannot follow a pointer to the Maintainer Repo, so its Kit Copies read each definition in the Backend Kit's terms text, adapted from its one home and checked whenever that home changes (`knowledge/backbone-ideas/change.md` §4, *The arrows*, its **Rules**).
+Defined Terms says a Defined Term is defined in one text, and every other text points there (`knowledge/backbone-ideas/defined-terms.md` §4, *Where it is defined*). Here that rule is narrowed, and marked: a Backend Repo cannot follow a pointer to the Maintainer Repo, so its Kit Copies read each definition in the Backend Kit's terms text, adapted from its one home and checked whenever that home changes (`knowledge/backbone-ideas/change-knowledge.md` §4, *The arrows*, its **Rules**).
 
 Some Defined Terms are defined by no text under `knowledge/`: the names the Backend Kit gives its own steps and outputs. They belong to the Backend Kit's work, not to an idea, so the terms text is their home.
 
@@ -46,11 +46,11 @@ Some Defined Terms are defined by no text under `knowledge/`: the names the Back
 
 ## 3. A Backend Repo's own terms
 
-A Backend Repo coins Defined Terms of its own as it works: CBC Framing names the things it defines. Defined Terms says a Defined Term is defined in one text, at the highest layer it holds (`knowledge/backbone-ideas/defined-terms.md` §4, *Where it is defined*). One a Backend Repo coins holds in that Backend Repo alone. It cannot go into the Backend Kit's terms text, a Kit Copy that changes only by a Copy Change (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*).
+A Backend Repo coins Defined Terms of its own as it works: CBC Framing names the things it defines. Defined Terms says a Defined Term is defined in one text, at the highest layer it holds (`knowledge/backbone-ideas/defined-terms.md` §4, *Where it is defined*). One a Backend Repo coins holds in that Backend Repo alone. It cannot go into the Backend Kit's terms text, a Kit Copy that changes only by a Copy Change (`knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` §2, *Changing a Kit Copy*).
 
 So a Backend Repo keeps a terms text of its own, as the names of the Backend Kit's own work have the Backend Kit's terms text for their home. It is born as a Record Stub, in the form of the Backend Kit's terms text, and is the Backend Repo's own from then on.
 
-Whether the Maintainer Repo takes such a Defined Term into its layers is not this document's. A Backend Repo hands nothing over for its own texts (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §3, *What it sends*), and how the Maintainer Repo finds them is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §6, *Open questions*, question 5).
+Whether the Maintainer Repo takes such a Defined Term into its layers is not this document's. A Backend Repo hands nothing over for its own texts (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §3, *What it sends*), and how the Maintainer Repo finds them is open in Change knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §6, *Open questions*, question 5).
 
 **Rules:**
 

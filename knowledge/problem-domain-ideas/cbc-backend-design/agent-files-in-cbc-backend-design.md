@@ -5,7 +5,7 @@ What it is: a Problem Domain Idea of CBC backend design, the Backend Repos' Prob
 What it stands on: knowledge/backbone-ideas/agent-files.md, the Backbone Idea it is adapted from. It adapts that document, and never retells it.
 What stands on it: the Backend Kit's Adapted Cases for agent files: the Entry File, the Decisions Log's Record Stub and Claude Code's Tool Binding for the Backend Repos.
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
-Its first sources, input and not rules: the agent-arrangement manual, docs/conventions/agent-arrangement/README.md, deleted on 2026-11-27, its last state in git at bd6941d6: What it is for, CBC Run 3's evidence; What this is made usable as; The seats, The CBC Run's seat; §2.3 to §2.6, the Backend Repo's Entry File; §3.3, its Output Shapes; §3.4, its Decisions Log; the records' exception, docs/conventions/exchange/README.md §2.4, its last state in git at cd521300. What a Kit Update records is Change's, in keeping knowledge, not today's exchange manual's. For §3's Entry File in the agent's folder: CBC Run 3 moved its Entry File there, a rename alone, and the tool read it at the new address from the next session.
+Its first sources, input and not rules: the agent-arrangement manual, docs/conventions/agent-arrangement/README.md, deleted on 2026-11-27, its last state in git at bd6941d6: What it is for, CBC Run 3's evidence; What this is made usable as; The seats, The CBC Run's seat; §2.3 to §2.6, the Backend Repo's Entry File; §3.3, its Output Shapes; §3.4, its Decisions Log; the records' exception, docs/conventions/exchange/README.md §2.4, its last state in git at cd521300. What a Kit Update records is Change knowledge's, in keeping knowledge, not today's exchange manual's. For §3's Entry File in the agent's folder: CBC Run 3 moved its Entry File there, a rename alone, and the tool read it at the new address from the next session.
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
 
@@ -23,12 +23,12 @@ Borrowed:
 | Backbone Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Change Record | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Change Record | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Decisions Log | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Entry File | `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms* |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Kit Update | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Kit Version | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Kit Update | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Kit Version | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Local Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Output Shape | `knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms* |
@@ -64,7 +64,7 @@ It is read again at the retrospective's close: every line passes the three tests
 
 ## 4. The Decisions Log
 
-A Backend Repo's Decisions Log holds the changes to its agent files that the repo makes for itself, such as a Local Rule added or a setting changed. Two things a Backend Repo records about its Kit Copies sit elsewhere: the Kit Version it works from, in a file of its own, and each Change Record, in a footer of the Kit Copy it changed (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.1, *Change a Kit Copy*). So the Decisions Log holds neither.
+A Backend Repo's Decisions Log holds the changes to its agent files that the repo makes for itself, such as a Local Rule added or a setting changed. Two things a Backend Repo records about its Kit Copies sit elsewhere: the Kit Version it works from, in a file of its own, and each Change Record, in a footer of the Kit Copy it changed (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §3.1, *Change a Kit Copy*). So the Decisions Log holds neither.
 
 At the retrospective, a list of the rules in force now goes on top, each with the rule it replaced, so a reader meets the current rules first. It is the one part of the Decisions Log that is not appended.
 

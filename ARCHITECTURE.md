@@ -52,10 +52,10 @@ repo is for, and how to use it, is `README.md`.
 ```
 
 Where each file lands, and its kind, is `knowledge/adapted-cases/cbc-backend-design/kit-files.md`'s. What a birth
-delivers is Change's (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*).
-How a change travels between this repo and a Backend Repo is Change,
+delivers is Change knowledge's (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §4, *A birth*).
+How a change travels between this repo and a Backend Repo is Change knowledge,
 in keeping knowledge's
-(`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*).
+(`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §3, *How a change travels*).
 
 ---
 
@@ -81,8 +81,8 @@ what a backend adds.
   it is retired, and what a Backend Repo's reader gets in its place,
   is open
   (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3, *The layers*, the Backend Kit's item 5).
-  What a project repo may do to its copy is Change's
-  (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*). The concept changes only here, in the two texts. `concept/` changes only when a term it uses changes in them.
+  What a project repo may do to its copy is Change knowledge's
+  (`knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` §2, *Changing a Kit Copy*). The concept changes only here, in the two texts. `concept/` changes only when a term it uses changes in them.
 - **Imported once.** The chapters came from the archive repo,
   `system-design-method`, at its commit `fe0075d`. The copy there is
   a frozen snapshot, never a source.
@@ -113,7 +113,7 @@ built, the other ideas about how a repo is kept.
 
 What the Backend Kit holds, by part. Which file ships, where it lands
 and its kind is `knowledge/adapted-cases/cbc-backend-design/kit-files.md`'s; this section is a summary of it. How the Backend Kit lands in a
-Backend Repo at its birth is Change's (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*; `knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*).
+Backend Repo at its birth is Change knowledge's (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §4, *A birth*; `knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` §4, *A birth*).
 
 ### 2.1 The method
 
@@ -133,7 +133,7 @@ and Postgres project taught, are kept beside the method's two. Each
 is written from CBC design, in CBC backend design, as its
 understanding text says. A Backend Repo not on Spring and PostgreSQL
 takes none of them, and how its birth delivers part of the Backend
-Kit is open (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*).
+Kit is open (`knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` §4, *A birth*).
 
 ### 2.3 Keeping knowledge
 
@@ -192,9 +192,9 @@ layout of the tree, or a check at commit review.
 | An idea never ships: a Backend Repo receives only what is adapted from it | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3, *The layers* | the tree: ideas sit under `knowledge/backbone-ideas/` and `knowledge/problem-domain-ideas/`, and a Kit Update takes only the Backend Kit's files |
 | No text explains a rule that no longer holds | `knowledge/backbone-ideas/one-home.md` §7, *What stands on a text* and §8, *A disagreement* (ADR-0025) | the Foundation Check, `.claude/rules/foundation-check.md`, at each commit |
 | Agent side and project side never share a commit | (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*) | the commit-messages Agent Skill, and commit review |
-| The *settled snapshot* never moves past what was read, judged and acted on | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes* | the judge-copy-changes Agent Skill, whose Stage 6 moves it last |
+| The *settled snapshot* never moves past what was read, judged and acted on | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §3.2, *Read Copy Changes* | the judge-copy-changes Agent Skill, whose Stage 6 moves it last |
 | A Record Stub goes once, at birth, and is the Backend Repo's own after it | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3, *The layers*, the Backend Kit's item 4 | commit review |
-| A Backend Repo works from copies, changes one only when it fails, and sends no file up | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*; `knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy* | the read-copy-changes, judge-copy-changes and deliver-the-kit-update Agent Skills; the Backend Kit's change-a-kit-copy and take-the-kit-update |
+| A Backend Repo works from copies, changes one only when it fails, and sends no file up | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §3, *How a change travels*; `knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` §2, *Changing a Kit Copy* | the read-copy-changes, judge-copy-changes and deliver-the-kit-update Agent Skills; the Backend Kit's change-a-kit-copy and take-the-kit-update |
 
 ## 4. Codemap
 

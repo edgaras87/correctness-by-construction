@@ -21,7 +21,7 @@ Borrowed:
 | Adapted Understanding Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
@@ -30,9 +30,9 @@ Borrowed:
 
 ## 2. Its own Adapted Case
 
-A Kit Copy comes first. A piece of new knowledge a Kit Copy lacks is a gap in it, and the Backend Repo makes a Copy Change (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*).
+A Kit Copy comes first. A piece of new knowledge a Kit Copy lacks is a gap in it, and the Backend Repo makes a Copy Change (`knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` §2, *Changing a Kit Copy*).
 
-Work no Kit Copy and no text of its own covers gets the Backend Repo's own Adapted Case: an Adapted Understanding Text and its Instruction Texts, at layer 4, kept in the Backend Repo (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3.4, *The layer of a repo's work*). It is no Kit Copy: `.claude/kit-version.md` does not list it (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*, *Which file is a Kit Copy*).
+Work no Kit Copy and no text of its own covers gets the Backend Repo's own Adapted Case: an Adapted Understanding Text and its Instruction Texts, at layer 4, kept in the Backend Repo (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3.4, *The layer of a repo's work*). It is no Kit Copy: `.claude/kit-version.md` does not list it (`knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` §2, *Changing a Kit Copy*, *Which file is a Kit Copy*).
 
 **Rules:**
 
@@ -41,7 +41,7 @@ Work no Kit Copy and no text of its own covers gets the Backend Repo's own Adapt
 
 ## 3. What it sends
 
-The Backend Repo sends nothing for its own Adapted Case. It stays in the Backend Repo. How the Maintainer Repo finds it, and takes it into its layers, is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §6, *Open questions*, question 5).
+The Backend Repo sends nothing for its own Adapted Case. It stays in the Backend Repo. How the Maintainer Repo finds it, and takes it into its layers, is open in Change knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §6, *Open questions*, question 5).
 
 **Rules:**
 

@@ -22,16 +22,16 @@ Borrowed:
 | Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Look for Lessons | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Look for Lessons | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 
 ## 2. Where it is written
 
-The Maintainer Repo writes new knowledge into the layer it holds for (`knowledge/backbone-ideas/change.md` §3, *How the layers fill*). Two cases are its own:
+The Maintainer Repo writes new knowledge into the layer it holds for (`knowledge/backbone-ideas/change-knowledge.md` §3, *How the layers fill*). Two cases are its own:
 
 - **Its own work:** new knowledge for work no Agent Skill or Agent Rule of its own covers is its own Adapted Case, at layer 4, kept whole in `.claude/` (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3.4, *The layer of a repo's work*, and §3.5, *Where each layer is kept*).
 - **The Backend Repos' work:** new knowledge the Backend Kit lacks is written in layer 3, in the Backend Kit, from a Problem Domain Idea of CBC backend design.
@@ -43,7 +43,7 @@ The Maintainer Repo writes new knowledge into the layer it holds for (`knowledge
 
 ## 3. A Backend Repo's own
 
-A Backend Repo writes its own Adapted Case for work no Kit Copy covers (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §2, *Its own Adapted Case*). It is no Kit Copy, so a Look for Lessons does not read it as a Copy Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes*). How the Maintainer Repo finds it and takes it into its layers is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §6, *Open questions*, question 5).
+A Backend Repo writes its own Adapted Case for work no Kit Copy covers (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §2, *Its own Adapted Case*). It is no Kit Copy, so a Look for Lessons does not read it as a Copy Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §3.2, *Read Copy Changes*). How the Maintainer Repo finds it and takes it into its layers is open in Change knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §6, *Open questions*, question 5).
 
 ## 4. Open questions
 

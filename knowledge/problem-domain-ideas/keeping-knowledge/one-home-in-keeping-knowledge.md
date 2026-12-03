@@ -5,7 +5,7 @@ What it is: a Problem Domain Idea of keeping knowledge, the Maintainer Repo's Pr
 What it stands on: knowledge/backbone-ideas/one-home.md, the Backbone Idea it is adapted from. It adapts that document, and never retells it.
 What stands on it: this repo's own Adapted Cases for one home and for the check at the commit.
 Its place in the repo: knowledge/problem-domain-ideas/keeping-knowledge/ (ADR-0084).
-Its first source, input and not rules: the facts-in-sync manual, docs/conventions/facts-in-sync/README.md, deleted on 2026-11-27, its last state in git at 0f525a7d: §3.1, how a Fact Reference is written; §3.2 (PLAN.md, the facts-in-sync manual's Plan Step, decision D); from §3.3, the move of a trial's text and a Commit Set's sweep; from §4, its greps; from §5, where a disagreement is raised; The Concept Deliverer's seat, each new line asked at the commit. A finding declined only for not being general is held already, by Change, in keeping knowledge §3.3, and one home §8 (decision F). A Backend Kit file's pointer at a Maintainer Repo text takes the form its rewritten files use (decision G). The decisions behind them: ADR-0059; ADR-0070; ADR-0072.
+Its first source, input and not rules: the facts-in-sync manual, docs/conventions/facts-in-sync/README.md, deleted on 2026-11-27, its last state in git at 0f525a7d: §3.1, how a Fact Reference is written; §3.2 (PLAN.md, the facts-in-sync manual's Plan Step, decision D); from §3.3, the move of a trial's text and a Commit Set's sweep; from §4, its greps; from §5, where a disagreement is raised; The Concept Deliverer's seat, each new line asked at the commit. A finding declined only for not being general is held already, by Change knowledge, in keeping knowledge §3.3, and one home §8 (decision F). A Backend Kit file's pointer at a Maintainer Repo text takes the form its rewritten files use (decision G). The decisions behind them: ADR-0059; ADR-0070; ADR-0072.
 How it is edited: a trial, as in the layers of knowledge: a section's rules close it, in a last paragraph marked Rules, and govern that section.
 -->
 
@@ -23,13 +23,13 @@ Borrowed:
 | Commit Plan | `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms* |
 | Commit Set | `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Fact Reference | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 | Problem Domain | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
-| Repo Reading | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Repo Reading | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Repo Tag | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 | Understanding Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 

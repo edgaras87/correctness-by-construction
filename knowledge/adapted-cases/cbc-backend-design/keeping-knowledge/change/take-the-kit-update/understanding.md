@@ -2,7 +2,7 @@
 
 <!--
 What it is: the Adapted Understanding Text of its Adapted Case for taking a Kit Update. It says why its Instruction Text is as it is, where only this Adapted Case relies on the reason.
-What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md §3, Taking a Kit Update, kept in the Maintainer Repo. The rules this Adapted Case shares with others, and why each is so, are there (ADR-0087).
+What it stands on: knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md §3, Taking a Kit Update, kept in the Maintainer Repo. The rules this Adapted Case shares with others, and why each is so, are there (ADR-0087).
 What stands on it: .claude/skills/take-the-kit-update/SKILL.md, its Instruction Text, an Agent Skill.
 Its first source, input and not rules: temp/common-ground/backend-repo-change-simulation.md §8, step 1, its Chosen.
 It never loads; it is read when its Instruction Text changes.

@@ -19,7 +19,7 @@ understanding, and the kit that project repos work from
 - **Its repos:** a Backend Repo builds one real system by the concept.
   It is born with copies of the Backend Kit, takes newer copies by a
   Kit Update, and is read back from here
-  (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+  (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md`
   §3, *How a change travels*). Six CBC Runs, born before 2026-11-29,
   built systems from this repo's older texts; none is delivered to
   again (ADR-0091). `ARCHITECTURE.md` §2.5, *The repos*, lists

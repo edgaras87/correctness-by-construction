@@ -19,7 +19,7 @@ How it is edited:
 
 This document says where a fact is written, and how every text that relies on it stays in agreement with it. It names no Problem Domain: each Problem Domain Idea adapted from it says how its own texts point, and how a change finds them.
 
-Its neighbours: which text may point at which is the layers of knowledge's (`knowledge/backbone-ideas/layers-of-knowledge.md` §3, *The layers*); how a change moves between the layers is Change's (`knowledge/backbone-ideas/change.md`); which record holds which kind of fact, and what a decision record is, are records' (`knowledge/backbone-ideas/records.md`); how a Defined Term is shared is Defined Terms' (`knowledge/backbone-ideas/defined-terms.md` §4, *Where it is defined*).
+Its neighbours: which text may point at which is the layers of knowledge's (`knowledge/backbone-ideas/layers-of-knowledge.md` §3, *The layers*); how a change moves between the layers is Change knowledge's (`knowledge/backbone-ideas/change-knowledge.md`); which record holds which kind of fact, and what a decision record is, are records' (`knowledge/backbone-ideas/records.md`); how a Defined Term is shared is Defined Terms' (`knowledge/backbone-ideas/defined-terms.md` §4, *Where it is defined*).
 
 ## 1. Its Defined Terms
 

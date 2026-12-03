@@ -13,7 +13,7 @@ How it is edited: a trial, as in the layers of knowledge: a section's rules clos
 
 This document is looking back in the Backend Repos' Problem Domain, CBC backend design: how a Backend Repo that has finished building looks back, and what it changes because of it. No other Problem Domain works by it yet, so it is adapted from no Backbone Idea (`knowledge/backbone-ideas/layers-of-knowledge.md` §3.2, *The Problem Domain layer*). The Backend Kit's two Adapted Cases for looking back are written from this document.
 
-Its neighbours: the records a Backend Repo keeps, and when each is opened, are records' (`knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md`); how a Commit Plan is written is commit sets' (`knowledge/backbone-ideas/commit-sets.md`); how a Backend Repo changes a Kit Copy is Change's (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md`).
+Its neighbours: the records a Backend Repo keeps, and when each is opened, are records' (`knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md`); how a Commit Plan is written is commit sets' (`knowledge/backbone-ideas/commit-sets.md`); how a Backend Repo changes a Kit Copy is Change knowledge's (`knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md`).
 
 ## 1. Its Defined Terms
 
@@ -28,7 +28,7 @@ Borrowed:
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Commit Plan | `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms* |
-| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Entry File | `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
@@ -85,7 +85,7 @@ Applying improves what the Backend Repo hands over, without changing what it pro
 
 - Apply what improves what the Backend Repo hands over: a plainer sentence, a fact kept once and linked.
 - What changes how a Plan Step runs waits for the next Backend Repo. This one's Plan Steps are closed.
-- A lesson that lands in a Kit Copy is made there as a Copy Change, even one only the next Backend Repo uses: a Kit Copy left as it is keeps saying the old thing (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*). A lesson only the Maintainer Repo can land stays in `RETRO.md`, read back from main.
+- A lesson that lands in a Kit Copy is made there as a Copy Change, even one only the next Backend Repo uses: a Kit Copy left as it is keeps saying the old thing (`knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` §2, *Changing a Kit Copy*). A lesson only the Maintainer Repo can land stays in `RETRO.md`, read back from main.
 - History is never touched (`knowledge/backbone-ideas/one-home.md` §3, *A fact and its home*). A record that later Plan Steps were built on changes only by a dated revision entry.
 - New proof is not this Plan Step's. A test written now was never seen to fail, so it proves nothing yet. A gap found here is listed, and the human decides whether it earns a Plan Step of its own.
 - The order of the commits follows influence. Removing repeats goes before rewriting, so no text is polished and then deleted. Owners go before the records that summarize them, the README last of these. The plain-words rewrite comes after all of them.

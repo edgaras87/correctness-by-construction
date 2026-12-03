@@ -53,7 +53,7 @@ A definition written in two texts drifts: one is changed, and the other is not. 
 **Rules:**
 
 - A Defined Term is defined in one text. Every other text that uses it points there, and never retells the definition.
-- A Defined Term is defined at the highest layer it holds, as a lesson goes as high as it is true (`knowledge/backbone-ideas/change.md` §3, *How the layers fill*). One every Problem Domain shares is defined here. One several Problem Domains share, but not all, is defined in one of their adaptations, and the others borrow it from there.
+- A Defined Term is defined at the highest layer it holds, as a lesson goes as high as it is true (`knowledge/backbone-ideas/change-knowledge.md` §3, *How the layers fill*). One every Problem Domain shares is defined here. One several Problem Domains share, but not all, is defined in one of their adaptations, and the others borrow it from there.
 - A definition names what it builds on by its Defined Term, never by where it stands in the text, such as "the same idea" or "the two".
 
 ## 5. Plain words

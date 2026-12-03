@@ -23,7 +23,7 @@ Borrowed:
 | Backbone Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Kit Update | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Kit Update | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 | Plan Step Gate | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
@@ -62,7 +62,7 @@ The playbook holds every Plan Step, from the first to the last. The plan's Recor
 1. **At birth:** its Plan Steps fill the plan, and the plan records which playbook, at which version. A Backend Repo born without one fills the placeholders of its plan's Record Stub in place, as that Record Stub says.
 2. **Once the problem is framed:** the Backend Repo confirms its Plan Steps against the framing. It fills in specifics, deletes what it has no use for, adds what it needs, and renumbers. Each later Plan Step is read against what the framing gives out, and reworded where it no longer fits. Born without a playbook, the Backend Repo writes its Plan Steps now.
 3. **Before the release Plan Step:** the retrospective writes its record, each decision naming where its lesson lands (`knowledge/problem-domain-ideas/cbc-backend-design/looking-back-in-cbc-backend-design.md` §6, *The look back's record*).
-4. **Written back:** each lesson that survives lands in the playbook, as every lesson travels (`knowledge/backbone-ideas/change.md` §4, *The arrows*, the arrow *lesson*). How it lands is the playbook's own header.
+4. **Written back:** each lesson that survives lands in the playbook, as every lesson travels (`knowledge/backbone-ideas/change-knowledge.md` §4, *The arrows*, the arrow *lesson*). How it lands is the playbook's own header.
 
 **Rules:**
 

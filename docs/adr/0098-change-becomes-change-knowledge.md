@@ -5,7 +5,7 @@ Status: Proposed, opened under the Commit Plan for Change knowledge.
 
 ## Context
 
-Change is a Backbone Idea, with a Problem Domain Idea for each Problem Domain: Change, in keeping knowledge, and Change, in CBC backend design (ADR-0088). Its subject is a change to knowledge: knowledge entering the layers, or moving in them (`knowledge/backbone-ideas/change.md` §2, *What a change is*). Its bare name reads as the plain word, or as an order. Its sibling Backbone Idea, New knowledge, names its subject in full.
+Change is a Backbone Idea, with a Problem Domain Idea for each Problem Domain: Change, in keeping knowledge, and Change, in CBC backend design (ADR-0088). Its subject is a change to knowledge: knowledge entering the layers, or moving in them (`knowledge/backbone-ideas/change-knowledge.md` §2, *What a change is*). Its bare name reads as the plain word, or as an order. Its sibling Backbone Idea, New knowledge, names its subject in full.
 
 Its cases sit in subject folders named after the idea (ADR-0096; ADR-0097): the Backend Kit's `keeping-knowledge/change/`, with change-a-kit-copy and take-the-kit-update, and our `.claude/understanding/change/`, with four understanding texts.
 

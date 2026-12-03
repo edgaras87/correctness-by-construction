@@ -28,7 +28,7 @@ Borrowed:
 
 ## 2. No stack
 
-The Maintainer Repo builds nothing: it keeps texts. So it has no stack, and nothing to append a Stack Overlay for. Repo hygiene's Stack Overlay is left out here, and marked so (`knowledge/backbone-ideas/change.md` §4, *The arrows*, its **Rules**, *Narrowing, never shrinking*).
+The Maintainer Repo builds nothing: it keeps texts. So it has no stack, and nothing to append a Stack Overlay for. Repo hygiene's Stack Overlay is left out here, and marked so (`knowledge/backbone-ideas/change-knowledge.md` §4, *The arrows*, its **Rules**, *Narrowing, never shrinking*).
 
 **Rules:**
 

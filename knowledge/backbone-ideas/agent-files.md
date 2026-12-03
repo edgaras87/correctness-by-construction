@@ -136,7 +136,7 @@ An Agent Rule is loaded by the tool, not chosen by the agent. A Paths Rule loads
 
 An Agent Rule loaded in every session is the Entry File by another name, and fails its first test (§5), since it is true in any repo. It passes in one case: an idea whose moment is every task, such as every answer and every record written, which no path, Agent Skill or record header reaches at all of them. Then the Agent Rule is that idea's own channel, made from its home. It is paid in every session, like the Entry File (§6), so few ideas qualify.
 
-A rule in an Agent Skill or Agent Rule is a rule, not a method the work must follow. The work may break one in a case it does not fit, and writes down why in its records. Where the work shows that the rule does not fit, the text is changed by the arrow *fit* (`knowledge/backbone-ideas/change.md` §4, *The arrows*).
+A rule in an Agent Skill or Agent Rule is a rule, not a method the work must follow. The work may break one in a case it does not fit, and writes down why in its records. Where the work shows that the rule does not fit, the text is changed by the arrow *fit* (`knowledge/backbone-ideas/change-knowledge.md` §4, *The arrows*).
 
 An Agent Skill's phases are Agent Skill Stages, each under its own heading: "Stage 2 — <its act>". They are numbered from 0 when the first opens the work or checks that it can start, and from 1 when the first is the work itself. They are never called steps: a Plan Step's live status names the Agent Skill Stage it is in, and one word for both would read "Step 3" inside a Step. A numbered instruction inside an Agent Skill Stage is not a phase, and may be called a step.
 

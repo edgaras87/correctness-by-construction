@@ -64,7 +64,7 @@ A repo exists before it builds anything, so its files cannot wait for its stack.
 
 ## 5. Whose files they are
 
-A repo's three files are its own from its first commit. It changes them when its work needs to. A fix found in one repo that is true of any repo travels as every change does (`knowledge/backbone-ideas/change.md` §4, *The arrows*, the arrow *lesson*), so the next repo starts corrected.
+A repo's three files are its own from its first commit. It changes them when its work needs to. A fix found in one repo that is true of any repo travels as every change does (`knowledge/backbone-ideas/change-knowledge.md` §4, *The arrows*, the arrow *lesson*), so the next repo starts corrected.
 
 ## 6. Open questions
 

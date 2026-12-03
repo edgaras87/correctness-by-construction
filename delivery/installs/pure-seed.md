@@ -10,10 +10,10 @@ are defined in the glossary's last state: `docs/glossary.md`, in git at
 `48d1c231` (ADR-0095).
 
 What a birth is, what it delivers and writes, and what it leaves out,
-is Change's. For any Backend Repo, it is Change, in keeping knowledge
-(`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*).
-What the Backend Kit adds is Change, in CBC backend design
-(`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*).
+is Change knowledge's. For any Backend Repo, it is Change knowledge, in keeping knowledge
+(`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §4, *A birth*).
+What the Backend Kit adds is Change knowledge, in CBC backend design
+(`knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` §4, *A birth*).
 These steps carry it out.
 
 How the steps do it:
@@ -182,7 +182,7 @@ for s in retrospective apply-retrospective visual-comparison commit-plan commit-
   cp "$keeping_dir"/$s/SKILL.md .claude/skills/$s/
   cp "$keeping_dir"/$s/understanding.md .claude/understanding/$s.md
 done
-# Change's two Adapted Cases for a Backend Repo, change-a-kit-copy and
+# Change knowledge's two Adapted Cases for a Backend Repo, change-a-kit-copy and
 # take-the-kit-update, are kept among the same Adapted Cases, each with
 # its understanding text; the Backend Kit's Defined Terms beside them.
 cp "$keeping_dir"/change-a-kit-copy/rule.md .claude/rules/change-a-kit-copy.md
@@ -292,7 +292,7 @@ way. Then:
   `.claude/CLAUDE.md` and `README.md` are byte-identical to the
   Backend Kit's files with the name filled, neither carries a provenance
   header, and no `CLAUDE.md` sits at the root.
-- The third seed commit holds Change's two Adapted Cases, the Tool
+- The third seed commit holds Change knowledge's two Adapted Cases, the Tool
   Binding and repo hygiene's understanding text,
   `.claude/defined-terms.md`, and `.claude/kit-version.md`. Its first
   line, `Kit Version: <commit>`, names the full hash of the Delivery

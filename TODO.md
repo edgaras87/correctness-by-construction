@@ -74,12 +74,12 @@
       the Maintainer Repo's Problem Domain Idea of them,
       `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`. It is the minimum
       written where how to keep knowledge is not yet known, a trial:
-      practice changes it, and the ideas around it, such as Change.
-      Each document's §5 holds its open questions. Change, in keeping knowledge,
+      practice changes it, and the ideas around it, such as Change knowledge.
+      Each document's §5 holds its open questions. Change knowledge, in keeping knowledge,
       §3, holds the open points of how a change travels,
       each beside its part's rules, with its trigger.
       Ideas:
-      - the change work: its rules in Change, in keeping knowledge, §3,
+      - the change work: its rules in Change knowledge, in keeping knowledge, §3,
         how each was chosen in the simulation; depth c at its trigger
         (its item);
       - a piece of work modeled at each layer, in a document of its
@@ -91,11 +91,11 @@
       Trigger: due now.
       See: `TODO-CONVERSATION-MEMORY.md` §35, *The layers of knowledge*.
 
-- [ ] Simulate depth c, then bring the Change idea to it
+- [ ] Simulate depth c, then bring the Change knowledge idea to it
       (2026-11-22, the reviewer).
       Context: depth c is a lesson that changes the idea above: a
       Problem Domain Idea at layer 2, or a Backbone Idea at layer 1.
-      The survey of Change, in keeping knowledge, §3.4 holds a first
+      The survey of Change knowledge, in keeping knowledge, §3.4 holds a first
       guess: each text built on the idea is asked whether it still
       fits. It was never walked through Deliver the Kit Update and
       Take the Kit Update, nor drawn. Until it is, the first guess is
@@ -109,13 +109,13 @@
         simulation's §2 leaves for later: only its start may differ;
       - questions likely met: whether other Backend Repos fall behind
         too; what the Update Note's why says; at layer 1, how far
-        down the survey reaches (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+        down the survey reaches (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md`
         §3.4, *Act on the verdicts*, its *Open*);
       - the Adapted Cases the split writes follow what depth c
         changes, both halves (2026-11-24, the reviewer);
       - depth c is the first change that starts at an idea and must
         reach every text built on it. It answers the Backbone Idea
-        Change's open question on such a change, first a guess: carried
+        Change knowledge's open question on such a change, first a guess: carried
         to all layers together (2026-11-24, the reviewer).
       - the Foundation Check is, for this repo's own change, the survey
         depth c asks before an idea above changes. What replaces it in
@@ -123,11 +123,6 @@
         as it works (`.claude/understanding/one-home/foundation-check.md` §4,
         *What it stands for*; 2026-11-27, the facts-in-sync manual's
         Plan Step, decision B).
-      - the idea's title gains its subject: "Change" alone does not
-        say change of what. Candidates: "Knowledge change", "How
-        knowledge moves". Its three files, and the 200 lines in 40
-        files that point at them (by script, 2026-11-28), move with
-        it (2026-11-28, the reviewer).
       Trigger: the first lesson judged at depth c, in a Backend Repo's
       reading.
       See: devlog 2026-11-22, the depth c item.
@@ -135,7 +130,7 @@
 - [ ] Land the Flow draft's pictures in the layers, beside the rules
       they picture (2026-12-03, the reviewer).
       Context: `temp/common-ground/backend-repo-change-flow.md`
-      pictures a Copy Change's round as Change, in keeping knowledge,
+      pictures a Copy Change's round as Change knowledge, in keeping knowledge,
       §3 rules it: the two jobs, the Update Take, the Look for
       Lessons' cases and the update job's outcomes. The rules landed
       in the rewrite; the pictures did not. The draft stays until
@@ -310,7 +305,7 @@
       and was frozen after scenario 3: scenarios 0 to 3 written, 4 to
       8 not. The Common Ground Problem took one case instead: a
       Backend Repo changes a Backend Kit Copy. That case grew into the
-      Change simulation and Change, in keeping knowledge, §3, which hold the
+      Change simulation and Change knowledge, in keeping knowledge, §3, which hold the
       draft's §5.2, steps 2 and 3, and §5.3. Its §5.0, an idea's repo,
       landed as the explore-project-idea Adapted Case, and its first
       use changed it (`.claude/understanding/change/explore-project-idea.md`;
@@ -318,7 +313,7 @@
       live only in the draft:
       - birth, §5.1: choosing the kit, the delivery and its separate
         check, the start, the first session's prompt, the cleanup.
-        Change, in keeping knowledge, §3.2, points at it for the start;
+        Change knowledge, in keeping knowledge, §3.2, points at it for the start;
       - 18 *Changed from today* findings, which the sorting of where
         common ground was lost needs, and two Failure Cases it noted
         that the problem file's §4 lacks: context from the Maintainer
@@ -329,7 +324,7 @@
       Ideas:
       - its names for a repo and a kit of any kind of system, kept
         from before ADR-0086, as its header says: settled first;
-      - birth as a case of its own, as the Copy Change became; Change,
+      - birth as a case of its own, as the Copy Change became; Change knowledge,
         in keeping knowledge, §3.2 asks it for the delivery check
         writing the Backend Repo's register row, with the *settled
         snapshot* set to the start;
@@ -946,7 +941,7 @@
       says what is known, and why; an Instruction Text built on it
       applies it, and does not explain it (`knowledge/backbone-ideas/one-home.md`
       §7, *What stands on a text*). A Backbone Idea names no Problem
-      Domain, and a Problem Domain Idea no Adapted Case (`knowledge/backbone-ideas/change.md`
+      Domain, and a Problem Domain Idea no Adapted Case (`knowledge/backbone-ideas/change-knowledge.md`
       §4, *The arrows*, its **Rules**). Text at the wrong level breaks
       that. Found at commit 5 of ADR-0078's Commit Plan: the facts-in-sync
       manual's §3.4 first listed its six rules with almost no why.
@@ -1253,8 +1248,8 @@
       - "we are not asking you to write the convention" removed a
         pressure we did not have to name;
       - all four additions were usable with no follow-up question. None
-      of the three is in Change, in keeping knowledge
-      (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+      of the three is in Change knowledge, in keeping knowledge
+      (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md`
       §3.5, *Deliver the Kit Update*).
       Trigger: the first Update Note, before it is written.
 

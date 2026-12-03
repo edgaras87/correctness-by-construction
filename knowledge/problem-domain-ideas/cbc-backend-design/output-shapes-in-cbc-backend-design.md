@@ -23,8 +23,8 @@ Borrowed:
 | Adapted Case | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Backend Kit Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
-| Backend Kit Update | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Backend Kit Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Backend Kit Update | `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Maintainer Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
@@ -45,7 +45,7 @@ A Backend Repo keeps its Output Shapes in one folder, which nothing loads (`know
 
 An Output Shape the Backend Kit holds reaches a Backend Repo as a Backend Kit Copy, at birth and with every Backend Kit Update. It travels with what it shapes: a Backend Repo that receives no part of the Backend Kit for a kind of work never receives its Output Shape. A Backend Repo on another stack receives the Output Shapes of CBC design's records, and never one for a stack it does not use. So they are grouped with the Backend Kit's CBC system design, the part every Backend Repo receives.
 
-When a difference at the Plan Step Gate ends with the Output Shape wrong, or with both moving, a Backend Kit Copy changes. It is a Backend Kit Copy Change like any other (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy*).
+When a difference at the Plan Step Gate ends with the Output Shape wrong, or with both moving, a Backend Kit Copy changes. It is a Backend Kit Copy Change like any other (`knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` §2, *Changing a Kit Copy*).
 
 When an Output Shape comes to name a part only the work can produce, the Instruction Text that runs the work must ask for it (`knowledge/backbone-ideas/output-shapes.md` §5, *Read only after the work*). A check seen failing at the moment it should is such a part: it can only be known by looking at that moment. In a Backend Repo both are Backend Kit Copies, so when the Instruction Text does not ask, its change is a Backend Kit Copy Change too.
 
@@ -64,7 +64,7 @@ An Output Shape the Backend Kit holds carries its illustrations from the Backend
 
 ## 5. A repo's own Output Shapes
 
-A Backend Repo writes its own Output Shapes from its own outputs (`knowledge/backbone-ideas/output-shapes.md` §3, *How an Output Shape is written*). An Output Shape it wrote is its own, and stays in it (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §3, *What it sends*). When the Maintainer Repo takes one into its layers, it takes its skeleton and leaves its illustrations (`knowledge/backbone-ideas/output-shapes.md` §6, *Its two layers*). How it finds one is open in Change (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §6, *Open questions*, question 5).
+A Backend Repo writes its own Output Shapes from its own outputs (`knowledge/backbone-ideas/output-shapes.md` §3, *How an Output Shape is written*). An Output Shape it wrote is its own, and stays in it (`knowledge/problem-domain-ideas/cbc-backend-design/new-knowledge-in-cbc-backend-design.md` §3, *What it sends*). When the Maintainer Repo takes one into its layers, it takes its skeleton and leaves its illustrations (`knowledge/backbone-ideas/output-shapes.md` §6, *Its two layers*). How it finds one is open in Change knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §6, *Open questions*, question 5).
 
 **Rules:**
 

@@ -2,16 +2,16 @@
 
 <!--
 What it is: a Backbone Idea (§3.1), and its one home.
-What stands on it: knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md, its Problem Domain Idea of keeping knowledge. knowledge/backbone-ideas/change.md, a Backbone Idea standing on it. Each Problem Domain Idea points here, and never retells it.
+What stands on it: knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md, its Problem Domain Idea of keeping knowledge. knowledge/backbone-ideas/change-knowledge.md, a Backbone Idea standing on it. Each Problem Domain Idea points here, and never retells it.
 Its place in the repo: knowledge/backbone-ideas/ (ADR-0084).
 Why §3's rules on links: ADR-0071; they came from the Idea-to-Output Model's §3.2, The direction of a link, docs/models/idea-to-output.md, deleted on 2026-12-03, its last state in git at 3ff99c86.
 How it is edited:
-- The picture and the text are checked against each other at every change: each label in the picture is explained in the text, each part the text names is in the picture. It draws what is where, and the one arrow that is part of it, *worked by*; how knowledge moves is Change's, knowledge/backbone-ideas/change.md (ADR-0088, decision 8).
+- The picture and the text are checked against each other at every change: each label in the picture is explained in the text, each part the text names is in the picture. It draws what is where, and the one arrow that is part of it, *worked by*; how knowledge moves is Change knowledge's, knowledge/backbone-ideas/change-knowledge.md (ADR-0088, decision 8).
 - It gives no example from one Problem Domain's work. §1 names one kind of project only to show what a Problem Domain is.
 - A trial, here only: a section's rules close it, in a last paragraph marked Rules, and govern that section. A rule may be split across a section and its subsections.
 -->
 
-This document says what the layers of knowledge are, in any Problem Domain, and what each holds. How knowledge enters them and moves between them is Change's (`knowledge/backbone-ideas/change.md`). It names no repo: each Problem Domain's instance says where its layers are kept and how its texts travel.
+This document says what the layers of knowledge are, in any Problem Domain, and what each holds. How knowledge enters them and moves between them is Change knowledge's (`knowledge/backbone-ideas/change-knowledge.md`). It names no repo: each Problem Domain's instance says where its layers are kept and how its texts travel.
 
 ## 1. Its Defined Terms
 
@@ -67,7 +67,7 @@ This document says what the layers of knowledge are, in any Problem Domain, and 
           └╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌┘  └╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌┘
 ```
 
-Key: each dashed frame holds one Problem Domain: its Problem Domain Ideas, its set of Adapted Cases, and a project of it. Each Problem Domain Idea names the Backbone Idea it is adapted from, if it has one (§3.2). The arrow *worked by* is how a project works by its Problem Domain's Adapted Cases (§3.4). Problem Domain B's project also has its own Adapted Cases, written where none of its Problem Domain's covers a piece of its work (§3.4); Problem Domain A's has none. How knowledge moves between the layers is Change's (`knowledge/backbone-ideas/change.md` §4, *The arrows*).
+Key: each dashed frame holds one Problem Domain: its Problem Domain Ideas, its set of Adapted Cases, and a project of it. Each Problem Domain Idea names the Backbone Idea it is adapted from, if it has one (§3.2). The arrow *worked by* is how a project works by its Problem Domain's Adapted Cases (§3.4). Problem Domain B's project also has its own Adapted Cases, written where none of its Problem Domain's covers a piece of its work (§3.4); Problem Domain A's has none. How knowledge moves between the layers is Change knowledge's (`knowledge/backbone-ideas/change-knowledge.md` §4, *The arrows*).
 
 ## 3. The layers
 
@@ -105,7 +105,7 @@ One Backbone Idea may be adapted more than once in the same Problem Domain, as t
 - Each adaptation is a Problem Domain Idea of its own: written whole, read alone, and changed alone. A change to one does not reach the other.
 - A Problem Domain Idea names the Problem Domain it is adapted to, and the Backbone Idea it is adapted from, if any.
 - A Problem Domain Idea states what holds in its Problem Domain, never what its repos lived. A case one of them lived is named only in its header's first sources, as the reason for a line.
-- An idea bound to one Problem Domain is a Problem Domain Idea adapted from no Backbone Idea. It goes up to layer 1 when a second Problem Domain works by it, by the arrow *lesson* (`knowledge/backbone-ideas/change.md` §4, *The arrows*).
+- An idea bound to one Problem Domain is a Problem Domain Idea adapted from no Backbone Idea. It goes up to layer 1 when a second Problem Domain works by it, by the arrow *lesson* (`knowledge/backbone-ideas/change-knowledge.md` §4, *The arrows*).
 - Text shared by several Problem Domains, but not by all, is written into each one's own adaptation. Only what is true for every Problem Domain goes up to layer 1.
 - A Defined Term is the one exception: one several Problem Domains share is defined in one adaptation and borrowed by the others. A change to it is checked against every text that borrows it (`knowledge/backbone-ideas/defined-terms.md` §4, *Where it is defined*).
 
@@ -130,7 +130,7 @@ Layer 4 is one project: the work it does, and the texts it works by. Those texts
 
 ## 4. How knowledge moves
 
-How knowledge enters the layers and moves between them is Change's (`knowledge/backbone-ideas/change.md`).
+How knowledge enters the layers and moves between them is Change knowledge's (`knowledge/backbone-ideas/change-knowledge.md`).
 
 ## 5. Open questions
 

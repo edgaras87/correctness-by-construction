@@ -168,7 +168,7 @@ Gate:
       its *settled snapshot* the birth's start commit.
 - [ ] A birth Agent Skill of our own is in `.claude/skills/`, with its
       Adapted Understanding Text in `.claude/understanding/`, written from
-      the two *A birth* sections of Change, and this birth was made by it.
+      the two *A birth* sections of Change knowledge, and this birth was made by it.
 - [ ] `delivery/installs/pure-seed.md` is gone. No Living Text points at
       it, except by design. ADR-0016's birth procedure of record has
       moved, by an ADR. Auto-run's stage 6 names the birth Agent Skill.
@@ -235,7 +235,7 @@ Stages, from the cover-new-work Agent Skill and the TODO item:
 6. **Close.**
 
 Out of scope: `prepaid-balance`'s own Step 0, which its agent works
-after the birth (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*).
+after the birth (`knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` §4, *A birth*).
 
 Decisions:
 1. **The birth delivers the whole Backend Kit, the stack's three Agent
@@ -243,20 +243,20 @@ Decisions:
    `BRIEF.md` names no stack: its line 81 asks for "a place to run it,
    and a database", and CBC Framing chooses the stack. Each stack Agent
    Skill refuses to start before its inputs exist
-   (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*).
+   (`knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` §4, *A birth*).
    One not used gets the line "we do not use this" (2026-12-01, the
    reviewer).
    Rejected: a part of the Backend Kit. Its trigger is the first project
    that wants a part, and `prepaid-balance` does not. Its two questions
    stay open
-   (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*, its *Open*).
+   (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §4, *A birth*, its *Open*).
 
 From the TODO item, the reviewer's of 2026-09-26, moved here at the opening, its lines as they stood:
 
-Context: Change holds birth's idea, and no Adapted Case runs it:
-for any Backend Repo, Change, in keeping knowledge
-(`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*); what the Backend Kit adds, Change, in CBC backend design
-(`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*). `delivery/installs/pure-seed.md` holds
+Context: Change knowledge holds birth's idea, and no Adapted Case runs it:
+for any Backend Repo, Change knowledge, in keeping knowledge
+(`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §4, *A birth*); what the Backend Kit adds, Change knowledge, in CBC backend design
+(`knowledge/problem-domain-ideas/cbc-backend-design/change-knowledge-in-cbc-backend-design.md` §4, *A birth*). `delivery/installs/pure-seed.md` holds
 only the steps that birth a CBC Run, and stays until this item
 (the exchange manual's Plan Step, 2026-11-29, decision B; the
 Pure Seed Plan Step, 2026-12-02). The Agent Skill is written from
@@ -274,8 +274,8 @@ Ideas:
   it; a stack Agent Skill not used gets the line "we do not use
   this" (2026-12-01, the reviewer).
 - a birth that delivers part of the Backend Kit: an open point
-  of Change, in keeping knowledge, with its trigger
-  (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*, its *Open*) (2026-12-02, the reviewer; moved there by
+  of Change knowledge, in keeping knowledge, with its trigger
+  (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §4, *A birth*, its *Open*) (2026-12-02, the reviewer; moved there by
   the Pure Seed Plan Step).
 - a birth branch, cut from main, which holds the brief. The
   Backend Kit Copies are committed there as they arrived: the
@@ -283,13 +283,13 @@ Ideas:
   Record Stubs, and main moves to the branch's tip by
   fast-forward at Step 0's close, with no cleanup. So main moves
   only at a gate's close, and the start's commit, the first
-  *settled snapshot*, stays on main unchanged (Change, in
+  *settled snapshot*, stays on main unchanged (Change knowledge, in
   keeping knowledge,
-  `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+  `knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md`
   §3.2, *Read Copy Changes*). Weighed against the start straight
   on main, which moves main at no gate. Not decided (2026-12-01,
   the agent).
-- where the Repo Register lives: Change, in keeping knowledge
+- where the Repo Register lives: Change knowledge, in keeping knowledge
   defines it, and no file holds it yet (§1 there). The birth
   writes the Backend Repo's row in it (§3.2 there). The first
   choice weighed: the same table, `ARCHITECTURE.md` §2.5, the
@@ -329,7 +329,7 @@ Ideas:
   Skill's Plan Step), and the one-home and writing Agent Rules
   and the commit-plan and commit-messages Agent Skills, which
   left the first seed commit for the second (2026-12-01, their
-  Plan Steps). Change's two Adapted Cases, the Defined Terms and
+  Plan Steps). Change knowledge's two Adapted Cases, the Defined Terms and
   `.claude/kit-version.md` have a check item of their own
   (2026-12-02, the waiting files' Plan Step).
 - a check that names a seed commit by its order is compared
