@@ -1,7 +1,7 @@
 # 0098. Change becomes Change knowledge
 
 Date: 2026-12-03
-Status: Proposed, opened under the Commit Plan for Change knowledge.
+Status: Accepted (2026-12-03, in the final records commit of the Commit Plan for Change knowledge; since it was proposed: decision 4, the idea-name rule, joined after the ideas were renamed).
 
 ## Context
 
