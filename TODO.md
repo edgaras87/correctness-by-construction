@@ -120,7 +120,7 @@
       - the Foundation Check is, for this repo's own change, the survey
         depth c asks before an idea above changes. What replaces it in
         the layers model is decided with depth c; until then it stands
-        as it works (`.claude/understanding/foundation-check.md` §4,
+        as it works (`.claude/understanding/one-home/foundation-check.md` §4,
         *What it stands for*; 2026-11-27, the facts-in-sync manual's
         Plan Step, decision B).
       - the idea's title gains its subject: "Change" alone does not
@@ -313,7 +313,7 @@
       Change simulation and Change, in keeping knowledge, §3, which hold the
       draft's §5.2, steps 2 and 3, and §5.3. Its §5.0, an idea's repo,
       landed as the explore-project-idea Adapted Case, and its first
-      use changed it (`.claude/understanding/explore-project-idea.md`;
+      use changed it (`.claude/understanding/change/explore-project-idea.md`;
       the first Exploration Repo's Plan Step, 2026-12-01). Two parts
       live only in the draft:
       - birth, §5.1: choosing the kit, the delivery and its separate
@@ -372,7 +372,7 @@
         gets delivered, when its project idea is to be built by CBC
         design, so exploring can run there in isolation (2026-11-30,
         the reviewer;
-        `.claude/understanding/explore-project-idea.md` §7, *Open*,
+        `.claude/understanding/change/explore-project-idea.md` §7, *Open*,
         its first point).
       Trigger: the first Backend Repo's run shows how its readers take
       `docs/concept/`. The layers' question 2, what the Backend Kit
@@ -928,7 +928,7 @@
         second, and a finding's cause the way back from the second to
         the first; the reviewer's view, 2026-10-31 (the refinement
         Approach on Trial, *Not known yet*, in git at `2a084713`;
-        `.claude/understanding/refine-old-text.md` §6, *A finding and
+        `.claude/understanding/ways-of-working/refine-old-text.md` §6, *A finding and
         its rule*).
       Trigger: the rewrite done. Fired 2026-12-03, at the rewrite's close.
       See: `TODO-CONVERSATION-MEMORY.md` §14, *A sweep, and what
@@ -1026,7 +1026,7 @@
       hard to read (2026-10-18, the reviewer).
       Context: a refinement's finding names a broken rule, so text
       that meets the rules stays, even when it could read better
-      (`.claude/understanding/refine-old-text.md` §6, *A finding and its rule*). Polish
+      (`.claude/understanding/ways-of-working/refine-old-text.md` §6, *A finding and its rule*). Polish
       with no rule has no end: a reader asked to look always finds
       something. The reviewer is the reader the text fails, and asks
       "explain simpler" after most answers with parts.
@@ -1063,7 +1063,7 @@
       - a passage of why in an Instruction Text moves to its
         Understanding Text, or goes.
       - a Finding Kind of the next refinement, if one comes again
-        (`.claude/understanding/refine-old-text.md` §11, *Open
+        (`.claude/understanding/ways-of-working/refine-old-text.md` §11, *Open
         questions*, question 2); ADR-0078 is the new rule that makes it
         due.
       Trigger: a refinement of the rewritten repo is planned.
@@ -1087,7 +1087,7 @@
 - [ ] Judge the Conversation Memory trial (2026-11-01, the
       refinement's last read).
       Context: this repo put `TODO-CONVERSATION-MEMORY.md` on
-      trial (`.claude/understanding/conversation-memory.md` §3,
+      trial (`.claude/understanding/records/conversation-memory.md` §3,
       *The trial*). The trial runs on as it is, three
       forms included, and is judged later, on the reviewer's word.
       If it holds, it reaches CBC Runs with the records and working arrangement
@@ -1205,7 +1205,7 @@
       Context: a record here uses a Defined Term and never defines or
       borrows one (ADR-0095, decision 1). That exception is written
       only in this repo's own Adapted Case
-      (`.claude/understanding/defined-terms.md` §3, *Texts that only use them*),
+      (`.claude/understanding/ways-of-working/defined-terms.md` §3, *Texts that only use them*),
       against the Problem Domain Idea's rule that every text borrows
       (`knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md` §4, *Borrowing a Defined Term*).
       A Backend Repo keeps records too, and may meet the same case.
@@ -1430,7 +1430,7 @@
       reviewer).
       Context: 11 of them point at their understanding text, by
       `git grep` on 2026-12-02: in their body, such as "Why each
-      stage is so: `.claude/understanding/read-copy-changes.md`", or
+      stage is so: `.claude/understanding/change/read-copy-changes.md`", or
       in a top comment. The Backend Kit's 15 Instruction Texts lost
       theirs: a pointer is read at every load and needed only at a
       change, and change-a-kit-copy, which loads at that moment, says

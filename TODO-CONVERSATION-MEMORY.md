@@ -3,7 +3,7 @@
      against, the reviewer's own words. A record that decides
      nothing and tells no story: the item's ADR decides, and the
      devlog tells. Kept in this repo only, on trial
-     (.claude/understanding/conversation-memory.md; ADR-0060).
+     (.claude/understanding/records/conversation-memory.md; ADR-0060).
 
      One section per item: a TODO item, or an open question another
      record holds. Numbered as added; a number is never reused.
@@ -27,7 +27,7 @@
      the file stays, empty or not.
 
      Last touched: 2026-12-03.
-     Why the form is as it is: (.claude/understanding/conversation-memory.md). -->
+     Why the form is as it is: (.claude/understanding/records/conversation-memory.md). -->
 
 # TODO's Conversation Memory
 
