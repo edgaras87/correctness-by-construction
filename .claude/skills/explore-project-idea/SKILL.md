@@ -26,7 +26,7 @@ Borrowed:
 
 1. **Hear the project idea** as the human tells it. The human decides it is worth a repo, and names it.
 2. **Make the repo** at `~/IdeaProjects/<name>`, with `git init -b main`.
-3. **Make the first commit** on main: the Hygiene Base's three files, copied from `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/repo-hygiene/`, and nothing else. Main holds nothing more until Stage 3.
+3. **Make the first commit** on main: the Hygiene Base's three files, copied from `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/ways-of-working/repo-hygiene/`, and nothing else. Main holds nothing more until Stage 3.
 4. **Cut `exploring`** from main, and commit the brief on it: `BRIEF.md`, holding the project idea in the human's words.
 5. **Write its register row** in `ARCHITECTURE.md` §2.5's table, in the Maintainer Repo: its name, where it lives, and the state *exploring*. Commit it there.
 

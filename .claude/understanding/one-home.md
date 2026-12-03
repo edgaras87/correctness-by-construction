@@ -30,7 +30,7 @@ Borrowed:
 
 A fact is retold in whatever text is being written. So the rule binds whenever any text is written, which is every task. The form of the record being written says nothing of the record the fact was taken from, so no form that holds the rule is open at that moment. A rule needed at every task reaches the agent through the Ambient Channel (`knowledge/backbone-ideas/how-an-agent-works.md` §7, *Choosing a channel*).
 
-The rule carries no `paths:` list. A Paths Rule loads only when a file under its paths is touched with the agent's tools, and an edit made by script loads nothing (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/claude-code-tool-binding/understanding.md` §6, *Paths Rules*). A fact can be retold in any file, so no list of paths covers the moment.
+The rule carries no `paths:` list. A Paths Rule loads only when a file under its paths is touched with the agent's tools, and an edit made by script loads nothing (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/tool-binding/claude-code-tool-binding/understanding.md` §6, *Paths Rules*). A fact can be retold in any file, so no list of paths covers the moment.
 
 ## 3. What is ours alone
 

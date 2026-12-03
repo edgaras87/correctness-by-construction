@@ -29,7 +29,7 @@ The Change Walk and the settling of a disagreement were once only written down, 
 
 ## 3. Why every session
 
-Its moment is every commit that touches a text others stand on, and any task may make one. A Paths Rule loads only when a file under its paths is touched with the agent's tools, and an edit made by script loads nothing (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/claude-code-tool-binding/understanding.md` §6, *Paths Rules*). So it is an Agent Rule with no `paths:` list, through the Ambient Channel (`knowledge/backbone-ideas/how-an-agent-works.md` §7, *Choosing a channel*).
+Its moment is every commit that touches a text others stand on, and any task may make one. A Paths Rule loads only when a file under its paths is touched with the agent's tools, and an edit made by script loads nothing (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/tool-binding/claude-code-tool-binding/understanding.md` §6, *Paths Rules*). So it is an Agent Rule with no `paths:` list, through the Ambient Channel (`knowledge/backbone-ideas/how-an-agent-works.md` §7, *Choosing a channel*).
 
 ## 4. What it stands for
 

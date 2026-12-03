@@ -29,7 +29,7 @@ Borrowed:
 
 The rules bind as a text is written. This repo writes a text at every task: an answer, a record, a commit, or a text a Backend Repo's agent reads (`knowledge/problem-domain-ideas/keeping-knowledge/plain-writing-in-keeping-knowledge.md` §2, *What the rules reach*). A rule needed at every task reaches the agent through the Ambient Channel (`knowledge/backbone-ideas/how-an-agent-works.md` §7, *Choosing a channel*). The others miss the moment:
 
-- **A Paths Rule** loads when a file under its paths is touched, after a new file's first draft is written. Chat has no path (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/claude-code-tool-binding/understanding.md` §6, *Paths Rules*).
+- **A Paths Rule** loads when a file under its paths is touched, after a new file's first draft is written. Chat has no path (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/tool-binding/claude-code-tool-binding/understanding.md` §6, *Paths Rules*).
 - **An Agent Skill** loads when the agent notices its moment. The failure here is not noticing: the agent writes in the voice it last read.
 - **The agent's memory, or `CLAUDE.local.md`,** holds a lesson the agent does not act on as it writes. The local file is also one person's, and reaches no Backend Repo.
 

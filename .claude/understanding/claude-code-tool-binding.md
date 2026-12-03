@@ -2,13 +2,13 @@
 
 <!--
 What it is: the Adapted Understanding Text of this repo's own Adapted Case for Claude Code's Tool Binding, at layer 4 (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md §3.4, The layer of a repo's work).
-What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/agent-files-in-keeping-knowledge.md and knowledge/problem-domain-ideas/keeping-knowledge/how-an-agent-works-in-keeping-knowledge.md. Every fact of the tool is the Backend Kit's Tool Binding's, knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/claude-code-tool-binding/understanding.md: this text points there and holds only what is this repo's own (the layers document, §3.3, The Adapted Case layer).
+What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/agent-files-in-keeping-knowledge.md and knowledge/problem-domain-ideas/keeping-knowledge/how-an-agent-works-in-keeping-knowledge.md. Every fact of the tool is the Backend Kit's Tool Binding's, knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/tool-binding/claude-code-tool-binding/understanding.md: this text points there and holds only what is this repo's own (the layers document, §3.3, The Adapted Case layer).
 What stands on it: this repo's agent files: CLAUDE.md, CLAUDE.local.md and .gitignore's "this repo" section.
 Its place in the repo: .claude/understanding/ (ADR-0084). It never loads; it is read when an agent file of this repo changes, and when the Backend Kit's Tool Binding does.
 Its first source, input and not rules: the agent-arrangement manual, docs/conventions/agent-arrangement/README.md, deleted on 2026-11-27, its last state in git at bd6941d6: §2.3, this repo's Entry File; §3.5 and §3.7, this repo's settings and operator's file; §5.3, claudeMdExcludes.
 -->
 
-This text says what is this repo's own in how Claude Code works here. What the tool gives each channel, and where each agent file sits for it, are the Backend Kit's Tool Binding's (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/claude-code-tool-binding/understanding.md`).
+This text says what is this repo's own in how Claude Code works here. What the tool gives each channel, and where each agent file sits for it, are the Backend Kit's Tool Binding's (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/tool-binding/claude-code-tool-binding/understanding.md`).
 
 ## 1. Its Defined Terms
 
@@ -30,7 +30,7 @@ Borrowed:
 - **The operator's file is tracked.** `.gitignore` ignores `CLAUDE.local.md` in its Hygiene Base, and its "this repo" section takes it back with `!CLAUDE.local.md` (ADR-0062).
 - **No `.claude/settings.json`.** No rule here needs an Enforcement Gate as repo state, and nothing needs an exclude.
 - **`.claude/understanding/` never loads.** The tool loads nothing from a folder of that name.
-- **The Backend Kit's Entry File is kept here,** at `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/entry-file/CLAUDE.md`. To the tool it is a `CLAUDE.md` in a subfolder, so it loads when a file in that folder is touched. That folder holds only that file, so it loads only when the file itself is read or edited, when its text is in front of the agent anyway. No `claudeMdExcludes` is set.
+- **The Backend Kit's Entry File is kept here,** at `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/agent-files/entry-file/CLAUDE.md`. To the tool it is a `CLAUDE.md` in a subfolder, so it loads when a file in that folder is touched. That folder holds only that file, so it loads only when the file itself is read or edited, when its text is in front of the agent anyway. No `claudeMdExcludes` is set.
 
 **Rules:**
 

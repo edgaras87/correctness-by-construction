@@ -30,7 +30,7 @@ Borrowed:
 
 The Local Rule says: before writing a new text for the layers of knowledge, read where it goes, in the layers document's §3.5. A text placed in the wrong folder is a text at the wrong layer, since a text's path says its layer.
 
-The rule has a moment: the choice of where a new text goes. But nothing delivers it then. A Paths Rule on the layers' folders loads only when a file there is touched, and a new file is touched first in the call that writes it, after its folder was chosen (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/claude-code-tool-binding/understanding.md` §6, *Paths Rules*, the first limit). No Agent Skill is invoked for writing a text, and noticing the moment is the failure.
+The rule has a moment: the choice of where a new text goes. But nothing delivers it then. A Paths Rule on the layers' folders loads only when a file there is touched, and a new file is touched first in the call that writes it, after its folder was chosen (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/tool-binding/claude-code-tool-binding/understanding.md` §6, *Paths Rules*, the first limit). No Agent Skill is invoked for writing a text, and noticing the moment is the failure.
 
 So it is a rule that no moment would deliver, and it passes the Entry File's third test (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
 
