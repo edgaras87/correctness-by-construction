@@ -1,7 +1,7 @@
 # 0096. Adapted Cases kept in subject folders
 
 Date: 2026-12-03
-Status: Proposed (2026-12-03, the reviewer, in the Commit Plan for the subject folders).
+Status: Accepted (2026-12-03, in the final records commit of the Commit Plan for the subject folders; unchanged since it was proposed).
 
 ## Context
 
