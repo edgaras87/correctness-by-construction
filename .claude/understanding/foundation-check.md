@@ -35,7 +35,7 @@ Its moment is every commit that touches a text others stand on, and any task may
 
 The check finds a text others stand on by its header, where a text of the layers lists what stands on it (`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §4, *The Change Walk*).
 
-Its step 2 is, for this repo's own change, what Change asks before an idea above changes: that every text built on it is asked whether it still fits (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.4, *Act on the verdicts*). That change, depth c, has never been walked through. So the check stands as it works, its steps unchanged but for their pointers (PLAN.md, the facts-in-sync manual's Plan Step, decision B), and for its step on Foundation Lines, gone with the last file that carried one (PLAN.md, the waiting files' Plan Step, decision 9).
+Its step 2 is, for this repo's own change, what Change asks before an idea above changes: that every text built on it is asked whether it still fits (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.4, *Act on the verdicts*). That change, depth c, has never been walked through. So the check stands as it works, its steps unchanged but for their pointers (PLAN.md, the facts-in-sync manual's Plan Step, decision B), and for its step on the line naming a file's foundation, gone with the last file that carried one (PLAN.md, the waiting files' Plan Step, decision 9).
 
 ## 5. Open questions
 
