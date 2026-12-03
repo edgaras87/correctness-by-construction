@@ -1097,7 +1097,8 @@
       *The trial*). The trial runs on as it is, three
       forms included, and is judged later, on the reviewer's word.
       If it holds, it reaches CBC Runs through the Container Group;
-      if not, it goes.
+      if not, it goes. ADR-0092 holds no text on trial, yet the
+      record's header and its understanding text still say it is.
       Trigger: the rewrite of today's repo into the layers model
       (ADR-0082) reaches the records. Fired 2026-11-27, at records' Plan Step.
       See: devlog 2026-11-01, the last read's work.
