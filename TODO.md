@@ -34,214 +34,6 @@
 
 ## Next (each due at its trigger)
 
-- [ ] Rewrite today's Maintainer Repo into the layers model, by the
-      map (2026-11-26, the reviewer).
-      Context: every text, this repo's own included, is unpacked part
-      by part, each part to its layer, and goes once all it holds has
-      landed or been judged not needed (ADR-0082, decision 2). The map
-      gives each text's parts, their layers and the texts it needs
-      first (`temp/rewrite-map.md` §9, *Every text*), the shared
-      questions decided (§10, *Shared questions*), and the TODO items
-      that land with a text (§8, *Items from TODO*).
-      Ideas:
-      - the order by §9's *Needs first*: first the texts that need
-        none, such as the visual-comparison manual and the Agent
-        Model;
-      - one Plan Step per idea, as change was done;
-      - each Plan Step on a branch: shipped files move.
-      - at a Plan Step's opening, before its gate, each planned part is
-        checked against the source by subject: the layers document
-        planned "what one piece of agent work is", which the Agent
-        Model does not hold, and a TODO Idea put *At the gate* in the
-        nearest text, not its subject's (2026-11-27, the Agent Model's
-        Plan Step).
-      - a text that goes in parts keeps its section numbers: a part
-        that leaves keeps its heading and one line pointing at its
-        new home, so no pointer elsewhere changes until the text goes
-        (2026-11-27, the Idea-to-Output Model's Plan Step).
-      - at a Plan Step's opening, the part check also asks which rules
-        govern each text once it moves: an Agent Rule or Agent Skill
-        given an understanding text comes under the defined-terms Agent
-        Rule, with a Borrow Table and its twins replaced. The gate
-        planned pointers alone, and stage 4 grew (2026-11-27, the
-        facts-in-sync manual's Plan Step).
-      - at a Plan Step's opening, a decision that says what each Problem
-        Domain Idea will hold is checked against each Problem Domain's
-        own sources before the gate is written: decision B said both
-        hold to plain text, and CBC backend design's sources left it to
-        the Backend Repo (2026-11-27, the visual-comparison manual's
-        Plan Step, decision D).
-      - at a Plan Step's opening, a Problem Domain Idea is planned as
-        what holds in its Problem Domain, never as what its repos
-        lived; a lived case stays only as the reason for a line, in
-        its header's first sources (2026-11-28, the commit-plan
-        manual's Plan Step, decision C).
-      - a Backbone Idea's evidence, a case seen in a Problem Domain's
-        work, is named in that Backbone Idea's header sources, with
-        its record, never in a Problem Domain Idea's body (2026-11-28,
-        the Problem Domain Ideas' reread, H0, L1, N1 and O1).
-      - a twin two Problem Domain Ideas share names its owner, by a
-        Fact Reference in the follower (2026-11-28, the same Plan
-        Step, J2 and K3).
-      - an idea that borrows another's moment is its user, and may
-        name it: agent files names the look back's close for the
-        Entry File's re-reading, and records names it for the
-        playbook's update (2026-11-28, the retrospective manual's
-        Plan Step, P3 and its noticed fact).
-      - when the last file of a kind loses its Foundation Line, the
-        conventions manual's list of the kinds that carry one, §1.3,
-        and the Foundation Check's step 1 change in the same work:
-        records' Plan Step left both listing records from `3bb95746`
-        until the writing manual's Plan Step (2026-11-28, `5ce2a33e`).
-      - at a Plan Step's opening, a new idea's name says its subject,
-        and a search for it finds the idea, not noise: "Writing" stood
-        on 149 lines of Living Text, "plain writing" on 1 (2026-11-28,
-        the writing manual's Plan Step, decision E).
-      - at a Plan Step's opening, a text of the layers already written
-        on the subject, from its own sources, is the main text: today's
-        text is input, checked against it for what it missed, never
-        brought in as a rule (2026-11-29, the exchange manual's Plan
-        Step, decision F).
-      - at a Plan Step's opening, the part check greps what points at
-        each file planned to go: 45 lines in 25 shipped files pointed
-        at the delivered-copies Agent Rule, found only at stage 4
-        (2026-11-29, the same Plan Step, decision I).
-      - a waiting text's trigger names the first moment it is needed:
-        the Backend Kit's files first leave at a birth, before any Kit
-        Update (2026-11-29, the same Plan Step, decision I).
-      - at a Plan Step's opening, each fact a source holds is measured
-        against the files that live by it before it is planned to land:
-        of the conventions manual's 7 facts no text held, 4 were struck
-        whole and 2 in part: 2 were false in our own Agent Skills and
-        Agent Rules, and the rest never seen, said elsewhere, or resting
-        on a struck one (2026-11-29, the conventions manual's Plan Step,
-        decision C).
-      - a new idea the map planned is weighed again once the part check
-        shows what it would hold: the 7 facts were all agent files'
-        subject, so no new idea was written (2026-11-29, the same Plan
-        Step, decision A).
-      - a Problem Domain Idea that keeps a source's words, so that
-        nothing is lost, takes only the words that differ from its
-        Backbone Idea, never the whole sentence: CBC design's backend
-        case retold CBC design in 5 places, found by the idea reread
-        (2026-11-29, the concept split's Plan Step, R2 to R6).
-      - at a Plan Step's opening, the count of what a move breaks
-        greps the paths that change, not the name: 79 lines named
-        cbc-framing, and 6 held a path that moved, since the shipped
-        files point at where it lands (2026-11-30, the cbc-framing
-        Plan Step).
-      - a word reworded in one Backend Kit file is first searched
-        across the whole Backend Kit: "this repo" stood on 52 lines
-        in 22 other files, "CBC Run" on 10 in 6, and 10 rewordings
-        became a kit-wide sweep
-        (2026-11-30, the same Plan Step, stage 1).
-      - at a move's followers, what a moved file stops carrying, such
-        as its Foundation Line, is grepped too, not only its path:
-        TODO's count and ARCHITECTURE's rule row stood wrong from
-        cbc-framing's move until cbc-slice's (2026-11-30, the
-        cbc-slice Plan Step).
-      - at a Plan Step's opening, each of the map's §8 rows whose
-        "Lands with" names the text, or a folder or group that holds
-        it, is raised as a decision: the row on Fact References into
-        the concept was missed at cbc-framing's opening (2026-11-30,
-        the cbc-slice Plan Step, decision 5).
-      - a reason several Adapted Cases share lives in one
-        understanding text, the first one their work uses, and the
-        others point at it: infra-establish's holds why the stack's
-        three are one stack's and why two carry files to copy
-        (2026-11-30, the stack Plan Step, stage 2).
-      - a decision that puts a question off is followed by a grep for
-        the texts that say when it is decided: the layers' item 5 said
-        `concept/`'s fate was settled at the stack's move, found only
-        by the gate's read of the layers (2026-11-30, the stack Plan
-        Step, decision 6).
-      - a count written in a record says how it was measured: TODO's
-        45 lines pointing at the delivered-copies Agent Rule stood
-        against `git grep`'s 42 before the stack Plan Step, and no one
-        could say which search gave 45 (2026-11-30, the stack Plan
-        Step, stage 4).
-      - before a Plan Step is chosen, the layer 3 folders of its texts
-        are read: an Adapted Case may be half moved, its understanding
-        text in layer 3 and its Instruction Text waiting in
-        `delivery/`. The Output Shapes were called self-contained, and
-        their Agent Rule was one of the waiting files' 8 (2026-12-01,
-        the Output Shapes Plan Step's opening).
-      - at a Plan Step's opening, a part placed by its subject away
-        from its Adapted Case is checked against the layers' rule that
-        an Adapted Case's texts sit together
-        (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
-        §3.5, *Where each layer is kept*): the Output Shapes' folder
-        broke it, found only at stage 4 (2026-12-01, the same Plan
-        Step).
-      - at a Plan Step's opening, each decision that changes what a
-        text says asks where its reason will live once PLAN's Notes
-        leave at the close: decision 2's reason, why a lesson for a
-        Kit Copy becomes a Copy Change, stood only in the Notes until
-        stage 3 (2026-12-01, the retrospective pair's Plan Step,
-        decision 6).
-      - at a move's followers, when a file moves to a different seed
-        commit, the birth's step 7 prompt and its step 6 check, which
-        list what each holds, are read too: the prompt had not named the
-        shapes-lifecycle Agent Rule since the Output Shapes moved
-        (2026-12-01, the same Plan Step, decision 7), and the check has
-        left out what moved since, found only at the visual-comparison
-        Agent Skill's Plan Step (2026-12-01).
-      - a move's pointer check greps the old folder too, not only the
-        old file: TODO's rename item said the three noun-named Agent
-        Skills ship in `delivery/container/.claude/skills/`, untrue
-        since the visual-comparison Agent Skill's move, and found only
-        at the commit-messages Agent Skill's opening (2026-12-01).
-      - a Plan Step that empties a shipped folder runs the Pure Seed
-        whole into a scratch folder, not only its copy lines: with
-        delivered-copies gone the container made no `.claude/rules/`,
-        and the second seed commit failed, found only by the whole run
-        (2026-12-02, the waiting files' Plan Step, stage 6).
-      - when a text goes, the opening greps the names it defined, not
-        only its path: 32 lines named delivered-copies, and 3 more
-        rested on its section *To the deliverer*, found only at stage 4
-        (2026-12-02, the same Plan Step).
-      - when a shipped file moves into layer 3, its Plan Step checks
-        that its landing path in a Backend Repo is under
-        change-a-kit-copy's `paths:`, or adds it in the same work. 11
-        shipped files land outside them, by `git ls-files delivery`:
-        the approach-drafting file, since moved as cover-new-work, the container's
-        `PLAN.md`, the glossary index and three glossaries, and the 5
-        concept chapters; the playbook's Plan Steps are filled into
-        `PLAN.md` (2026-12-02, the Kit Copy list's Plan Step's
-        opening).
-      - when a Plan Step changes how a thing is told apart, the
-        opening greps every Adapted Case that picks it out, our own
-        included, not only the texts its item names: read-copy-changes
-        told a Kit Copy by folder, found only at stage 4 (2026-12-02,
-        the Kit Copy list's Plan Step, decision 10).
-      - when part of a repeated comment goes, the opening asks what
-        rule the rest stands on: the Backend Kit's 15 Instruction
-        Texts pointed at their understanding text with no rule behind
-        it, found by the reviewer's question at stage 3 (2026-12-02,
-        the same Plan Step, decision 8).
-      - at a Plan Step's opening, a part of the old way that the work
-        meets is first checked against the idea the layers already
-        hold for its subject: a Backend Repo's glossary looked like a
-        question of its own, and Defined Terms, in both Problem
-        Domains, already answered it (2026-12-02, the glossaries Plan
-        Step, decision 1).
-      - when a Plan Step empties or removes a folder, its followers
-        read `ARCHITECTURE.md`'s codemap too, not only `git grep` the
-        names: its `delivery/` tree listed three folders the glossaries
-        Plan Step emptied, found only at the Pure Seed Plan Step's
-        stage 4 (2026-12-02).
-      - at the rewrite's close, its Ideas on writing a new idea into
-        the layers are weighed for New knowledge, in keeping knowledge
-        (2026-12-02, the New knowledge Plan Step, decision 10).
-      - before a Plan Step is chosen, each open row of the map is read
-        against its file's header, not only checked for the file:
-        11 record rows still read "open (QUESTION-1)" though their
-        forms had landed at the project-recording Plan Step, and the
-        next Plan Step was nearly opened on them (2026-12-02,
-        `35424300`).
-      Trigger: the map's Plan Step closed.
-      See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
-
 - [ ] Weigh the rewrite's lessons on a home that moves, for one home
       and the Foundation Check (2026-12-03, the reviewer, at the
       rewrite's close Plan Step, decision 11).
@@ -353,7 +145,7 @@
         lines of the Repo Responsibility lists that retell them
         (`f83d146b:TODO.md`, line 103).
       Trigger: the rewrite of today's repo done, on the reviewer's
-      word.
+      word. Fired 2026-12-03, at the rewrite's close.
       See: ADR-0082; `TODO-CONVERSATION-MEMORY.md` §31, *Keeping what
       we know true*, in git at `60f692d`.
 
@@ -683,7 +475,7 @@
         or collision search reaches it. From the glossary item,
         closed 2026-11-23.
       Trigger: the session-end item is decided, or the rewrite done,
-      whichever comes first.
+      whichever comes first. Fired 2026-12-03, at the rewrite's close.
       See: `TODO-CONVERSATION-MEMORY.md` §32, *The agent's memory*.
 
 - [ ] Try a multi-agent refinement of the Common Ground Problem
@@ -734,7 +526,7 @@
         is a pointer, "(Failure Case 15)", bare when it is the subject
         of its sentence, "In Failure Case 11 the text matches".
       Trigger: the rewrite's end, TODO's "Rewrite today's Maintainer
-      Repo into the layers model, by the map".
+      Repo into the layers model, by the map". Fired 2026-12-03, at the rewrite's close.
 
 - [ ] Write the birth Agent Skill while the first Backend Repo is born
       (2026-09-26, the reviewer).
@@ -830,7 +622,7 @@
       model, by the map" closed, the waiting files' item with it: the
       birth delivers the Backend Kit as the layers model has it
       (2026-12-01, the reviewer). Its words were decided and applied
-      first (2026-12-02, the Backend Kit's words Plan Step).
+      first (2026-12-02, the Backend Kit's words Plan Step). Fired 2026-12-03, at the rewrite's close.
       See: devlog 2026-09-26, evening; and 2026-09-30, night,
       later, where `pure-seed.md` was brought up to date for it;
       devlog 2026-12-01, the close of "The first Exploration Repo,
@@ -996,7 +788,7 @@
         (`knowledge/backbone-ideas/how-an-agent-works.md` §5, *Write-back*);
         the Tool Binding (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/claude-code-tool-binding/understanding.md`)
         would hold the mechanics.
-      Trigger: the rewrite done.
+      Trigger: the rewrite done. Fired 2026-12-03, at the rewrite's close.
       See: devlog 2026-10-21, evening; `TODO-CONVERSATION-MEMORY.md`
       §11, *How work is run by agents*; `.claude/decisions.md`, 2026-10-22, the account Agent Skills.
 
@@ -1103,7 +895,7 @@
         Approach on Trial, *Not known yet*, in git at `2a084713`;
         `.claude/understanding/refine-old-text.md` §6, *A finding and
         its rule*).
-      Trigger: the rewrite done.
+      Trigger: the rewrite done. Fired 2026-12-03, at the rewrite's close.
       See: `TODO-CONVERSATION-MEMORY.md` §14, *A sweep, and what
       looking back is*, §21, *A full read for missing fact
       references*, and §22, *Testing fact references and foundations
@@ -1253,7 +1045,7 @@
       are the concept, its ideas, the delivery and its records, and
       its next Plan Step plays a next Backend Repo's part. The verdict
       says whether it holds its own copies of them.
-      Trigger: the rewrite done.
+      Trigger: the rewrite done. Fired 2026-12-03, at the rewrite's close.
       See: ADR-0057, decision 4; the retrospective manual, The seats,
       in git at d53123af.
 
@@ -1266,7 +1058,7 @@
       If it holds, it reaches CBC Runs through the Container Group;
       if not, it goes.
       Trigger: the rewrite of today's repo into the layers model
-      (ADR-0082) reaches the records.
+      (ADR-0082) reaches the records. Fired 2026-11-27, at records' Plan Step.
       See: devlog 2026-11-01, the last read's work.
 
 - [ ] Decide whether a single commit's subject is counted by script
@@ -1337,7 +1129,7 @@
       - "Work Plan", the reviewer's first thought, not yet sure;
       - the Plan Step and the Plan Step Gate are named from the plan,
         and may follow the new name.
-      Trigger: the rewrite done, so each text is renamed once.
+      Trigger: the rewrite done, so each text is renamed once. Fired 2026-12-03, at the rewrite's close.
       See: devlog 2026-11-28, the commit-plan manual's Plan Step.
 
 - [ ] Decide whether the layers document lists this repo's own
@@ -1350,7 +1142,7 @@
       14 texts. The rewrite adds more, so the answer is weighed once
       it is done.
       Trigger: the rewrite's close, TODO's "Rewrite today's
-      Maintainer Repo into the layers model, by the map".
+      Maintainer Repo into the layers model, by the map". Fired 2026-12-03, at the rewrite's close.
       See: devlog 2026-11-28, the Problem Domain Ideas' reread, G1.
 
 - [ ] Decide whether looking back and refinement each get a
@@ -1378,7 +1170,7 @@
       - README true for a stranger, who meets the method's words in the chapters (the Backend Kit's terms text, `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`, defines them);
       - known issues filed here.
       PLAN held it until ADR-0057.
-      Trigger: the rewrite done, on the reviewer's word.
+      Trigger: the rewrite done, on the reviewer's word. Fired 2026-12-03, at the rewrite's close.
       See: ADR-0057, decision 4.
 
 - [ ] Decide what our CHANGELOG tracks, and how the Record Stub asks it

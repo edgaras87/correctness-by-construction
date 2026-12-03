@@ -146,7 +146,7 @@ by the map" is done: every row of the map is settled, the texts kept
 outside the layers model rest on nothing the rewrite retired,
 `README.md` and `ARCHITECTURE.md` say what stands, and the item leaves
 TODO.
-Now: stage 6, the followers.
+Now: stage 7, the close.
 Gate:
 
 **At the opening.**
@@ -196,10 +196,12 @@ Gate:
       stands after the rewrite. Every path they name resolves
       (2026-12-03, `d83b9554`, `d80e7d0a`; by script, but
       `docs/concept/`, a path in a Backend Repo).
-- [ ] The fate of `temp/rewrite-map.md` is decided with the reviewer,
-      and carried out.
-- [ ] TODO's rewrite item leaves TODO. Each other TODO line that waits
-      on the rewrite names what it waits on now.
+- [x] The fate of `temp/rewrite-map.md` is decided with the reviewer,
+      and carried out (2026-12-03, decision 15: it goes, `4416419d`,
+      `0c079117`).
+- [x] TODO's rewrite item leaves TODO. Each other TODO line that waits
+      on the rewrite names what it waits on now (2026-12-03, decision
+      16, this commit).
 
 **Known already.** The commit-messages Agent Skill has no *Gates*
 section. The Foundation Check governs every commit that stages
@@ -330,6 +332,14 @@ Decisions:
     Maintainer Repo (`7311e8d7`). Its timing differs from the layers'
     open question 1, three Maintainer Repos: kept, since the item
     weighs whether a kit should exist at all.
+15. on the reviewer's word: `temp/rewrite-map.md` goes, its work done,
+    in git at `2cb32800`. Its 21 pointers outside PLAN and the rewrite
+    item take the in-git form. No live fact lived in it alone.
+    Weighed: kept in `temp/`, a plan with no work left.
+16. on the reviewer's word: the rewrite item leaves TODO. The 11 items
+    whose trigger it was keep their words, each marked fired: 10 on
+    2026-12-03, at this close, and one on 2026-11-27, at records' Plan
+    Step. Which comes next is the reviewer's, at the close.
 Its stages:
 1. the opening;
 2. the Foundation Check: its two ties to `docs/models/` decided with
