@@ -141,7 +141,8 @@ work.
 ## Step: The glossary's end  (the defined-terms, writing and one-home Agent Rules; the Foundation Check)    [~]
 
 Goal: `docs/glossary.md` is gone: each Glossary Name still needed is a Defined Term at its home, and each other is out of use.
-Now: stage 1, decide.
+Now: stage 3, sweep. Stage 2 had no work: decision 2 keeps no Name
+without a Defined Term.
 Gate:
 
 **At the opening.**
