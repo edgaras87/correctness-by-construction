@@ -1,7 +1,7 @@
 # 0097. Our understanding texts in subject folders
 
 Date: 2026-12-03
-Status: Accepted (2026-12-03, in the final records commit of the Commit Plan for our subject folders; unchanged since it was proposed).
+Status: Accepted (2026-12-03, in the final records commit of the Commit Plan for our subject folders; unchanged since it was proposed); superseded in part by ADR-0098, decisions 2 and 3, the folder `change-knowledge/` and cover-new-work in it.
 
 ## Context
 
