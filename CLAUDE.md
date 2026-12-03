@@ -1,11 +1,11 @@
 # correctness-by-construction
 
-A Concept Repo (`docs/models/tiers.md` §2.2, *Concept Repos*, in git at `3ff99c86`): one
-concept in plain words, and what is made from it. It is the
-Concept Deliverer. A project repo builds a real system by the
-concept: a CBC Run, born before 2026-11-29, or a Backend Repo, born
-from the Backend Kit and read back from here. Documents only — no code, no CBC Runs
-(`README.md`).
+The Maintainer Repo of one concept, correctness by construction: it
+keeps the understanding in layers, and the Backend Kit written from it
+(`README.md`). A Backend Repo builds a real system by the concept,
+born from the Backend Kit and read back from here. Six CBC Runs, born
+before 2026-11-29, did so from older texts. Documents only — no code,
+no Backend Repo.
 
 ## Records
 
