@@ -1178,36 +1178,31 @@
 
 ## Later / someday
 
-- [ ] Release concept v2 (2026-10-17, from PLAN's Step N).
-      Context: so a stranger, or future-you, can read, cite and copy
-      from this repo without the archive. Three items of its own:
-      - a CHANGELOG entry for the release;
-      - README true for a stranger, who meets the method's words in the chapters (the Backend Kit's terms text, `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`, defines them);
-      - known issues filed here.
-      PLAN held it until ADR-0057.
+- [ ] Decide what becomes of releasing concept v2 (2026-10-17, from
+      PLAN's Step N).
+      Context: the release was for a stranger, or future-you, to read,
+      cite and copy from this repo without the archive. No repo pins
+      the concept now: a Backend Repo pins a Kit Version, and
+      `CHANGELOG.md` goes once the first Kit Update is sent
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md`
+      §6, *No changelog*). So a release as planned has no reader to
+      pin it. Its other two parts may still hold: README true for a
+      stranger, and known issues filed here.
       Trigger: the rewrite done, on the reviewer's word. Fired 2026-12-03, at the rewrite's close.
-      See: ADR-0057, decision 4.
+      See: ADR-0057, decision 4; the rewrite map's QUESTION-3,
+      `temp/rewrite-map.md` §10, *Shared questions*, in git at `2cb32800`.
 
-- [ ] Decide what our CHANGELOG tracks, and how the Record Stub asks it
-      (2026-10-21, the reviewer).
-      Context: ADR-0003 (2026-08) made it the concept's log, for
-      CBC Runs pinning a version; ADR-0039 decision 9 kept conventions
-      out. Since v1 (2026-08-28), about 1,800 commits on main, counted
-      2026-11-02, added the
-      conventions, the Container Group, the Idea Models and Approaches on
-      Trial, and none is logged. A CBC Run pins a commit and cannot read
-      our changelog: its readers are us and a stranger after a
-      release. `README.md`, `CLAUDE.md`'s records table and the
-      changelog's header comment still name the pinners.
+- [ ] Decide how the changelog's Record Stub asks what a Backend
+      Repo's changelog tracks (2026-10-21, the reviewer).
+      Context: our own half is answered: the Maintainer Repo keeps no
+      changelog, and `CHANGELOG.md` goes once the first Kit Update is
+      sent (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md`
+      §6, *No changelog*). A Backend Repo keeps its own changelog,
+      born from the Record Stub, and nothing yet asks what it tracks.
       Ideas:
-      - track by exclusion: all but the records, our agent setup and
+      - track by exclusion: all but the records, the agent setup and
         `temp/`, so a new kind of thing is tracked from its first
         commit.
-      - the concept version stays, for citation; the repo gets a
-        release number of its own, each naming the concept version
-        it holds (amends ADR-0003 and ADR-0039 decision 9).
-      - one baseline entry at v2: what each group holds now, pointing
-        at the ADRs, not rebuilt from commits.
       - a check at each Plan Step's close: every change outside the
         excluded paths has an entry, or is marked editorial.
       - what is tracked is read again when the repo grows a new kind
@@ -1215,11 +1210,7 @@
       - the Record Stub gains a `Tracks:` line beside `Versioning:`, decided
         at the CBC Framing Plan Step, with when to revisit it; the lesson goes in records' changelog part
         (`knowledge/backbone-ideas/records.md` §8, *The changelog*).
-      - a Delivery Fill sets a CBC Run's two lines at birth, as the playbook
-        fills its plan; we fill ours in place
-        (`knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §4, *The playbook*, moment 1).
-      Trigger: the release item above opens; its CHANGELOG entry
-               needs the answer.
+      Trigger: the first Backend Repo's first Release.
       See: devlog 2026-10-21; `TODO-CONVERSATION-MEMORY.md` §4, *What our changelog tracks*.
 
 - [ ] Decide how the worked example's two copies are kept: checked

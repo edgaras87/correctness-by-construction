@@ -86,10 +86,14 @@ what a backend adds.
 - **Imported once.** The chapters came from the archive repo,
   `system-design-method`, at its commit `fe0075d`. The copy there is
   a frozen snapshot, never a source.
-- **Versioned as a whole**, not per chapter. It is at **v1**, and
-  CHANGELOG's [Unreleased] holds a change that makes the next
-  release v2 (ADR-0048). When its version moves is `CHANGELOG.md`'s
-  header comment.
+- **Versioned as a whole**, not per chapter. It is at **v1**.
+  CHANGELOG's [Unreleased] holds a change that would make a next
+  release v2 (ADR-0048). Whether that release comes is TODO's.
+  When its version moves is `CHANGELOG.md`'s header comment.
+- **`CHANGELOG.md` goes once the first Kit Update is sent.** A
+  Backend Repo pins a Kit Version, and no repo pins the concept
+  (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md`
+  §6, *No changelog*).
 - **It demands nothing by itself.** A chapter cannot be run; the
   method can (§2.1, *The method*).
 
@@ -208,7 +212,7 @@ PLAN.md              record
 TODO.md              record
 TODO-CONVERSATION-MEMORY.md
                      record
-CHANGELOG.md         record
+CHANGELOG.md         record, until the first Kit Update is sent (§1.1)
 devlog/              record
 concept/             the concept's first text: five chapters, 00-cbc.md first, shipped as Kit Copies (§1.1)
 knowledge/           the layers model, one folder per layer (ADR-0084)

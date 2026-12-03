@@ -19,6 +19,7 @@ Borrowed:
 |---|---|
 | Adapted Case | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
+| Backend Kit Update | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Kit Update Note | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Kit Version | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Backend Repo | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
@@ -67,6 +68,8 @@ The Maintainer Repo builds nothing that runs. Its architecture describes its tex
 ## 6. No changelog
 
 The changelog is left out here, and marked so (`knowledge/backbone-ideas/change.md` §4, *The arrows*, its **Rules**, *Narrowing, never shrinking*). A Backend Repo pins a Backend Kit Version, never this repo's own texts. What changed since the version it holds, and why, reaches it in a Backend Kit Update Note (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*). No one else takes a version of the Maintainer Repo.
+
+The `CHANGELOG.md` kept from before the layers model goes once the first Backend Kit Update is sent. Its released entry is history, and its [Unreleased] entries need no new home.
 
 **Rules:**
 
