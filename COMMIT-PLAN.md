@@ -22,7 +22,13 @@ The layers of knowledge, in keeping knowledge, §3.5, *Where each layer
 is kept*, says why cover-new-work sits there: it writes knowledge no
 text holds yet, which Change knowledge's §2 counts as a change. Every
 pointer and every use of the name in Living Text follows. A Backend
-Repo's landing paths do not change. The birth resumes with the new
+Repo's landing paths do not change.
+
+§3.5 also holds a new rule: an idea's name is plain words, never a
+Defined Term. The Defined Terms an idea is about are defined in its
+§1, and borrowed where they are used. Three ideas break it, Commit
+sets, Defined Terms and Output Shapes; a TODO item renames them in a
+second Commit Set, before the birth resumes. The birth resumes with the new
 name in every text it is written from.
 
 ## Commits
@@ -51,12 +57,29 @@ lines in 23 files, each line read before it changes. The Foundation
 Check runs on the three ideas: their content does not change, so the
 ending is "they agree", one line for each.
 
+**3b. `docs(adr): ADR-0098 takes the idea-name rule`**
+Decision 4, the reviewer's of 2026-12-03: an idea's name is plain
+words, never a Defined Term; the Defined Terms it is about are defined
+in its §1 and borrowed. Rejected: idea titles keeping a Defined Term's
+capitals, which forces a rename when a term inside takes the idea's
+words; each idea's name a Defined Term, which retells the idea's own
+opening; idea titles all lowercase, their Defined Terms kept, which
+splits idea titles from section titles; Defined Term and Output Shape
+dropped as Defined Terms, which frees their meaning to drift. Inserted
+when the rule was decided, after commit 3.
+
+**3c. `docs: TODO renames the ideas named as Defined Terms`**
+The item for the second Commit Set: Commit sets, Defined Terms and
+Output Shapes, eight idea files, each name chosen with the reviewer.
+Its trigger, this Commit Set's close. Inserted with 3b.
+
 **4. `docs: the Backend Kit's change cases move to change-knowledge/`**
 `keeping-knowledge/change/` renamed `change-knowledge/`, and
 cover-new-work's Adapted Case moved into it from `ways-of-working/`.
 `kit-files.md`'s source column follows; its landing column does not.
-§3.5 names the folder and says why cover-new-work sits there. The
-Foundation Check runs on §3.5. The other project-side pointers to
+§3.5 names the folder and says why cover-new-work sits there, and
+its *Rules* gain the idea-name rule beside "A file is named after its
+idea". The Foundation Check runs on §3.5. The other project-side pointers to
 the Backend Kit's paths follow.
 
 **5. `docs(agent): agent files follow Change knowledge`**
