@@ -132,6 +132,19 @@
       reading.
       See: devlog 2026-11-22, the depth c item.
 
+- [ ] Land the Flow draft's pictures in the layers, beside the rules
+      they picture (2026-12-03, the reviewer).
+      Context: `temp/common-ground/backend-repo-change-flow.md`
+      pictures a Copy Change's round as Change, in keeping knowledge,
+      §3 rules it: the two jobs, the Update Take, the Look for
+      Lessons' cases and the update job's outcomes. The rules landed
+      in the rewrite; the pictures did not. The draft stays until
+      they do.
+      Ideas:
+      - each picture checked by the visual-comparison Agent Skill
+        before it lands: does it show its point, or do a few lines.
+      Trigger: due now.
+
 - [ ] Confirm the Common Ground Problem in the reviewer's words
       (2026-11-05, the reviewer; an item since 2026-11-19).
       Context: the problem is drafted in
@@ -678,7 +691,8 @@
       slice-record shape (`temp/reading-run-6-2026-11-26.md`, WORK-17).
       Trigger: the first Backend Repo's first Release, measured the
       same way: words of record against words of code and tests.
-      See: `temp/reading-run-6-2026-11-26.md` §6, *The work*.
+      See: `temp/reading-run-6-2026-11-26.md` §6, *The work*; CBC Run
+      4's count, `temp/reading-run-4-2026-11-26.md`, FINDING-41.
 
 - [ ] Read the first Backend Repo's use of the playbook against the
       frozen playbook v2 (2026-12-03, the reviewer, at the rewrite's
@@ -828,7 +842,9 @@
       on 2026-12-03. No CBC Run is born after 2026-11-29, so that one
       could not fire. The rewrite closes with auto-run left in place.
       See: devlog 2026-10-22; `temp/reading-run-6-2026-11-26.md` §6,
-      *The work*.
+      *The work*; CBC Run 6's CBC Run Hand-off and CBC Run Briefing,
+      kept for this item: `temp/run-6-handoff/` and
+      `temp/run-6-briefing.md`.
 
 - [ ] Give idea-reread its shape as our own Adapted Case (2026-11-28,
       the retrospective manual's Plan Step; reworded 2026-12-02, the New

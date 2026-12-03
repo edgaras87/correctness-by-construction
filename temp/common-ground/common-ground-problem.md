@@ -3,7 +3,7 @@
 <!-- A draft: the Common Ground Problem, in the reviewer's words;
      its §1 and §7 hold the goal of the knowledge work (ADR-0082).
      Built from TODO-CONVERSATION-MEMORY.md §31, *Keeping what we
-     know true*, in git at `60f692d`, and from what temp/model-example/idea-model-problem.md says of the problem,
+     know true*, in git at `60f692d`, and from what temp/model-example/idea-model-problem.md, in git at 47521347, says of the problem,
      not of a model. Polished one insight at a time, each a commit,
      so the diffs show what changed. It states the problem only: an
      answer met on the way is kept as an option to consider (§8),

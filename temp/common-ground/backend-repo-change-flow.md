@@ -8,8 +8,9 @@
      Each "After" section pictures one open decision, one drawing per
      option, each named by its option. When the decision is made, the
      layers document changes, the chosen option's drawing becomes "Now",
-     and that "After" section goes. It goes once what it holds has
-     landed in the rewrite into the layers model, and git keeps every
+     and that "After" section goes. It goes once its pictures have
+     landed in the layers, beside the rules they picture (TODO's "Land
+     the Flow draft's pictures in the layers"), and git keeps every
      version. -->
 
 It uses the short forms of the layers document and of Change, in keeping knowledge: Copy Change, Change Record, Kit Copy, Kit Update, Update Note, Update Take, Kit Version, Repo Reading, Repo Register (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*; `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms*).
