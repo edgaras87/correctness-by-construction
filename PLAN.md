@@ -274,6 +274,19 @@ Decisions:
    (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*).
    Each row would move at its birth, and one set of repos would sit
    in two lists.
+4. **The birth meets a repo that already exists** (2026-12-03, the
+   reviewer). `prepaid-balance`'s main holds the Hygiene Base and
+   `BRIEF.md`, its worktree clean, and its three hygiene files match
+   the Backend Kit's, by `diff`. So:
+   - no new repo and no hygiene commit: `pure-seed.md`'s step 3 is
+     skipped;
+   - no branch for the delivery: it is committed on main, on top of
+     the brief, by decision 2;
+   - `BRIEF.md` and `exploring` are not touched;
+   - the birth Agent Skill is written for this case only, a repo grown
+     from an Exploration Repo. A birth into a new, empty folder is not
+     written now. Its trigger: the first birth with no Exploration
+     Repo before it.
 
 From the TODO item, the reviewer's of 2026-09-26, moved here at the opening, its lines as they stood, and one Idea added since, dated:
 
