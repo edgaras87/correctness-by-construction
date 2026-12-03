@@ -321,7 +321,7 @@
       Change simulation and Change knowledge, in keeping knowledge, §3, which hold the
       draft's §5.2, steps 2 and 3, and §5.3. Its §5.0, an idea's repo,
       landed as the explore-project-idea Adapted Case, and its first
-      use changed it (`.claude/understanding/change/explore-project-idea.md`;
+      use changed it (`.claude/understanding/change-knowledge/explore-project-idea.md`;
       the first Exploration Repo's Plan Step, 2026-12-01). Two parts
       live only in the draft:
       - birth, §5.1: choosing the kit, the delivery and its separate
@@ -380,7 +380,7 @@
         gets delivered, when its project idea is to be built by CBC
         design, so exploring can run there in isolation (2026-11-30,
         the reviewer;
-        `.claude/understanding/change/explore-project-idea.md` §7, *Open*,
+        `.claude/understanding/change-knowledge/explore-project-idea.md` §7, *Open*,
         its first point).
       Trigger: the first Backend Repo's run shows how its readers take
       `docs/concept/`. The layers' question 2, what the Backend Kit
@@ -1335,7 +1335,7 @@
       reviewer).
       Context: 11 of them point at their understanding text, by
       `git grep` on 2026-12-02: in their body, such as "Why each
-      stage is so: `.claude/understanding/change/read-copy-changes.md`", or
+      stage is so: `.claude/understanding/change-knowledge/read-copy-changes.md`", or
       in a top comment. The Backend Kit's 15 Instruction Texts lost
       theirs: a pointer is read at every load and needed only at a
       change, and change-a-kit-copy, which loads at that moment, says

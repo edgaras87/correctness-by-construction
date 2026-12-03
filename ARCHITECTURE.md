@@ -170,7 +170,7 @@ at one of its Plan Steps, and until then has only ours:
 | CBC Run 6 | `checkout` | `~/IdeaProjects/cbc-pure-run-6` | through Release, judged (ADR-0089) |
 | — | `prepaid-balance` | `~/IdeaProjects/prepaid-balance` | brief done |
 
-The last row is not a CBC Run. It is an Exploration Repo: a repo where one project idea is explored before anything is built (`.claude/understanding/change/explore-project-idea.md` §1, *Its Defined Terms*).
+The last row is not a CBC Run. It is an Exploration Repo: a repo where one project idea is explored before anything is built (`.claude/understanding/change-knowledge/explore-project-idea.md` §1, *Its Defined Terms*).
 
 No CBC Run is read or delivered by the old exchange again (ADR-0091). A
 CBC Run whose work resumes becomes a Backend Repo first; how is open,
