@@ -1,7 +1,7 @@
 # 0098. Change becomes Change knowledge
 
 Date: 2026-12-03
-Status: Accepted (2026-12-03, in the final records commit of the Commit Plan for Change knowledge; since it was proposed: decision 4, the idea-name rule, joined after the ideas were renamed).
+Status: Accepted (2026-12-03, in the final records commit of the Commit Plan for Change knowledge; since it was proposed: decision 4, the idea-name rule, joined after the ideas were renamed); superseded in part by ADR-0099, decision 1, a Defined Term's words in lowercase counting as plain words.
 
 ## Context
 
