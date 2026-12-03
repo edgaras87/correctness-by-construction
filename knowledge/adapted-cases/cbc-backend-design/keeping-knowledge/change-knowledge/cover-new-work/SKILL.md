@@ -27,7 +27,7 @@ Writes this Backend Repo's own Adapted Case for work nothing here covers: its Ad
 ## Stage 2 — Write and work
 
 1. Write the Adapted Case while the work is first done, never ahead of it:
-   - its Adapted Understanding Text, at `.claude/understanding/<name>.md`: what the work is for, the ways weighed with their reasons, and what is not known yet, each with the trigger that will test it;
+   - its Adapted Understanding Text, at `.claude/understanding/<folder>/<name>.md`, in the folder of its subject, a new one when no folder there fits: what the work is for, the ways weighed with their reasons, and what is not known yet, each with the trigger that will test it;
    - its Instruction Text: an Agent Skill at `.claude/skills/<name>/SKILL.md` when its moment is an action; a Paths Rule at `.claude/rules/<name>.md` when its moment is a touched file.
 
    Name it by its act, a verb, and search for the name first: it repeats no name already here. Write it for this work, in its own terms. Make nothing general.
