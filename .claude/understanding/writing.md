@@ -3,7 +3,7 @@
 <!--
 What it is: the Adapted Understanding Text of this repo's own Adapted Case for plain writing, at layer 4 (knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md §3.4, The layer of a repo's work). It says why its Instruction Text is as it is, where only this repo relies on the reason.
 What it stands on: knowledge/problem-domain-ideas/keeping-knowledge/plain-writing-in-keeping-knowledge.md, the Problem Domain Idea it is written from. It adapts that text, and never retells it.
-What stands on it: its Instruction Text, the writing Agent Rule, .claude/rules/writing.md; and the glossary its rule 9 points at, docs/glossary.md. Rule 9 and the glossary go when the last text outside the layers model is rewritten (temp/rewrite-map.md §10, Shared questions, QUESTION-2).
+What stands on it: its Instruction Text, the writing Agent Rule, .claude/rules/writing.md; and the glossary its rule 9 points at, docs/glossary.md. Rule 9 and the glossary go when the last text outside the layers model is rewritten (temp/rewrite-map.md §10, Shared questions, QUESTION-2, in git at 2cb32800).
 Its place in the repo: .claude/understanding/ (ADR-0084). It never loads; it is read when its Instruction Text changes.
 Its first sources, input and not rules: the writing manual, docs/conventions/writing/README.md, deleted on 2026-11-28, its last state in git at d8b465fe: What this is made usable as, this repo's Agent Rule and glossary; The seats, the Concept Deliverer's half; Why it arrives this way; §2, rule 9, its hyphen count, the four things written otherwise and the glossary (PLAN.md, the writing manual's Plan Step, decision A); and the writing Agent Rule's header comment, at 4c6938f8.
 -->
