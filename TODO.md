@@ -1100,6 +1100,9 @@
       each receives;
       if not, it goes. ADR-0092 holds no text on trial, yet the
       record's header and its understanding text still say it is.
+      Its line on how it reaches CBC Runs names a way no repo is
+      born by after 2026-11-29 (the glossary's end Plan Step,
+      2026-12-03, `426bd8e2`).
       Trigger: the rewrite of today's repo into the layers model
       (ADR-0082) reaches the records. Fired 2026-11-27, at records' Plan Step.
       See: devlog 2026-11-01, the last read's work.
