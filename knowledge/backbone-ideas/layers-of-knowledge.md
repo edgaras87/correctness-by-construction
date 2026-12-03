@@ -92,6 +92,7 @@ Layer 1 holds Backbone Ideas. A Backbone Idea may stand under several Problem Do
 - It holds no instruction (§3): an instruction applies an idea to some piece of work, and work always belongs to a Problem Domain.
 - A Backbone Idea may stand on another: it points at it, and never retells it.
 - An idea that can be said without a Problem Domain's details is a Backbone Idea, even when one Problem Domain alone adapts it.
+- It states what holds in every Problem Domain. A case seen in one Problem Domain's work is named only in its header, with its record, as the reason for a line.
 
 ### 3.2 The Problem Domain layer
 
@@ -103,6 +104,7 @@ One Backbone Idea may be adapted more than once in the same Problem Domain, as t
 
 - Each adaptation is a Problem Domain Idea of its own: written whole, read alone, and changed alone. A change to one does not reach the other.
 - A Problem Domain Idea names the Problem Domain it is adapted to, and the Backbone Idea it is adapted from, if any.
+- A Problem Domain Idea states what holds in its Problem Domain, never what its repos lived. A case one of them lived is named only in its header's first sources, as the reason for a line.
 - An idea bound to one Problem Domain is a Problem Domain Idea adapted from no Backbone Idea. It goes up to layer 1 when a second Problem Domain works by it, by the arrow *lesson* (`knowledge/backbone-ideas/change.md` §4, *The arrows*).
 - Text shared by several Problem Domains, but not by all, is written into each one's own adaptation. Only what is true for every Problem Domain goes up to layer 1.
 - A Defined Term is the one exception: one several Problem Domains share is defined in one adaptation and borrowed by the others. A change to it is checked against every text that borrows it (`knowledge/backbone-ideas/defined-terms.md` §4, *Where it is defined*).

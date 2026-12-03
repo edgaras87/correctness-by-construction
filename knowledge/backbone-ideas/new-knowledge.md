@@ -87,6 +87,7 @@ A new text is written for its work, in its own terms. Nothing is made general ye
 
 - A new way of working is written as an Adapted Case: its understanding, and its steps.
 - A new text names its own work, and is made general only by a lesson.
+- A new text's name says its subject: a search for the name finds the text, not other uses of the word.
 
 ## 7. A text that fails
 

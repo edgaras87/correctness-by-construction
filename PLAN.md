@@ -146,7 +146,7 @@ by the map" is done: every row of the map is settled, the texts kept
 outside the layers model rest on nothing the rewrite retired,
 `README.md` and `ARCHITECTURE.md` say what stands, and the item leaves
 TODO.
-Now: stage 4, the map's open rows.
+Now: stage 5, `README.md` and `ARCHITECTURE.md`.
 Gate:
 
 **At the opening.**
@@ -179,13 +179,16 @@ Gate:
 - [ ] `docs/glossary.md` lists only Names that Living Text outside
       `knowledge/` and `.claude/understanding/` still uses, each
       pointing at a home that exists. By script.
-- [ ] Every row of the map's §9 reads landed, gone, in place, or kept
-      with its reason and trigger. None reads "open".
-- [ ] Each of the map's 6 §8 rows with no decision is decided with
-      the reviewer, or goes back to TODO as an item of its own.
-- [ ] The rewrite item's Ideas on writing a new idea into the layers
+- [x] Every row of the map's §9 reads landed, gone, in place, or kept
+      with its reason and trigger. None reads "open" (2026-12-03: the
+      glossary's row was the last; rows read by script).
+- [x] Each of the map's 6 §8 rows with no decision is decided with
+      the reviewer, or goes back to TODO as an item of its own
+      (2026-12-03, decisions 5 to 10, `0a54fec4`).
+- [x] The rewrite item's Ideas on writing a new idea into the layers
       are weighed for New knowledge: each placed, or judged not
-      needed (the item's own Idea, 2026-12-02).
+      needed (the item's own Idea, 2026-12-02) (2026-12-03, decisions
+      11 and 12).
 - [ ] `README.md` and `ARCHITECTURE.md` are read whole and say what
       stands after the rewrite. Every path they name resolves.
 - [ ] The fate of `temp/rewrite-map.md` is decided with the reviewer,
@@ -297,6 +300,21 @@ Decisions:
     stance bullets against a full CBC Run's derived Entry File" goes
     with them. The playbook v2 waits on the first Backend Repo's first
     Release, a TODO item of its own.
+11. on the reviewer's word: the rewrite item's 39 Ideas, by subject.
+    15 on the rewrite's own process end with it, kept in git. 12 on
+    writing a new idea are weighed now against New knowledge, own
+    item 7. 9 on a home that moves and 3 of other ideas' subjects go
+    to TODO as one item, "Weigh the rewrite's lessons on a home that
+    moves, for one home and the Foundation Check", its trigger the
+    next Plan Step that moves or removes a home.
+12. on the reviewer's word: of the 12 Ideas on writing a new idea,
+    8 are held already: 14, 18 and 37 by New knowledge §3; 7 and 28
+    by the layers; 10, 11 and 19 by one home and the layers' links.
+    8 and 9 become a rule each in the layers' §3.1 and §3.2: an idea
+    states what holds, and a lived case is named only in its header.
+    13 becomes a rule in New knowledge §6: a new text's name says its
+    subject. 24 is not placed: it ties Adapted Cases sideways, against
+    the layers' §3.3 (Noticed for other ideas).
 Its stages:
 1. the opening;
 2. the Foundation Check: its two ties to `docs/models/` decided with
@@ -310,5 +328,10 @@ Its stages:
 6. the followers: TODO, the map's fate, the rewrite item leaving TODO;
 7. the close.
 Noticed for other ideas:
+- the understanding texts of the cbc-bootstrap and infra-serve
+  Adapted Cases point at infra-establish's for why the three are one
+  stack's: a sideways tie, against the layers' §3.3, *The Adapted
+  Case layer*. The shared reason belongs in the idea above them. For
+  TODO, at the close (decision 12).
 
 ---

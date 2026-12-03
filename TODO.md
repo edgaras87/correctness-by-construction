@@ -242,6 +242,22 @@
       Trigger: the map's Plan Step closed.
       See: devlog 2026-11-26, the map's Plan Step; ADR-0082.
 
+- [ ] Weigh the rewrite's lessons on a home that moves, for one home
+      and the Foundation Check (2026-12-03, the reviewer, at the
+      rewrite's close Plan Step, decision 11).
+      Context: 12 Ideas of TODO's rewrite item, in git at `0a54fec4`,
+      by their number there. Nine on what a move greps: 15, 20, 21,
+      22, 25, 31, 33, 35 and 38, such as the old folder, the names a
+      gone text defined, `ARCHITECTURE.md`'s codemap and a word across
+      the whole Backend Kit. Three of other ideas' subjects: 26, a
+      count says how it was measured; 29, a reason's home once PLAN's
+      Notes leave; 36, what rule a kept comment stands on. Each is
+      weighed against one home (`knowledge/backbone-ideas/one-home.md`
+      §5, *When a home moves*) and the Foundation Check's *A moved
+      section*, or the idea its subject belongs to, and placed or
+      judged not needed.
+      Trigger: the next Plan Step that moves or removes a home.
+
 - [ ] Bring the model of the layers of knowledge to what is enough
       to work by; then finish the change work by it; then bring
       today's Maintainer Repo into it; and keep it true from practice
