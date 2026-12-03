@@ -42,9 +42,6 @@ of its own, beside the Backend Kit's
 - **Newborn CBC Run** — a CBC Run at its birth, from its Pure Seed
   until its agent finishes the CBC Run Birth. It holds what the Pure
   Seed put there, one Delivery Pin included, and no earlier state.
-- **Convention Seat** — a side a convention has, this repo's or a
-  CBC Run's (`docs/conventions/conventions/` §2.4, *The seats*, in git at `a72724c0`).
-  The conventions manual's, kept while a text uses it.
 
 ## Between them
 
