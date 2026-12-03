@@ -243,5 +243,16 @@ Decisions:
    A first-sources line that quotes a deleted manual's title keeps it.
    Rejected: defining Pure Seed and its kin under `knowledge/`, new
    knowledge for a procedure the birth deletes.
+3. **Three places keep the retired Names as written** (2026-12-03,
+   the reviewer):
+   - `delivery/installs/pure-seed.md`, which the birth replaces;
+   - `.claude/approaches-on-trial/auto-run.md`, rewritten for Backend
+     Repos when its TODO item, "Give auto-run its shape as our own
+     Adapted Case, for preparing a full-auto CBC Run", fires;
+   - the drafts in `temp/`, none of them in force.
+
+   The first two each take one header line pointing at the glossary's
+   last state in git, written in the commit that deletes it. Rejected:
+   their 69 lines in plain words now, work done twice.
 
 Noticed for other ideas:
