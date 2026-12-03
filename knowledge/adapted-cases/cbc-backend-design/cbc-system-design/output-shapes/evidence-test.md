@@ -10,7 +10,7 @@ Guarantee it answers, come from the Invariant Slice Record.
      while a test is written. How Output Shapes live is
      .claude/rules/shapes-lifecycle.md, and not repeated here. When a
      Red Run counts is the build-the-next-slice Agent Skill's Stage 3
-     (.claude/skills/build-the-next-slice/SKILL.md), not this Output Shape's. Why it is as it is: .claude/understanding/shapes-lifecycle.md. -->
+     (.claude/skills/build-the-next-slice/SKILL.md), not this Output Shape's. Why it is as it is: .claude/understanding/ways-of-working/shapes-lifecycle.md. -->
 
 ## What this document controls
 

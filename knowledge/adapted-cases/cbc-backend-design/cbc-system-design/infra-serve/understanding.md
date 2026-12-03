@@ -18,4 +18,4 @@ It is apart from the infra-establish Agent Skill because the moment is apart. It
 
 ## 2. Why one stack
 
-It keeps the Runtime Ground the infra-establish Agent Skill stands up, so it is that stack's, for the reasons infra-establish's understanding text gives (`.claude/understanding/infra-establish.md` §2, *Why one stack*).
+It keeps the Runtime Ground the infra-establish Agent Skill stands up, so it is that stack's, for the reasons infra-establish's understanding text gives (`.claude/understanding/cbc-system-design/infra-establish.md` §2, *Why one stack*).

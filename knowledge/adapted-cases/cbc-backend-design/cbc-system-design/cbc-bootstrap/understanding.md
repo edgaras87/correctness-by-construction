@@ -18,6 +18,6 @@ Its four references are long, and all Spring's: the application's structure, a w
 
 ## 2. One stack and its files
 
-It is one stack's, and carries Agent Skill Templates, for the reasons infra-establish's understanding text gives (`.claude/understanding/infra-establish.md` §2, *Why one stack*; §3, *Why files to copy*).
+It is one stack's, and carries Agent Skill Templates, for the reasons infra-establish's understanding text gives (`.claude/understanding/cbc-system-design/infra-establish.md` §2, *Why one stack*; §3, *Why files to copy*).
 
 The README's Run and Test sections come from one of its templates, at its close, with the stack's line in Prerequisites. That is the moment the Adversity Harness is real and the stack is chosen, and the sections' facts become true.

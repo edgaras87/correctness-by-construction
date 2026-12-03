@@ -10,7 +10,7 @@ Collision.
 <!-- An Output Shape: what a kind of output looks like, its form and never
      its content. Read at CBC Framing's Plan Step Gate, never while the
      Enemy Collision Kills are written. How Output Shapes live is
-     .claude/rules/shapes-lifecycle.md, and not repeated here. Why it is as it is: .claude/understanding/shapes-lifecycle.md. -->
+     .claude/rules/shapes-lifecycle.md, and not repeated here. Why it is as it is: .claude/understanding/ways-of-working/shapes-lifecycle.md. -->
 
 ## What this document controls
 
