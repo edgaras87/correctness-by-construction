@@ -214,12 +214,12 @@ deciding what a skill would ask a human.
   retrospective Agent Skill asks for it at the close (Stage 4,
   item 2), and our Master Copy still does (Stage 4, item 3). CBC Run
   6 did the same (its FINDING-22). This is the refinement's
-  FINDING-77 (`TODO-CONVERSATION-MEMORY.md` §5).
+  FINDING-77 (`TODO-CONVERSATION-MEMORY.md` §5, in git at `10b8cbf3`).
 - **FINDING-34. README's status line changed at seven closes,** from
   "framed" at Step 1 to "released as 0.1.0" at Step 11, as the
   cbc-framing Agent Skill's "an honest status line" asks. PLAN also
   carried each step's status. Release's gate checks the line. This
-  is the refinement's FINDING-81 (`TODO-CONVERSATION-MEMORY.md` §5).
+  is the refinement's FINDING-81 (`TODO-CONVERSATION-MEMORY.md` §5, in git at `10b8cbf3`).
 - **FINDING-35. The Plan Steps were confirmed once framed:** Step 2
   read the plan end to end against the framing (`2c78c64`), and
   set four slices as Steps 5 to 8 in the registry's order.
