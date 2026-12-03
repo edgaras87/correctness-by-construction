@@ -326,6 +326,16 @@
         Backbone Idea; the Maintainer Repo's part, the Repo
         Responsibility, §2.2 and the Failure Cases between repos,
         its adaptation.
+      - the problem file's next pass, done in the same reading
+        (2026-11-22, the reviewer; held on the rewrite's map, §8, until
+        2026-12-03): §6 and §8, whose middle level the layers model
+        answers; Failure Case 15; the rest of the "project-agnostic"
+        sweep, the word on 11 lines; §2.2's "middle level" line, which names
+        Canonical Description and the Idea-to-Output Model, both gone.
+        Its answers that belong in the layers documents move there:
+        §2.1's table of the two groups of understanding, and the
+        lines of the Repo Responsibility lists that retell them
+        (`f83d146b:TODO.md`, line 103).
       Trigger: the rewrite of today's repo done, on the reviewer's
       word.
       See: ADR-0082; `TODO-CONVERSATION-MEMORY.md` §31, *Keeping what
@@ -793,6 +803,13 @@
         named the second seed commit for the third from `76ada18c`,
         and that Plan Step's whole run passed (2026-12-02, the Kit
         Copy list's Plan Step, stage 5).
+      - the birth Approach on Trial that CBC Runs 5 and 6 offered is
+        read as input when the Agent Skill is written: CBC Run 6's
+        `.claude/approaches-on-trial/birth.md`, 83 lines, one use, and
+        CBC Run 5's (`temp/reading-run-6-2026-11-26.md`, FINDING-2;
+        `temp/reading-run-5-2026-11-26.md`, FINDING-10). Held, not
+        judged, until now (ADR-0089; 2026-12-03, the rewrite's close
+        Plan Step, decision 7).
       Trigger: TODO's "Rewrite today's Maintainer Repo into the layers
       model, by the map" closed, the waiting files' item with it: the
       birth delivers the Backend Kit as the layers model has it
@@ -802,6 +819,51 @@
       later, where `pure-seed.md` was brought up to date for it;
       devlog 2026-12-01, the close of "The first Exploration Repo,
       from project idea to birth", where stage 5 was re-cut.
+
+- [ ] Decide whether the Backend Kit takes the checks, identity and
+      release Approaches on Trial and the check scripts the CBC Runs
+      wrote (2026-11-26, the judging of CBC Runs 4, 5 and 6; back from
+      the rewrite's map on 2026-12-03).
+      Context: CBC Run 5 offered the checks and identity Approaches on
+      Trial; CBC Runs 5 and 6 the release one. The CBC Runs wrote
+      their own check scripts, such as a fresh-clone check, a commit
+      guard and a close tool. CBC Run 6's records check could not fail
+      for four steps: a check is seen failing before it is trusted.
+      Held, not judged (ADR-0089). The birth Approach on Trial went to
+      the birth item as an Idea.
+      Trigger: the first Backend Repo reaches its first Release, or
+      needs a check a CBC Run already wrote.
+      See: `temp/reading-run-6-2026-11-26.md` §5, *Decisions*,
+      DECISION-2; `temp/reading-run-5-2026-11-26.md`, FINDING-11, 12
+      and 20; devlog 2026-11-26.
+
+- [ ] Decide how much a Backend Repo records against what it builds
+      (2026-11-26, the judging of CBC Runs 4, 5 and 6; back from the
+      rewrite's map on 2026-12-03).
+      Context: the baseline, from two CBC Runs. CBC Run 6 wrote 58,266
+      words of record against 17,594 of code and tests, about 3 to 1;
+      its 7 slice records alone hold 16,329. CBC Run 4 wrote 39,162
+      words against 457 lines of main Java, about 85 words a line. Both
+      were born from the old texts. The records' forms are Adapted
+      Cases now (`temp/rewrite-map.md` §10, *Shared questions*,
+      QUESTION-1), and no Backend Repo is measured yet. The slice
+      records' line limits were taken apart, to land with the
+      slice-record shape (`temp/reading-run-6-2026-11-26.md`, WORK-17).
+      Trigger: the first Backend Repo's first Release, measured the
+      same way: words of record against words of code and tests.
+      See: `temp/reading-run-6-2026-11-26.md` §6, *The work*.
+
+- [ ] Read the first Backend Repo's use of the playbook against the
+      frozen playbook v2 (2026-12-03, the reviewer, at the rewrite's
+      close Plan Step, decision 10).
+      Context: `docs/baselines/cbc-run-pure-playbook-v2.md` froze the
+      playbook on 2026-09-06, before the gates experiment cut its
+      middle steps. The playbook has since moved into layer 3,
+      `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md`.
+      Kept as the one baseline of the playbook; the startup snippet,
+      the `CLAUDE.md` template v1 and walk 1's capture went, in git at
+      `71024dfd`.
+      Trigger: the first Backend Repo's first Release.
 
 - [ ] Consider adding "Knowledge" to the Names of the layers' Ideas,
       and making "project idea" a Name (2026-11-30, the reviewer).
@@ -1190,21 +1252,6 @@
       Trigger: the rewrite of today's repo into the layers model
       (ADR-0082) reaches the records.
       See: devlog 2026-11-01, the last read's work.
-
-- [ ] Read the frozen CLAUDE template's stance bullets against a
-      full CBC Run's derived Entry File (2026-09-06, the reviewer).
-      Context: the template's method half, from the method's first
-      walk, is frozen at `docs/baselines/claude-md-template-v1.md`.
-      No CBC Run Birth can judge the stance bullets, the template's lines on
-      how to work: only a CBC Run that has framed and built. Three
-      texts to compare: the CBC Run's `CLAUDE.md`, frozen v1, and
-      `cbc-derived-claude-walk1.md`; a Record Harvest re-enters the template
-      only from that CBC Run Reading, each line traced to the CBC Run. CBC Run 3
-      has had no Release; CBC Run 4 released the same project, so its
-      Entry File is read, CBC Run 3's beside it.
-      Trigger: the concept's rewrite reaches the Backend Kit's Entry
-      File, whose body keeps today's words until then.
-      See: devlog 2026-09-06 (the template re-cut).
 
 - [ ] Decide whether a single commit's subject is counted by script
       when it is written (2026-11-19, the reviewer).

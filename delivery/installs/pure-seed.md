@@ -405,5 +405,5 @@ instructions:
 
 The CBC Run Reading is the Concept Deliverer's act, read only, and
 recorded there. It compares the arrangement the agent derived
-against `docs/baselines/cbc-derived-claude-walk1.md` and the
+against `docs/baselines/cbc-derived-claude-walk1.md`, in git at `71024dfd`, and the
 container's Record Stubs, the order chosen, and the misses.

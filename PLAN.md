@@ -254,6 +254,49 @@ Decisions:
    writing rule 9 uses go, and 4 kept entries that named one say it
    in plain words (`acf556be`). The 51 left are counted again at the
    close, after stage 5, for own item 4.
+5. on the reviewer's word: the map's §8 row "Sweep the drafts for
+   words that read as walking commits" closes with no new item. No
+   Living Text holds such words, by `git grep`. The one draft that
+   does, `temp/common-ground/between-repos-simulation.md`, is frozen,
+   and goes with its own TODO item.
+6. on the reviewer's word: the map's §8 row "The problem file's next
+   pass" becomes an Idea on TODO's "Confirm the Common Ground Problem
+   in the reviewer's words", done in the same reading. That item's
+   trigger is this Plan Step's close, and it reads the same file
+   whole.
+7. on the reviewer's word: the map's §8 row on the CBC Runs'
+   Approaches on Trial and check scripts splits by when each is
+   needed. The birth Approach on Trial becomes an Idea on TODO's
+   birth item, input to the birth Agent Skill. Checks and identity,
+   release and the scripts go back to TODO as one item, its trigger
+   the first Backend Repo's first Release, or a check it needs that a
+   CBC Run already wrote.
+8. on the reviewer's word: the map's §8 row on how much a CBC Run
+   records goes back to TODO as "Decide how much a Backend Repo
+   records against what it builds". Its trigger is the first Backend
+   Repo's first Release, measured as CBC Runs 4 and 6 were. Both
+   numbers came from repos born from the old texts.
+9. on the reviewer's word: the map's §8 row on writing rule 10 and
+   unnumbered headings closes as decided. Rule 10 has said "numbered
+   or not" since `f6d34daa` and `1d08632e`. By `git grep`, 58
+   headings in the Backend Kit carry a gloss, Agent Skill Stage
+   headings left out. 33 sit in the five CBC Agent Skills, rewritten
+   with TODO's "Rewrite the five CBC Agent Skills in today's plain
+   style". Of the other 25, 18 are forms of an entry, such as a
+   playbook's Step heading or an Output Shape's SLICE heading. 7 are
+   titles: three Output Shapes' *What is exempt, and why*, the backlog
+   Record Stub's three, and the commit-plan Agent Skill's *Summary*.
+   On the reviewer's word, the 7 stay as older text, fixed when work
+   next touches their file, with no item. Weighed: a TODO item to
+   retitle them before the birth.
+10. on the reviewer's word: of `docs/baselines/`, only the playbook
+    v2 and the Spring slice reference stay. The startup snippet, the
+    `CLAUDE.md` template v1 and walk 1's capture go, in git at
+    `71024dfd`: their comparison is used up, or needs a CBC Run, and
+    none is born now. TODO's "Read the frozen CLAUDE template's
+    stance bullets against a full CBC Run's derived Entry File" goes
+    with them. The playbook v2 waits on the first Backend Repo's first
+    Release, a TODO item of its own.
 Its stages:
 1. the opening;
 2. the Foundation Check: its two ties to `docs/models/` decided with
