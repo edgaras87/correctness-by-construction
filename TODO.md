@@ -1206,6 +1206,18 @@
       Trigger: for looking back, its next change.
       See: devlog 2026-11-29, the shapes manual's Plan Step.
 
+- [ ] Decide whether a record's use of Defined Terms belongs in
+      Defined Terms, in keeping knowledge (2026-12-03, the reviewer).
+      Context: a record here uses a Defined Term and never defines or
+      borrows one (ADR-0095, decision 1). That exception is written
+      only in this repo's own Adapted Case
+      (`.claude/understanding/defined-terms.md` §3, *Texts that only use them*),
+      against the Problem Domain Idea's rule that every text borrows
+      (`knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md` §4, *Borrowing a Defined Term*).
+      A Backend Repo keeps records too, and may meet the same case.
+      Trigger: the first Backend Repo's records meet a Defined Term.
+      See: ADR-0095; devlog 2026-12-03, the glossary's end.
+
 ## Later / someday
 
 - [ ] Decide what becomes of releasing concept v2 (2026-10-17, from
