@@ -170,7 +170,7 @@ Gate:
 - [x] Each of the 12 Glossary Names whose home is in `docs/models/` is
       decided with the reviewer, and the decision applied (2026-12-03,
       decision 2, `1e5363f5`).
-- [ ] `docs/models/idea-to-output.md` and `docs/models/tiers.md` each
+- [x] `docs/models/idea-to-output.md` and `docs/models/tiers.md` each
       hold only sections that Living Text outside `knowledge/` and
       `.claude/understanding/` still uses, or are gone. Every pointer
       to them resolves. By `git grep` (2026-12-03: both gone,
@@ -210,27 +210,44 @@ that moves or goes. The own items stand alone.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
-      frame-the-system Agent Skill and in the build-the-next-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] Every link and path in the records resolves (2026-12-03, by
+      script over the branch's added lines: all but the gone models and
+      map named as gone, a git ref, and a path in CBC Run 6).
+- [x] Every ADR a record cites exists (2026-12-03, by script: 7
+      cited, none missing).
+- [x] Each pair of copies agrees, such as the worked example in the
+      frame-the-system Agent Skill and in the build-the-next-slice Agent Skill
+      (2026-12-03, by `cmp`: identical).
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
-      about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `rewrite-close-2026-12-03` follows the commit-messages Agent Skill.
+      about something the Plan Step changed (2026-12-03, by `grep` of
+      the added lines and the two rewritten pages: one, §2.5's "today's
+      way", now "the old exchange", fixed in this commit).
+- [x] New and changed text meets `.claude/rules/writing.md`
+      (2026-12-03: the new titles by rule 10, by script; the drafts
+      read before each was staged).
+- [x] Every commit on `rewrite-close-2026-12-03` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
-      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
-      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*)
+      (2026-12-03, by script: 18 subjects, longest 55, none past 70).
+- [x] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*)
+      (2026-12-03, by script: 5 agent commits, none straddling).
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
-      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
-      conventions, the playbook, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
-      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*)
+      (2026-12-03: one, the stack's sideways tie, a TODO item in this
+      commit).
+- [x] The Plan Step's lessons are written back where they came from:
+      conventions, the playbook, the concept (2026-12-03: the rewrite's
+      lessons on writing a new idea, three rules, `8e488753`; those on a
+      home that moves, a TODO item; this Plan Step's own slips go to
+      the devlog).
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*)
+      (2026-12-03: its opening changed, `9ea832a0`; the records table
+      and local rules still hold).
 
 Notes: opened 2026-12-03, on the reviewer's word, as one Plan Step
 for what the rewrite has left before the birth (devlog 2026-12-02,

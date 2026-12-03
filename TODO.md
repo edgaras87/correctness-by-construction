@@ -34,6 +34,21 @@
 
 ## Next (each due at its trigger)
 
+- [ ] Move the stack's shared reason up out of infra-establish's
+      understanding text (2026-12-03, the rewrite's close Plan Step,
+      decision 12).
+      Context: the understanding texts of the cbc-bootstrap and
+      infra-serve Adapted Cases point at infra-establish's for why the
+      three are one stack's, and why two carry files to copy. That is a
+      sideways tie between Adapted Cases, against the layers' rule
+      that one is tied to another only through the nearest idea above
+      them both (`knowledge/backbone-ideas/layers-of-knowledge.md`
+      §3.3, *The Adapted Case layer*). The shared reason belongs in
+      that idea, and the three point up at it.
+      Trigger: the next change to any of the three, or TODO's "Rewrite
+      the five CBC Agent Skills in today's plain style", whichever
+      comes first.
+
 - [ ] Weigh the rewrite's lessons on a home that moves, for one home
       and the Foundation Check (2026-12-03, the reviewer, at the
       rewrite's close Plan Step, decision 11).
