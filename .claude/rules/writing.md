@@ -73,7 +73,10 @@ Why each rule is so: (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each
 
    Under `knowledge/` and `.claude/understanding/`, and in an Agent Skill or Agent Rule whose understanding sits there, this rule does not apply. A defined thing there follows `knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md`, and the glossary does not list it.
 10. **Title a section with its subject,** numbered or not. A title is:
-    - a label, a noun phrase of 30 characters or fewer;
+    - a label, a noun phrase of 30 characters or fewer; past 30,
+      look for a shorter true title, and when a Glossary Name or
+      Defined Term it must carry runs it past 30 and none is found,
+      the long title stands;
     - in sentence case, a Glossary Name inside it keeping its
       capitals;
     - one phrase, with no gloss after a dash or colon, joined by a
