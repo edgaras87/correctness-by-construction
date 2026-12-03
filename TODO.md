@@ -151,7 +151,9 @@
       `temp/common-ground/common-ground-problem.md`, purpose first,
       and polished one insight at a time. The reviewer has not yet
       said it is right. Its §1 and §7 hold the goal of the whole
-      knowledge work (ADR-0082).
+      knowledge work (ADR-0082). Eight texts under `knowledge/` and
+      `.claude/understanding/` point into it, five borrowing its Failure
+      Case; their pointers move when its home is decided.
       Ideas:
       - the problem as an idea of its own, which the layers model
         answers, the layers documents pointing up to it in one line
