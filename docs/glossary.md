@@ -31,11 +31,8 @@ of its own, beside the Backend Kit's
 
 ## The repositories
 
-- **Concept Repo** — the Tiers Model's word for any concept's
-  repository (`docs/models/tiers.md` §2.2, *Concept Repos*, in git at `3ff99c86`).
-  The Tiers Model's, kept while a text uses it.
-- **Concept Deliverer** — this repo: the Concept Repo of correctness
-  by construction, holding the Master Copy of every file a CBC Run
+- **Concept Deliverer** — this repo, by the Tiers Model's old name:
+  the repo of correctness by construction, holding the Master Copy of every file a CBC Run
   receives (`docs/models/tiers.md` §2.2, *Concept Repos*, in git at `3ff99c86`).
   The Tiers Model's, kept while a text uses it.
 - **CBC Run** — a repo born from this repo before 2026-11-29 to

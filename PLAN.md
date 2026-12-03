@@ -146,7 +146,7 @@ by the map" is done: every row of the map is settled, the texts kept
 outside the layers model rest on nothing the rewrite retired,
 `README.md` and `ARCHITECTURE.md` say what stands, and the item leaves
 TODO.
-Now: stage 5, `README.md` and `ARCHITECTURE.md`.
+Now: stage 6, the followers.
 Gate:
 
 **At the opening.**
@@ -176,9 +176,12 @@ Gate:
       to them resolves. By `git grep` (2026-12-03: both gone,
       `1e5363f5`, `cc5afa07`; each pointer left names them in git at
       `3ff99c86`).
-- [ ] `docs/glossary.md` lists only Names that Living Text outside
+- [x] `docs/glossary.md` lists only Names that Living Text outside
       `knowledge/` and `.claude/understanding/` still uses, each
-      pointing at a home that exists. By script.
+      pointing at a home that exists. By script (2026-12-03: 48 Names,
+      each used; 20 gone, `1e5363f5`, `acf556be`, `7311e8d7` and this
+      commit; every pointer resolves, live or in git, but 6 paths
+      named as examples or gone folders).
 - [x] Every row of the map's §9 reads landed, gone, in place, or kept
       with its reason and trigger. None reads "open" (2026-12-03: the
       glossary's row was the last; rows read by script).
@@ -189,8 +192,10 @@ Gate:
       are weighed for New knowledge: each placed, or judged not
       needed (the item's own Idea, 2026-12-02) (2026-12-03, decisions
       11 and 12).
-- [ ] `README.md` and `ARCHITECTURE.md` are read whole and say what
-      stands after the rewrite. Every path they name resolves.
+- [x] `README.md` and `ARCHITECTURE.md` are read whole and say what
+      stands after the rewrite. Every path they name resolves
+      (2026-12-03, `d83b9554`, `d80e7d0a`; by script, but
+      `docs/concept/`, a path in a Backend Repo).
 - [ ] The fate of `temp/rewrite-map.md` is decided with the reviewer,
       and carried out.
 - [ ] TODO's rewrite item leaves TODO. Each other TODO line that waits
@@ -315,6 +320,16 @@ Decisions:
     13 becomes a rule in New knowledge §6: a new text's name says its
     subject. 24 is not placed: it ties Adapted Cases sideways, against
     the layers' §3.3 (Noticed for other ideas).
+13. on the reviewer's word: `README.md` and `ARCHITECTURE.md` are
+    written whole in the layers model's words, from their forms, today's
+    text as input (`d83b9554`, `d80e7d0a`, `a6d78f97`). Weighed: only
+    the false lines fixed, which keeps the old picture's words and
+    their Glossary Names alive.
+14. on the reviewer's word: `CLAUDE.md`'s opening names the Maintainer
+    Repo (`9ea832a0`), and TODO's Maintainer Kit item waits on a second
+    Maintainer Repo (`7311e8d7`). Its timing differs from the layers'
+    open question 1, three Maintainer Repos: kept, since the item
+    weighs whether a kit should exist at all.
 Its stages:
 1. the opening;
 2. the Foundation Check: its two ties to `docs/models/` decided with
