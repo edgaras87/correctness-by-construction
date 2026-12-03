@@ -7,7 +7,7 @@ What stands on it: .claude/rules/defined-terms.md, its Instruction Text, a Paths
 Its place in the repo: .claude/understanding/ (ADR-0084). It never loads; it is read when its Instruction Text changes.
 -->
 
-This text says how this repo keeps its Defined Terms while its texts stand in two sets, the layers model's and today's. The Paths Rule built on it is what the agent acts on.
+This text says how this repo keeps its Defined Terms: which texts define them, how every other text uses them, and how a new one is checked. The Paths Rule built on it is what the agent acts on.
 
 ## 1. Its Defined Terms
 
@@ -19,37 +19,37 @@ Borrowed:
 | Adapted Understanding Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Agent Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
-| Backbone Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Borrow Table | `knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Defined Term | `knowledge/backbone-ideas/defined-terms.md` §1, *Its Defined Terms* |
-| Glossary Name | `.claude/understanding/writing.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Paths Rule | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 
-## 2. Two sets of texts
+## 2. Where a Defined Term lives
 
-Since the rewrite (ADR-0082), this repo's texts stand in two sets. The layers model's set is every text under `knowledge/` or `.claude/understanding/`, and every Agent Skill or Agent Rule built on one there. Defined Terms govern it. Writing rule 9 and the glossary govern the rest (`.claude/understanding/writing.md` §3, *Rule 9 and the glossary*). The agent reads both sets in one session, so a Defined Term and a Glossary Name meet.
-
-**Rules:**
-
-- A text's set is where it sits, not what it is about.
-
-## 3. Glossary Names in the set
-
-A text in the layers model's set may need a thing only a Glossary Name names. It borrows it, as it borrows a Defined Term. A Glossary Name for a thing a Defined Term already names would be one thing with two names, which the Backbone Idea forbids where texts are read together (`knowledge/backbone-ideas/defined-terms.md` §3, *One meaning per Defined Term*). The rewrite retired most such names. The last, Concept Deliverer, stays in the glossary only while the Pure Seed uses it (ADR-0091, its consequences).
+Every text of this repo uses Defined Terms, and only the layers model's texts define them: every text under `knowledge/` or `.claude/understanding/`, and every Agent Skill or Agent Rule built on one there. Every other text only uses them: the records, such as `TODO.md`, `PLAN.md`, `README.md` and `ARCHITECTURE.md`, and the rest. Until ADR-0095 those texts named their defined things in a glossary of their own, to go when the last of them was rewritten into the layers model. A record sits outside `knowledge/` for good, so that end could not come.
 
 **Rules:**
 
-- A text in the layers model's set uses the Defined Term, never a Glossary Name for the same thing. It borrows a Glossary Name only for a thing with no Defined Term, by a row of its Borrow Table, as a Defined Term is borrowed.
+- A Defined Term is defined only in the layers model's texts.
+- A text's place is where it sits, not what it is about.
+
+## 3. Texts that only use them
+
+The Problem Domain Idea has every text borrow each Defined Term it uses, by its Borrow Table (`knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md` §4, *Borrowing a Defined Term*). A text outside the layers model's texts is the one exception here. Its Borrow Table would run long and go stale: `TODO.md` alone runs to 1442 lines. Its reader finds a definition as the agent does, by a search for the bold mark (`knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md` §5, *Finding a definition*).
+
+**Rules:**
+
+- A text outside the layers model's texts uses a Defined Term exactly as its home defines it, and never defines or borrows one.
+- A thing such a text needs that no text defines gets its Defined Term in the layers model's texts first.
 
 ## 4. The collision search
 
-The Problem Domain Idea searches every text a new Defined Term may be read with (`knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md` §5, *Finding a definition*). Here that is both sets.
+The Problem Domain Idea searches every text a new Defined Term may be read with (`knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md` §5, *Finding a definition*). Here that is every text of this repo.
 
 **Rules:**
 
-- Before a Defined Term is defined, its bold mark is searched for under `knowledge/` and `.claude/understanding/`, and its words in `docs/glossary.md`.
+- Before a Defined Term is defined, its bold mark is searched for under `knowledge/` and `.claude/understanding/`, and its words in every other text of this repo.
 - A hit is a collision, and one of the two names changes.
 
 ## 5. Why a Paths Rule
@@ -59,6 +59,8 @@ The Instruction Text is a Paths Rule on the layers model's folders. Its moment i
 - an Agent Rule loaded in every session would cost every session that never opens the set;
 - an Agent Skill fires only when the agent notices its moment, and the failure here is not noticing: a Defined Term read as English.
 
+A text outside the layers model's texts is reached by writing rule 9 instead, which loads in every session. It uses a Defined Term and defines none, so it needs nothing more (`.claude/rules/writing.md`, rule 9).
+
 **Rules:**
 
 - A text written in the set before the agent reads any file there is written without the Paths Rule. It is checked against it once the Paths Rule has loaded.
@@ -67,4 +69,4 @@ The Instruction Text is a Paths Rule on the layers model's folders. Its moment i
 
 A question joins this list when work meets one, and leaves it once its answer is in the text above.
 
-1. **A hyphenated word:** does it count as one word, toward a Defined Term's two words and its 4? Outside the layers model's set it does (`.claude/understanding/writing.md` §3, *Rule 9 and the glossary*). Answered when the first hyphenated Defined Term is defined.
+1. **A hyphenated word:** does it count as one word, toward a Defined Term's two words and its 4? Answered when the first hyphenated Defined Term is defined.
