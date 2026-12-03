@@ -146,23 +146,27 @@ by the map" is done: every row of the map is settled, the texts kept
 outside the layers model rest on nothing the rewrite retired,
 `README.md` and `ARCHITECTURE.md` say what stands, and the item leaves
 TODO.
-Now: stage 1, the opening.
+Now: stage 3, the two models and the glossary.
 Gate:
 
 **At the opening.**
 
-- [ ] The Plan Step's branch `rewrite-close-2026-12-03` is cut from
-      main, and nothing of the Plan Step was done on main.
-- [ ] This Plan Step Gate was written before the work started.
-- [ ] The Plan Step's Work Approach is known: the stages its Notes
-      list, from the earlier Plan Steps of the rewrite.
+- [x] The Plan Step's branch `rewrite-close-2026-12-03` is cut from
+      main, and nothing of the Plan Step was done on main (2026-12-03,
+      cut at `7a362ca8`, before the opening commit).
+- [x] This Plan Step Gate was written before the work started
+      (2026-12-03, in the opening commit, `8ec8ef88`).
+- [x] The Plan Step's Work Approach is known: the stages its Notes
+      list, from the earlier Plan Steps of the rewrite (2026-12-03,
+      `8ec8ef88`).
 
 **The Plan Step's own items.**
 
-- [ ] The Foundation Check names no folder of a text that is going,
+- [x] The Foundation Check names no folder of a text that is going,
       and borrows no Defined Term from `docs/models/`. Its
       understanding text, `.claude/understanding/foundation-check.md`,
-      says how it now finds a text others stand on.
+      says how it now finds a text others stand on (2026-12-03,
+      `c0eaea88`: by its header's "What stands on it" line).
 - [ ] Each of the 12 Glossary Names whose home is in `docs/models/` is
       decided with the reviewer, and the decision applied.
 - [ ] `docs/models/idea-to-output.md` and `docs/models/tiers.md` each
@@ -228,6 +232,11 @@ glossary, none of them landed, gone or in place; and the two models,
 whose parts have landed but which still stand. Only the glossary's
 row reads "open". Of its 11 §8 rows, 6 have no decision.
 Decisions:
+1. on the reviewer's word: the Foundation Check's step 1 checks a
+   text whose header has a "What stands on it" line, 81 texts by
+   script, and its steps say "a text others stand on" in place of
+   the borrowed Canonical Description (`c0eaea88`). `concept/` leaves
+   the check: a frozen copy that nothing stands on.
 Its stages:
 1. the opening;
 2. the Foundation Check: its two ties to `docs/models/` decided with
