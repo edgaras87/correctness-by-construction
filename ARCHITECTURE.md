@@ -3,14 +3,15 @@
 <!-- This repo AS IT IS NOW: what is tied to what, so that changing
      one part shows what else moves. How a part came to be is the
      ADRs' and the devlog's; this page points there and does not
-     retell it. The Concept Deliverer's ARCHITECTURE.md
+     retell it. The Maintainer Repo's ARCHITECTURE.md
      (.claude/understanding/architecture.md;
-     ADR-0044, ADR-0068): aiming at about two pages, owning the pairing of
-     stated and made usable, the table of CBC Runs, how each rule is held and the codemap, and
-     pointing at the home of everything else.
+     ADR-0044, ADR-0068): aiming at about two pages, owning what is
+     kept here, what the Backend Kit holds, the table of repos, how
+     each rule is held and the codemap, and pointing at the home of
+     everything else.
 
      Written under one rule: state only what is checkable in this
-     repo and in the CBC Runs, and mark anything merely intended as
+     repo and in its Backend Repos, and mark anything merely intended as
      intended. A line found wrong, or two that contradict, and not
      fixed at once, is a TODO known issue until it is.
      Why the form is as it is: (records, knowledge/backbone-ideas/records.md
@@ -19,37 +20,35 @@
 
 ## Overview
 
-**This repo states a concept and its conventions, ships each made
-usable to CBC Runs, and reads back what the CBC Runs learn.**
+**This repo keeps the understanding of correctness by construction,
+and of how its repos are kept, in layers. It keeps the Backend Kit
+written from it, and reads back what each Backend Repo learns.**
 
-Two bodies of writing are stated here and never ship: the concept,
-now CBC design and its backend case in `knowledge/` (§1.1, *The
-concept*), and the conventions, now the ideas of the layers in
-`knowledge/` (§1.2, *The conventions*). Each is made usable as something that
-does ship: the concept as the method, the conventions as the
-Container Group (§1, *What is stated here*). A CBC Run is born from
-that delivery. It takes newer copies by a Kit Update, and is
-read back here. What it learned changes our Master Copies (§2, *The
-delivery and the CBC Runs*). Ten rules must hold across all of it (§3, *What must stay true*), and the
-codemap says where each thing lives (§4, *Codemap*). What this repo is for, and
-how to use it, is `README.md`.
+The ideas, layers 1 and 2 under `knowledge/`, are never shipped
+(§1, *What is kept here*). The Backend Kit, layer 3, is what a
+Backend Repo works from: it arrives at the Backend Repo's birth, and
+newer copies come by a Kit Update (§2, *The Backend Kit and its
+repos*). This repo's own Adapted Cases, layer 4, sit in `.claude/`.
+Ten rules must hold across all of it (§3, *What must stay true*), and
+the codemap says where each thing lives (§4, *Codemap*). What this
+repo is for, and how to use it, is `README.md`.
 
 ```
-          this repo                              a CBC Run
+          this repo                              a Backend Repo
    ┌────────────────────────┐            ┌────────────────────────┐
-   │ concept/               │            │ docs/concept/   copy   │
-   │ knowledge/adapted-     │  staged ─▶ │ .claude/skills/ copies │
-   │  cases/cbc-backend-    │  into its  │ .claude/rules/  copies │
-   │  design/               │   temp/    │ .claude/shapes/ copies │
-   │                        │            │ .claude/understanding/ │
-   │                        │            │                 copies │
-   │                        │            │ .claude/defined-terms  │
-   │                        │            │ PLAN, TODO, devlog,    │
-   │  Master Copies         │            │ src/ … its own         │
+   │ knowledge/             │            │ docs/concept/   copies │
+   │  backbone-ideas/       │            │ .claude/skills/ copies │
+   │  problem-domain-ideas/ │   birth,   │ .claude/rules/  copies │
+   │   the ideas, never     │ then each  │ .claude/shapes/ copies │
+   │   shipped              │ Kit Update │ .claude/understanding/ │
+   │  adapted-cases/cbc-    │  ────────▶ │                 copies │
+   │   backend-design/      │            │ .claude/defined-terms  │
+   │   the Backend Kit      │            │ PLAN, TODO, devlog,    │
+   │ concept/               │            │ src/ … its own         │
    └────────────────────────┘            └────────────────────────┘
               ▲                                       │
-              └───────── we read its repo ────────────┘
-                         and take what it learned
+              └──── we read its changes to its ───────┘
+                    copies, and take what holds
 ```
 
 Where each file lands, and its kind, is `knowledge/adapted-cases/cbc-backend-design/kit-files.md`'s. What a birth
@@ -60,16 +59,12 @@ in keeping knowledge's
 
 ---
 
-## 1. What is stated here
+## 1. What is kept here
 
-Two bodies of writing, neither of which ships. Each is made usable as
-something in the delivery, and this pairing is what this repo is
-built around:
-
-| stated | made usable |
-|---|---|
-| the concept (§1.1, *The concept*) | the Method Group (§2.1, *The Method Group*) |
-| the conventions (§1.2, *The conventions*) | the Container Group (§2.3, *The Container Group*) |
+The understanding, in the layers
+(`knowledge/backbone-ideas/layers-of-knowledge.md` §3, *The layers*).
+Each text's header names what it stands on and what stands on it, so
+this page lists neither.
 
 ### 1.1 The concept
 
@@ -81,8 +76,8 @@ what a backend adds.
 
 - **Canonical here.** The two texts are the concept's canonical text.
   `concept/`, five chapters, `concept/00-cbc.md` first, is the text
-  they were written from, kept as it stood then, and is what ships: a
-  CBC Run's `docs/concept/` holds a copy. Whether
+  they were written from, kept as it stood then. It ships as Kit
+  Copies: a Backend Repo's `docs/concept/` holds a copy. Whether
   it is retired, and what a Backend Repo's reader gets in its place,
   is open
   (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3, *The layers*, the Backend Kit's item 5).
@@ -96,67 +91,70 @@ what a backend adds.
   release v2 (ADR-0048). When its version moves is `CHANGELOG.md`'s
   header comment.
 - **It demands nothing by itself.** A chapter cannot be run; the
-  method can (§2.1, *The Method Group*).
+  method can (§2.1, *The method*).
 
-### 1.2 The conventions
+### 1.2 The ideas
 
-How work is done here, and why each rule is as it is. The manuals
-that said it, under `docs/conventions/`, are rewritten into the
-layers, `knowledge/`: each idea is a Backbone Idea or this repo's
-Problem Domain Idea, with this repo's own Adapted Cases in `.claude/`
+How a repo is kept, and why each rule is as it is: Backbone Ideas in
+`knowledge/backbone-ideas/`, and the Problem Domain Ideas of keeping
+knowledge and of CBC backend design in
+`knowledge/problem-domain-ideas/`. This repo's own Adapted Cases,
+written from the ideas of keeping knowledge, sit in `.claude/`
 (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
-§3, *The layers*). None of it is about correctness by construction:
-the concept is about how a system is built, the conventions about how
-a repo is kept.
+§3.5, *Where each layer is kept*). None of it but the concept is about
+correctness by construction: the concept is about how a system is
+built, the other ideas about how a repo is kept.
 
-## 2. The delivery and the CBC Runs
+## 2. The Backend Kit and its repos
 
-What ships, by group. Which file ships, where it lands and its kind
-is `knowledge/adapted-cases/cbc-backend-design/kit-files.md`'s; this section is a summary of it. How each group lands in a
-CBC Run at its birth is Change's (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*; `knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*). What stands on the
-concept is the method, derived from it, and the playbook, checked
-against it (§2.1, *The Method Group* and §2.4, *What does not ship*). This list is kept here: the chapters carry none
-(`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*).
+What the Backend Kit holds, by part. Which file ships, where it lands
+and its kind is `knowledge/adapted-cases/cbc-backend-design/kit-files.md`'s; this section is a summary of it. How the Backend Kit lands in a
+Backend Repo at its birth is Change's (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*; `knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*).
 
-### 2.1 The Method Group
+### 2.1 The method
 
 The concept made usable. The method's two
 Agent Skills, frame-the-system and build-the-next-slice, and the 4 Output Shapes
-their Plan Step Gates read, are kept in the layers, at
-`knowledge/adapted-cases/cbc-backend-design/cbc-system-design/`,
-and the birth copies them (`knowledge/adapted-cases/cbc-backend-design/kit-files.md`). Each is written from CBC design, in
-CBC backend design, as its understanding text says. The concept's and
-the method's words are in the Backend Kit's terms text.
+their Plan Step Gates read, are kept at
+`knowledge/adapted-cases/cbc-backend-design/cbc-system-design/`.
+Each is written from CBC design, in CBC backend design, as its
+understanding text says. The concept's and the method's words are in
+the Backend Kit's terms text.
 
-### 2.2 The Stack Group
+### 2.2 The stack
 
 The stack's three Agent Skills,
 infra-establish, infra-serve and cbc-bootstrap, what one real Spring
-and Postgres project taught, are kept in the layers beside the
-method's two. The birth copies them only for a CBC Run on Spring and
-PostgreSQL (`knowledge/adapted-cases/cbc-backend-design/kit-files.md`). Each
+and Postgres project taught, are kept beside the method's two. Each
 is written from CBC design, in CBC backend design, as its
-understanding text says. A CBC Run on another stack takes none of
-them (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).
+understanding text says. A Backend Repo not on Spring and PostgreSQL
+takes none of them, and how its birth delivers part of the Backend
+Kit is open (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*).
 
-### 2.3 The Container Group
+### 2.3 Keeping knowledge
 
-The conventions made usable: the Backend Kit's Record Stubs, its
-Entry File, its Adapted Cases for keeping knowledge and its terms
-text, kept at `knowledge/adapted-cases/cbc-backend-design/`. A project with no
-correctness-by-construction in it would still want most of this,
-which is why it is a group of its own.
+The Backend Kit's Record Stubs, its Entry File, its Adapted Cases for
+keeping knowledge and its terms text, kept at
+`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/` and
+`knowledge/adapted-cases/cbc-backend-design/defined-terms/`. A
+project with no correctness by construction in it would still want
+most of this.
 
 ### 2.4 What does not ship
 
-`installs/`: how a CBC Run is seeded,
-`delivery/installs/pure-seed.md`. A CBC Run never sees it.
+`delivery/installs/pure-seed.md`: how a repo is seeded at its birth,
+until the birth Agent Skill replaces it (`TODO.md`, the item "Write
+the birth Agent Skill while the first Backend Repo is born"). A
+Backend Repo never sees it. Nor does it see
+`docs/baselines/spring-slice-reference.md`, held material opened once
+at a Release (ADR-0033).
 
-### 2.5 The CBC Runs
+### 2.5 The repos
 
-A CBC Run builds a real system with what we gave it. We call a CBC Run by
-its ordinal. It names itself at one of its Plan Steps, and until
-then has only ours:
+Each repo born from this one. A CBC Run, born before 2026-11-29,
+built a real system from this repo's older texts; a repo born since
+is a Backend Repo. We call a CBC Run by its ordinal. It names itself
+at one of its Plan Steps, and until then has only ours:
 
 | ours | its own | where | state |
 |---|---|---|---|
@@ -172,9 +170,7 @@ The last row is not a CBC Run. It is an Exploration Repo: a repo where one proje
 
 No CBC Run is read or delivered by today's way again (ADR-0091). A
 CBC Run whose work resumes becomes a Backend Repo first; how is open,
-its trigger the first CBC Run whose work resumes. How a change travels
-between this repo and a Backend Repo is Change, in keeping knowledge's
-(`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*).
+its trigger the first CBC Run whose work resumes.
 
 ## 3. What must stay true
 
@@ -194,7 +190,7 @@ layout of the tree, or a check at commit review.
 | Agent side and project side never share a commit | (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*) | the commit-messages Agent Skill, and commit review |
 | The *settled snapshot* never moves past what was read, judged and acted on | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes* | the judge-copy-changes Agent Skill, whose Stage 6 moves it last |
 | A Record Stub goes once, at birth, and is the Backend Repo's own after it | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3, *The layers*, the Backend Kit's item 4 | commit review |
-| The five facts of every flow hold between this repo and its Backend Repos | (`docs/models/tiers.md` §3.5, *What holds on every flow*, in git at `3ff99c86`) | the read-copy-changes, judge-copy-changes and deliver-the-kit-update Agent Skills; the Backend Kit's change-a-kit-copy and take-the-kit-update |
+| A Backend Repo works from copies, changes one only when it fails, and sends no file up | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3, *How a change travels*; `knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §2, *Changing a Kit Copy* | the read-copy-changes, judge-copy-changes and deliver-the-kit-update Agent Skills; the Backend Kit's change-a-kit-copy and take-the-kit-update |
 
 ## 4. Codemap
 
@@ -214,7 +210,7 @@ TODO-CONVERSATION-MEMORY.md
                      record
 CHANGELOG.md         record
 devlog/              record
-concept/             the concept: five chapters, 00-cbc.md first (§1.1)
+concept/             the concept's first text: five chapters, 00-cbc.md first, shipped as Kit Copies (§1.1)
 knowledge/           the layers model, one folder per layer (ADR-0084)
 ├── backbone-ideas/  layer 1: the Backbone Ideas
 ├── problem-domain-ideas/
@@ -223,9 +219,9 @@ knowledge/           the layers model, one folder per layer (ADR-0084)
 docs/
 ├── adr/             record
 ├── glossary.md      record
-└── baselines/       trial evidence withheld from CBC Runs (ADR-0035)
+└── baselines/       held baselines, never shipped (ADR-0035; §2.4)
 delivery/
-└── installs/        how a CBC Run is seeded (§2.4)
+└── installs/        how a repo is seeded at its birth (§2.4)
 temp/                drafts and kept files, tracked, deleted once the work that needed them is done
 CLAUDE.md, .claude/  this repo's work arrangement; .claude/decisions.md
                      is a record; .claude/understanding/ holds why an

@@ -22,7 +22,7 @@ understanding, and the kit that project repos work from
   (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
   §3, *How a change travels*). Six CBC Runs, born before 2026-11-29,
   built systems from this repo's older texts; none is delivered to
-  again (ADR-0091). `ARCHITECTURE.md` §2.5, *The CBC Runs*, lists
+  again (ADR-0091). `ARCHITECTURE.md` §2.5, *The repos*, lists
   every repo.
 - **Documents only:** nothing is built here, no application, no
   service, no Backend Repo.
