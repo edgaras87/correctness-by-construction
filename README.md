@@ -1,58 +1,55 @@
 # correctness-by-construction
 
-One canonical home for a single concept: **correctness by
-construction**, the design principle that correctness is built into
-the structure of a thing rather than tested in afterwards.
+The Maintainer Repo of one concept: **correctness by construction**,
+the design principle that correctness is built into the structure of
+a thing rather than tested in afterwards. A Maintainer Repo keeps the
+understanding, and the kit that project repos work from
+(`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
+§1, *Its Defined Terms*).
 
-- **What it holds:** the plain-words statement of the concept, with
-  its rationale, open questions, and the log of what changed it and
-  why. And what is made usable from it: Agent Skills with their Agent
-  Skill Templates and checklists, each pinned to the concept version
-  it derives from, and the Output Shapes their Plan Step Gates read.
-- **The Container Group:** it also holds the files a CBC Run is born
-  into, as its own (ADR-0024, ADR-0025; where they came from is
-  ADR-0038's record). So a CBC Run has one upstream and one Delivery
-  Pin.
-- **The Concept Deliverer:** this repo is the Concept Deliverer. Each
-  CBC Run is born from what it ships, in a repo of its own pinned to a commit of this repo, and is read
-  back from here.
+- **What it holds:** the understanding, in layers, under
+  `knowledge/`. First the ideas bound to no kind of project, then
+  each idea as one kind of project understands it
+  (`knowledge/backbone-ideas/layers-of-knowledge.md` §3, *The
+  layers*). The concept itself is two of them: CBC design, and CBC
+  design in CBC backend design.
+- **The Backend Kit:** what a backend project works from, written
+  from those ideas: Agent Skills, Agent Rules, Output Shapes and the
+  stubs of its records, at `knowledge/adapted-cases/cbc-backend-design/`.
+- **Its repos:** a Backend Repo builds one real system by the concept.
+  It is born with copies of the Backend Kit, takes newer copies by a
+  Kit Update, and is read back from here
+  (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+  §3, *How a change travels*). Six CBC Runs, born before 2026-11-29,
+  built systems from this repo's older texts; none is delivered to
+  again (ADR-0091). `ARCHITECTURE.md` §2.5, *The CBC Runs*, lists
+  every repo.
 - **Documents only:** nothing is built here, no application, no
-  service, no CBC Run.
-- **Its tier:** a Concept Repo, the concepts tier of the workspace,
-  with the tier above empty (`docs/models/tiers.md` §2.1, *The empty
-  top tier*; §2.2, *Concept Repos*; in git at `3ff99c86`).
-- **What comes back:** a CBC Run's surprises return as changes to what
-  we hold: the concept, the conventions, and the
-  Master Copies made from them.
+  service, no Backend Repo.
+- **What comes back:** a Backend Repo's changes to its copies are read
+  here and judged. What holds beyond that repo goes into the Backend
+  Kit, or up into the ideas (the same section).
 - **Why it exists:** so its author's understanding improves in a
   recorded way instead of living in a head and scattered notes.
 
 ## Success criteria
 
-- The concept statement here is the single canonical version;
-  the copy in the archive repo, `system-design-method`, is demoted to
-  a historical snapshot.
-- The Record Harvest loop has run end-to-end at least once: a real CBC Run's
-  surprise recorded as a concept change with provenance, and the
-  affected Agent Skill re-derived.
-- At least one new CBC Run is born from what this repo made usable,
-  copied from it, not from the archive.
-- Months-scale: the concept doc is actually consulted and updated
-  after CBC Runs.
+- The concept's text here is its single canonical version: CBC design
+  and its backend case, under `knowledge/`. The copy in the archive
+  repo, `system-design-method`, is a historical snapshot.
+- A change has travelled the whole way once: a Backend Repo's change
+  to its copy read here, judged, and sent back to it in a Kit Update.
+- At least one Backend Repo is born from the Backend Kit.
+- Months-scale: the ideas are actually consulted and changed after a
+  Backend Repo's work.
 
 ## Out of scope
 
-- Running projects or experiments here — that is the CBC Runs', as
-  the opening says (the Run Repo tier).
-- A general method or working arrangement — the conventions
-  shipped here are this repo's, held for CBC Runs and changed by
-  what the CBC Runs live through (ADR-0025, ADR-0031). A second repo
-  that needs them copies parts, and anything general waits on three
-  repos (ADR-0038; `docs/models/tiers.md` §2.1, *The empty top tier*, in git at `3ff99c86`).
-- Garden machinery — none until the Concept Garden rule triggers: a second
-  Concept Repo, a rule written twice (`docs/models/tiers.md` §2.2, *Concept Repos*, in git at `3ff99c86`).
-- Moving a CBC Run into a Concept Repo of its own — same trigger,
-  not now.
+- Running projects or experiments here: that is the Backend Repos'.
+- A kit for a second Maintainer Repo: one would copy the parts it
+  needs from this one, until three have lived
+  (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
+  §5, *Open questions*, question 1).
 - Everything in the archive repo, `system-design-method`, beyond the
   concept chapters taken from it (`ARCHITECTURE.md` §1.1, *The concept*).
 
