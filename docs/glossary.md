@@ -105,17 +105,6 @@ of its own, beside the Backend Kit's
 
 ## Kinds of text
 
-- **Idea Model** — the text at the top of a chain of texts: an
-  idea any repo can adapt, its rules varying by repo. Each
-  repo adapts it in a Convention Manual of its own
-  (`docs/models/idea-to-output.md` §2, *The kinds*, and §5, *An Idea
-  Model and a concept*, in git at `3ff99c86`). A particular one is named by its name: the
-  Tiers Model, the Idea-to-Output Model. The Idea-to-Output Model's,
-  kept while a text uses it.
-- **Work Approach** — how a piece of work is done: an Agent Skill, an
-  Agent Rule, or a file in `.claude/approaches-on-trial/` not yet in
-  its shape (`docs/models/idea-to-output.md` §2, *The kinds*, in git at `3ff99c86`).
-  The Idea-to-Output Model's, kept while a text uses it.
 - **Output Shape** — a presumed output, written from outputs that
   exist, and read only at a Plan Step Gate to check what was made
   (`knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms*). A particular one is named by its
