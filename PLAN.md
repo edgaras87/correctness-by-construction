@@ -137,3 +137,93 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: The glossary's end  (the defined-terms, writing and one-home Agent Rules; the Foundation Check)    [~]
+
+Goal: `docs/glossary.md` is gone: each Glossary Name still needed is a Defined Term at its home, and each other is out of use.
+Now: stage 1, decide.
+Gate:
+
+**At the opening.**
+
+- [x] The Plan Step's branch `glossary-end-2026-12-03` is cut from main,
+      and nothing of the Plan Step was done on main.
+- [ ] This Plan Step Gate was written before the work started.
+- [x] How the Plan Step's work is done is known: the defined-terms Agent Rule
+      says how a Defined Term is defined and borrowed; the one-home Agent Rule
+      and the Foundation Check say how a home moves; the stages below come
+      from earlier work.
+
+**The Plan Step's own items.**
+
+- [ ] `docs/glossary.md` is gone, and no Living Text names it.
+- [ ] Each of the 44 Glossary Names at the opening is in this Plan Step's
+      decisions: already a Defined Term, defined at a named home, or retired.
+- [ ] Each Name kept has a definition by its bold mark, `**<Name>:**`,
+      under `knowledge/` or `.claude/understanding/`.
+- [ ] No Living Text uses a retired Name. History keeps its words.
+- [ ] No Living Text uses the words "Glossary Name".
+- [ ] The writing and defined-terms Agent Rules say what governs a defined
+      thing in every text of this repo, and neither splits the repo into
+      two sets.
+- [ ] An ADR records the glossary's end, and names each earlier ADR it
+      changes.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      frame-the-system Agent Skill and in the build-the-next-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `glossary-end-2026-12-03` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      the ideas under `knowledge/`, the Backend Kit, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+
+Notes: opened 2026-12-03, on the reviewer's word, after Delivery Fill left
+the glossary (`48d1c231`). Why: the glossary was to go when the last text
+outside the layers model is rewritten (`.claude/understanding/writing.md`,
+its header). Records such as `TODO.md` sit outside `knowledge/` for good,
+so that never comes.
+
+What the 44 Names are at the opening, by script:
+- 29 are Defined Terms already, by their bold mark. Glossary Name is
+  one of them, and goes with the glossary.
+- 15 are not: Concept Deliverer, Newborn CBC Run, Delivery Pin,
+  Delivery Note, Receipt Branch, CBC Run Reading, Record Harvest,
+  CBC Run Birth, Pure Seed, CBC Run Briefing, CBC Run Hand-off,
+  Container Group, Method Group, Stack Group, Foundation Line.
+
+Stages, from the rewrite's close stage 3 and the twin sweep (devlog
+2026-12-03):
+1. **Decide,** each on the reviewer's word:
+   - what governs a defined thing outside `knowledge/` and
+     `.claude/understanding/` once the glossary goes, and how a record
+     finds a definition;
+   - for each of the 15: define it at a home, or retire it.
+2. **Define** each kept Name at its home. The Foundation Check runs.
+3. **Sweep** each retired Name out of Living Text.
+4. **Change the rules:** the writing and defined-terms Agent Rules, their
+   understanding texts, and the ADR. Agent files in commits of their own.
+5. **Delete** `docs/glossary.md`, and fix every pointer to it.
+6. **Close.**
+
+Out of scope: the Backend Kit's own Defined Terms, in
+`knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`.
+
+Decisions:
+
+Noticed for other ideas:
