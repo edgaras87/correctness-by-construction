@@ -137,3 +137,205 @@ reason. That is a finding about the item, not a Plan Step skipping
 work.
 
 ---
+
+## Step: The birth of `prepaid-balance`  (the cover-new-work Agent Skill; the Foundation Check)    [~]
+
+Goal: `prepaid-balance` is a Backend Repo, born from the Backend Kit at one Kit Version by a birth Agent Skill of our own, which takes the place of `delivery/installs/pure-seed.md`.
+Now: stage 1, decide.
+Gate:
+
+**At the opening.**
+
+- [ ] The Plan Step's branch `birth-2026-12-03` is cut from main,
+      and nothing of the Plan Step was done on main.
+- [ ] This Plan Step Gate was written before the work started.
+- [ ] How the Plan Step's work is done is known: no text covers a birth by
+      an Agent Skill, so the cover-new-work Agent Skill covers it; the
+      Foundation Check runs on each text others stand on that changes;
+      the stages below.
+
+**The Plan Step's own items.**
+
+- [ ] `prepaid-balance` holds the Backend Kit's files at one Kit Version,
+      all that decision 1 says it takes, and its `.claude/kit-version.md`
+      names that Kit Version, ours, and the path of each Kit Copy delivered.
+- [ ] Nothing in `prepaid-balance` comes from a repo other than this one.
+      No record's form holds an entry of ours, and no Kit Copy carries
+      a *Decisions* footer.
+- [ ] `prepaid-balance`'s history before the birth stands unchanged: the
+      Hygiene Base and `BRIEF.md`.
+- [ ] The Repo Register holds `prepaid-balance`'s row as a Backend Repo,
+      its *settled snapshot* the birth's start commit.
+- [ ] A birth Agent Skill of our own is in `.claude/skills/`, with its
+      Adapted Understanding Text in `.claude/understanding/`, written from
+      the two *A birth* sections of Change, and this birth was made by it.
+- [ ] `delivery/installs/pure-seed.md` is gone. No Living Text points at
+      it, except by design. ADR-0016's birth procedure of record has
+      moved, by an ADR. Auto-run's stage 6 names the birth Agent Skill.
+- [ ] Each Idea moved here from the TODO item, below, is in a decision,
+      in a text, or a TODO item.
+
+**Known already,** from the cover-new-work Agent Skill's *Gates*, missed
+by the items above:
+
+- [ ] The reviewer chose the birth Agent Skill's way, and each way not
+      chosen is written with its reason.
+- [ ] The Adapted Understanding Text says what the work is for, the ways
+      weighed, and what is not known yet.
+- [ ] Each change the work forced on the new texts is a commit of its own,
+      its body saying what the work taught.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      frame-the-system Agent Skill and in the build-the-next-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `birth-2026-12-03` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      the ideas under `knowledge/`, the Backend Kit, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+
+Notes: opened 2026-12-03, on the reviewer's word, from TODO's "Write the
+birth Agent Skill while the first Backend Repo is born"; its trigger fired
+at the rewrite's close. `prepaid-balance` is worked by hand (devlog
+2026-12-03, evening).
+
+Stages, from the cover-new-work Agent Skill and the TODO item:
+1. **Decide,** each on the reviewer's word, one at a time:
+   - whether the birth delivers the whole Backend Kit or a part. First;
+   - a birth branch in `prepaid-balance`, or the start straight on main;
+   - where the Repo Register lives;
+   - how the birth meets a repo that already exists.
+2. **Look for a home and choose the way:** the cover-new-work Agent
+   Skill's Stages 0 and 1. Input: the two *A birth* sections,
+   `pure-seed.md`'s steps, and the birth approaches CBC Runs 5 and 6
+   put on trial. `pure-seed.md`'s known faults, listed in the Ideas
+   below, are fixed in the Agent Skill, not copied.
+3. **Write and birth:** its Stage 2. The birth Agent Skill and its
+   Adapted Understanding Text are written while it runs on
+   `prepaid-balance`. Each commit in `prepaid-balance` is on the
+   reviewer's word.
+4. **Register:** the Repo Register takes `prepaid-balance`'s row.
+5. **Retire `pure-seed.md`:** the ADR, the pointers, and auto-run's
+   stage 6. The Foundation Check runs.
+6. **Close.**
+
+Out of scope: `prepaid-balance`'s own Step 0, which its agent works
+after the birth (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*).
+
+From the TODO item, the reviewer's of 2026-09-26, moved here at the opening, its lines as they stood:
+
+Context: Change holds birth's idea, and no Adapted Case runs it:
+for any Backend Repo, Change, in keeping knowledge
+(`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*); what the Backend Kit adds, Change, in CBC backend design
+(`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*). `delivery/installs/pure-seed.md` holds
+only the steps that birth a CBC Run, and stays until this item
+(the exchange manual's Plan Step, 2026-11-29, decision B; the
+Pure Seed Plan Step, 2026-12-02). The Agent Skill is written from
+those two sections, and takes `pure-seed.md`'s steps, never its
+idea. Then `pure-seed.md` goes, and ADR-0016's procedure of
+record moves. The first Backend Repo to be born is `prepaid-balance`, at `~/IdeaProjects/prepaid-balance`, its brief on main (`ARCHITECTURE.md` §2.5).
+Ideas:
+- first-time work on our side, so covered by the cover-new-work
+  Agent Skill (ADR-0092).
+- the birth starts by choosing the kit from the brief's kind
+  of project; with one kit, it checks the kit fits. No text
+  says how yet (2026-12-01, the reviewer).
+- the whole Backend Kit goes to `prepaid-balance`, the stack
+  included. The brief names no stack, and framing still chooses
+  it; a stack Agent Skill not used gets the line "we do not use
+  this" (2026-12-01, the reviewer).
+- a birth that delivers part of the Backend Kit: an open point
+  of Change, in keeping knowledge, with its trigger
+  (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*, its *Open*) (2026-12-02, the reviewer; moved there by
+  the Pure Seed Plan Step).
+- a birth branch, cut from main, which holds the brief. The
+  Backend Kit Copies are committed there as they arrived: the
+  start. The Backend Repo's Step 0 works above it, fills the
+  Record Stubs, and main moves to the branch's tip by
+  fast-forward at Step 0's close, with no cleanup. So main moves
+  only at a gate's close, and the start's commit, the first
+  *settled snapshot*, stays on main unchanged (Change, in
+  keeping knowledge,
+  `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md`
+  §3.2, *Read Copy Changes*). Weighed against the start straight
+  on main, which moves main at no gate. Not decided (2026-12-01,
+  the agent).
+- where the Repo Register lives: Change, in keeping knowledge
+  defines it, and no file holds it yet (§1 there). The birth
+  writes the Backend Repo's row in it (§3.2 there). The first
+  choice weighed: the same table, `ARCHITECTURE.md` §2.5, the
+  Exploration Repo's row taking the *settled snapshot*. Another,
+  the reviewer's: a column naming each row's kind, CBC Run,
+  Exploration Repo or Backend Repo, in place of the note under
+  the table (`4b35e3c4`). The kind changes at the birth, from
+  Exploration Repo to Backend Repo, and the name stays.
+- how the birth meets a repo that already exists: `pure-seed.md`
+  makes a new repo and its hygiene commit. An Exploration Repo's
+  main starts at the Hygiene Base too (`8b21e240`), and holds the
+  brief above it, where a new repo's main holds nothing more. So `pure-seed.md`'s step 3 is skipped.
+- `pure-seed.md`'s prompt speaks of a branch holding the delivery as
+  it arrived, never merged, and says the problem arrives later; at this birth the brief is
+  already on main.
+- `pure-seed.md`'s body and start prompt call the new repo a CBC
+  Run, and its maker "the Concept Deliverer"; the Agent Skill says
+  Backend Repo and Maintainer Repo (2026-12-03, the repo-wide
+  check).
+- the Backend Kit's Entry File and README stub say the same:
+  "The problem arrives with the Project Brief", "The problem is
+  not yet chosen". A Backend Repo born from an Exploration Repo
+  holds `BRIEF.md` on main from its birth (2026-12-02, the
+  Backend Kit's words Plan Step).
+- `pure-seed.md`'s step 2 strips footers under `.claude/shapes`,
+  which no step has made by then: the Output Shapes land in step
+  4. Under `bash -e` step 2 stops there; pasted by hand it runs
+  through (devlog 2026-11-30, night; noticed again 2026-12-01,
+  the Output Shapes Plan Step). Since the waiting files' Plan
+  Step the container holds no `.claude/skills` or `.claude/rules`
+  either (2026-12-02).
+- `pure-seed.md`'s step 6 check says the second seed commit holds
+  "the method and stack Agent Skills with the method's Output
+  Shapes and their Glossary Names": the shapes-lifecycle Agent
+  Rule, the retrospective pair and the visual-comparison Agent
+  Skill are left out (2026-12-01, the visual-comparison Agent
+  Skill's Plan Step), and the one-home and writing Agent Rules
+  and the commit-plan and commit-messages Agent Skills, which
+  left the first seed commit for the second (2026-12-01, their
+  Plan Steps). Change's two Adapted Cases, the Defined Terms and
+  `.claude/kit-version.md` have a check item of their own
+  (2026-12-02, the waiting files' Plan Step).
+- a check that names a seed commit by its order is compared
+  with the whole run's `git log`, not only its files: step 6
+  named the second seed commit for the third from `76ada18c`,
+  and that Plan Step's whole run passed (2026-12-02, the Kit
+  Copy list's Plan Step, stage 5).
+- the birth Approach on Trial that CBC Runs 5 and 6 offered is
+  read as input when the Agent Skill is written: CBC Run 6's
+  `.claude/approaches-on-trial/birth.md`, 83 lines, one use, and
+  CBC Run 5's (`temp/reading-run-6-2026-11-26.md`, FINDING-2;
+  `temp/reading-run-5-2026-11-26.md`, FINDING-10). Held, not
+  judged, until now (ADR-0089; 2026-12-03, the rewrite's close
+  Plan Step, decision 7).
+Trigger: TODO's "Rewrite today's Maintainer Repo into the layers
+model, by the map" closed, the waiting files' item with it: the
+birth delivers the Backend Kit as the layers model has it
+(2026-12-01, the reviewer). Its words were decided and applied
+first (2026-12-02, the Backend Kit's words Plan Step). Fired 2026-12-03, at the rewrite's close.
+See: devlog 2026-09-26, evening; and 2026-09-30, night,
+later, where `pure-seed.md` was brought up to date for it;
+devlog 2026-12-01, the close of "The first Exploration Repo,
+from project idea to birth", where stage 5 was re-cut.

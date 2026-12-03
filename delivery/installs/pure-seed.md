@@ -2,8 +2,8 @@
 
 The Maintainer Repo's steps for a birth, kept after today's exchange
 went (ADR-0091). They stay until the first Backend Repo's birth, when
-TODO's "Write the birth Agent Skill while the first Backend Repo is
-born" replaces them. The birth procedure of record (ADR-0016).
+the Plan Step "The birth of `prepaid-balance`" (`PLAN.md`) replaces
+them. The birth procedure of record (ADR-0016).
 
 Its old words, Pure Seed, Delivery Pin, Receipt Branch and the rest,
 are defined in the glossary's last state: `docs/glossary.md`, in git at
