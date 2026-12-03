@@ -18,8 +18,8 @@ Borrowed:
 |---|---|
 | Adapted Case | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Adapted Understanding Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
-| CBC Run | `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md` |
-| Delivery Note | `docs/conventions/exchange/` §3.7, *The Delivery Note*, in git at `cd521300` |
+| Agent Skill | `knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms* |
+| Backend Kit | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Instruction Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 
@@ -28,8 +28,8 @@ Borrowed:
 | Part | What it holds | Who reads it, and when |
 |---|---|---|
 | *Overview* | the repo in one view | a newcomer, after the README |
-| *What is stated here* | each text that states a fact, beside what is made from it; the ideas; the delivery by group | whoever changes such a text, for what is made from it |
-| *The delivery and the CBC Runs* | the table of CBC Runs, each by both its names | the agent writing a Delivery Note |
+| *What is kept here* | the concept and the ideas, each by where it is kept | a newcomer, for where the understanding is |
+| *The Backend Kit and its repos* | what the Backend Kit holds, by part; the table of repos, each by both its names | whoever changes the Backend Kit, for what it holds; the explore-project-idea Agent Skill, which writes a repo's row; anyone looking for a repo |
 | *What must stay true* | each rule, where it is stated and what holds it | the reviewer, at commit review |
 | *Codemap* | where each thing lives | anyone looking |
 
