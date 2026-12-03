@@ -257,6 +257,15 @@ Decisions:
    The first two each take one header line pointing at the glossary's
    last state in git, written in the commit that deletes it. Rejected:
    their 69 lines in plain words now, work done twice.
+4. **Writing rule 9 keeps only how a defined thing is used**
+   (2026-12-03, the reviewer). Every text writes it by its Defined
+   Term, exactly as its home defines it; a numbered thing, a label
+   inside its owner and a path are written as before. How a Defined
+   Term is made, its mark included, is the defined-terms Agent Rule's
+   alone. The hyphen count goes, and stays an open question for
+   Defined Terms (`.claude/understanding/defined-terms.md` §6, *Open questions*, question 1).
+   Rejected: rule 9 keeping the mark too, the same rules in two places.
+   ADR-0095 records decisions 1 to 4 (`e6cb1f85`).
 
 Noticed for other ideas:
 - the Conversation Memory trial, TODO's "Judge the Conversation Memory

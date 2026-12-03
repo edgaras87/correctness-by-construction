@@ -7,7 +7,8 @@ as its save point. Since then, decision 12 was added on the
 reviewer's question at the Names table, and revised twice: a
 hyphenated word counts as one, and no entry names old words; option
 8 took its real reasons; the four groups of Names were judged and
-entered).
+entered); superseded in part by ADR-0095, decisions 9 and 12, the
+glossary and rule 9
 
 ## Context
 

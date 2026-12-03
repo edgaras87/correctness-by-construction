@@ -3,7 +3,8 @@
 Date: 2026-11-01
 Status: Accepted (2026-11-01, at commit 6 of the commit plan for the
 rules' fix; decision 4 narrowed since proposed, from every comma to a
-comma that joins a gloss, so a list in a title stays allowed)
+comma that joins a gloss, so a list in a title stays allowed);
+superseded in part by ADR-0095, decisions 1 to 3, rule 9's parts
 
 ## Context
 
