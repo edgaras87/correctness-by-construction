@@ -60,45 +60,25 @@ of its own, beside the Backend Kit's
 - **Master Copy** — the Concept Deliverer's copy of a file; a CBC Run
   holds copies of it (`docs/conventions/exchange/` §1, *What cannot change*, fact 3, in git at `cd521300`).
   Today's exchange's, kept while a text uses it (ADR-0091).
-- **Read-Through Commit** — the CBC Run's own commit the Concept
-  Deliverer last read up to, one of the two numbers a CBC Run
-  records for a delivery (`docs/conventions/exchange/` §2.2, *The CBC Run*, in git at `cd521300`).
-  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Delivery Pin** — the Concept Deliverer's commit a CBC Run's
   copies equal, but for their *Decisions* footers. It is the second
   of the two numbers a CBC Run records for a delivery, beside the
-  Read-Through Commit (`docs/conventions/exchange/` §2.2, *The CBC Run*, in git at `cd521300`).
+  CBC Run's own commit the Concept Deliverer last read up to (`docs/conventions/exchange/` §2.2, *The CBC Run*, in git at `cd521300`).
   Today's exchange's, kept while a text uses it (ADR-0091).
 - **Delivery Note** — the text beside a delivery: what changed since
   the CBC Run's Delivery Pin, and a verdict on everything the CBC Run
   asked (`docs/conventions/exchange/` §3.7, *The Delivery Note*, in git at `cd521300`).
   Today's exchange's, kept while a text uses it (ADR-0091).
-- **Delivery Staging** — a delivery as it arrives in a CBC Run's
-  `temp/`: the files and their Delivery Note, in a directory named for
-  our commit (`docs/conventions/exchange/` §3.1, *Delivery Staging*, in git at `cd521300`).
-  The act is "stage a delivery", by the reviewer or by the agent when
-  told to; the verb names its object, since git's verb is the same
-  word. The CBC Run does nothing until it has happened.
-  Today's exchange's, kept while a text uses it (ADR-0091).
-- **Delivery Take** — the CBC Run's act: moving delivered files from
-  `temp/` into place and recording the Delivery Pin
-  (`docs/conventions/exchange/` §4, *The Delivery Take*, in git at `cd521300`).
-  Today's exchange's, kept while a text uses it (ADR-0091).
 - **Receipt Branch** — a branch holding a delivery as it arrived,
   never merged: the Pure Seed's `birth-seed`, its Delivery Pin in each
-  commit's subject, or one a CBC Run cuts at its Delivery Take, named
+  commit's subject, or one a CBC Run cuts when it takes a delivery, named
   by the Delivery Pin, so the next diff of its edits is exact (`docs/conventions/exchange/` §4,
   *The Delivery Take*, step 3, in git at `cd521300`; `delivery/installs/pure-seed.md`).
   Today's exchange's, kept while a text uses it (ADR-0091).
-- **Delivery Fill** — text one group writes at Delivery Staging into
+- **Delivery Fill** — text one group writes, when a delivery is staged, into
   a marked place in another group's file, the playbook's Plan Steps
   into `PLAN.md`; the only delivery that is not a copy
   (`docs/conventions/exchange/` §3.4, *One group per file*, in git at `cd521300`).
-  Today's exchange's, kept while a text uses it (ADR-0091).
-- **CBC Run Ask** — a line in a CBC Run's backlog, under *To the
-  deliverer*, asking us for a verdict: on an edit to a copy, a file
-  it offers, or a question. Every CBC Run Reading lists each
-  (`docs/conventions/exchange/` §5.1, *When a copy may be edited*, in git at `cd521300`).
   Today's exchange's, kept while a text uses it (ADR-0091).
 - **CBC Run Reading** — the Concept Deliverer reading a CBC Run
   since it last read it, and the text that records what it found
@@ -141,14 +121,6 @@ of its own, beside the Backend Kit's
   Model and a concept*, in git at `3ff99c86`). A particular one is named by its name: the
   Tiers Model, the Idea-to-Output Model. The Idea-to-Output Model's,
   kept while a text uses it.
-- **Exchange Convention** — the convention that was at
-  `docs/conventions/exchange/`, in git at `cd521300`: everything that passes between the
-  Concept Deliverer and a CBC Run. The one convention with a Name of
-  its own; the others are named by path or with their kind word.
-  Today's exchange's, kept while a text uses it (ADR-0091).
-- **Made Usable** — what a body of text becomes in the delivery: the
-  concept becomes the method, the conventions become the Container
-  Group.
 - **Work Approach** — how a piece of work is done: an Agent Skill, an
   Agent Rule, or a file in `.claude/approaches-on-trial/` not yet in
   its shape (`docs/models/idea-to-output.md` §2, *The kinds*, in git at `3ff99c86`).
@@ -202,9 +174,6 @@ of its own, beside the Backend Kit's
 - **Decisions Log** — a CBC Run's `.claude/decisions.md`, where its
   agent records the decisions about its own setup; ours is the same
   file here (`knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*).
-- **Repo Tag** — the letters a repo's decisions carry when cited from
-  another repo, CBC for this one
-  (`knowledge/backbone-ideas/records.md` §1, *Its Defined Terms*).
 
 ## How texts tie
 
@@ -250,8 +219,6 @@ of its own, beside the Backend Kit's
   Stage 3, the frame-the-system Agent Skill's Stage 2. A Plan Step's Now line names the Agent Skill
   Stage it is in
   (`knowledge/backbone-ideas/agent-files.md` §1, *Its Defined Terms*).
-- **Refinement Layer** — a set of files the refinement lists together
-  (`.claude/understanding/refine-old-text.md` §1, *Its Defined Terms*).
 - **Refinement Round** — the Finding Kinds whose fixes do the same to
   the text, read together
   (`.claude/understanding/refine-old-text.md` §1, *Its Defined Terms*).
@@ -276,29 +243,12 @@ of its own, beside the Backend Kit's
 
 ## How an agent works
 
-- **Ambient Channel** — text that reaches the agent at session start,
-  before the first task: the Entry File and what it loads
-  (`knowledge/backbone-ideas/how-an-agent-works.md` §3.1, *The Ambient Channel*).
-- **Pulled Channel** — a file the agent reads because it decided to
-  (`knowledge/backbone-ideas/how-an-agent-works.md` §3.2, *The Pulled Channel*).
-- **Pushed Channel** — text put in the agent's context at a moment it
-  did not choose: a task type matches, an event occurs
-  (`knowledge/backbone-ideas/how-an-agent-works.md` §3.3, *The Pushed Channel*).
 - **Told Channel** — what a human says in the session
   (`knowledge/backbone-ideas/how-an-agent-works.md` §3.4, *The Told Channel*); told to a CBC Run, a warning a
   human hands its agent after its own work missed it
   (`knowledge/problem-domain-ideas/cbc-backend-design/how-an-agent-works-in-cbc-backend-design.md` §2, *Seen only at read-back*).
-- **Observed Channel** — the results of commands the agent runs: file
-  contents, search hits, test output
-  (`knowledge/backbone-ideas/how-an-agent-works.md` §3.5, *The Observed Channel*).
-- **Installed Channel** — files that work by existing, such as
-  `.gitignore`, and deliver nothing to the context window
-  (`knowledge/backbone-ideas/how-an-agent-works.md` §3.6, *The Installed Channel*).
-- **Enforcement Gate** — a check outside the text that turns "should"
-  into "cannot": a hook, CI, a human review
-  (`knowledge/backbone-ideas/how-an-agent-works.md` §6, *The Enforcement Gate*).
 - **Tool Binding** — the mechanisms one tool gives the channels and
-  the Enforcement Gate, written by the repo that uses the tool
+  the checks outside the text, written by the repo that uses the tool
   (`knowledge/backbone-ideas/how-an-agent-works.md` §8, *The Tool Bindings*).
 
 ## The concept and the method
