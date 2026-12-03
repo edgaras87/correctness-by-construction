@@ -263,6 +263,17 @@ Decisions:
    it and main fast-forwarded at Step 0's close. It moves main only at
    a gate, but the brief already moved main with none, and Step 0's
    branch would hold a commit made before Step 0 opened.
+3. **The Repo Register is `ARCHITECTURE.md` §2.5's table of repos**
+   (2026-12-03, the reviewer). The table gains two columns: each
+   row's kind, CBC Run, Exploration Repo or Backend Repo, in place of
+   the note under the table; and its *settled snapshot*, "—" for a row
+   that is not a Backend Repo. Its Backend Repo rows are the Repo
+   Register. At a birth the row stays, and its kind changes; the name
+   stays too. Rejected: a table of its own, holding only Backend
+   Repos, which the Repo Register's definition names
+   (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms*).
+   Each row would move at its birth, and one set of repos would sit
+   in two lists.
 
 From the TODO item, the reviewer's of 2026-09-26, moved here at the opening, its lines as they stood, and one Idea added since, dated:
 
