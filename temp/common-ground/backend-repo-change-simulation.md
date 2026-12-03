@@ -10,9 +10,9 @@
      there (TODO.md, the item "Simulate depth c, then bring the
      Change idea to it"). Its input: the
      frozen temp/common-ground/between-repos-simulation.md, §5.2, *Work in a System
-     Repo*, and §5.3, *Reading a System Repo*. It goes once what it
-     holds has landed in the rewrite into the layers model, and git
-     keeps every version.
+     Repo*, and §5.3, *Reading a System Repo*. It goes once all it
+     holds has landed, depth c included, or is judged not needed
+     (ADR-0082), and git keeps every version.
      Its pointers into texts since deleted point at each as it last
      stood, in git: `docs/conventions/exchange/` at `cd521300`; `.claude/skills/exchange-read/`, `.claude/skills/exchange-deliver/` and `.claude/rules/exchange-reading.md` at `10ad34c6`; `delivery/container/.claude/rules/delivered-copies.md` at `babfd477`; `delivery/fills/cbc-run-pure-playbook.md` at `b0f58b4f`.
      -->

@@ -7,13 +7,11 @@
      repos*; how it differs from today goes into that draft's §2.2,
      for the sorting of where common ground was lost. The talk
      behind it: TODO-CONVERSATION-MEMORY.md §31, its part of
-     2026-11-08 and 2026-11-09, in git at `60f692d`. It goes once
-     what it holds has landed in the rewrite into the layers model,
-     and git keeps every version.
+     2026-11-08 and 2026-11-09, in git at `60f692d`.
      Frozen on 2026-11-10, after scenario 3, on the reviewer's word:
      the Common Ground Problem takes one case instead, a System Repo
      changing a System Kit Copy. The TODO item that names this file
-     sorts it, and drops it.
+     sorts it, and drops it; git keeps every version.
      It keeps the names System Repo and System Kit, from before
      ADR-0086: here they mean a repo and a kit for any kind of
      system, not only backends. Its TODO item settles them first.

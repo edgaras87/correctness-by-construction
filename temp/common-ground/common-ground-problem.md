@@ -8,9 +8,10 @@
      so the diffs show what changed. It states the problem only: an
      answer met on the way is kept as an option to consider (§8),
      not chosen. Its
-     home is decided as today's repo is rewritten into the layers
-     model; it goes once what it holds has landed, and git keeps
-     every version.
+     home is weighed when it is confirmed (TODO's "Confirm the Common
+     Ground Problem in the reviewer's words", its first Idea); it
+     goes once what it holds has landed, and git keeps every
+     version.
      Its pointers into texts since deleted point at each as it last
      stood, in git: `docs/conventions/exchange/` at `cd521300`; `docs/models/` at `3ff99c86`; `docs/conventions/` at `ea07c6dd`, before its first manual went.
      -->
