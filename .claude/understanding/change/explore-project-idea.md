@@ -88,7 +88,7 @@ Before the human says the brief is finished, it is read once, whole. Parts writt
 
 The Maintainer Repo cannot see the Exploration Repo. Without a row, only the human knows it exists (Failure Case 1). So the Agent Skill writes its row when the repo is made: its name, where it lives, and its state. The states are *exploring*, *paused*, *dropped*, *brief done* and *born*. The row changes on the human's word, at each change of state. A row left at *exploring* for a project idea the human let go is older than the human's understanding (Failure Case 2).
 
-The row sits in `ARCHITECTURE.md` §2.5's table. At the birth, the row also becomes the Backend Repo's in the Repo Register. Where the Repo Register lives is decided then (`TODO.md`, the item "Write the birth Agent Skill while the first Backend Repo is born").
+The row sits in `ARCHITECTURE.md` §2.5's table. At the birth, the row also becomes the Backend Repo's in the Repo Register. Where the Repo Register lives is decided then (`PLAN.md`, the Plan Step "The birth of `prepaid-balance`", stage 1).
 
 ## 6. The trial
 
