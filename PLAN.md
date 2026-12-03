@@ -16,7 +16,7 @@
 ## The Plan Step Form
 
 <!-- Copied into a Plan Step when it opens, and filled in. The Backend Kit's
-     form, knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md, adapted to this
+     form, knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/records/plan/playbook.md, adapted to this
      repo (ADR-0057).
      Why the form is as it is: (records, knowledge/backbone-ideas/records.md
      §4, The plan; and records, in keeping knowledge,

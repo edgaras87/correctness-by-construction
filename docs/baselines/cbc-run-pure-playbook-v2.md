@@ -7,7 +7,7 @@
      warnings handed to the run only after each derivation is
      recorded, never as silent playbook text. The live variant
      continues at
-     knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md.
+     knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/records/plan/playbook.md.
      It waits on the first Backend Repo's first Release: that repo's
      use of the playbook is read against this (2026-12-03, the
      reviewer). The original header follows, preserved as frozen. -->

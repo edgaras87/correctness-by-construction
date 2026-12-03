@@ -695,7 +695,7 @@
       Context: `docs/baselines/cbc-run-pure-playbook-v2.md` froze the
       playbook on 2026-09-06, before the gates experiment cut its
       middle steps. The playbook has since moved into layer 3,
-      `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/plan/playbook.md`.
+      `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/records/plan/playbook.md`.
       Kept as the one baseline of the playbook; the startup snippet,
       the `CLAUDE.md` template v1 and walk 1's capture went, in git at
       `71024dfd`.
@@ -814,7 +814,7 @@
         session keeps the repo, the devlog's Resume line and the
         user's memory files only. How an agent works states the rule
         (`knowledge/backbone-ideas/how-an-agent-works.md` §5, *Write-back*);
-        the Tool Binding (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/claude-code-tool-binding/understanding.md`)
+        the Tool Binding (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/tool-binding/claude-code-tool-binding/understanding.md`)
         would hold the mechanics.
       Trigger: the rewrite done. Fired 2026-12-03, at the rewrite's close.
       See: devlog 2026-10-21, evening; `TODO-CONVERSATION-MEMORY.md`
@@ -1331,7 +1331,7 @@
 - [ ] Decide whether the cbc-bootstrap Agent Skill points at the Spring
       Stack Overlay, or "grow, never overwrite" stands (2026-09-18).
       Context: the `.part` files under
-      `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/repo-hygiene/java-spring/` are pointed at by
+      `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/ways-of-working/repo-hygiene/java-spring/` are pointed at by
       nothing, and six CBC Runs derived `.gitignore` by hand, the last CBC Runs 4, 5 and 6. They
       belong with the stack's Agent Skills (ADR-0029 decision 7) and move with the
       answer. Until then they break ADR-0029 decision 5, that what is

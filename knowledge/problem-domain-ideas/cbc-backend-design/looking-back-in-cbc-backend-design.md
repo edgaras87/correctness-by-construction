@@ -3,7 +3,7 @@
 <!--
 What it is: a Problem Domain Idea of CBC backend design, the Backend Repos' Problem Domain, and its one home (knowledge/backbone-ideas/layers-of-knowledge.md §3.2, The Problem Domain layer). Still a draft and a trial: practice changes it.
 What it stands on: no Backbone Idea. Only CBC backend design works by it; the Maintainer Repo has never looked back (temp/rewrite-map.md §10, Shared questions, QUESTION-7, in git at 2cb32800). It goes up to layer 1 when a second Problem Domain works by it.
-What stands on it: the Backend Kit's two Adapted Cases for looking back, whose Instruction Texts are the retrospective and apply-retrospective Agent Skills, each beside its Adapted Understanding Text: knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/retrospective/ and knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/apply-retrospective/.
+What stands on it: the Backend Kit's two Adapted Cases for looking back, whose Instruction Texts are the retrospective and apply-retrospective Agent Skills, each beside its Adapted Understanding Text: knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/looking-back/retrospective/ and knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/looking-back/apply-retrospective/.
 Its place in the repo: knowledge/problem-domain-ideas/cbc-backend-design/ (ADR-0084). It is kept in the Maintainer Repo, and never copied to a Backend Repo.
 Its first sources, input and not rules: the retrospective manual, docs/conventions/retrospective/README.md, deleted on 2026-11-28, its last state in git at d53123af: its opening; What it is for; §1 to §4, with their stories, devlog 2026-10-15 and devlog 2026-10-29.
 The decision behind them: ADR-0054.
