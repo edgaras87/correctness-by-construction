@@ -1,6 +1,6 @@
 # Auto run
 
-How the Concept Deliverer prepares a CBC Run that works on full
+How the Maintainer Repo prepares a CBC Run that works on full
 auto, from its CBC Run Birth to its Release, and runs its CBC Run Birth. Drafted for CBC Run
 5 by the way that is now cover-new-work (`.claude/skills/cover-new-work/SKILL.md`).
 

@@ -35,14 +35,13 @@ While the rewrite runs (ADR-0082), this repo's texts stand in two sets. The laye
 
 - A text's set is where it sits, not what it is about.
 
-## 3. Twin names
+## 3. Glossary Names in the set
 
-About 20 Defined Terms of the layers model name what a Glossary Name already names. The problem file lists each pair (`temp/common-ground/common-ground-problem.md` §2.2, *Today and what to check*, its table). A pair is one thing with two names, which the Backbone Idea forbids where texts are read together (`knowledge/backbone-ideas/defined-terms.md` §3, *One meaning per Defined Term*). Here it is borne for a while: each name stays in its own set, and the rewrite retires the Glossary Name.
+A text in the layers model's set may need a thing only a Glossary Name names. It borrows it, as it borrows a Defined Term. A Glossary Name for a thing a Defined Term already names would be one thing with two names, which the Backbone Idea forbids where texts are read together (`knowledge/backbone-ideas/defined-terms.md` §3, *One meaning per Defined Term*). The rewrite retired most such names. The last, Concept Deliverer, stays in the glossary only while the Pure Seed uses it (ADR-0091, its consequences).
 
 **Rules:**
 
-- A text in the layers model's set uses the Defined Term, never its twin. It borrows a Glossary Name only for a thing with no Defined Term, by a row of its Borrow Table, as a Defined Term is borrowed.
-- A twin listed in the problem file is no collision.
+- A text in the layers model's set uses the Defined Term, never a Glossary Name for the same thing. It borrows a Glossary Name only for a thing with no Defined Term, by a row of its Borrow Table, as a Defined Term is borrowed.
 
 ## 4. The collision search
 
@@ -51,7 +50,7 @@ The Problem Domain Idea searches every text a new Defined Term may be read with 
 **Rules:**
 
 - Before a Defined Term is defined, its bold mark is searched for under `knowledge/` and `.claude/understanding/`, and its words in `docs/glossary.md`.
-- A hit that is not a listed twin is a collision, and one of the two names changes.
+- A hit is a collision, and one of the two names changes.
 
 ## 5. Why a Paths Rule
 
