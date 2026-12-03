@@ -138,7 +138,7 @@ work.
 
 ---
 
-## Step: The birth of `prepaid-balance`  (the cover-new-work Agent Skill; the Foundation Check)    [!] stopped: the Commit Set that renames Change to Change knowledge (devlog 2026-12-03, night)
+## Step: The birth of `prepaid-balance`  (the cover-new-work Agent Skill; the Foundation Check)    [~]
 
 Goal: `prepaid-balance` is a Backend Repo, born from the Backend Kit at one Kit Version by a birth Agent Skill of our own, which takes the place of `delivery/installs/pure-seed.md`.
 Now: stage 1, decide.
