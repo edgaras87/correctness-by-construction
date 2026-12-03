@@ -934,7 +934,10 @@
       evidence: full auto held in all three; the reviewer's message
       mid-run; the run file against the delivered forms; CBC Run 5's
       nine lessons for the next CBC Run; decision logs nobody read.
-      Trigger: the next full-auto CBC Run's hand-off is prepared.
+      Trigger: the first Backend Repo to run on full auto is prepared.
+      It replaced "the next full-auto CBC Run's hand-off is prepared"
+      on 2026-12-03. No CBC Run is born after 2026-11-29, so that one
+      could not fire. The rewrite closes with auto-run left in place.
       See: devlog 2026-10-22; `temp/reading-run-6-2026-11-26.md` §6,
       *The work*.
 
