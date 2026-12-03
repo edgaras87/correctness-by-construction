@@ -148,7 +148,7 @@ Gate:
 
 - [x] The Plan Step's branch `glossary-end-2026-12-03` is cut from main,
       and nothing of the Plan Step was done on main.
-- [ ] This Plan Step Gate was written before the work started.
+- [x] This Plan Step Gate was written before the work started (`24f8e670`).
 - [x] How the Plan Step's work is done is known: the defined-terms Agent Rule
       says how a Defined Term is defined and borrowed; the one-home Agent Rule
       and the Foundation Check say how a home moves; the stages below come
@@ -225,5 +225,15 @@ Out of scope: the Backend Kit's own Defined Terms, in
 `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`.
 
 Decisions:
+1. **A record uses a Defined Term, and never defines or borrows one**
+   (2026-12-03, the reviewer). It writes the Defined Term exactly as its
+   home defines it, and its reader finds the definition by a search for
+   the bold mark (`knowledge/problem-domain-ideas/keeping-knowledge/defined-terms-in-keeping-knowledge.md` §5, *Finding a definition*).
+   A thing a record needs that no text defines is defined at its home
+   under `knowledge/` or `.claude/understanding/` first. The exception to
+   that document's §4, *Borrowing a Defined Term*, is written in this
+   repo's own Defined Terms texts in `.claude/`. Rejected: a Borrow Table
+   in every record. `TODO.md` alone runs to 1442 lines, and tables that
+   size go stale.
 
 Noticed for other ideas:
