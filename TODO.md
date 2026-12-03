@@ -598,6 +598,10 @@
       - the Pure Seed's prompt speaks of a Receipt Branch never merged,
         and says the problem arrives later; at this birth the brief is
         already on main.
+      - the Pure Seed's body and start prompt call the new repo a CBC
+        Run, and its maker the Concept Deliverer; the Agent Skill says
+        Backend Repo and Maintainer Repo (2026-12-03, the repo-wide
+        check).
       - the Backend Kit's Entry File and README stub say the same:
         "The problem arrives with the Project Brief", "The problem is
         not yet chosen". A Backend Repo born from an Exploration Repo
