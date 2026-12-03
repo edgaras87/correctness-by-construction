@@ -25,8 +25,7 @@ usable to CBC Runs, and reads back what the CBC Runs learn.**
 Two bodies of writing are stated here and never ship: the concept,
 now CBC design and its backend case in `knowledge/` (§1.1, *The
 concept*), and the conventions, now the ideas of the layers in
-`knowledge/` (§1.2, *The conventions*), beside the Idea Models in
-`docs/models/`. Each is made usable as something that
+`knowledge/` (§1.2, *The conventions*). Each is made usable as something that
 does ship: the concept as the method, the conventions as the
 Container Group (§1, *What is stated here*). A CBC Run is born from
 that delivery. It takes newer copies by a Kit Update, and is
@@ -65,13 +64,12 @@ in keeping knowledge's
 
 Two bodies of writing, neither of which ships. Each is made usable as
 something in the delivery, and this pairing is what this repo is
-built around. The Idea Models ship nothing either:
+built around:
 
 | stated | made usable |
 |---|---|
 | the concept (§1.1, *The concept*) | the Method Group (§2.1, *The Method Group*) |
 | the conventions (§1.2, *The conventions*) | the Container Group (§2.3, *The Container Group*) |
-| the Idea Models (§1.3, *The Idea Models*) | nothing |
 
 ### 1.1 The concept
 
@@ -110,13 +108,6 @@ Problem Domain Idea, with this repo's own Adapted Cases in `.claude/`
 §3, *The layers*). None of it is about correctness by construction:
 the concept is about how a system is built, the conventions about how
 a repo is kept.
-
-### 1.3 The Idea Models
-
-`docs/models/`: ideas any repo can adapt, their rules varying by repo
-(`docs/models/idea-to-output.md` §2, *The kinds*): the Tiers Model
-and the Idea-to-Output Model. The Agent Model's ideas moved to
-`knowledge/backbone-ideas/how-an-agent-works.md`.
 
 ## 2. The delivery and the CBC Runs
 
@@ -203,7 +194,7 @@ layout of the tree, or a check at commit review.
 | Agent side and project side never share a commit | (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*) | the commit-messages Agent Skill, and commit review |
 | The *settled snapshot* never moves past what was read, judged and acted on | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes* | the judge-copy-changes Agent Skill, whose Stage 6 moves it last |
 | A Record Stub goes once, at birth, and is the Backend Repo's own after it | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3, *The layers*, the Backend Kit's item 4 | commit review |
-| The five facts of every flow hold between this repo and its Backend Repos | (`docs/models/tiers.md` §3.5, *What holds on every flow*) | the read-copy-changes, judge-copy-changes and deliver-the-kit-update Agent Skills; the Backend Kit's change-a-kit-copy and take-the-kit-update |
+| The five facts of every flow hold between this repo and its Backend Repos | (`docs/models/tiers.md` §3.5, *What holds on every flow*, in git at `3ff99c86`) | the read-copy-changes, judge-copy-changes and deliver-the-kit-update Agent Skills; the Backend Kit's change-a-kit-copy and take-the-kit-update |
 
 ## 4. Codemap
 
@@ -232,7 +223,6 @@ knowledge/           the layers model, one folder per layer (ADR-0084)
 docs/
 ├── adr/             record
 ├── glossary.md      record
-├── models/          the Idea Models (§1.3)
 └── baselines/       trial evidence withheld from CBC Runs (ADR-0035)
 delivery/
 └── installs/        how a CBC Run is seeded (§2.4)

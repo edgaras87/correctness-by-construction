@@ -20,9 +20,9 @@ the structure of a thing rather than tested in afterwards.
   service, no CBC Run.
 - **Its tier:** a Concept Repo, the concepts tier of the workspace,
   with the tier above empty (`docs/models/tiers.md` §2.1, *The empty
-  top tier*; §2.2, *Concept Repos*).
+  top tier*; §2.2, *Concept Repos*; in git at `3ff99c86`).
 - **What comes back:** a CBC Run's surprises return as changes to what
-  we hold: the concept, the Idea Models, the conventions, and the
+  we hold: the concept, the conventions, and the
   Master Copies made from them.
 - **Why it exists:** so its author's understanding improves in a
   recorded way instead of living in a head and scattered notes.
@@ -48,9 +48,9 @@ the structure of a thing rather than tested in afterwards.
   shipped here are this repo's, held for CBC Runs and changed by
   what the CBC Runs live through (ADR-0025, ADR-0031). A second repo
   that needs them copies parts, and anything general waits on three
-  repos (ADR-0038; `docs/models/tiers.md` §2.1, *The empty top tier*).
+  repos (ADR-0038; `docs/models/tiers.md` §2.1, *The empty top tier*, in git at `3ff99c86`).
 - Garden machinery — none until the Concept Garden rule triggers: a second
-  Concept Repo, a rule written twice (`docs/models/tiers.md` §2.2, *Concept Repos*).
+  Concept Repo, a rule written twice (`docs/models/tiers.md` §2.2, *Concept Repos*, in git at `3ff99c86`).
 - Moving a CBC Run into a Concept Repo of its own — same trigger,
   not now.
 - Everything in the archive repo, `system-design-method`, beyond the

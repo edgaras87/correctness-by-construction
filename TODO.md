@@ -1310,11 +1310,9 @@
 
 - [ ] Release concept v2 (2026-10-17, from PLAN's Step N).
       Context: so a stranger, or future-you, can read, cite and copy
-      from this repo without the archive. Four items of its own:
+      from this repo without the archive. Three items of its own:
       - a CHANGELOG entry for the release;
       - README true for a stranger, who meets the method's words in the chapters (the Backend Kit's terms text, `knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`, defines them);
-      - `docs/models/` checked against the repo, since `CLAUDE.md`
-        sends a stranger there;
       - known issues filed here.
       PLAN held it until ADR-0057.
       Trigger: the rewrite done, on the reviewer's word.
@@ -1442,14 +1440,6 @@
              drop this concept's own content.
       Trigger: a second maintainer repo.
       See: devlog 2026-09-29, the split.
-
-- [ ] Move the Tiers Model to the Concept Garden (2026-09-30).
-      Context: it maps the workspace, and the workspace has no home:
-      the Concept Garden stays a plain folder until a second Concept Repo
-      exists (`docs/models/tiers.md` §2.2, *Concept Repos*). Until then it lives here,
-      beside the Idea-to-Output Model; `docs/models/` stays.
-      Trigger: a second Concept Repo.
-      See: devlog 2026-09-30, the Tiers Model.
 
 - [ ] Name the discipline "lived is evidence, not text to copy"
       (2026-09-04, the reviewer).

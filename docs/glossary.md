@@ -32,18 +32,22 @@ of its own, beside the Backend Kit's
 ## The repositories
 
 - **Concept Repo** — the Tiers Model's word for any concept's
-  repository (`docs/models/tiers.md` §2.2, *Concept Repos*).
+  repository (`docs/models/tiers.md` §2.2, *Concept Repos*, in git at `3ff99c86`).
+  The Tiers Model's, kept while a text uses it.
 - **Run Repo** — the Tiers Model's word for any repository born from
-  a Concept Repo to try it (`docs/models/tiers.md` §2.3, *Run Repos*).
+  a Concept Repo to try it (`docs/models/tiers.md` §2.3, *Run Repos*, in git at `3ff99c86`).
+  The Tiers Model's, kept while a text uses it.
 - **Concept Garden** — the folder that holds the Concept Repos
-  (`docs/models/tiers.md` §2.2, *Concept Repos*).
+  (`docs/models/tiers.md` §2.2, *Concept Repos*, in git at `3ff99c86`).
+  The Tiers Model's, kept while a text uses it.
 - **Concept Deliverer** — this repo: the Concept Repo of correctness
   by construction, holding the Master Copy of every file a CBC Run
-  receives (`docs/models/tiers.md` §2.2, *Concept Repos*).
-- **CBC Run** — a Run Repo of this concept: a separate repository
-  that builds a real system with what this repo gave it, blind to
-  its Concept Deliverer (`docs/models/tiers.md` §2.3, *Run Repos*). Named by
-  its number: CBC Run 6.
+  receives (`docs/models/tiers.md` §2.2, *Concept Repos*, in git at `3ff99c86`).
+  The Tiers Model's, kept while a text uses it.
+- **CBC Run** — a repo born from this repo before 2026-11-29 to
+  build one real system by the concept. A repo born since is a
+  Backend Repo. Named by its number: CBC Run 6
+  (`knowledge/adapted-cases/cbc-backend-design/defined-terms/defined-terms.md`).
 - **Newborn CBC Run** — a CBC Run at its birth, from its Pure Seed
   until its agent finishes the CBC Run Birth. It holds what the Pure
   Seed put there, one Delivery Pin included, and no earlier state.
@@ -106,7 +110,8 @@ of its own, beside the Backend Kit's
   Today's exchange's, kept while a text uses it (ADR-0091).
 - **CBC Run Birth** — the making of a CBC Run from this repo at one
   Delivery Pin, and the first state it leaves
-  (`docs/models/tiers.md` §3.1, *Downward delivery*).
+  (`docs/models/tiers.md` §3.1, *Downward delivery*, in git at `3ff99c86`).
+  The Tiers Model's, kept while a text uses it.
 - **Pure Seed** — the procedure that makes a CBC Run Birth from this
   repo alone: `delivery/installs/pure-seed.md`.
 - **CBC Run Briefing** — the text put in a Newborn CBC Run's `temp/`
@@ -129,20 +134,13 @@ of its own, beside the Backend Kit's
 
 ## Kinds of text
 
-- **Canonical Description** — how we understand a thing today,
-  written down: the concept, an Idea Model, a Convention Manual
-  (`docs/models/idea-to-output.md` §2, *The kinds*). It
-  may be wrong or incomplete. It is the one that counts regardless.
-  What derives from it applies it and does not explain. One rule for
-  all of them (`knowledge/backbone-ideas/one-home.md` §7, *What stands on a text*);
-  they differ at the edges (ADR-0039). It changes only for a reason
-  that is recorded.
-- **Idea Model** — the top Canonical Description of a chain of
-  texts: an idea any repo can adapt, its rules varying by repo. Each
+- **Idea Model** — the text at the top of a chain of texts: an
+  idea any repo can adapt, its rules varying by repo. Each
   repo adapts it in a Convention Manual of its own
   (`docs/models/idea-to-output.md` §2, *The kinds*, and §5, *An Idea
-  Model and a concept*). A particular one is named by its name: the
-  Tiers Model, the Idea-to-Output Model.
+  Model and a concept*, in git at `3ff99c86`). A particular one is named by its name: the
+  Tiers Model, the Idea-to-Output Model. The Idea-to-Output Model's,
+  kept while a text uses it.
 - **Exchange Convention** — the convention that was at
   `docs/conventions/exchange/`, in git at `cd521300`: everything that passes between the
   Concept Deliverer and a CBC Run. The one convention with a Name of
@@ -153,15 +151,8 @@ of its own, beside the Backend Kit's
   Group.
 - **Work Approach** — how a piece of work is done: an Agent Skill, an
   Agent Rule, or a file in `.claude/approaches-on-trial/` not yet in
-  its shape (`docs/models/idea-to-output.md` §2, *The kinds*).
-- **Output Form** — how an output is written, read while it is
-  written: rules for the writing and the output's layout, together.
-  A Work Approach (`docs/models/idea-to-output.md` §2, *The kinds*).
-  A particular one is named by its owner: the Plan Step Form. A
-  record's Output Form sits in the record itself: its header comment,
-  or a Record Stub's headings. A Convention Manual's and a CBC Run Reading's are
-  Agent Rules today; whether they become Output Shapes is held on the
-  rewrite's map (`temp/rewrite-map.md` §8, *Items from TODO*).
+  its shape (`docs/models/idea-to-output.md` §2, *The kinds*, in git at `3ff99c86`).
+  The Idea-to-Output Model's, kept while a text uses it.
 - **Output Shape** — a presumed output, written from outputs that
   exist, and read only at a Plan Step Gate to check what was made
   (`knowledge/backbone-ideas/output-shapes.md` §1, *Its Defined Terms*). A particular one is named by its
@@ -229,13 +220,8 @@ of its own, beside the Backend Kit's
   section and title, in parentheses
   (`knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms*; its form here:
   `knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §2, *Writing a Fact Reference*).
-- **Chain Link** — a relation from a lower text to the upper one it
-  relies on: stands on, points, governs, written from
-  (`docs/models/idea-to-output.md` §3.1, *The four Chain Links*). A
-  Fact Reference is narrower: it writes down one kind of Chain Link,
-  points.
 - **Foundation Line** — the line by which a file names the one thing
-  the whole of it stands on: its Canonical Description, or the
+  the whole of it stands on: a text others stand on, or the
   practice it was written under. The shipped Agent Skills and Agent
   Rules that wait carry one. A text of the layers carries none: it
   names what it stands on by one home's rule
@@ -244,7 +230,7 @@ of its own, beside the Backend Kit's
   The conventions manual's, kept while a text uses it.
   Not *source*: that was a CBC Run's word for the Concept Deliverer, and is not
   ours.
-- **Change Walk** — what a change to a Canonical Description sets
+- **Change Walk** — what a change to a text others stand on sets
   off: the greps for its path and its name, and the re-read of each
   line they find
   (`knowledge/problem-domain-ideas/keeping-knowledge/one-home-in-keeping-knowledge.md` §1, *Its Defined Terms*).

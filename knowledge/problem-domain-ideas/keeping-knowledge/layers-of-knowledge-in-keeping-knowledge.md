@@ -10,7 +10,7 @@ Its first sources, input and not rules:
 - temp/common-ground/common-ground-problem.md §2.1 and §3;
 - the simulation's six parts and depths, temp/common-ground/backend-repo-change-simulation.md;
 - temp/model-example/idea-model-problem.md §1 and temp/model-example/layers.md;
-- docs/models/tiers.md;
+- docs/models/tiers.md, deleted on 2026-12-03, its last state in git at 3ff99c86;
 - for §5, question 1: `cbc-concept`, once close to a second Maintainer Repo, ended as a rebuild and is kept only as a source (ADR-0082), so one Maintainer Repo stands so far.
 How it is edited: the picture and the text are checked against each other at every change, as the general document's header says. It draws what is where; how knowledge travels between the repos is Change, in keeping knowledge's (ADR-0088, decision 8).
 -->
@@ -43,7 +43,6 @@ Borrowed:
 | Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 | Problem Domain | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
-| Tiers Model | `docs/models/tiers.md` |
 | Tool Binding | `knowledge/backbone-ideas/how-an-agent-works.md` §1, *Its Defined Terms* |
 | Understanding Text | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 

@@ -4,7 +4,7 @@
 What it is: a Backbone Idea (§3.1), and its one home.
 What stands on it: knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md, its Problem Domain Idea of keeping knowledge. knowledge/backbone-ideas/change.md, a Backbone Idea standing on it. Each Problem Domain Idea points here, and never retells it.
 Its place in the repo: knowledge/backbone-ideas/ (ADR-0084).
-Why §3's rules on links: ADR-0071; they came from the Idea-to-Output Model's §3.2, The direction of a link.
+Why §3's rules on links: ADR-0071; they came from the Idea-to-Output Model's §3.2, The direction of a link, docs/models/idea-to-output.md, deleted on 2026-12-03, its last state in git at 3ff99c86.
 How it is edited:
 - The picture and the text are checked against each other at every change: each label in the picture is explained in the text, each part the text names is in the picture. It draws what is where, and the one arrow that is part of it, *worked by*; how knowledge moves is Change's, knowledge/backbone-ideas/change.md (ADR-0088, decision 8).
 - It gives no example from one Problem Domain's work. §1 names one kind of project only to show what a Problem Domain is.
