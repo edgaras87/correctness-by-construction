@@ -7,7 +7,7 @@ description: Settle how a structure is shown: a picture, a table or a plain list
 
 How a structure is shown is settled by rendering, not by argument.
 Write what the reader must get *before* looking at candidates.
-Why it is as it is: `.claude/understanding/visual-comparison.md`.
+Why it is as it is: `.claude/understanding/ways-of-working/visual-comparison.md`.
 
 Borrowed:
 

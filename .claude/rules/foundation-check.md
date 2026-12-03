@@ -1,4 +1,4 @@
-<!-- This repo's own Adapted Case for the check at the commit: its Instruction Text, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: .claude/understanding/foundation-check.md. -->
+<!-- This repo's own Adapted Case for the check at the commit: its Instruction Text, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: .claude/understanding/one-home/foundation-check.md. -->
 
 # The Foundation Check
 
@@ -15,7 +15,7 @@ Borrowed:
 | Commit Set | `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms* |
 | Copy Change | `knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Fact Reference | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
-| Foundation Check | `.claude/understanding/foundation-check.md` §1, *Its Defined Terms* |
+| Foundation Check | `.claude/understanding/one-home/foundation-check.md` §1, *Its Defined Terms* |
 | Kit Copy | `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §1, *Its Defined Terms* |
 | Living Text | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
 

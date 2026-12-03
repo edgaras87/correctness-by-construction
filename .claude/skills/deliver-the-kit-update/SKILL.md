@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Making a Kit Update, then staging it. When one is due, what it holds, and what crosses to the Backend Repo are in Change, in keeping knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.5, *Deliver the Kit Update*).
 
-Why each stage is so: `.claude/understanding/deliver-the-kit-update.md`.
+Why each stage is so: `.claude/understanding/change/deliver-the-kit-update.md`.
 
 Borrowed:
 

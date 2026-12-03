@@ -7,7 +7,7 @@ description: Write new knowledge for work that no Agent Skill, Agent Rule or oth
 
 Writes new knowledge for work nothing here covers. Where the Maintainer Repo writes it is New knowledge, in keeping knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/new-knowledge-in-keeping-knowledge.md` §2, *Where it is written*).
 
-Why each stage is so: `.claude/understanding/cover-new-work.md`.
+Why each stage is so: `.claude/understanding/ways-of-working/cover-new-work.md`.
 
 Borrowed:
 

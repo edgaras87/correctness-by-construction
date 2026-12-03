@@ -7,7 +7,7 @@ description: Bring text written before a rule up to that rule, in Refinement Rou
 
 Brings old text up to rules written after it. Nothing changes until the reviewer has ended each finding; then the text is fixed by a Commit Set written from the list.
 
-Why each stage is so: `.claude/understanding/refine-old-text.md`.
+Why each stage is so: `.claude/understanding/ways-of-working/refine-old-text.md`.
 
 Borrowed:
 
@@ -17,12 +17,12 @@ Borrowed:
 | Commit Plan | `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms* |
 | Commit Set | `knowledge/backbone-ideas/commit-sets.md` §1, *Its Defined Terms* |
 | Fact Reference | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
-| Finding Kind | `.claude/understanding/refine-old-text.md` §1, *Its Defined Terms* |
-| Foundation Check | `.claude/understanding/foundation-check.md` §1, *Its Defined Terms* |
+| Finding Kind | `.claude/understanding/ways-of-working/refine-old-text.md` §1, *Its Defined Terms* |
+| Foundation Check | `.claude/understanding/one-home/foundation-check.md` §1, *Its Defined Terms* |
 | Living Text | `knowledge/backbone-ideas/one-home.md` §1, *Its Defined Terms* |
 | Plan Step | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
-| Refinement Layer | `.claude/understanding/refine-old-text.md` §1, *Its Defined Terms* |
-| Refinement Round | `.claude/understanding/refine-old-text.md` §1, *Its Defined Terms* |
+| Refinement Layer | `.claude/understanding/ways-of-working/refine-old-text.md` §1, *Its Defined Terms* |
+| Refinement Round | `.claude/understanding/ways-of-working/refine-old-text.md` §1, *Its Defined Terms* |
 
 ## When
 

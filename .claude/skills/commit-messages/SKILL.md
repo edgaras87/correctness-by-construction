@@ -5,7 +5,7 @@ description: Conventional Commits format and the 50/72 rules. Use before writing
 
 # Commit Messages
 
-How a commit is written in this repo. Why it is as it is: `.claude/understanding/commit-messages.md`.
+How a commit is written in this repo. Why it is as it is: `.claude/understanding/ways-of-working/commit-messages.md`.
 
 Borrowed:
 
@@ -54,7 +54,7 @@ than one area: `feat(auth):`, `fix(orders):`.
 
 ## This repo's scopes
 
-Why it is so: (`knowledge/problem-domain-ideas/keeping-knowledge/commit-messages-in-keeping-knowledge.md` §2, *The scope carries the signal*; `.claude/understanding/commit-messages.md` §2, *Why the list is here*).
+Why it is so: (`knowledge/problem-domain-ideas/keeping-knowledge/commit-messages-in-keeping-knowledge.md` §2, *The scope carries the signal*; `.claude/understanding/ways-of-working/commit-messages.md` §2, *Why the list is here*).
 
 This repo keeps only text. So a change to text is `docs`, and the
 scope carries the signal:

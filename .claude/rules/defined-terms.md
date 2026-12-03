@@ -5,7 +5,7 @@ paths:
 ---
 
 <!-- This repo's own Adapted Case for Defined Terms: its Instruction
-     Text. Why it is as it is: .claude/understanding/defined-terms.md.
+     Text. Why it is as it is: .claude/understanding/ways-of-working/defined-terms.md.
      It carries no line naming its foundation: that text names what it stands on
      (knowledge/backbone-ideas/one-home.md §7, What stands on a text). -->
 

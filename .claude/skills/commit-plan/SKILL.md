@@ -9,7 +9,7 @@ A Commit Set is a body of work that needs more than one commit.
 Its commits are planned before it starts, in its Commit Plan,
 reviewed as they land, and closed.
 
-Why it is as it is: `.claude/understanding/commit-plan.md`.
+Why it is as it is: `.claude/understanding/ways-of-working/commit-plan.md`.
 
 Borrowed:
 

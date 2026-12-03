@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 The first part of a Look for Lessons. It ends in one of three cases, and hands Judge Copy Changes a Repo Reading, or nothing to judge (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.2, *Read Copy Changes*).
 
-Why each stage is so: `.claude/understanding/read-copy-changes.md`.
+Why each stage is so: `.claude/understanding/change/read-copy-changes.md`.
 
 Borrowed:
 

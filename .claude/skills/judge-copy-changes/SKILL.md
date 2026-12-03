@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 The second and third parts of a Look for Lessons: Judge Copy Changes, then Act on the verdicts. Who judges, what a verdict holds, and what each depth asks are in Change, in keeping knowledge (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §3.3, *Judge Copy Changes*; §3.4, *Act on the verdicts*).
 
-Why each stage is so: `.claude/understanding/judge-copy-changes.md`.
+Why each stage is so: `.claude/understanding/change/judge-copy-changes.md`.
 
 Borrowed:
 

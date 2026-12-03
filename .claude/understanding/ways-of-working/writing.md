@@ -37,10 +37,10 @@ So the rules reach the agent as an Agent Rule with no `paths:` line. It costs on
 
 ## 3. Rule 9 and Defined Terms
 
-Rule 9 says how every text of this repo uses a Defined Term: exactly as its home defines it, found by a search for its bold mark. How a Defined Term is made, its mark included, is Defined Terms' (`.claude/understanding/defined-terms.md` §2, *Where a Defined Term lives*). Rule 9 holds none of it, so the same rules are not written twice (ADR-0095). Two parts of rule 9 are this repo's own:
+Rule 9 says how every text of this repo uses a Defined Term: exactly as its home defines it, found by a search for its bold mark. How a Defined Term is made, its mark included, is Defined Terms' (`.claude/understanding/ways-of-working/defined-terms.md` §2, *Where a Defined Term lives*). Rule 9 holds none of it, so the same rules are not written twice (ADR-0095). Two parts of rule 9 are this repo's own:
 
 - **Three things written otherwise.** A numbered thing is written by its owner and number; a label inside its owner keeps its case; and a path is written as it is.
-- **A text that only uses Defined Terms.** The defined-terms Agent Rule loads only under `knowledge/` and `.claude/understanding/`, and rule 9 loads in every session. So rule 9 tells a text outside them that it never defines or borrows a Defined Term. Why is Defined Terms' (`.claude/understanding/defined-terms.md` §3, *Texts that only use them*).
+- **A text that only uses Defined Terms.** The defined-terms Agent Rule loads only under `knowledge/` and `.claude/understanding/`, and rule 9 loads in every session. So rule 9 tells a text outside them that it never defines or borrows a Defined Term. Why is Defined Terms' (`.claude/understanding/ways-of-working/defined-terms.md` §3, *Texts that only use them*).
 
 ## 4. What is ours alone
 

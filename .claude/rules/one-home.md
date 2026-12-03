@@ -1,4 +1,4 @@
-<!-- This repo's own Adapted Case for one home: its Instruction Text, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: .claude/understanding/one-home.md. -->
+<!-- This repo's own Adapted Case for one home: its Instruction Text, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: .claude/understanding/one-home/one-home.md. -->
 
 # One home per fact
 

@@ -44,7 +44,7 @@ no Backend Repo.
      Longer than a screen means a line is failing. Shrinking it is
      maintenance, not tidying.
      This repo's own Adapted Case for its Entry File. Why it is as it
-     is: .claude/understanding/entry-file.md. -->
+     is: .claude/understanding/ways-of-working/entry-file.md. -->
 
 ## Local rules
 

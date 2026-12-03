@@ -1,4 +1,4 @@
-<!-- This repo's own Adapted Case for plain writing: its Instruction Text, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: .claude/understanding/writing.md. -->
+<!-- This repo's own Adapted Case for plain writing: its Instruction Text, an Agent Rule. No paths: line, so it loads in every session. Why it is as it is: .claude/understanding/ways-of-working/writing.md. -->
 
 # Writing
 
@@ -21,7 +21,7 @@ Borrowed:
 
 ## The rules
 
-Why each rule is so: (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each rule*); rule 9's own parts: (`.claude/understanding/writing.md` §3, *Rule 9 and Defined Terms*).
+Why each rule is so: (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each rule*); rule 9's own parts: (`.claude/understanding/ways-of-working/writing.md` §3, *Rule 9 and Defined Terms*).
 
 1. **Lead with the answer.** The first line says the point. The
    reasons follow.
@@ -62,7 +62,7 @@ Why each rule is so: (`knowledge/backbone-ideas/plain-writing.md` §4, *Why each
    Defined Term. When it gives a word a meaning English does not, the
    thing gets its Defined Term at its home there first, by the
    defined-terms Agent Rule
-   (`.claude/understanding/defined-terms.md` §3, *Texts that only use them*).
+   (`.claude/understanding/ways-of-working/defined-terms.md` §3, *Texts that only use them*).
 10. **Title a section with its subject,** numbered or not. A title is:
     - a label, a noun phrase of 30 characters or fewer; past 30,
       look for a shorter true title, and when a
