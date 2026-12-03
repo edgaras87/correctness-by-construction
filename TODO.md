@@ -820,8 +820,8 @@
       See: devlog 2026-10-21, evening; `TODO-CONVERSATION-MEMORY.md`
       §11, *How work is run by agents*; `.claude/decisions.md`, 2026-10-22, the account Agent Skills.
 
-- [ ] Give auto-run its shape as our own Adapted Case, for preparing a
-      full-auto CBC Run (2026-10-22, the Plan Step that birthed CBC Run 5;
+- [ ] Give auto-run its shape as our own Adapted Case, for preparing
+      and starting the next full-auto Backend Repo (2026-10-22, the Plan Step that birthed CBC Run 5;
       reworded 2026-12-02, the New knowledge Plan Step, decision 8).
       Context: drafted for CBC Run 5 and used twice, for CBC Runs 5
       and 6 (`.claude/approaches-on-trial/auto-run.md`, its use note;
@@ -833,11 +833,15 @@
       mid-run; the run file against the delivered forms; CBC Run 5's
       nine lessons for the next CBC Run; decision logs nobody read.
       Trigger: the first Backend Repo to run on full auto is prepared.
+      Not `prepaid-balance`: it is worked by hand (2026-12-03, the
+      reviewer).
       It replaced "the next full-auto CBC Run's hand-off is prepared"
       on 2026-12-03. No CBC Run is born after 2026-11-29, so that one
       could not fire. The rewrite closes with auto-run left in place.
-      See: devlog 2026-10-22; `temp/reading-run-6-2026-11-26.md` §6,
-      *The work*; CBC Run 6's hand-off note and briefing,
+      See: devlog 2026-10-22; the readings of CBC Runs 4 and 5,
+      `temp/reading-run-4-2026-11-26.md` and
+      `temp/reading-run-5-2026-11-26.md`;
+      `temp/reading-run-6-2026-11-26.md` §6, *The work*; CBC Run 6's hand-off note and briefing,
       kept for this item: `temp/run-6-handoff/` and
       `temp/run-6-briefing.md`.
 
