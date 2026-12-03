@@ -3,7 +3,7 @@
 <!--
 What it is: a Backbone Idea, bound to no Problem Domain, and its one home (knowledge/backbone-ideas/layers-of-knowledge.md §3.1, The Backbone Idea layer).
 Its place in the repo: knowledge/backbone-ideas/ (ADR-0084).
-Why it is an idea of its own: both Problem Domains work by it, settling a disagreement with it (temp/rewrite-map.md §10, Shared questions, QUESTION-7).
+Why it is an idea of its own: both Problem Domains work by it, settling a disagreement with it (temp/rewrite-map.md §10, Shared questions, QUESTION-7, in git at 2cb32800).
 Its first sources, input and not rules:
 - the facts-in-sync manual, docs/conventions/facts-in-sync/README.md, deleted on 2026-11-27, its last state in git at 0f525a7d: its opening; What it is for; §1; §2; §3.1, but how a Fact Reference is written; §3.3; §3.4; §4, but its greps and the Foundation Line; §5, but where a disagreement is raised;
 - the Idea-to-Output Model, docs/models/idea-to-output.md, deleted on 2026-12-03, its last state in git at 3ff99c86: §3.3, Settling a disagreement;

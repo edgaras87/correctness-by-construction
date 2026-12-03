@@ -3,7 +3,7 @@
 <!--
 What it is: a Backbone Idea, bound to no Problem Domain, and its one home (knowledge/backbone-ideas/layers-of-knowledge.md §3.1, The Backbone Idea layer).
 Its place in the repo: knowledge/backbone-ideas/ (ADR-0084).
-Why it is an idea of its own: both Problem Domains work by it (temp/rewrite-map.md §10, Shared questions, QUESTION-7).
+Why it is an idea of its own: both Problem Domains work by it (temp/rewrite-map.md §10, Shared questions, QUESTION-7, in git at 2cb32800).
 Its first sources, input and not rules:
 - the repo-hygiene manual, docs/conventions/repo-hygiene/README.md, deleted on 2026-11-26, its last state in git at ea07c6dd: its What it is for and §1 to §3;
 - the Hygiene Base's three files, knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/repo-hygiene/.gitignore, .gitattributes and .editorconfig.

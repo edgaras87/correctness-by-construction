@@ -862,7 +862,7 @@
       words against 457 lines of main Java, about 85 words a line. Both
       were born from the old texts. The records' forms are Adapted
       Cases now (`temp/rewrite-map.md` §10, *Shared questions*,
-      QUESTION-1), and no Backend Repo is measured yet. The slice
+      QUESTION-1, in git at `2cb32800`), and no Backend Repo is measured yet. The slice
       records' line limits were taken apart, to land with the
       slice-record shape (`temp/reading-run-6-2026-11-26.md`, WORK-17).
       Trigger: the first Backend Repo's first Release, measured the
@@ -1304,7 +1304,7 @@
         is all at layer 2.
       Trigger: the layers document is next changed.
       See: devlog 2026-11-27, the commit-messages manual's Plan Step;
-      `temp/rewrite-map.md` §10, *Shared questions*, QUESTION-1;
+      `temp/rewrite-map.md` §10, *Shared questions*, QUESTION-1, in git at `2cb32800`;
       ADR-0087.
 
 - [ ] Rerun a finished Plan Step on full auto, from its decisions
@@ -1361,7 +1361,7 @@
       §1, *Its Defined Terms*, and §3.1, *The Backbone Idea layer*).
       Taken at the shapes manual's Plan Step's opening, in place of
       the map's test, both Problem Domains working by it today
-      (`temp/rewrite-map.md` §10, QUESTION-7). Looking back, in CBC
+      (`temp/rewrite-map.md` §10, QUESTION-7, in git at `2cb32800`). Looking back, in CBC
       backend design, and refinement, planned for keeping knowledge,
       were placed by the map's test. Refinement's half is answered:
       no Backbone Idea, and no Problem Domain Idea, until a lesson

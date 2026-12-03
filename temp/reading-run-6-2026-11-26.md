@@ -212,7 +212,7 @@ settled by the reviewer on 2026-11-26.
   evaluation, since the rewrite may replace the texts they would
   change. TODO's "Decide whether the rewrite takes the Approaches on
   Trial and check scripts the CBC Runs wrote", trigger: the map
-  (`d1919e53`); on the map since 2026-11-26 (`temp/rewrite-map.md` §8, *Items from TODO*).
+  (`d1919e53`); on the map since 2026-11-26 (`temp/rewrite-map.md` §8, *Items from TODO*, in git at `2cb32800`).
 - **DECISION-3. CBC Run 5's SLICE-1 record was never finished,** and
   six later texts said it was (CBC Run 5's FINDING-21). Settled:
   taken. It lands with the cbc-slice Agent Skill's close: the close
@@ -338,7 +338,7 @@ and WORK-16 taken as one batch, the rest one at a time.
   against code: held, TODO's "Decide how much a CBC Run records
   against what it builds", trigger: the map (`cbd4d343`; FINDING-25,
   CBC Run 4's FINDING-41); on the map since 2026-11-26
-  (`temp/rewrite-map.md` §8, *Items from TODO*).
+  (`temp/rewrite-map.md` §8, *Items from TODO*, in git at `2cb32800`).
 - **WORK-18. The TODO items whose trigger these Readings fired.**
   Done (`0cf4c0f2`):
   - the look-back, new trigger the commit-plan Agent Skill's rewrite
@@ -349,13 +349,13 @@ and WORK-16 taken as one batch, the rest one at a time.
     FINDING-14);
   - how work is run by agents, new trigger the Agent Model rewrite;
   - our own forms as Output Shapes, new trigger the map (TAUGHT-2;
-    CBC Run 4's FINDING-39); on the map since 2026-11-26 (`temp/rewrite-map.md` §8, *Items from TODO*);
+    CBC Run 4's FINDING-39); on the map since 2026-11-26 (`temp/rewrite-map.md` §8, *Items from TODO*, in git at `2cb32800`);
   - the Evidence Test Shape at CBC Run 5's first gate, closed as
     answered: tests from the cbc-slice Agent Skill alone did not
     fully meet the Output Shapes. CBC Run 6's first slice record and
     its tests were reworked once at the gate (L-60), and no close
     after found a difference (RETRO.md, *What went wrong*; TAUGHT-2);
-  - sorting `docs/baselines/`, new trigger the map; on the map since 2026-11-26 (`temp/rewrite-map.md` §8, *Items from TODO*);
+  - sorting `docs/baselines/`, new trigger the map; on the map since 2026-11-26 (`temp/rewrite-map.md` §8, *Items from TODO*, in git at `2cb32800`);
   - the two facts for the exchange convention, new trigger its next
     change;
   - the frozen CLAUDE template's stance bullets (WORK-9).

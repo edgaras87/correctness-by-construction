@@ -72,7 +72,7 @@ A Backend Repo writes its own Output Shapes from its own outputs (`knowledge/bac
 
 ## 6. Trial evidence
 
-The Maintainer Repo keeps trial evidence of its own: outputs of earlier Backend Repos, kept so that a later one can be measured for independence. No Backend Repo is ever shown it. Which of what it keeps is trial evidence, and which could be an Output Shape, is not yet sorted (`temp/rewrite-map.md` §8, *Items from TODO*, its row on `docs/baselines/`).
+The Maintainer Repo keeps trial evidence of its own: outputs of earlier Backend Repos, kept so that a later one can be measured for independence. No Backend Repo is ever shown it. It keeps two, in `docs/baselines/`: a frozen playbook, a baseline, and one slice's Spring shapes, held material opened once at a Release, never an Output Shape (ADR-0033; the rewrite's map, `temp/rewrite-map.md` §8, *Items from TODO*, its row on `docs/baselines/`, in git at `2cb32800`).
 
 **Rules:**
 

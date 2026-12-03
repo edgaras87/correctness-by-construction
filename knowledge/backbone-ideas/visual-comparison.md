@@ -3,7 +3,7 @@
 <!--
 What it is: a Backbone Idea, bound to no Problem Domain, and its one home (knowledge/backbone-ideas/layers-of-knowledge.md §3.1, The Backbone Idea layer).
 Its place in the repo: knowledge/backbone-ideas/ (ADR-0084).
-Why it is an idea of its own: both Problem Domains work by it (temp/rewrite-map.md §10, Shared questions, QUESTION-7).
+Why it is an idea of its own: both Problem Domains work by it (temp/rewrite-map.md §10, Shared questions, QUESTION-7, in git at 2cb32800).
 Its first sources, input and not rules: the visual-comparison manual, docs/conventions/visual-comparison/README.md, deleted on 2026-11-27, its last state in git at e8edf8f3: its opening; What it is for, without its case; §1; §2; What this does not cover, as the neighbours below (PLAN.md, the visual-comparison manual's Plan Step, decisions A to C). The decisions behind them: ADR-0028; ADR-0030.
 The case behind §2's subject as a question, seen in a Problem Domain's work: on 2026-09-18, two Mermaid dialects chosen as built for the job failed only when rendered, `block-beta` losing its arrow labels and `sequenceDiagram` drawing a reading as an arrow into the repo read, and the answer that won one requirement was a table (the visual-comparison manual, What it is for, at e8edf8f3; ADR-0027; ADR-0028).
 What stands on it: its Problem Domain Ideas, one for each Problem Domain. Each points here, and never retells it.

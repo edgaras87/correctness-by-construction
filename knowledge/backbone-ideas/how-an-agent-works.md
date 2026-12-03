@@ -3,7 +3,7 @@
 <!--
 What it is: a Backbone Idea, bound to no Problem Domain, and its one home (knowledge/backbone-ideas/layers-of-knowledge.md §3.1, The Backbone Idea layer).
 Its place in the repo: knowledge/backbone-ideas/ (ADR-0084).
-Why it is an idea of its own: both Problem Domains work by it (temp/rewrite-map.md §10, Shared questions, QUESTION-7).
+Why it is an idea of its own: both Problem Domains work by it (temp/rewrite-map.md §10, Shared questions, QUESTION-7, in git at 2cb32800).
 Its first sources, input and not rules: the Agent Model, docs/models/agent.md, deleted on 2026-11-27, its last state in git at 703ff7ca: its opening; §2 to §8; §10's two things every Tool Binding must say; §11; §12's claims, their status and the evidence from outside.
 The cases each `evidenced` claim of §10 rests on, seen in a Problem Domain's work, each named with its record:
 - A1 and G1: the commit-subject limit broken while present, with no Enforcement Gate: by 15 of the handbook's first 20 commits (the Agent Model's §12, at 703ff7ca); by 125 of the Maintainer Repo's 233 subjects from 2026-09-20 to 09-29 (devlog 2026-09-29, after the last); by CBC Run 3's subjects at every Plan Step read, at 52 to 56 (devlog 2026-09-12 and 2026-09-14);
