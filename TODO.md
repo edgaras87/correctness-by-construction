@@ -243,6 +243,10 @@
       Context: one Maintainer Repo exists, so a kit would be written
       from one example and no repo would be born from it yet. The
       question and its facts are the draft's.
+      Ideas:
+      - filter this repo: keep its layout and agent files, drop this
+        concept's own content (TODO's item of 2026-09-29, the
+        reviewer; devlog 2026-09-29, the split).
       Trigger: three Maintainer Repos have lived.
       See: `knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §5, *Open questions*,
       "A kit for new Maintainer Repos".
@@ -1302,19 +1306,6 @@
         (`knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §4, *The playbook*).
       Trigger: a second typed playbook.
       See: devlog 2026-09-29, the PLAN pass.
-
-- [ ] Filter a maintainer's Container Group out of this repo, when one is
-      needed (2026-09-29, the reviewer).
-      Context: the Backend Kit's Adapted Cases for keeping knowledge,
-      `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/`,
-      are a Backend Repo's derivation of the conventions, and this
-      repo's own files are the Maintainer Repo's
-      (ADR-0042). No second maintainer repo exists, so no
-      maintainer's Container Group does either.
-      Ideas: filter this repo — keep the functionality and layout,
-             drop this concept's own content.
-      Trigger: a second maintainer repo.
-      See: devlog 2026-09-29, the split.
 
 - [ ] Name the discipline "lived is evidence, not text to copy"
       (2026-09-04, the reviewer).
