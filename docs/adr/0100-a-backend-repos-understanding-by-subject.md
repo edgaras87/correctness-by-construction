@@ -1,7 +1,7 @@
 # 0100. A Backend Repo's understanding texts by subject
 
 Date: 2026-12-03
-Status: Proposed, opened under the Commit Plan for grouped understanding.
+Status: Accepted (2026-12-03, in the final records commit of the Commit Plan for grouped understanding; unchanged since it was proposed).
 
 ## Context
 
