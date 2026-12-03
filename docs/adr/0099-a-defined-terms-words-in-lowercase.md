@@ -1,7 +1,7 @@
 # 0099. A Defined Term's words in lowercase are plain words
 
 Date: 2026-12-03
-Status: Proposed, opened under the Commit Plan for idea titles in plain words.
+Status: Accepted (2026-12-03, in the final records commit of the Commit Plan for idea titles in plain words; unchanged since it was proposed).
 
 ## Context
 
