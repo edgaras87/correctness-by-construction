@@ -567,11 +567,11 @@
       Context: Change holds birth's idea, and no Adapted Case runs it:
       for any Backend Repo, Change, in keeping knowledge
       (`knowledge/problem-domain-ideas/keeping-knowledge/change-in-keeping-knowledge.md` §4, *A birth*); what the Backend Kit adds, Change, in CBC backend design
-      (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*). The Pure Seed, `delivery/installs/pure-seed.md`, holds
+      (`knowledge/problem-domain-ideas/cbc-backend-design/change-in-cbc-backend-design.md` §4, *A birth*). `delivery/installs/pure-seed.md` holds
       only the steps that birth a CBC Run, and stays until this item
       (the exchange manual's Plan Step, 2026-11-29, decision B; the
       Pure Seed Plan Step, 2026-12-02). The Agent Skill is written from
-      those two sections, and takes the Pure Seed's steps, never its
+      those two sections, and takes `pure-seed.md`'s steps, never its
       idea. Then `pure-seed.md` goes, and ADR-0016's procedure of
       record moves. The first Backend Repo to be born is `prepaid-balance`, at `~/IdeaProjects/prepaid-balance`, its brief on main (`ARCHITECTURE.md` §2.5).
       Ideas:
@@ -609,16 +609,15 @@
         Exploration Repo or Backend Repo, in place of the note under
         the table (`4b35e3c4`). The kind changes at the birth, from
         Exploration Repo to Backend Repo, and the name stays.
-      - how the birth meets a repo that already exists: the Pure Seed
+      - how the birth meets a repo that already exists: `pure-seed.md`
         makes a new repo and its hygiene commit. An Exploration Repo's
         main starts at the Hygiene Base too (`8b21e240`), and holds the
-        brief above it, where the Pure Seed's main holds nothing more.
-        So the Pure Seed's step 3 is skipped.
-      - the Pure Seed's prompt speaks of a Receipt Branch never merged,
-        and says the problem arrives later; at this birth the brief is
+        brief above it, where a new repo's main holds nothing more. So `pure-seed.md`'s step 3 is skipped.
+      - `pure-seed.md`'s prompt speaks of a branch holding the delivery as
+        it arrived, never merged, and says the problem arrives later; at this birth the brief is
         already on main.
-      - the Pure Seed's body and start prompt call the new repo a CBC
-        Run, and its maker the Concept Deliverer; the Agent Skill says
+      - `pure-seed.md`'s body and start prompt call the new repo a CBC
+        Run, and its maker "the Concept Deliverer"; the Agent Skill says
         Backend Repo and Maintainer Repo (2026-12-03, the repo-wide
         check).
       - the Backend Kit's Entry File and README stub say the same:
@@ -626,14 +625,14 @@
         not yet chosen". A Backend Repo born from an Exploration Repo
         holds `BRIEF.md` on main from its birth (2026-12-02, the
         Backend Kit's words Plan Step).
-      - the Pure Seed's step 2 strips footers under `.claude/shapes`,
+      - `pure-seed.md`'s step 2 strips footers under `.claude/shapes`,
         which no step has made by then: the Output Shapes land in step
         4. Under `bash -e` step 2 stops there; pasted by hand it runs
         through (devlog 2026-11-30, night; noticed again 2026-12-01,
         the Output Shapes Plan Step). Since the waiting files' Plan
         Step the container holds no `.claude/skills` or `.claude/rules`
         either (2026-12-02).
-      - the Pure Seed's step 6 check says the second seed commit holds
+      - `pure-seed.md`'s step 6 check says the second seed commit holds
         "the method and stack Agent Skills with the method's Output
         Shapes and their Glossary Names": the shapes-lifecycle Agent
         Rule, the retrospective pair and the visual-comparison Agent
@@ -748,12 +747,12 @@
       - examples kept where a reader learns, gone where a CBC Run acts.
       - a second worked example on another kind of problem, keeping
         this one: CBC Run 5 framed two Responsibility Areas and a
-        LAYER-5 not empty (its CBC Run Reading of 2026-10-22, §4, *What run 5 teaches
+        LAYER-5 not empty (our reading of it on 2026-10-22, §4, *What run 5 teaches
         the worked example*).
       - the worked example shows that one claim may hold two halves:
         CBC Run 6 framed one claim for both halves of its briefing,
         which the example rejects as overloaded, and it held through
-        seven slices (its CBC Run Reading of 2026-11-26, TAUGHT-4).
+        seven slices (our reading of it on 2026-11-26, TAUGHT-4).
       Trigger: the frame-the-system Agent Skill is rewritten.
       See: devlog 2026-10-21, evening; `TODO-CONVERSATION-MEMORY.md`
       §10, *Examples in the concept, the conventions and the approaches*.
@@ -836,9 +835,9 @@
       reworded 2026-12-02, the New knowledge Plan Step, decision 8).
       Context: drafted for CBC Run 5 and used twice, for CBC Runs 5
       and 6 (`.claude/approaches-on-trial/auto-run.md`, its use note;
-      CBC Run 6's note written at its CBC Run Birth's close, `e5bb8ca`). Its
-      open questions: what in the CBC Run Hand-off is general enough for
-      the Container Group, and whether the light read of the last CBC
+      CBC Run 6's note written at its birth's close, `e5bb8ca`). Its
+      open questions: what in the hand-off note is general enough for
+      the records and working arrangement every CBC Run received, and whether the light read of the last CBC
       Run cost anything. The judging of CBC Runs 4, 5 and 6 gathered its
       evidence: full auto held in all three; the reviewer's message
       mid-run; the run file against the delivered forms; CBC Run 5's
@@ -848,7 +847,7 @@
       on 2026-12-03. No CBC Run is born after 2026-11-29, so that one
       could not fire. The rewrite closes with auto-run left in place.
       See: devlog 2026-10-22; `temp/reading-run-6-2026-11-26.md` §6,
-      *The work*; CBC Run 6's CBC Run Hand-off and CBC Run Briefing,
+      *The work*; CBC Run 6's hand-off note and briefing,
       kept for this item: `temp/run-6-handoff/` and
       `temp/run-6-briefing.md`.
 
@@ -920,7 +919,8 @@
         the manual's deletion (2026-11-27, the commit-messages manual's
         Plan Step).
       - whether a text names what it stands on in a field a script
-        reads, such as the Foundation Line, or in its header comment: a
+        reads, such as a line of its own naming its foundation, or in its
+        header comment: a
         script reads a field, a person reads either, and the agent may
         be given neither (2026-11-29, the conventions manual's Plan
         Step, decision B).
@@ -1096,7 +1096,8 @@
       trial (`.claude/understanding/conversation-memory.md` §3,
       *The trial*). The trial runs on as it is, three
       forms included, and is judged later, on the reviewer's word.
-      If it holds, it reaches CBC Runs through the Container Group;
+      If it holds, it reaches CBC Runs with the records and working arrangement
+      each receives;
       if not, it goes. ADR-0092 holds no text on trial, yet the
       record's header and its understanding text still say it is.
       Trigger: the rewrite of today's repo into the layers model
@@ -1265,7 +1266,7 @@
       held it rather than declined: one instance is not an Output Shape.
       CBC Run 3 says SL-2 did not lean on it; SL-2 faces no race.
       CBC Run 4 rebuilt CBC Run 3's problem from CBC Run 3's copies, so it
-      cannot be the second CBC Run. CBC Run 5's CBC Run Reading of
+      cannot be the second CBC Run. Our reading of CBC Run 5 on
       2026-10-22 has nothing on it.
       Trigger: a Backend Repo's work shows it writing one unprompted.
       See: devlog 2026-09-17, later still.
@@ -1312,7 +1313,7 @@
       (2026-09-04, the reviewer).
       Context: the records table says what goes in a README, the
       Entry File and the internal records, and it slipped twice in
-      one session the same way. Text a Newborn CBC Run had lived was
+      one session the same way. Text a CBC Run had lived at its birth was
       taken because of where it came from, without checking it
       against the target record's rule.
       Trigger: a third slip — then the rule gets its guard.
@@ -1323,7 +1324,7 @@
       Context: the `.part` files under
       `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/repo-hygiene/java-spring/` are pointed at by
       nothing, and six CBC Runs derived `.gitignore` by hand, the last CBC Runs 4, 5 and 6. They
-      belong to the Stack Group (ADR-0029 decision 7) and move with the
+      belong with the stack's Agent Skills (ADR-0029 decision 7) and move with the
       answer. Until then they break ADR-0029 decision 5, that what is
       about a group sits beside it, an exception the ADR records. The Change Walk named the wider
       gap: nothing ships a Stack Overlay, and a blind CBC Run cannot
@@ -1339,8 +1340,8 @@
 
 - [ ] Weigh three candidate rules for what makes an Update Note land
       (2026-09-17, the reply of the handbook).
-      Context: the only outside reading of a note like it, one of our
-      Delivery Notes of the day. The three candidates:
+      Context: the only outside reading of a note like it, one of the notes we
+      sent beside a delivery then. The three candidates:
       - an opening ordered by weight let them plan their commit split
         from four lines;
       - "we are not asking you to write the convention" removed a
@@ -1358,7 +1359,7 @@
       classes. CBC Run 3 asks for a level between "single checked entry
       path" and "code review". It met it again in SL-2 and SL-4, and
       CBC Run 4 rebuilt the same problem from CBC Run 3's copies, so neither
-      is a second CBC Run, and CBC Run 5's CBC Run Reading of 2026-10-22 has nothing on it. The hierarchy lives in
+      is a second CBC Run, and our reading of CBC Run 5 on 2026-10-22 has nothing on it. The hierarchy lives in
       `concept/02-guarantees-and-walls.md` and both of the build-the-next-slice Agent Skill's files: a
       concept change, with an ADR and the version question (ADR-0003).
       Trigger: a Backend Repo's work shows another System Guarantee
@@ -1366,7 +1367,7 @@
       See: devlog 2026-09-15; and 2026-10-10.
 
 - [ ] Decide whether the worked example shows an Invariant Slice that
-      inherits its Structural Wall (2026-10-10, the CBC Run Reading of CBC Run 3).
+      inherits its Structural Wall (2026-10-10, our reading of CBC Run 3).
       Context: CBC Run 3's SL-4 built no Structural Wall — SL-3's one statement
       already held its invariant — and owed proof only, against its
       own instance killed mid-write and an outcome its caller cannot
@@ -1376,7 +1377,7 @@
       See: devlog 2026-10-10.
 
 - [ ] Decide whether the build-the-next-slice Agent Skill says a Red Run removes the Structural Wall Backstop too
-      (2026-10-10, the CBC Run Reading of CBC Run 3).
+      (2026-10-10, our reading of CBC Run 3).
       Context: the Agent Skill says a Structural Wall that already stands is removed on
       the working tree for its Red Run. SL-4's Red Run as signed stayed green:
       the store's check on the units held caught both orders, and the
@@ -1396,13 +1397,13 @@
 - [ ] Revisit "backend" in the Agent Skills' description lines
       (2026-09-06).
       Context: kept — it names the real scope of the Agent Skills, and
-      every CBC Run so far is one. The Stack Group's Agent Skills' bodies
+      every CBC Run so far is one. The stack's Agent Skills' bodies
       (compose, Flyway, Spring Boot) are backend-born too.
       Ideas: start with the description lines.
       Trigger: the first repo born from here that is not a backend.
       See: devlog 2026-09-07.
 
-- [ ] Tune the Stack Group's Agent Skills' trigger descriptions (2026-08-28).
+- [ ] Tune the stack's Agent Skills' trigger descriptions (2026-08-28).
       Context: unoptimized since import (archive STATUS).
       Trigger: an Agent Skill under- or over-firing in a Backend Repo.
 

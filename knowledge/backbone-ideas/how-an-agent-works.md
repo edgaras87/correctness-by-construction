@@ -9,7 +9,7 @@ The cases each `evidenced` claim of §10 rests on, seen in a Problem Domain's wo
 - A1 and G1: the commit-subject limit broken while present, with no Enforcement Gate: by 15 of the handbook's first 20 commits (the Agent Model's §12, at 703ff7ca); by 125 of the Maintainer Repo's 233 subjects from 2026-09-20 to 09-29 (devlog 2026-09-29, after the last); by CBC Run 3's subjects at every Plan Step read, at 52 to 56 (devlog 2026-09-12 and 2026-09-14);
 - O1: three divergences in the Maintainer Repo found only by a comparison run for another reason, and a hygiene change the handbook needed in three places caught by hand (the Agent Model's §12);
 - M1: "no period" lost from the handbook's commit-messages manual in its Entry File's summary (the Agent Model's §12);
-- W2: two incidents in three CBC Runs of the Pure Seed, reported 2026-09-10: a stop skipped on an instruction the prompt never gave, and a checkout opened before the prompt's "stay inside this repository" had fired (the Agent Model's §12);
+- W2: two incidents in three CBC Runs born by `delivery/installs/pure-seed.md`, reported 2026-09-10: a stop skipped on an instruction the prompt never gave, and a checkout opened before the prompt's "stay inside this repository" had fired (the Agent Model's §12);
 - M2 is `evidenced` by definition.
 What stands on it: its Problem Domain Ideas, one for each Problem Domain. Each points here, and never retells it.
 How it is edited:

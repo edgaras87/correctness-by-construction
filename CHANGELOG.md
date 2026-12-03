@@ -2,7 +2,7 @@
 
 The concept-version log: each released entry is one concept version.
 It says what changed in the concept and why, with CBC Run provenance
-when the change was a Record Harvest, and which Agent Skills were
+when the change came from a CBC Run's records, and which Agent Skills were
 reviewed or re-derived.
 Format: [Keep a Changelog](https://keepachangelog.com/) · Versions are
 concept versions — whole numbers, not SemVer (ADR-0003).
@@ -41,7 +41,7 @@ concept versions — whole numbers, not SemVer (ADR-0003).
   (ADR-0008). The frame-the-system Agent Skill hands on no Agent Skill
   Template: it lists what the Invariant Slice Registry must carry,
   and the Invariant Slice Entry Shape checks it after the work. Both
-  Agent Skills are kept in the Backend Kit's layer 3 and carry no Foundation Line:
+  Agent Skills are kept in the Backend Kit's layer 3 and carry no line naming their foundation:
   each stands on the concept's canonical text, CBC design and its
   backend case. Beside them in layer 3, the Output Shapes
   their Plan Step Gates read: the Invariant Slice Record Shape, the
@@ -53,7 +53,7 @@ concept versions — whole numbers, not SemVer (ADR-0003).
   cbc-bootstrap Agent Skills, for a Spring and PostgreSQL Backend Repo,
   with the Agent Skill Templates a Backend Repo fills and then owns
   (ADR-0029). They are kept in the Backend Kit's layer 3 beside the
-  method's, and carry no Foundation Line: each stands on what must
+  method's, and carry no line naming their foundation: each stands on what must
   stand before an Invariant Slice, in CBC design's backend case. The
   Backend Kit's Defined Terms hold the stack's words (ADR-0093).
 
