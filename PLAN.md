@@ -250,6 +250,19 @@ Decisions:
    that wants a part, and `prepaid-balance` does not. Its two questions
    stay open
    (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §4, *A birth*, its *Open*).
+2. **The start goes straight on `prepaid-balance`'s main, on top of
+   the brief** (2026-12-03, the reviewer). The birth is a delivery, as
+   the brief was, and the brief reached main in one commit, with no
+   branch (`.claude/understanding/change-knowledge/explore-project-idea.md` §3, *The exploring branch*).
+   So the start, the first *settled snapshot*, is a commit on main
+   from the birth, never rewritten. Step 0 then opens as its playbook
+   says: its branch cut from main after the start, every commit on it
+   Step 0's own
+   (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/records/plan/playbook.md`, *The Plan Step Form*, its *At the opening*).
+   Rejected: a birth branch holding the start, with Step 0 worked above
+   it and main fast-forwarded at Step 0's close. It moves main only at
+   a gate, but the brief already moved main with none, and Step 0's
+   branch would hold a commit made before Step 0 opened.
 
 From the TODO item, the reviewer's of 2026-09-26, moved here at the opening, its lines as they stood, and one Idea added since, dated:
 
