@@ -141,8 +141,10 @@ work.
 ## Step: The glossary's end  (the defined-terms, writing and one-home Agent Rules; the Foundation Check)    [~]
 
 Goal: `docs/glossary.md` is gone: each Glossary Name still needed is a Defined Term at its home, and each other is out of use.
-Now: stage 3, sweep. Stage 2 had no work: decision 2 keeps no Name
-without a Defined Term.
+Now: stage 4, change the rules. Stage 2 had no work: decision 2 keeps
+no Name without a Defined Term. Stage 3 left two lines to stage 4: the
+writing Agent Rule's Decisions footer and
+`.claude/understanding/defined-terms.md` §3.
 Gate:
 
 **At the opening.**
@@ -257,3 +259,7 @@ Decisions:
    their 69 lines in plain words now, work done twice.
 
 Noticed for other ideas:
+- the Conversation Memory trial, TODO's "Judge the Conversation Memory
+  trial": its line "it reaches CBC Runs with the records and working
+  arrangement each receives" names a way no repo is born by now. Only
+  its words changed (`426bd8e2`).
