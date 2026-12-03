@@ -1274,7 +1274,7 @@
       and the Plan Step Form says so since `0cdc50c`.
       Ideas:
       - ship it as a way of working on trial: in force only when a
-        Plan Step takes it as its Work Approach, and each use comes back
+        Plan Step takes it up, and each use comes back
         as a note (ADR-0058; trials retired by ADR-0092).
       Trigger: an Agent Rule we would ship that one Backend Repo alone has lived.
       See: devlog 2026-10-08.
@@ -1306,7 +1306,7 @@
       Context: the Backend Kit's Adapted Cases for keeping knowledge,
       `knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/`,
       are a Backend Repo's derivation of the conventions, and this
-      repo's own files are the Concept Deliverer's
+      repo's own files are the Maintainer Repo's
       (ADR-0042). No second maintainer repo exists, so no
       maintainer's Container Group does either.
       Ideas: filter this repo — keep the functionality and layout,

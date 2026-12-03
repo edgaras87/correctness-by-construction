@@ -45,8 +45,8 @@ Notes: <opened <date>; its stages, and what each uses; what the
 ```
 
 **The Now line names the stage the Plan Step is in, and changes when the
-Plan Step enters a new one, not at every commit.** A Plan Step whose Work Approach
-is known lists its stages in its Notes: an Agent Skill's, those of a file
+Plan Step enters a new one, not at every commit.** A Plan Step that knows how
+its work is done lists its stages in its Notes: an Agent Skill's, those of a file
 in `.claude/approaches-on-trial/`, or those of earlier work.
 
 Inside a Commit Plan, it and the branch's log show where the
@@ -61,7 +61,7 @@ does not set a standard the work was held to.
 - [ ] The Plan Step's branch `<branch>`, if it has one, is cut from main,
       and nothing of the Plan Step was done on main.
 - [ ] This Plan Step Gate was written before the work started.
-- [ ] The Plan Step's Work Approach is known: the Agent Skills and Agent Rules it uses;
+- [ ] How the Plan Step's work is done is known: the Agent Skills and Agent Rules it uses;
       a file in `.claude/approaches-on-trial/` that covers the work;
       or the stages its Notes list from earlier work. If none, the
       Plan Step covered it (`.claude/skills/cover-new-work/SKILL.md`).
