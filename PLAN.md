@@ -146,7 +146,7 @@ by the map" is done: every row of the map is settled, the texts kept
 outside the layers model rest on nothing the rewrite retired,
 `README.md` and `ARCHITECTURE.md` say what stands, and the item leaves
 TODO.
-Now: stage 3, the two models and the glossary.
+Now: stage 4, the map's open rows.
 Gate:
 
 **At the opening.**
@@ -167,12 +167,15 @@ Gate:
       understanding text, `.claude/understanding/foundation-check.md`,
       says how it now finds a text others stand on (2026-12-03,
       `c0eaea88`: by its header's "What stands on it" line).
-- [ ] Each of the 12 Glossary Names whose home is in `docs/models/` is
-      decided with the reviewer, and the decision applied.
+- [x] Each of the 12 Glossary Names whose home is in `docs/models/` is
+      decided with the reviewer, and the decision applied (2026-12-03,
+      decision 2, `1e5363f5`).
 - [ ] `docs/models/idea-to-output.md` and `docs/models/tiers.md` each
       hold only sections that Living Text outside `knowledge/` and
       `.claude/understanding/` still uses, or are gone. Every pointer
-      to them resolves. By `git grep`.
+      to them resolves. By `git grep` (2026-12-03: both gone,
+      `1e5363f5`, `cc5afa07`; each pointer left names them in git at
+      `3ff99c86`).
 - [ ] `docs/glossary.md` lists only Names that Living Text outside
       `knowledge/` and `.claude/understanding/` still uses, each
       pointing at a home that exists. By script.
@@ -237,6 +240,20 @@ Decisions:
    script, and its steps say "a text others stand on" in place of
    the borrowed Canonical Description (`c0eaea88`). `concept/` leaves
    the check: a frozen copy that nothing stands on.
+2. on the reviewer's word: both models go whole (`1e5363f5`,
+   `cc5afa07`). Output Form, Chain Link and Canonical Description
+   leave the glossary, used nowhere; CBC Run points at the Backend
+   Kit's terms text; the other 8 Names point at their section in git
+   at `3ff99c86`, kept while a text uses them. Weighed: each model
+   trimmed to the sections still used, two half-texts kept only to
+   define old words.
+3. on the reviewer's word: TODO's "Move the Tiers Model to the
+   Concept Garden" goes, its text gone, and "Release concept v2"
+   loses its `docs/models/` sub-item (`1e5363f5`).
+4. on the reviewer's word: the 14 Glossary Names no text governed by
+   writing rule 9 uses go, and 4 kept entries that named one say it
+   in plain words (`acf556be`). The 51 left are counted again at the
+   close, after stage 5, for own item 4.
 Its stages:
 1. the opening;
 2. the Foundation Check: its two ties to `docs/models/` decided with
