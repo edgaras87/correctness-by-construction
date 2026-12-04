@@ -141,7 +141,7 @@ work.
 ## Step: The birth of `prepaid-balance`  (the cover-new-work Agent Skill; the Foundation Check)    [~]
 
 Goal: `prepaid-balance` is a Backend Repo, born from the Backend Kit at one Kit Version by a birth Agent Skill of our own, which takes the place of `delivery/installs/pure-seed.md`.
-Now: stage 2, look for a home and choose the way. Stages 1 and 1b are done.
+Now: stage 3, write and birth. Stages 1, 1b and 2 are done.
 Gate:
 
 **At the opening.**
