@@ -141,7 +141,7 @@ work.
 ## Step: What a Backend Repo's reader gets in place of `concept/`  (the cover-new-work Agent Skill; the Foundation Check)    [~]
 
 Goal: what a Backend Repo's reader gets in place of `concept/` is decided on the reviewer's word, and the Backend Kit holds it, so the birth of `prepaid-balance` can resume.
-Now: stage 1, read.
+Now: stage 2, look for a home and choose the way. Stage 1 is done.
 Gate:
 
 **At the opening.**
@@ -242,6 +242,49 @@ Related TODO items, read at stage 2 for whether this Plan Step decides
 them: "Decide whether the concept, the conventions and the ways of
 working keep examples"; "Decide what becomes of releasing concept v2",
 its trigger fired 2026-12-03; "Number the concept chapters' sections".
+
+Decisions:
+1. **The reader is a person opening the Backend Repo** (2026-12-04,
+   the reviewer), such as the reviewer later, a developer joining, or
+   someone from the business. The reader gets a short, plain text:
+   what CBC design is, and why, never how
+   (`TODO-CONVERSATION-MEMORY.md` §33, 2026-11-30, night). The agent
+   works by its Agent Skills, which carry the method, and does not
+   need the text to work: the Entry File's "Read
+   `docs/concept/00-cbc.md` first" changes with it. Rejected: the
+   agent first, people second, a full method text kept in step with
+   CBC design and its backend case, which the Agent Skills already
+   carry; two texts, a short one for people and a full one for the
+   agent, the second a copy of what the Agent Skills hold.
+2. **The reader gets a new short text in the Backend Kit, written from
+   CBC design and its backend case** (2026-12-04, the reviewer). It
+   says, plainly, what CBC design is and why, with the backend's
+   examples. It is the Backend Kit's one part with an Understanding
+   Text and no Instruction Text, in layer 3, so the layers text's §5,
+   question 2, gets its answer for this case. It lands under `docs/`,
+   where `README.md` links to it, and follows its two homes when they
+   change. Rejected: frame-the-system's one-page summary,
+   `the-whole-system-in-plain.md`, written for the agent's work, its
+   workflows and Defined Terms, the how before the why; the two homes
+   delivered as they are, which do not read alone, cite the Maintainer
+   Repo's paths, and are kept for its work; `concept/` kept, trimmed
+   and cleaned of paths, still outside the layers, a copy of CBC design
+   that already drifted once, at its §7.
+3. **The reader's text is a Kit Copy** (2026-12-04, the reviewer). A
+   Backend Repo changes it only by a Copy Change, and each Kit Update
+   brings it newer when CBC design or its backend case changes. What a
+   project says of itself goes in its own `README.md`. Rejected: the
+   Backend Repo's own from birth, rewritten with its project's
+   examples, which no Kit Update reaches after birth, so it drifts from
+   CBC design for good
+   (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §3.5, *Deliver the Kit Update*, its *Open*).
+4. **`concept/` is no longer delivered, and stays here unchanged for a
+   while** (2026-12-04, the reviewer). Its rows leave `kit-files.md`.
+   The texts that say it stays shipped change. When it is deleted is
+   decided at its trigger: a few Backend Repos finished, and the
+   reviewer sees no more use for what it holds. Rejected: deleted now, git keeping it at `71c1fcdc`;
+   delivered beside the reader's text, two texts saying the same, one
+   behind its homes.
 
 From the TODO item, the reviewer's of 2026-11-08, narrowed 2026-11-30, moved here at the opening, its lines as they stood, and two Ideas added at the opening, dated:
 
