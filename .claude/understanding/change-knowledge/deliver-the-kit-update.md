@@ -49,7 +49,7 @@ Each step of the check guards the Update Take that comes later:
 
 Once staged, each file is compared with the new Kit Version, and the Backend Repo checks the Update Note against the files when it takes them. Two other ways were weighed:
 
-- **A second Adapted Case of the Maintainer Repo's checks it, apart from the one that staged it, as at birth.** Birth chose it because the start becomes the base of every Look for Lessons. Here a wrong file is held in the Backend Repo's `temp/`, never in force, and a comparison of files leaves little mistake to share.
+- **A second Adapted Case of the Maintainer Repo's checks it, apart from the one that staged it.** Even the birth, whose start becomes the base of every Look for Lessons, checks in a stage of its own Agent Skill (`.claude/understanding/change-knowledge/birth-a-backend-repo.md` §4, *The ways weighed*). Here a wrong file is held in the Backend Repo's `temp/`, never in force, and a comparison of files leaves little mistake to share.
 - **Only the Backend Repo's check, at the Update Take.** The Backend Repo cannot open the Backend Kit, so a staged file that differs from it would pass.
 
 ## 5. Where each file lands
@@ -62,4 +62,4 @@ Its moments are the human's words: naming a Backend Repo to update, once its Loo
 
 ## 7. Open
 
-- A second check of what was staged, as at birth. Its trigger: a staged file found, after an Update Take, to differ from the Backend Kit.
+- A second check of what was staged. Its trigger: a staged file found, after an Update Take, to differ from the Backend Kit.
