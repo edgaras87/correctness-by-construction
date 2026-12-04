@@ -243,6 +243,9 @@ Known already:
 - a CHANGELOG entry for the release;
 - README true for a stranger, its commands verified on a clean
   machine;
+- a stranger can read, from the README, how CBC design was applied
+  here: the problem, what must never happen, and which Structural
+  Wall keeps each System Guarantee;
 - known issues filed in TODO.md;
 - Release's own lessons added to RETRO.md, as decision blocks
   (`.claude/skills/retrospective/SKILL.md`, Stage 2, item 4).

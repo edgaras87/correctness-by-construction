@@ -29,6 +29,8 @@ Borrowed:
 | Plan Step Gate | `knowledge/backbone-ideas/records.md` §1, *Its Defined Terms* |
 | Problem Domain | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
 | Problem Domain Idea | `knowledge/backbone-ideas/layers-of-knowledge.md` §1, *Its Defined Terms* |
+| Structural Wall | `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms* |
+| System Guarantee | `knowledge/backbone-ideas/cbc-design.md` §1, *Its Defined Terms* |
 
 ## 2. At birth
 
@@ -81,6 +83,7 @@ A Backend Repo builds a running system, released in versions, so four records ho
 - An ADR records one choice in the build, in under a page: an ADR not written because it is heavy is worse than a short one.
 - The architecture describes the modules, the invariants the system holds while it runs, and a map of the code. Its invariants are a table, one row each; how one was proved is the record of the work that proved it.
 - The release Plan Step's Plan Step Gate holds "the README is checked on a clean machine".
+- The release Plan Step's Plan Step Gate holds "a stranger can read, from the README, how CBC design was applied here: the problem, what must never happen, and which Structural Wall keeps each System Guarantee". It names what the story covers, never its form or its place (§6, question 2). Until release the README says only what is already true (`knowledge/backbone-ideas/records.md` §9, *The README*).
 - What the system promises, and what must never happen, sit in `docs/system/`, written by CBC design (`knowledge/backbone-ideas/cbc-design.md` §6, *CBC Framing*).
 
 ## 6. Open questions
@@ -88,3 +91,4 @@ A Backend Repo builds a running system, released in versions, so four records ho
 None is answered by the text above. Each is answered when work reaches it: its answer goes into the text above, and the question leaves this list.
 
 1. **How much a Backend Repo records:** how much a Backend Repo writes in its records against what it builds, and whether any record is held to a size. Its trigger: the first Backend Repo born from the Backend Kit reaches its look back, which measures it (`knowledge/problem-domain-ideas/cbc-backend-design/looking-back-in-cbc-backend-design.md` §4, *How the look back decides*).
+2. **Where the story of CBC design applied sits:** in the README, or in a doc of its own under `docs/` that the README links to. It goes wherever the README stays easier to read. Its trigger: the first Backend Repo's release, which writes the story.

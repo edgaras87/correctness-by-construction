@@ -268,15 +268,20 @@ Decisions:
    CBC design and its backend case, which the Agent Skills already
    carry; two texts, a short one for people and a full one for the
    agent, the second a copy of what the Agent Skills hold.
-2. **The reader gets the project's own story, in its `README.md`, and
-   no text on CBC design in general** (2026-12-04, the reviewer).
+2. **The reader gets the project's own story, read from its
+   `README.md`, and no text on CBC design in general** (2026-12-04,
+   the reviewer).
    `README.md` is true at every point, and grows as things become
    true. At birth it says what the repo is, and that its design comes
    first. After CBC Framing, its first paragraph states this system's
    Falsifiable Promise, as the delivered `README.md` already plans. At
-   Release, it tells how CBC design was applied here: the problem, what
-   must never happen, and which Structural Wall keeps each System
-   Guarantee, written from the records. A story written before then
+   Release, a stranger can read from it how CBC design was applied
+   here: the problem, what must never happen, and which Structural Wall
+   keeps each System Guarantee, written from the records. Whether that
+   story sits in `README.md` or in a doc of its own under `docs/` that
+   `README.md` links to is open: it goes wherever `README.md` stays
+   easier to read, decided at the first Backend Repo's Release (decision
+   4). A story written before then
    would be a guess, rewritten at each finding, and a second copy of
    what `docs/system/`, the ADRs and the devlog hold. A text on CBC
    design in general is written when its trigger comes: a real reader
@@ -309,13 +314,16 @@ Decisions:
 4. **The Release story is asked for by a rule in records, in CBC backend
    design, and the playbook's Release step follows it** (2026-12-04,
    the reviewer). The rule, beside the one on a clean machine: the
-   release Plan Step's Plan Step Gate holds "the README tells a stranger
-   how CBC design was applied here: the problem, what must never
-   happen, and which Structural Wall keeps each System Guarantee"
+   release Plan Step's Plan Step Gate holds "a stranger can read, from
+   the README, how CBC design was applied here: the problem, what must
+   never happen, and which Structural Wall keeps each System Guarantee"
    (`knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §5, *The other records*).
    The playbook's Release step adds the same item under *Known
-   already*. It states the result, never the form: the first Release
-   shows how the story is told. Rejected: the playbook line alone, a
+   already*. It states the result, never the form or the place: where
+   the story sits, in the README or in a doc of its own it links to,
+   is the records text's open question 2, its trigger the first
+   Backend Repo's Release. Rejected: the story fixed in the README now,
+   or in a doc of its own now, before any story shows its length; the playbook line alone, a
    rule with no home above it; a TODO item here, at `prepaid-balance`'s
    Release, which its agent never reads.
 
