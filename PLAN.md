@@ -141,8 +141,8 @@ work.
 ## Step: What a Backend Repo's reader gets in place of `concept/`  (the cover-new-work Agent Skill; the Foundation Check)    [~]
 
 Goal: what a Backend Repo's reader gets in place of `concept/` is decided on the reviewer's word, and the Backend Kit holds it, so the birth of `prepaid-balance` can resume.
-Now: stage 2, look for a home and choose the way, open again since
-decision 2 was reversed. Stage 1 is done.
+Now: stage 3, write: the ADR, the rule in records and the playbook
+line, `kit-files.md`, and the layers text. Stages 1 and 2 are done.
 Gate:
 
 **At the opening.**
@@ -248,6 +248,14 @@ are no longer delivered (decision 3).
 Plan Step does not decide it. The moved Idea "concept v2's release may
 carry it" is declined: no Backend Repo pins a concept version, and its
 reader is served by its own `README.md` (decision 2).
+The moved Ideas, each settled: an understanding text with no
+Instruction Text, and the layer 2 text shipped, by decision 2; whether
+`docs/concept/` is what its readers want, and when a project holds
+docs for them, by decisions 1 and 2; the chapters' Maintainer paths,
+by decision 3. The Idea that the same description be the context an
+Exploration Repo gets is declined, on the reviewer's word: there is no
+such description now. explore-project-idea's open point stays as it is
+(`.claude/understanding/change-knowledge/explore-project-idea.md` §7, *Open*, its first point).
 
 Decisions:
 1. **The reader is a person opening the Backend Repo** (2026-12-04,
