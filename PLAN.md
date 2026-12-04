@@ -240,10 +240,10 @@ working keep examples"; "Decide what becomes of releasing concept v2",
 its trigger fired 2026-12-03; "Number the concept chapters' sections".
 Each verdict, on the reviewer's word: "Number the concept chapters'
 sections" goes, since the chapters stay unchanged and no reader
-points into them (decision 3). "Decide whether the concept, the
-conventions and the ways of working keep examples" stays, its trigger
-unchanged: its Context no longer names the concept's chapters, which
-are no longer delivered (decision 3).
+points into them; the next Plan Step reads it back from git at
+`37bd7354^` if `concept/` stays (decision 3). "Decide whether the
+concept, the conventions and the ways of working keep examples"
+stays, its trigger and its lines as they stood before this Plan Step.
 "Decide what becomes of releasing concept v2" stays unchanged: this
 Plan Step does not decide it. The moved Idea "concept v2's release may
 carry it" is declined: no Backend Repo pins a concept version, and its
@@ -252,7 +252,7 @@ The moved Ideas, each settled: an understanding text with no
 Instruction Text, and the layer 2 text shipped, by decision 2; whether
 `docs/concept/` is what its readers want, and when a project holds
 docs for them, by decisions 1 and 2; the chapters' Maintainer paths,
-by decision 3. The Idea that the same description be the context an
+by one home, in CBC backend design, §3, which allows them. The Idea that the same description be the context an
 Exploration Repo gets is declined, on the reviewer's word: there is no
 such description now. explore-project-idea's open point stays as it is
 (`.claude/understanding/change-knowledge/explore-project-idea.md` §7, *Open*, its first point).
@@ -303,14 +303,18 @@ Decisions:
      are kept for the Maintainer Repo's work;
    - `concept/` kept, trimmed, still outside the layers, a copy of CBC
      design that already drifted once, at its §7.
-3. **`concept/` is no longer delivered, and stays here unchanged for a
-   while** (2026-12-04, the reviewer). Its rows leave `kit-files.md`.
-   The texts that say it stays shipped change. When it is deleted is
-   decided at its trigger: a few Backend Repos finished, and the
-   reviewer sees no more use for what it holds. Rejected: deleted now,
-   git keeping it at `71c1fcdc`; delivered as it stands, a copy of CBC
-   design already behind its homes, for a reader the project's own
-   `README.md` serves.
+3. **`concept/` is not the public story, and stays delivered as it is
+   until the next Plan Step decides it** (2026-12-04, the reviewer;
+   narrowed the same day). Whether the agent, the reviewer or a
+   developer needs it to understand how CBC design is applied is a
+   question of its own: the next Plan Step reads the CBC design Agent
+   Skills' understanding texts, how much the Backend Kit explains,
+   and how layers 1 and 2 serve them, and decides `concept/` there.
+   Its rows in `kit-files.md` and the lines that name it stay as they
+   are. Rejected: no longer delivered, decided here, kept in the
+   Maintainer Repo until a few Backend Repos finished (the decision as
+   first taken, the same day): the reader question does not decide
+   what the agent and developers need.
 4. **The Release story is asked for by a rule in records, in CBC backend
    design, and the playbook's Release step follows it** (2026-12-04,
    the reviewer). The rule, beside the one on a clean machine: the

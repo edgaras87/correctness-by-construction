@@ -593,7 +593,8 @@
       at birth, and its CBC Framing copied them in places (ADR-0061).
       The method's worked example, 328 lines in both the frame-the-system
       and the build-the-next-slice Agent Skills, is an order service that weighs "Orders are
-      never lost AND payment always completes"; the build-the-next-slice workflow, the playbook, `writing.md` and
+      never lost AND payment always completes"; the concept's
+      chapters, the build-the-next-slice workflow, the playbook, `writing.md` and
       the stack's references hold smaller ones. CBC Run 5,
       `event-tickets`, was born with all of them.
       Ideas:
