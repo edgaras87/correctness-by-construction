@@ -71,6 +71,34 @@
       Trigger: the next session, before the birth resumes.
       See: devlog 2026-12-04, the concept step closes.
 
+- [ ] Decide how the ADRs are kept, here and in a Backend Repo
+      (2026-12-04, the reviewer).
+      Context: `docs/adr/` holds 100 ADRs, about 90,000 words, by
+      `wc` on 2026-12-04; 11 have a status saying they were superseded
+      or changed in part. Records' test for an ADR is a question a later
+      reader would ask, not a size (`knowledge/backbone-ideas/records.md`
+      §5, *The decisions*), yet many of ours record how a text is
+      written, such as ADR-0099. The folder is its own index, with no
+      status beside each title. The agent here reads an ADR only when a
+      text cites it; a Backend Repo's first session reads every file,
+      its own ADRs among them.
+      The work, as a Plan Step: check how the ADRs are defined for
+      both repos, records, records in keeping knowledge and records in
+      CBC backend design, for mistakes and what needs improving; check
+      how the agents use them, and whether a lighter way serves them
+      better; and decide whether to shorten them, leave them as they
+      are, or another way.
+      Ideas:
+      - a higher bar: an ADR only for a choice a later reader would ask
+        about; a wording or form choice keeps its why in its rule's
+        understanding text.
+      - an index: number, title, and status, live or superseded by
+        which, so a reader or the agent skips the dead ones.
+      - a reversal inside one piece of work becomes a rejected option
+        of the one ADR it ends in, as ADR-0101 did.
+      Trigger: the Plan Step on whether `concept/` stays closes.
+      See: devlog 2026-12-04, the concept step closes.
+
 - [ ] Decide whether read-copy-changes, judge-copy-changes and
       deliver-the-kit-update keep `disable-model-invocation: true`
       (2026-12-04, the reviewer).
