@@ -34,7 +34,7 @@ Borrowed:
 
 ## 2. What it is for
 
-It gives an Exploration Repo the whole Backend Kit at one Kit Version. The files are committed on the repo's main above the brief, with agent files and project files in separate commits. The delivery is checked against the Backend Kit's list of its files. Then the Repo Register row is written, and the prompt for the first session is ready. It decides nothing that needs judgment.
+It gives an Exploration Repo the whole Backend Kit at one Kit Version. The files reach the repo's main above the brief, by fast-forward, with agent files and project files in separate commits. The delivery is checked against the Backend Kit's list of its files. Then the Repo Register row is written, and the prompt for the first session is ready. It decides nothing that needs judgment.
 
 It replaces the Pure Seed, `delivery/installs/pure-seed.md`, which birthed the CBC Runs. It takes the Pure Seed's steps, never its idea: the Pure Seed left main at a hygiene commit and the delivery on a branch never merged.
 
@@ -44,17 +44,21 @@ It replaces the Pure Seed, `delivery/installs/pure-seed.md`, which birthed the C
 2. **Every file from git at the Kit Version.** A Kit Version names a Maintainer Repo commit. A file read from the working tree could hold an edit not yet committed, and the Backend Repo would hold a file no Kit Version has.
 3. **Copied by the rows of the Backend Kit's list.** The list, `knowledge/adapted-cases/cbc-backend-design/kit-files.md`, is the one home of which files the Backend Kit holds and where each lands. The Pure Seed wrote its own copy lines, and its paths broke when the Backend Kit's folders moved (ADR-0096). A deliver-the-kit-update Kit Update reads the same list, so a Kit Copy arrives where its old one stands.
 4. **Byte for byte.** No Backend Kit file carries a *Decisions* footer, so nothing is stripped, and every Kit Copy can be checked by `cmp`.
-5. **Only three fills.** The birth date, the repo's name and the Plan Steps need no judgment. Every other placeholder is the Backend Repo's to fill. The repo's name also fills `PLAN.md`'s title, which the Pure Seed left.
-6. **Two commits, project paths first, the agent's files second.** An agent file never shares a commit with a project file. The Pure Seed's first commit mixed them, and CBC Runs 4, 5 and 6 each landed the delivery again, split by kind (CBC Run 6's reading, FINDING-8, `temp/reading-run-6-2026-11-26.md`). The second commit is the start, so the start holds every file as it arrived.
+5. **On a branch, committed as it arrived.** The delivery's first two commits hold every file byte for byte, nothing changed. So the check compares every file whole, and the history shows forever what arrived, apart from what the birth then wrote.
+6. **Two commits, project paths first, the agent's files second.** An agent file never shares a commit with a project file. The Pure Seed's first commit mixed them, and CBC Runs 4, 5 and 6 each landed the delivery again, split by kind (CBC Run 6's reading, FINDING-8, `temp/reading-run-6-2026-11-26.md`).
 7. **The check trusts nothing copied.** It reads the Backend Kit at the Kit Version again, and compares each file the delivery landed. A file the delivery missed shows as missing. The Pure Seed's check listed its files by hand, and left some out.
-8. **The register row after the check.** The row's *settled snapshot* is the start, the base of every Look for Lessons. So it is written only once the start is known good (Change knowledge, in keeping knowledge, §3.2, *Read Copy Changes*).
-9. **The prompt given in the session.** A reviewer's stop written only in a file is skipped by an agent pressed to finish (`knowledge/backbone-ideas/how-an-agent-works.md` §4, *The context window*). So the prompt names the reviewer. It says only what is true of the first session. What Step 0 must reach is the playbook's, filled into `PLAN.md`.
+8. **Only four fills, each a commit of its own.** The birth date, the repo's name, the Plan Steps and the list of Kit Copies need no judgment. Every other placeholder is the Backend Repo's to fill, in its Step 0. The repo's name also fills `PLAN.md`'s title, which the Pure Seed left. A fill touches only a file of the Backend Repo's own, or writes `.claude/kit-version.md`, so every Kit Copy stays as it arrived.
+9. **Main by fast-forward, every commit kept.** Main moves once, at the birth's end, on the human's word, and its history is never rewritten (Change knowledge, in keeping knowledge, §3, *How a change travels*). Its tip is the start: every Kit Copy as it arrived, with `.claude/kit-version.md`, which a Look for Lessons reads at the *settled snapshot* (§3.2 there, *Read Copy Changes*).
+10. **The register row after the check and the fast-forward.** The row's *settled snapshot* is the start, the base of every Look for Lessons. So it is written only once the start is known good, and on main.
+11. **The prompt given in the session.** A reviewer's stop written only in a file is skipped by an agent pressed to finish (`knowledge/backbone-ideas/how-an-agent-works.md` §4, *The context window*). So the prompt names the reviewer. It says only what is true of the first session. What Step 0 must reach is the playbook's, filled into `PLAN.md`.
 
 ## 4. The ways weighed
 
 Each decided on the reviewer's word, in `PLAN.md`'s Plan Step "The birth of `prepaid-balance`", its decisions:
 
-- **A birth branch holding the start,** Step 0 worked above it, main moved at Step 0's close. Main would move only at a gate, but the brief already moved main with none, and Step 0's branch would hold a commit made before Step 0 opened. The start goes on main (decision 2).
+- **The start straight on main,** the delivery and its fills in the same two commits. Chosen first, then changed at the Agent Skill's first run: no commit showed the delivery as it arrived, and the check had to allow the filled lines (decision 2).
+- **Main taking the birth branch squashed,** into one commit or a few, as main took the brief. The commits as arrived would live only on a local branch, and the birth's few commits hold nothing to clean (decision 2).
+- **A birth branch holding the start, with Step 0 worked above it,** main moved at Step 0's close. Step 0's branch would hold a commit made before Step 0 opened. The birth branch ends before Step 0 (decision 2).
 - **A second Agent Skill that checks,** apart from the one that delivers (`temp/common-ground/between-repos-simulation.md` §5.1, step 2). It guards against a mistake in the delivering steps, but would read the same list, a second text with no source of its own (decision 7).
 - **Shell blocks to paste,** as the Pure Seed has. Their hand-written paths broke at ADR-0096, and they are code in a repo of documents only. **A script file** in the Agent Skill's folder is a new kind of file nothing yet needs (decision 8).
 - **The prompt as a Backend Kit file,** delivered, so the Backend Repo could change it and offer the change back (`temp/common-ground/between-repos-simulation.md` §5.1, step 3). A file and a row for a text used once per repo (decision 9).
