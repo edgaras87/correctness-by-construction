@@ -40,10 +40,10 @@ Borrowed:
 Every file comes from the Maintainer Repo at the Kit Version, never from its working tree: `git show <Kit Version>:<file here>`.
 
 1. **Cut `birth`** from the Exploration Repo's main.
-2. **Copy by the rows** of `knowledge/adapted-cases/cbc-backend-design/kit-files.md`. Each row marked Kit Copy or the Backend Repo's own lands at the path its row gives, byte for byte. Two rows are not copied: the three hygiene files, already on main; and the playbook, whose Plan Steps are filled in at Stage 4.
+2. **Copy by the rows** of `knowledge/adapted-cases/cbc-backend-design/kit-files.md`. Each row marked Kit Copy or the Backend Repo's own lands at the path its row gives, byte for byte. Four rows are not copied: the three hygiene files, already on main; and the playbook, whose Plan Steps are filled in at Stage 4.
 3. **Commit it as it arrived,** nothing changed, on the human's word, in two commits, project paths first:
-   - `chore: birth — the Backend Kit's records and concept, Kit Version <short hash>`, every path outside `.claude/`;
-   - `chore(agent): birth — the Backend Kit's agent files, Kit Version <short hash>`, everything under `.claude/`.
+   - `chore: birth — records and concept, Kit Version <short hash>`, every path outside `.claude/`;
+   - `chore(agent): birth — agent files, Kit Version <short hash>`, everything under `.claude/`.
 
 ## Stage 3 — check the delivery
 
