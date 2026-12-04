@@ -52,7 +52,7 @@ A Backend Repo is born with its agent files from the Backend Kit. Two kinds come
 
 A Backend Repo's Entry File sits in the agent's folder, with its other agent files, so every agent file sits in one place.
 
-It is born with what the repo is, the Records Table and one Local Rule, under *Local rules*. Its *How to work here* heading arrives with its first line. Both headings are spelled so in every Backend Repo, so that two Backend Repos read alike. The born Entry File holds the three tests in a comment (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+It is born with what the repo is, the Records Table and its *Local rules* heading, with no Local Rule yet. Its *How to work here* heading arrives with its first line. Both headings are spelled so in every Backend Repo, so that two Backend Repos read alike. The born Entry File holds the three tests in a comment (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
 
 It is read again at the retrospective's close: every line passes the three tests again, or leaves. The Decisions Log's entries are read again then too.
 

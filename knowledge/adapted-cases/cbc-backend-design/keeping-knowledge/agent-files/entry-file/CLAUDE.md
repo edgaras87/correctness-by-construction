@@ -2,11 +2,11 @@
 
 A backend service to be built by correctness-by-construction. Its
 design is derived from one Falsifiable Promise: what must never
-happen first, features last. The problem arrives with the Project
-Brief.
+happen first, features last. The Project Brief, `BRIEF.md`, names
+the problem.
 
 <!-- This paragraph states only what never changes: the method,
-     the problem once the Project Brief names it, its CBC Framing
+     the problem the Project Brief names, its CBC Framing
      date. No current state. A state clause is true at one time, and
      stales at every Plan Step's close. Where the project stands is
      PLAN's, by the records table. -->
@@ -69,5 +69,3 @@ are in `.claude/defined-terms.md`; this Backend Repo's own are
      backend design, kept in the Maintainer Repo. -->
 
 ## Local rules
-
-- Nothing before the Project Brief names the problem.

@@ -4,11 +4,11 @@ A backend built by [correctness-by-construction](docs/concept/).
 Its design is derived from one Falsifiable Promise, by asking what
 must never happen before what it should do. Every invariant is held
 by a Structural Wall, and an Evidence Test that creates its
-adversity proves the Structural Wall. The problem is not yet chosen. It arrives
-with the Project Brief that opens CBC Framing, and this paragraph
+adversity proves the Structural Wall. The Project Brief, [BRIEF.md](BRIEF.md), names
+the problem. CBC Framing opens on it, and this paragraph
 is then derived again from the CBC Framing Intent
 ([PLAN.md](PLAN.md), Step 1). Until then the repository holds the
-method, the plan and the records, and no code.
+brief, the method, the plan and the records, and no code.
 
 The method: [docs/concept/](docs/concept/), a pinned copy of the
 concept; start with [00-cbc.md](docs/concept/00-cbc.md).
