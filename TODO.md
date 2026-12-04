@@ -34,6 +34,43 @@
 
 ## Next (each due at its trigger)
 
+- [ ] Decide whether `concept/` stays, for the agent, the reviewer and
+      developers (2026-12-04, the reviewer).
+      Context: the Plan Step on what a Backend Repo's reader gets in
+      place of `concept/` found that it is not the public story: the
+      reader gets the project's own story, at Release (`PLAN.md`, that
+      Plan Step, decisions 2 and 3). Whether the agent, the reviewer or
+      a developer needs `concept/` to understand how CBC design is
+      applied is open. Until it is decided, `concept/` stays delivered
+      as it is: five Kit Copy rows in
+      `knowledge/adapted-cases/cbc-backend-design/kit-files.md`, and 9
+      lines in 6 shipped files that name it, by `git grep` on
+      2026-12-04. The birth of `prepaid-balance` waits for it.
+      The work, as a Plan Step: read the understanding texts of the CBC
+      design Agent Skills; check how much the Backend Kit explains their
+      instructions, and how much of `concept/` they still need; look at
+      how layer 1, CBC design, and layer 2, its backend case, serve them.
+      Its Plan Step Gate takes three items moved from that Plan Step
+      when its decision 3 was narrowed:
+      - `kit-files.md` lists what is delivered for `concept/`'s readers,
+        or no row for it;
+      - no Backend Kit file points at a text the Backend Kit does not
+        deliver;
+      - no fact or step of the methods is lost: each one `concept/`
+        holds is in CBC design, in its backend case, in an Adapted Case,
+        or in what is delivered.
+      Ideas:
+      - when `concept/` leaves, it is deleted when a few Backend Repos
+        have finished and the reviewer sees no more use for what it
+        holds (that Plan Step's decision 3 as first taken).
+      - "Number the concept chapters' sections", removed 2026-12-04,
+        comes back from git at `37bd7354^` if `concept/` stays.
+      - deliver-the-kit-update says nothing of a Kit Copy whose row
+        leaves `kit-files.md`: the Backend Repo keeps the old file
+        (the Foundation Check of 2026-12-04, on `kit-files.md`).
+      Trigger: the next session, before the birth resumes.
+      See: devlog 2026-12-04, the concept step closes.
+
 - [ ] Decide whether read-copy-changes, judge-copy-changes and
       deliver-the-kit-update keep `disable-model-invocation: true`
       (2026-12-04, the reviewer).

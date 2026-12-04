@@ -158,24 +158,24 @@ Gate:
 **The Plan Step's own items.**
 
 - [ ] An ADR records what a Backend Repo's reader gets: who the reader
-      is, what the reader gets and when, and what becomes of `concept/`. Each way not chosen is written with
+      is, what the reader gets and when, and that `concept/` is not the
+      public story. Each way not chosen is written with
       its reason.
 - [ ] The layers text says what was decided: its §3, the Backend Kit's
       item 5, and its §5, question 2, answered or narrowed to what stays
       open, with its trigger
       (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`).
-- [ ] `knowledge/adapted-cases/cbc-backend-design/kit-files.md` holds
-      no row for `concept/`.
-- [ ] No Backend Kit file points at a text the Backend Kit does not
-      deliver. The 9 lines in 6 shipped files that name `concept/`,
-      by `git grep` on 2026-12-04, are each changed, still true, or gone.
-- [ ] No fact or step of the methods is lost: each one `concept/` holds
-      is in CBC design, in CBC design in CBC backend design, in an
-      Adapted Case, or in what the reader gets.
+- [ ] The release Plan Step asks for the story of CBC design applied:
+      its rule in records, in CBC backend design, its open question on
+      where the story sits, and the playbook's Release step following it.
 - [ ] Each Idea moved here from the TODO item, and each added at the
       opening, is in a decision, in a text, or a TODO item.
 - [ ] The birth Plan Step's Notes say what this Plan Step changed for
-      it: each of its stages whose input changed, which runs again.
+      it, and that it waits for the Plan Step on whether `concept/`
+      stays.
+- [ ] That Plan Step is a TODO item, holding the three Plan Step Gate
+      items moved there from here on 2026-12-04, when decision 3 was
+      narrowed.
 
 **Known already,** from the cover-new-work Agent Skill's *Gates*, missed
 by the items above:
@@ -227,12 +227,10 @@ Stages:
    at a time. Among them: who the reader is; what the reader gets, its
    form and its layer; whether a Backend Repo may change it; what
    becomes of `concept/`.
-3. **Write:** the ADR, what the reader gets, `kit-files.md`, and the
-   layers text. The Foundation Check runs.
-4. **Pointers:** the shipped lines that name `concept/`. The Foundation
-   Check runs.
-5. **Close,** and the birth Plan Step's Notes say which of its stages
-   run again.
+3. **Write:** the ADR, the Release story's rule, and the layers text.
+   The Foundation Check runs.
+4. **Close,** and the birth Plan Step's Notes say it waits for the
+   Plan Step on whether `concept/` stays.
 
 Related TODO items, read at stage 2 for whether this Plan Step decides
 them: "Decide whether the concept, the conventions and the ways of
