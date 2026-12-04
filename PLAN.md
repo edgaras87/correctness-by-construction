@@ -138,77 +138,77 @@ work.
 
 ---
 
-## Step: What a Backend Repo's reader gets in place of `concept/`  (the cover-new-work Agent Skill; the Foundation Check)    [~]
+## Step: What a Backend Repo's reader gets in place of `concept/`  (the cover-new-work Agent Skill; the Foundation Check)    [x] 2026-12-04
 
-Goal: what a Backend Repo's reader gets in place of `concept/` is decided on the reviewer's word, and the Backend Kit holds it, so the birth of `prepaid-balance` can resume.
-Now: stage 3, write: the ADR, the rule in records and the playbook
-line, `kit-files.md`, and the layers text. Stages 1 and 2 are done.
+Goal: what a Backend Repo's reader gets in place of `concept/` is decided on the reviewer's word, and the Backend Kit holds it, so the Plan Step on whether `concept/` stays can open.
+Now: stage 4, close: every Plan Step Gate item ticked, main to take
+the branch. Stages 1 to 3 are done.
 Gate:
 
 **At the opening.**
 
-- [ ] The Plan Step's branch `concept-reader-2026-12-04` is cut from main,
+- [x] The Plan Step's branch `concept-reader-2026-12-04` is cut from main,
       and nothing of the Plan Step was done on main.
-- [ ] This Plan Step Gate was written before the work started.
-- [ ] How the Plan Step's work is done is known: no text covers deciding
+- [x] This Plan Step Gate was written before the work started.
+- [x] How the Plan Step's work is done is known: no text covers deciding
       a Backend Repo's reader text, so the cover-new-work Agent Skill
       covers it; the Foundation Check runs on each text others stand on
       that changes; the stages below.
 
 **The Plan Step's own items.**
 
-- [ ] An ADR records what a Backend Repo's reader gets: who the reader
+- [x] An ADR records what a Backend Repo's reader gets: who the reader
       is, what the reader gets and when, and that `concept/` is not the
       public story. Each way not chosen is written with
       its reason.
-- [ ] The layers text says what was decided: its §3, the Backend Kit's
+- [x] The layers text says what was decided: its §3, the Backend Kit's
       item 5, and its §5, question 2, answered or narrowed to what stays
       open, with its trigger
       (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`).
-- [ ] The release Plan Step asks for the story of CBC design applied:
+- [x] The release Plan Step asks for the story of CBC design applied:
       its rule in records, in CBC backend design, its open question on
       where the story sits, and the playbook's Release step following it.
-- [ ] Each Idea moved here from the TODO item, and each added at the
+- [x] Each Idea moved here from the TODO item, and each added at the
       opening, is in a decision, in a text, or a TODO item.
-- [ ] The birth Plan Step's Notes say what this Plan Step changed for
+- [x] The birth Plan Step's Notes say what this Plan Step changed for
       it, and that it waits for the Plan Step on whether `concept/`
       stays.
-- [ ] That Plan Step is a TODO item, holding the three Plan Step Gate
+- [x] That Plan Step is a TODO item, holding the three Plan Step Gate
       items moved there from here on 2026-12-04, when decision 3 was
       narrowed.
 
 **Known already,** from the cover-new-work Agent Skill's *Gates*, missed
 by the items above:
 
-- [ ] No text here covered the work before the new one was written,
+- [x] No text here covered the work before the new one was written,
       or the gap was changed where it was.
-- [ ] Each new Adapted Understanding Text says what the work is for,
+- [x] Each new Adapted Understanding Text says what the work is for,
       the ways weighed, and what is not known yet.
-- [ ] Each change the work forced on the new texts is a commit of its
+- [x] Each change the work forced on the new texts is a commit of its
       own, its body saying what the work taught.
 
 **At the close.**
 
-- [ ] Every link and path in the records resolves.
-- [ ] Every ADR a record cites exists.
-- [ ] Each pair of copies agrees, such as the worked example in the
+- [x] Every link and path in the records resolves.
+- [x] Every ADR a record cites exists.
+- [x] Each pair of copies agrees, such as the worked example in the
       frame-the-system Agent Skill and in the build-the-next-slice Agent Skill.
-- [ ] No line of Living Text in a record the Plan Step touched, or one that
+- [x] No line of Living Text in a record the Plan Step touched, or one that
       mentions its subject, still says "now", "today" or "not yet"
       about something the Plan Step changed.
-- [ ] New and changed text meets `.claude/rules/writing.md`.
-- [ ] Every commit on `concept-reader-2026-12-04` follows the commit-messages Agent Skill.
+- [x] New and changed text meets `.claude/rules/writing.md`.
+- [x] Every commit on `concept-reader-2026-12-04` follows the commit-messages Agent Skill.
       Its subjects are counted by script: one up to 70 characters
       passes, and one past 70 is the reviewer's to keep or rewrite
       (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
-- [ ] No commit straddles agent and project paths
+- [x] No commit straddles agent and project paths
       (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
-- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+- [x] Each fact under the Notes' "Noticed for other ideas" is placed,
       or goes to TODO
       (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
-- [ ] The Plan Step's lessons are written back where they came from:
+- [x] The Plan Step's lessons are written back where they came from:
       the ideas under `knowledge/`, the Backend Kit, the concept.
-- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+- [x] `CLAUDE.md` read top to bottom; each line still passes its
       three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
 
 Notes: opened 2026-12-04, on the reviewer's word, from TODO's "Decide
@@ -384,7 +384,7 @@ More Ideas, added at the opening:
 
 ---
 
-## Step: The birth of `prepaid-balance`  (the cover-new-work Agent Skill; the Foundation Check)    [!] stopped: the Plan Step on what a Backend Repo's reader gets in place of `concept/` (devlog 2026-12-04, the birth stops for the concept)
+## Step: The birth of `prepaid-balance`  (the cover-new-work Agent Skill; the Foundation Check)    [!] stopped: the Plan Step on whether `concept/` stays (devlog 2026-12-04, the birth stops for the concept; devlog 2026-12-04, the concept step closes)
 
 Goal: `prepaid-balance` is a Backend Repo, born from the Backend Kit at one Kit Version by a birth Agent Skill of our own, which takes the place of `delivery/installs/pure-seed.md`.
 Now: stage 3, write and birth: the Agent Skill's Stage 4, fill 1, next. Stages 1, 1b and 2 are done.
@@ -462,6 +462,16 @@ Notes: opened 2026-12-03, on the reviewer's word, from TODO's "Write the
 birth Agent Skill while the first Backend Repo is born"; its trigger fired
 at the rewrite's close. `prepaid-balance` is worked by hand (devlog
 2026-12-03, evening).
+Stopped 2026-12-04 for the Plan Step on what a Backend Repo's reader
+gets in place of `concept/`, which closed with ADR-0101: the reader
+gets the project's own story, and `concept/` stays delivered as it is.
+Nothing it changed reaches this Plan Step's stages yet. It waits now
+for the Plan Step on whether `concept/` stays (`TODO.md`, first under
+*Next*). When that closes, this branch is fast-forwarded to main;
+stage 3 runs again from the Agent Skill's Stage 2 at a new Kit
+Version, and whether `birth` in `prepaid-balance` is cut again is
+decided then. The birth Agent Skill's first subject, "records and
+concept", changes if `concept/` leaves.
 
 Stages, from the cover-new-work Agent Skill and the TODO item:
 1. **Decide,** each on the reviewer's word, one at a time:
