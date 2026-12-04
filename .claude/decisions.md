@@ -1378,3 +1378,17 @@
   Instruction Text carrying one again. One home already says a text
   names what it stands on, and whether a field comes back is TODO's
   item on the checks after the rewrite.
+
+- 2026-12-04 The birth-a-backend-repo Agent Skill is added, this
+  repo's own Adapted Case for making a birth, with
+  `disable-model-invocation: true`. explore-project-idea carried the
+  flag already, with no entry; this one covers both. Only the
+  reviewer starts either, by its name: each writes into a repo other
+  than this one, and its moment is the reviewer's word. The flag
+  stays once a Backend Repo exists, unlike the three of 2026-11-26.
+  Why: the Plan Step "The birth of `prepaid-balance`", its decisions 2
+  and 6 to 9, for the Agent Skill; the reviewer, 2026-12-04, for the
+  flag.
+  Rejected: the flag dropped, the agent starting either when the
+  reviewer's words fit its description, so a repo made or a birth
+  begun on a guess.
