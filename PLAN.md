@@ -138,6 +138,162 @@ work.
 
 ---
 
+## Step: What a Backend Repo's reader gets in place of `concept/`  (the cover-new-work Agent Skill; the Foundation Check)    [~]
+
+Goal: what a Backend Repo's reader gets in place of `concept/` is decided on the reviewer's word, and the Backend Kit holds it, so the birth of `prepaid-balance` can resume.
+Now: stage 1, read.
+Gate:
+
+**At the opening.**
+
+- [ ] The Plan Step's branch `concept-reader-2026-12-04` is cut from main,
+      and nothing of the Plan Step was done on main.
+- [ ] This Plan Step Gate was written before the work started.
+- [ ] How the Plan Step's work is done is known: no text covers deciding
+      a Backend Repo's reader text, so the cover-new-work Agent Skill
+      covers it; the Foundation Check runs on each text others stand on
+      that changes; the stages below.
+
+**The Plan Step's own items.**
+
+- [ ] An ADR records what a Backend Repo's reader gets: who the reader
+      is, its form and its layer, whether a Backend Repo may change it,
+      and what becomes of `concept/`. Each way not chosen is written with
+      its reason.
+- [ ] The layers text says what was decided: its §3, the Backend Kit's
+      item 5, and its §5, question 2, answered or narrowed to what stays
+      open, with its trigger
+      (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`).
+- [ ] `knowledge/adapted-cases/cbc-backend-design/kit-files.md` lists
+      what the Backend Kit delivers for the reader, each row with its
+      landing path and kind, and its §2 holds no row for `concept/`
+      that the decision moved or ended.
+- [ ] No Backend Kit file points at a text the Backend Kit does not
+      deliver. The 9 lines in 6 shipped files that name `concept/`,
+      by `git grep` on 2026-12-04, are each changed, still true, or gone.
+- [ ] No text the Backend Kit delivers names a path of the Maintainer
+      Repo, which a Backend Repo cannot open.
+- [ ] No fact or step of the methods is lost: each one `concept/` holds
+      is in CBC design, in CBC design in CBC backend design, in an
+      Adapted Case, or in what the reader gets.
+- [ ] Each Idea moved here from the TODO item, and each added at the
+      opening, is in a decision, in a text, or a TODO item.
+- [ ] The birth Plan Step's Notes say what this Plan Step changed for
+      it: each of its stages whose input changed, which runs again.
+
+**Known already,** from the cover-new-work Agent Skill's *Gates*, missed
+by the items above:
+
+- [ ] No text here covered the work before the new one was written,
+      or the gap was changed where it was.
+- [ ] Each new Adapted Understanding Text says what the work is for,
+      the ways weighed, and what is not known yet.
+- [ ] Each change the work forced on the new texts is a commit of its
+      own, its body saying what the work taught.
+
+**At the close.**
+
+- [ ] Every link and path in the records resolves.
+- [ ] Every ADR a record cites exists.
+- [ ] Each pair of copies agrees, such as the worked example in the
+      frame-the-system Agent Skill and in the build-the-next-slice Agent Skill.
+- [ ] No line of Living Text in a record the Plan Step touched, or one that
+      mentions its subject, still says "now", "today" or "not yet"
+      about something the Plan Step changed.
+- [ ] New and changed text meets `.claude/rules/writing.md`.
+- [ ] Every commit on `concept-reader-2026-12-04` follows the commit-messages Agent Skill.
+      Its subjects are counted by script: one up to 70 characters
+      passes, and one past 70 is the reviewer's to keep or rewrite
+      (`knowledge/backbone-ideas/commit-messages.md` §3, *The subject*).
+- [ ] No commit straddles agent and project paths
+      (`knowledge/backbone-ideas/commit-messages.md` §4, *What shares a commit*).
+- [ ] Each fact under the Notes' "Noticed for other ideas" is placed,
+      or goes to TODO
+      (`knowledge/problem-domain-ideas/keeping-knowledge/records-in-keeping-knowledge.md` §3, *The plan*).
+- [ ] The Plan Step's lessons are written back where they came from:
+      the ideas under `knowledge/`, the Backend Kit, the concept.
+- [ ] `CLAUDE.md` read top to bottom; each line still passes its
+      three tests, or leaves (`knowledge/backbone-ideas/agent-files.md` §5, *How the Entry File is written*).
+
+Notes: opened 2026-12-04, on the reviewer's word, from TODO's "Decide
+what a Backend Repo's reader gets in place of `concept/`". It stops the
+birth of `prepaid-balance`, which comes after it (devlog 2026-12-04,
+the birth stops for the concept).
+
+Stages:
+1. **Read,** before anything is weighed: the five chapters of
+   `concept/`; CBC design and CBC design in CBC backend design, the
+   texts written from it; the layers text, §3's item 5 and §5's
+   question 2; `TODO-CONVERSATION-MEMORY.md` §33; the 9 shipped lines
+   that name `concept/`.
+2. **Look for a home and choose the way:** the cover-new-work Agent
+   Skill's Stages 0 and 1, each decision on the reviewer's word, one
+   at a time. Among them: who the reader is; what the reader gets, its
+   form and its layer; whether a Backend Repo may change it; what
+   becomes of `concept/`.
+3. **Write:** the ADR, what the reader gets, its rows in `kit-files.md`,
+   and the layers text. The Foundation Check runs.
+4. **Pointers:** the shipped lines that name `concept/`, and any path
+   of the Maintainer Repo in a delivered text. The Foundation Check runs.
+5. **Close,** and the birth Plan Step's Notes say which of its stages
+   run again.
+
+Related TODO items, read at stage 2 for whether this Plan Step decides
+them: "Decide whether the concept, the conventions and the ways of
+working keep examples"; "Decide what becomes of releasing concept v2",
+its trigger fired 2026-12-03; "Number the concept chapters' sections".
+
+From the TODO item, the reviewer's of 2026-11-08, narrowed 2026-11-30, moved here at the opening, its lines as they stood, and two Ideas added at the opening, dated:
+
+Context: the concept itself is split, into CBC design and its
+backend case, and the five CBC Agent Skills are moved into
+layer 3, each standing on the backend case (2026-11-29 and
+2026-11-30, their Plan Steps). `concept/` stays shipped, kept as
+the two texts were written from it, and changes only when a term
+it uses changes in them (2026-12-01, the reviewer): the birth
+copies it to `docs/concept/`, and 43 lines in 13 shipped files
+name it, by `git grep` on 2026-11-30. A Backend Repo meets it
+first, and its run judges how CBC design is told to its
+readers. Whether it is retired is decided here
+(`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
+§3, *The layers*, the Backend Kit's item 5). No fact or step of
+the methods may be lost.
+Ideas:
+- what takes its place may be the case the layers leave open:
+  an understanding text with no Instruction Text, such as the
+  description of CBC system design for a Backend Repo's readers
+  (the stack Plan Step, decision 6);
+- it may be the same text as CBC design, in CBC backend design,
+  the layer 2 Problem Domain Idea, shipped to the reader
+  (2026-12-01, the reviewer);
+- concept v2's release may carry it, since every CBC Run pins a
+  concept version;
+- the same description may be the context an Exploration Repo
+  gets delivered, when its project idea is to be built by CBC
+  design, so exploring can run there in isolation (2026-11-30,
+  the reviewer;
+  `.claude/understanding/change-knowledge/explore-project-idea.md` §7, *Open*,
+  its first point).
+Trigger: the first Backend Repo's run shows how its readers take
+`docs/concept/`. The layers' question 2, what the Backend Kit
+holds, is answered from it
+(`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`
+§5, *Open questions*) (2026-12-01, the reviewer).
+See: devlog 2026-11-08, CBC design beyond backends; devlog
+2026-11-29, the concept split; `TODO-CONVERSATION-MEMORY.md`
+§33, *CBC design beyond backends*.
+More Ideas, added at the opening:
+- whether `docs/concept/` is what we want as a doc for its readers; when a
+  project holds docs for readers other than its developers and its
+  agent, from the start or at a Release; and how to place one whose
+  form is not known yet (2026-12-04, the reviewer).
+- each of the five chapters opens with a comment naming Maintainer Repo
+  paths, `knowledge/backbone-ideas/cbc-design.md` and its backend case,
+  which a Backend Repo cannot open. The Backend Kit's other files name
+  such a text without its path (2026-12-04, the birth's first run).
+
+---
+
 ## Step: The birth of `prepaid-balance`  (the cover-new-work Agent Skill; the Foundation Check)    [!] stopped: the Plan Step on what a Backend Repo's reader gets in place of `concept/` (devlog 2026-12-04, the birth stops for the concept)
 
 Goal: `prepaid-balance` is a Backend Repo, born from the Backend Kit at one Kit Version by a birth Agent Skill of our own, which takes the place of `delivery/installs/pure-seed.md`.
