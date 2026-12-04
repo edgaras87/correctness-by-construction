@@ -26,7 +26,7 @@
      changed the work. It goes in the commit that works its item;
      the file stays, empty or not.
 
-     Last touched: 2026-12-03.
+     Last touched: 2026-12-04.
      Why the form is as it is: (.claude/understanding/records/conversation-memory.md). -->
 
 # TODO's Conversation Memory
@@ -1453,3 +1453,47 @@ Then: "so i thinking to explore first from this repo and have idea for later to 
 #### What the reviewer took
 
 The first exploring runs from this repo; isolation later, its context open (`c6e91163`, `5cf9b26e`). What the context may be: the reader text of section 33's items (`70e94866`).
+
+## 40. Whether concept/ stays
+
+Item: "Decide whether `concept/` stays, for the agent, the reviewer and developers".
+
+### 2026-12-04
+
+#### What the reviewer said
+
+At the birth's first run, of the delivered `docs/concept/`: "we may be not on same page. [...] I was thinking that its readers doc. i was thinking that we placed our concept into 4 layers where we deliver kit with adapted cases, where each has its instructions and understanding text for them. so what is here happening? does backend repo agent also needs that concept to use its skills or what?"
+
+Of the agent's first draft of a general reader's text: "it is completly unreadable. i want it to be like manual or like description , that persone could understand what is cbc desing we are using. now u cant understnand nothing. its just references"
+
+Of the second draft, a story told on one example: "now its better, but it sounds like whats must be writen after this `prepaid balance` is finished, as it tells story  of applied cbc desing to problem we solving. And it is correct and maybe be that this is how it will look in the end. but question then comes, do i need at all sep doc that explain problem agnostic what is cbc design? what use of it will be if we do? lets consider this, when this doc would be required"
+
+At the Foundation Check on removing `concept/`'s rows: "so here is how i think and see this. we stop birth plan step to open this plan step for deciding what to do with `concept/` . I was thinking about `concept/` as public story about cbc desing. we came up with conclusion that for public reader we dont need general concept about cbc desing. we may need story told where this cbc desing was applied to problem we dealing, but this is only in release and is as open question. so now i still have this question which i want to consider as new plan step where we look if we still want to keep `concept/` for agent, myself or other devs to understand how to apply cbc desing. in that new next plan step i want to look again into cbc design skills we will use , more specific their understanding texts. i want to check how much backend kit explains their instructions, how  much `concept/` we need, and how layer 2 or layer 1 here is working. what u think on this?"
+
+#### What the reviewer said, edited
+
+"We may not be on the same page. I thought it was a doc for readers. I thought we had placed our concept into the four layers, where we deliver the kit as Adapted Cases, each with its instructions and an understanding text for them. So what is happening here? Does the Backend Repo's agent also need that concept to use its Agent Skills?"
+
+"It is completely unreadable. I want it to be like a manual or a description, so a person could understand what the CBC design we use is. Now you can't understand anything. It's just references."
+
+"Now it's better, but it sounds like what must be written after `prepaid-balance` is finished, since it tells the story of CBC design applied to the problem we are solving. It is correct, and maybe this is how it will look in the end. But then the question comes: do I need a separate doc at all that explains, problem-agnostic, what CBC design is? What use would it be? Let's consider when such a doc would be needed."
+
+"Here is how I see it. We stopped the birth Plan Step to open this one, to decide what to do with `concept/`. I thought of `concept/` as the public story of CBC design. We concluded that a public reader needs no general text on CBC design. A story of CBC design applied to our problem may be needed, but only at Release, and as an open question. So I still have a question, which I want as a new Plan Step: do we keep `concept/` for the agent, for me, or for other developers, to understand how to apply CBC design? In that Plan Step I want to look again at the CBC design Agent Skills we will use, more specifically their understanding texts. I want to check how much the Backend Kit explains their instructions, how much of `concept/` we need, and how layer 2 and layer 1 work here. What do you think?"
+
+#### What the reviewer asked, as the agent would ask it
+
+1. Is `concept/` a text for a Backend Repo's readers, and does the Backend Repo's agent need it to use its Agent Skills?
+2. Is a problem-agnostic text on CBC design needed at all, and when would one be?
+3. Once `concept/` is not the public story, does the agent, the reviewer or a developer still need it, judged from the CBC design Agent Skills' understanding texts and the layers under them?
+
+#### What the agent added
+
+- **The agent's first reading,** corrected: `docs/concept/` is a working text for the agent and developers. The layers text named it a description for the Backend Repo's readers.
+- **The agent's Agent Skills carry the method,** so the agent does not need `concept/` to work. The Entry File tells it to read `docs/concept/00-cbc.md` first, and every file is read at Step 0.
+- **No reader needs a general text now:** the reviewer knows CBC design, the agent works by its Agent Skills, and a developer reading the records finds each Defined Term in the Backend Kit's Defined Terms and sees it on the project's own case. A general text's trigger: a real reader the project's records cannot serve, such as a person joining before CBC Framing closes.
+- **Decision 3 first removed `concept/` from the delivery** on the reader question alone. The reader question does not decide what the agent and developers need, so the removal was held back, and `kit-files.md` kept its five rows.
+- **What a removal would touch,** by `git grep` on 2026-12-04: 52 lines in 16 files outside history name `concept/`, 9 of them in 6 shipped files. deliver-the-kit-update says nothing of a Kit Copy whose row leaves `kit-files.md`.
+
+#### What the reviewer took
+
+The reader gets the project's own story, at Release, its place open (ADR-0101). `concept/` is not the public story, stays delivered as it is, and the question of whether it stays becomes this item, worked as the next Plan Step before the birth resumes (`5633a1ae`, `84a8e5fa`).

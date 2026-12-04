@@ -69,7 +69,8 @@
         leaves `kit-files.md`: the Backend Repo keeps the old file
         (the Foundation Check of 2026-12-04, on `kit-files.md`).
       Trigger: the next session, before the birth resumes.
-      See: devlog 2026-12-04, the concept step closes.
+      See: devlog 2026-12-04, the concept step closes;
+      `TODO-CONVERSATION-MEMORY.md` §40, *Whether concept/ stays*.
 
 - [ ] Decide how the ADRs are kept, here and in a Backend Repo
       (2026-12-04, the reviewer).
