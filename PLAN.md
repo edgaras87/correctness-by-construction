@@ -298,6 +298,18 @@ Decisions:
    git keeping it at `71c1fcdc`; delivered as it stands, a copy of CBC
    design already behind its homes, for a reader the project's own
    `README.md` serves.
+4. **The Release story is asked for by a rule in records, in CBC backend
+   design, and the playbook's Release step follows it** (2026-12-04,
+   the reviewer). The rule, beside the one on a clean machine: the
+   release Plan Step's Plan Step Gate holds "the README tells a stranger
+   how CBC design was applied here: the problem, what must never
+   happen, and which Structural Wall keeps each System Guarantee"
+   (`knowledge/problem-domain-ideas/cbc-backend-design/records-in-cbc-backend-design.md` §5, *The other records*).
+   The playbook's Release step adds the same item under *Known
+   already*. It states the result, never the form: the first Release
+   shows how the story is told. Rejected: the playbook line alone, a
+   rule with no home above it; a TODO item here, at `prepaid-balance`'s
+   Release, which its agent never reads.
 
 From the TODO item, the reviewer's of 2026-11-08, narrowed 2026-11-30, moved here at the opening, its lines as they stood, and two Ideas added at the opening, dated:
 
