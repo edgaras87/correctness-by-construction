@@ -171,8 +171,10 @@ Gate:
 - [ ] No Backend Kit file points at a text the Backend Kit does not
       deliver. The 9 lines in 6 shipped files that name `concept/`,
       by `git grep` on 2026-12-04, are each changed, still true, or gone.
-- [ ] No text the Backend Kit delivers names a path of the Maintainer
-      Repo, which a Backend Repo cannot open.
+- [ ] The reader's text says all its reader needs on its own. A path
+      into the Maintainer Repo, such as in its header, serves only the
+      Maintainer Repo
+      (`knowledge/problem-domain-ideas/cbc-backend-design/one-home-in-cbc-backend-design.md` §3, *What a Backend Repo may cite*).
 - [ ] No fact or step of the methods is lost: each one `concept/` holds
       is in CBC design, in CBC design in CBC backend design, in an
       Adapted Case, or in what the reader gets.
@@ -356,8 +358,12 @@ More Ideas, added at the opening:
   form is not known yet (2026-12-04, the reviewer).
 - each of the five chapters opens with a comment naming Maintainer Repo
   paths, `knowledge/backbone-ideas/cbc-design.md` and its backend case,
-  which a Backend Repo cannot open. The Backend Kit's other files name
-  such a text without its path (2026-12-04, the birth's first run).
+  which a Backend Repo cannot open. One home allows such a path, as a
+  note for the Maintainer Repo, when the text says all its reader needs
+  on its own (`knowledge/problem-domain-ideas/cbc-backend-design/one-home-in-cbc-backend-design.md`
+  §3, *What a Backend Repo may cite*). 88 lines in 20 Backend Kit
+  files name one, by `git grep` on 2026-12-04 (2026-12-04, the birth's
+  first run; corrected the same day).
 
 ---
 
