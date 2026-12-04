@@ -34,6 +34,20 @@
 
 ## Next (each due at its trigger)
 
+- [ ] Decide whether read-copy-changes, judge-copy-changes and
+      deliver-the-kit-update keep `disable-model-invocation: true`
+      (2026-12-04, the reviewer).
+      Context: the flag lets only the reviewer start an Agent Skill, by
+      its name. These three took it so that a CBC Run, a Backend Repo
+      in the model's words, would not start one by a loose match, such
+      as "read CBC Run 6's lessons". Its entry says the flag goes when
+      one is first used on a Backend Repo (`.claude/decisions.md`,
+      2026-11-26). explore-project-idea and birth-a-backend-repo keep
+      it for a reason of their own: each writes into another repo, at
+      the reviewer's word (`.claude/decisions.md`, 2026-12-04).
+      Trigger: `prepaid-balance`'s birth ends, or the first Look for
+      Lessons on it, whichever comes first.
+
 - [ ] Move the stack's shared reason up out of infra-establish's
       understanding text (2026-12-03, the rewrite's close Plan Step,
       decision 12).
