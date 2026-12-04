@@ -307,6 +307,57 @@ Decisions:
    texts. Rejected: the Backend Kit's whole tree mirrored, its
    `keeping-knowledge/` level holding one entry; the flat folder,
    unlike ours.
+6. **What the birth Agent Skill does** (2026-12-04, the agent's draft,
+   kept on the reviewer's word; stage 2, the cover-new-work Agent
+   Skill's Stage 1, step 1). It gives an Exploration Repo the whole
+   Backend Kit at one Kit Version. The files are committed on the
+   repo's main above the brief, with agent files and project files in
+   separate commits. The delivery is checked against
+   `knowledge/adapted-cases/cbc-backend-design/kit-files.md`. Then the
+   Repo Register row is written, and the prompt for the first session
+   is ready. It decides nothing that needs judgment.
+7. **The check of the delivery is a stage of the birth Agent Skill**
+   (2026-12-04, the reviewer). The delivery copies by the rows of
+   `kit-files.md`. The check trusts nothing copied: it compares each
+   landed file with the Backend Kit at the Kit Version's commit, read
+   from git, so a file the delivery missed shows as missing. Rejected:
+   a second Agent Skill that checks, apart from the one that delivers
+   (`temp/common-ground/between-repos-simulation.md` §5.1, step 2). It
+   guards against a mistake in the delivering steps, but would read
+   the same list, a second text with no source of its own. Its
+   trigger: the first birth whose check passes a file later found
+   wrong. The deliver-the-kit-update Adapted Understanding Text's "as
+   at birth", §4 and §7, changes with the birth Agent Skill's commit.
+8. **The birth Agent Skill is numbered steps the agent works with its
+   own tools** (2026-12-04, the reviewer), as the deliver-the-kit-update
+   Agent Skill is. A step names no file path: it copies by
+   `kit-files.md`'s rows. A shell line stands only where the exact
+   command matters, such as `git show` of a file at a commit. No
+   Backend Kit file carries a *Decisions* footer, so every file is
+   copied byte for byte, and `pure-seed.md`'s footer strip goes.
+   Rejected: shell blocks to paste, as `pure-seed.md` has, whose
+   hand-written paths broke at ADR-0096, and code in a repo of
+   documents only; a script file in the Agent Skill's folder, a new
+   kind of file nothing yet needs.
+9. **The first session's prompt is kept in the birth Agent Skill**
+   (2026-12-04, the reviewer), the same for every birth, and given in
+   that session. It says only what is true of the session; what Step 0
+   must reach is the playbook's, which is delivered. It is written new
+   in stage 3: `pure-seed.md`'s prompt speaks of a branch never merged,
+   a problem that arrives later, and a CBC Run. Rejected: a Backend Kit
+   file, delivered (`temp/common-ground/between-repos-simulation.md`
+   §5.1, step 3), so the Backend Repo could change it and offer the
+   change back; a file and a row for a text used once per repo. Its
+   trigger: the first birth whose prompt needed a change the Backend
+   Repo before it found.
+10. **The Backend Kit's `README.md` and Entry File are fixed before
+    stage 3** (2026-12-04, the reviewer). They said the problem arrives
+    later with the Project Brief, and `prepaid-balance` holds
+    `BRIEF.md` on main before its birth. They now say the Project
+    Brief, `BRIEF.md`, names the problem, as the Backend Kit's Defined
+    Term already did. Rejected: delivering them as they were, for the
+    Backend Repo's agent to fix in Step 0: text known false, and a
+    judgment left to the agent.
 
 From the TODO item, the reviewer's of 2026-09-26, moved here at the opening, its lines as they stood, and one Idea added since, dated:
 
