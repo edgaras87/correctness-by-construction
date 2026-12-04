@@ -593,8 +593,7 @@
       at birth, and its CBC Framing copied them in places (ADR-0061).
       The method's worked example, 328 lines in both the frame-the-system
       and the build-the-next-slice Agent Skills, is an order service that weighs "Orders are
-      never lost AND payment always completes"; the reader's text,
-      `docs/cbc-design.md`, the build-the-next-slice workflow, the playbook, `writing.md` and
+      never lost AND payment always completes"; the build-the-next-slice workflow, the playbook, `writing.md` and
       the stack's references hold smaller ones. CBC Run 5,
       `event-tickets`, was born with all of them.
       Ideas:
@@ -609,11 +608,6 @@
         CBC Run 6 framed one claim for both halves of its briefing,
         which the example rejects as overloaded, and it held through
         seven slices (our reading of it on 2026-11-26, TAUGHT-4).
-      - the reader's text is read by the agent at Step 0, before CBC
-        Framing, and an example that matches the project's own kind
-        of business may be copied into its framing: "money counted
-        twice" and `prepaid-balance`, which keeps balances
-        (2026-12-04, the Plan Step on the reader's concept).
       Trigger: the frame-the-system Agent Skill is rewritten.
       See: devlog 2026-10-21, evening; `TODO-CONVERSATION-MEMORY.md`
       §10, *Examples in the concept, the conventions and the approaches*.

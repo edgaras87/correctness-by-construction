@@ -141,7 +141,8 @@ work.
 ## Step: What a Backend Repo's reader gets in place of `concept/`  (the cover-new-work Agent Skill; the Foundation Check)    [~]
 
 Goal: what a Backend Repo's reader gets in place of `concept/` is decided on the reviewer's word, and the Backend Kit holds it, so the birth of `prepaid-balance` can resume.
-Now: stage 2, look for a home and choose the way. Stage 1 is done.
+Now: stage 2, look for a home and choose the way, open again since
+decision 2 was reversed. Stage 1 is done.
 Gate:
 
 **At the opening.**
@@ -157,24 +158,17 @@ Gate:
 **The Plan Step's own items.**
 
 - [ ] An ADR records what a Backend Repo's reader gets: who the reader
-      is, its form and its layer, whether a Backend Repo may change it,
-      and what becomes of `concept/`. Each way not chosen is written with
+      is, what the reader gets and when, and what becomes of `concept/`. Each way not chosen is written with
       its reason.
 - [ ] The layers text says what was decided: its §3, the Backend Kit's
       item 5, and its §5, question 2, answered or narrowed to what stays
       open, with its trigger
       (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md`).
-- [ ] `knowledge/adapted-cases/cbc-backend-design/kit-files.md` lists
-      what the Backend Kit delivers for the reader, each row with its
-      landing path and kind, and its §2 holds no row for `concept/`
-      that the decision moved or ended.
+- [ ] `knowledge/adapted-cases/cbc-backend-design/kit-files.md` holds
+      no row for `concept/`.
 - [ ] No Backend Kit file points at a text the Backend Kit does not
       deliver. The 9 lines in 6 shipped files that name `concept/`,
       by `git grep` on 2026-12-04, are each changed, still true, or gone.
-- [ ] The reader's text says all its reader needs on its own. A path
-      into the Maintainer Repo, such as in its header, serves only the
-      Maintainer Repo
-      (`knowledge/problem-domain-ideas/cbc-backend-design/one-home-in-cbc-backend-design.md` §3, *What a Backend Repo may cite*).
 - [ ] No fact or step of the methods is lost: each one `concept/` holds
       is in CBC design, in CBC design in CBC backend design, in an
       Adapted Case, or in what the reader gets.
@@ -233,10 +227,10 @@ Stages:
    at a time. Among them: who the reader is; what the reader gets, its
    form and its layer; whether a Backend Repo may change it; what
    becomes of `concept/`.
-3. **Write:** the ADR, what the reader gets, its rows in `kit-files.md`,
-   and the layers text. The Foundation Check runs.
-4. **Pointers:** the shipped lines that name `concept/`, and any path
-   of the Maintainer Repo in a delivered text. The Foundation Check runs.
+3. **Write:** the ADR, what the reader gets, `kit-files.md`, and the
+   layers text. The Foundation Check runs.
+4. **Pointers:** the shipped lines that name `concept/`. The Foundation
+   Check runs.
 5. **Close,** and the birth Plan Step's Notes say which of its stages
    run again.
 
@@ -246,71 +240,64 @@ working keep examples"; "Decide what becomes of releasing concept v2",
 its trigger fired 2026-12-03; "Number the concept chapters' sections".
 Each verdict, on the reviewer's word: "Number the concept chapters'
 sections" goes, since the chapters stay unchanged and no reader
-points into them (decision 4). "Decide whether the concept, the
+points into them (decision 3). "Decide whether the concept, the
 conventions and the ways of working keep examples" stays, its trigger
-unchanged: its Context names the reader's text in place of the
-chapters, and it gains an Idea on the reader's text read before CBC
-Framing.
+unchanged: its Context no longer names the concept's chapters, which
+are no longer delivered (decision 3).
 "Decide what becomes of releasing concept v2" stays unchanged: this
 Plan Step does not decide it. The moved Idea "concept v2's release may
-carry it" is declined: no Backend Repo pins a concept version, and the
-reader's text reaches it by a Kit Version (decisions 2 and 3).
+carry it" is declined: no Backend Repo pins a concept version, and its
+reader is served by its own `README.md` (decision 2).
 
 Decisions:
 1. **The reader is a person opening the Backend Repo** (2026-12-04,
    the reviewer), such as the reviewer later, a developer joining, or
-   someone from the business. The reader gets a short, plain text:
-   what CBC design is, and why, never how
-   (`TODO-CONVERSATION-MEMORY.md` §33, 2026-11-30, night). The agent
-   works by its Agent Skills, which carry the method, and does not
-   need the text to work: the Entry File's "Read
+   someone from the business. What the reader gets is decision 2's.
+   The agent works by its Agent Skills, which carry the method, and
+   does not need a text on CBC design to work: the Entry File's "Read
    `docs/concept/00-cbc.md` first" changes with it. Rejected: the
    agent first, people second, a full method text kept in step with
    CBC design and its backend case, which the Agent Skills already
    carry; two texts, a short one for people and a full one for the
    agent, the second a copy of what the Agent Skills hold.
-2. **The reader gets a new short text in the Backend Kit, written from
-   CBC design and its backend case** (2026-12-04, the reviewer). It
-   says, plainly, what CBC design is and why, with the backend's
-   examples. It is the Backend Kit's one part with an Understanding
-   Text and no Instruction Text, in layer 3, so the layers text's §5,
-   question 2, gets its answer for this case. It lands under `docs/`,
-   where `README.md` links to it, and follows its two homes when they
-   change. Rejected: frame-the-system's one-page summary,
-   `the-whole-system-in-plain.md`, written for the agent's work, its
-   workflows and Defined Terms, the how before the why; the two homes
-   delivered as they are, which do not read alone, cite the Maintainer
-   Repo's paths, and are kept for its work; `concept/` kept, trimmed
-   and cleaned of paths, still outside the layers, a copy of CBC design
-   that already drifted once, at its §7.
-3. **The reader's text is a Kit Copy** (2026-12-04, the reviewer). A
-   Backend Repo changes it only by a Copy Change, and each Kit Update
-   brings it newer when CBC design or its backend case changes. What a
-   project says of itself goes in its own `README.md`. Rejected: the
-   Backend Repo's own from birth, rewritten with its project's
-   examples, which no Kit Update reaches after birth, so it drifts from
-   CBC design for good
-   (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §3.5, *Deliver the Kit Update*, its *Open*).
-4. **`concept/` is no longer delivered, and stays here unchanged for a
+2. **The reader gets the project's own story, in its `README.md`, and
+   no text on CBC design in general** (2026-12-04, the reviewer).
+   `README.md` is true at every point, and grows as things become
+   true. At birth it says what the repo is, and that its design comes
+   first. After CBC Framing, its first paragraph states this system's
+   Falsifiable Promise, as the delivered `README.md` already plans. At
+   Release, it tells how CBC design was applied here: the problem, what
+   must never happen, and which Structural Wall keeps each System
+   Guarantee, written from the records. A story written before then
+   would be a guess, rewritten at each finding, and a second copy of
+   what `docs/system/`, the ADRs and the devlog hold. A text on CBC
+   design in general is written when its trigger comes: a real reader
+   needs CBC design explained, and the project's own records cannot
+   serve them, such as a person joining a Backend Repo before its CBC
+   Framing closes. Rejected:
+   - a new short text on CBC design in general, in the Backend Kit's
+     `reader-texts/`, landing at `docs/cbc-design.md` as a Kit Copy,
+     taken and reversed the same day. No reader needs it now: the
+     reviewer knows CBC design; the agent works by its Agent Skills;
+     a developer reading the records finds each Defined Term in the
+     Backend Kit's Defined Terms, and sees it on the project's own
+     case. The agent's draft of it read best as a story of CBC design
+     applied, which only the project can tell, at its end;
+   - frame-the-system's one-page summary, `the-whole-system-in-plain.md`,
+     written for the agent's work, its workflows and Defined Terms,
+     the how before the why;
+   - the two homes delivered as they are, which do not read alone and
+     are kept for the Maintainer Repo's work;
+   - `concept/` kept, trimmed, still outside the layers, a copy of CBC
+     design that already drifted once, at its §7.
+3. **`concept/` is no longer delivered, and stays here unchanged for a
    while** (2026-12-04, the reviewer). Its rows leave `kit-files.md`.
    The texts that say it stays shipped change. When it is deleted is
    decided at its trigger: a few Backend Repos finished, and the
-   reviewer sees no more use for what it holds. Rejected: deleted now, git keeping it at `71c1fcdc`;
-   delivered beside the reader's text, two texts saying the same, one
-   behind its homes.
-5. **The reader's text is kept at
-   `knowledge/adapted-cases/cbc-backend-design/reader-texts/cbc-design.md`,
-   and lands at `docs/cbc-design.md`** (2026-12-04, the reviewer).
-   `reader-texts/` sits beside the groups of Adapted Cases, as
-   `defined-terms/` does
-   (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3.5, *Where each layer is kept*):
-   the text is no Adapted Case of CBC system design, and is for people,
-   not the agent's work. A later text for readers joins it. The file is
-   named after the idea it tells. Rejected: a folder of its own inside
-   `cbc-system-design/`, its file `understanding.md`, which reads as
-   an Agent Skill's Adapted Understanding Text; `docs/concept.md`, the
-   word the Entry File and `README.md` use today, too near `concept/`,
-   which stays.
+   reviewer sees no more use for what it holds. Rejected: deleted now,
+   git keeping it at `71c1fcdc`; delivered as it stands, a copy of CBC
+   design already behind its homes, for a reader the project's own
+   `README.md` serves.
 
 From the TODO item, the reviewer's of 2026-11-08, narrowed 2026-11-30, moved here at the opening, its lines as they stood, and two Ideas added at the opening, dated:
 
