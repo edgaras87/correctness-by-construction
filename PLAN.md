@@ -255,19 +255,30 @@ Decisions:
    that wants a part, and `prepaid-balance` does not. Its two questions
    stay open
    (`knowledge/problem-domain-ideas/keeping-knowledge/change-knowledge-in-keeping-knowledge.md` §4, *A birth*, its *Open*).
-2. **The start goes straight on `prepaid-balance`'s main, on top of
-   the brief** (2026-12-03, the reviewer). The birth is a delivery, as
-   the brief was, and the brief reached main in one commit, with no
-   branch (`.claude/understanding/change-knowledge/explore-project-idea.md` §3, *The exploring branch*).
-   So the start, the first *settled snapshot*, is a commit on main
-   from the birth, never rewritten. Step 0 then opens as its playbook
-   says: its branch cut from main after the start, every commit on it
-   Step 0's own
+2. **The birth works on a branch in `prepaid-balance`, and main takes
+   it by fast-forward** (2026-12-03, the reviewer; changed 2026-12-04,
+   the reviewer, at stage 3). A branch, `birth`, cut from main above the
+   brief, holds in order: the delivery as it arrived, in two commits,
+   `.claude/` apart from the rest, nothing changed; the check, run on
+   them; each fill, a commit of its own; `.claude/kit-version.md`. Main
+   moves to its tip by fast-forward, on the reviewer's word, every
+   commit kept. That tip is the start, the first *settled snapshot*:
+   every Kit Copy still as it arrived, and `.claude/kit-version.md`
+   beside them. Step 0 then opens as its playbook says: its branch cut
+   from main after the start, every commit on it Step 0's own
    (`knowledge/adapted-cases/cbc-backend-design/keeping-knowledge/records/plan/playbook.md`, *The Plan Step Form*, its *At the opening*).
-   Rejected: a birth branch holding the start, with Step 0 worked above
-   it and main fast-forwarded at Step 0's close. It moves main only at
-   a gate, but the brief already moved main with none, and Step 0's
-   branch would hold a commit made before Step 0 opened.
+   Rejected:
+   - the start straight on main, the delivery and its fills in the
+     same two commits (2026-12-03). No commit showed the delivery as it
+     arrived, and the check had to allow the filled lines;
+   - main taking the branch squashed into one commit or a few, as main
+     took the brief
+     (`.claude/understanding/change-knowledge/explore-project-idea.md` §3, *The exploring branch*).
+     The commits as arrived would live only on a local branch, and the
+     birth's few commits hold nothing to clean;
+   - a birth branch holding the start, with Step 0 worked above it and
+     main fast-forwarded at Step 0's close. Step 0's branch would hold
+     a commit made before Step 0 opened; this branch ends before Step 0.
 3. **The Repo Register is `ARCHITECTURE.md` §2.5's table of repos**
    (2026-12-03, the reviewer). The table gains two columns: each
    row's kind, CBC Run, Exploration Repo or Backend Repo, in place of
@@ -285,8 +296,8 @@ Decisions:
    the Backend Kit's, by `diff`. So:
    - no new repo and no hygiene commit: `pure-seed.md`'s step 3 is
      skipped;
-   - no branch for the delivery: it is committed on main, on top of
-     the brief, by decision 2;
+   - the delivery's branch is cut from main, above the brief, by
+     decision 2;
    - `BRIEF.md` and `exploring` are not touched;
    - the birth Agent Skill is written for this case only, a repo grown
      from an Exploration Repo. A birth into a new, empty folder is not
@@ -310,8 +321,8 @@ Decisions:
 6. **What the birth Agent Skill does** (2026-12-04, the agent's draft,
    kept on the reviewer's word; stage 2, the cover-new-work Agent
    Skill's Stage 1, step 1). It gives an Exploration Repo the whole
-   Backend Kit at one Kit Version. The files are committed on the
-   repo's main above the brief, with agent files and project files in
+   Backend Kit at one Kit Version. The files reach the repo's main
+   above the brief, by fast-forward (decision 2, changed 2026-12-04), with agent files and project files in
    separate commits. The delivery is checked against
    `knowledge/adapted-cases/cbc-backend-design/kit-files.md`. Then the
    Repo Register row is written, and the prompt for the first session
