@@ -242,6 +242,17 @@ Related TODO items, read at stage 2 for whether this Plan Step decides
 them: "Decide whether the concept, the conventions and the ways of
 working keep examples"; "Decide what becomes of releasing concept v2",
 its trigger fired 2026-12-03; "Number the concept chapters' sections".
+Each verdict, on the reviewer's word: "Number the concept chapters'
+sections" goes, since the chapters stay unchanged and no reader
+points into them (decision 4). "Decide whether the concept, the
+conventions and the ways of working keep examples" stays, its trigger
+unchanged: its Context names the reader's text in place of the
+chapters, and it gains an Idea on the reader's text read before CBC
+Framing.
+"Decide what becomes of releasing concept v2" stays unchanged: this
+Plan Step does not decide it. The moved Idea "concept v2's release may
+carry it" is declined: no Backend Repo pins a concept version, and the
+reader's text reaches it by a Kit Version (decisions 2 and 3).
 
 Decisions:
 1. **The reader is a person opening the Backend Repo** (2026-12-04,
@@ -285,6 +296,19 @@ Decisions:
    reviewer sees no more use for what it holds. Rejected: deleted now, git keeping it at `71c1fcdc`;
    delivered beside the reader's text, two texts saying the same, one
    behind its homes.
+5. **The reader's text is kept at
+   `knowledge/adapted-cases/cbc-backend-design/reader-texts/cbc-design.md`,
+   and lands at `docs/cbc-design.md`** (2026-12-04, the reviewer).
+   `reader-texts/` sits beside the groups of Adapted Cases, as
+   `defined-terms/` does
+   (`knowledge/problem-domain-ideas/keeping-knowledge/layers-of-knowledge-in-keeping-knowledge.md` §3.5, *Where each layer is kept*):
+   the text is no Adapted Case of CBC system design, and is for people,
+   not the agent's work. A later text for readers joins it. The file is
+   named after the idea it tells. Rejected: a folder of its own inside
+   `cbc-system-design/`, its file `understanding.md`, which reads as
+   an Agent Skill's Adapted Understanding Text; `docs/concept.md`, the
+   word the Entry File and `README.md` use today, too near `concept/`,
+   which stays.
 
 From the TODO item, the reviewer's of 2026-11-08, narrowed 2026-11-30, moved here at the opening, its lines as they stood, and two Ideas added at the opening, dated:
 
